@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """macOS 전용: 시뮬레이터 부팅 → 설치 → 실행 → 리모컨 시나리오 → 점검표."""
-import argparse, glob, json, os, plistlib, re, subprocess, sys, time
+import argparse, glob, json, os, plistlib, re, shutil, subprocess, sys, time
 
 def sh(*a, check=True, timeout=600, env=None):
     p = subprocess.run(a, capture_output=True, text=True, timeout=timeout, env=env)
@@ -45,11 +45,13 @@ def shot_stats(path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--app", required=True); ap.add_argument("--scenario", required=True)
+    ap.add_argument("--app", required=True); ap.add_argument("--config", required=True, help="apps/*.json")
+    ap.add_argument("--dir", default="", help="앱 소스 폴더(표본 문서 경로의 기준)")
     ap.add_argument("--probe", required=True, help="xcodegen 으로 만든 probe 프로젝트 경로")
     ap.add_argument("--out", default="out"); ap.add_argument("--runtime", default="")
     ap.add_argument("--mem-limit", type=float, default=2097)
     a = ap.parse_args()
+    cfg = json.load(open(a.config))
     out = os.path.abspath(a.out); os.makedirs(out, exist_ok=True)
     rows = []
     def add(v, n, d=""):
@@ -64,8 +66,16 @@ def main():
         simctl("bootstatus", udid, "-b", timeout=900)
         add("PASS", "시뮬레이터 부팅", f"{dev}, tvOS {rt}, {time.time() - t_start:.0f}초")
         simctl("install", udid, a.app)
-        simctl("get_app_container", udid, bid)
+        data = simctl("get_app_container", udid, bid, "data").stdout.strip()
         add("PASS", "설치", bid)
+        seeded = 0
+        for pat, dst in cfg.get("seed", {}).items():
+            os.makedirs(f"{data}/{dst}", exist_ok=True)
+            for i, f in enumerate(sorted(glob.glob(os.path.join(a.dir, pat)))):
+                q = shutil.copy(f, f"{data}/{dst}/"); m = time.time() - 60 * i
+                os.utime(q, (m, m)); seeded += 1      # 이름 순서 = 최근 순서
+        if cfg.get("seed"):
+            add("PASS" if seeded else "FAIL", "표본 문서 넣기", f"{seeded}개")
         simctl("launch", udid, bid)
         time.sleep(8)
         pid = launchd_pid(udid, bid)
@@ -81,7 +91,8 @@ def main():
         simctl("terminate", udid, bid, check=False)
 
         env = dict(os.environ, TEST_RUNNER_TVDEV_BUNDLE_ID=bid, TEST_RUNNER_TVDEV_OUT=out,
-                   TEST_RUNNER_TVDEV_SCENARIO=os.path.abspath(a.scenario))
+                   TEST_RUNNER_TVDEV_SCENARIO=os.path.abspath(cfg["scenario"]),
+                   TEST_RUNNER_TVDEV_ARGS="\n".join(cfg.get("launch_args", [])))
         t = sh("xcodebuild", "test", "-project", a.probe, "-scheme", "TVProbe", "-destination", f"id={udid}",
                "-derivedDataPath", "build-probe", "CODE_SIGNING_ALLOWED=NO", check=False, timeout=2400, env=env)
         open(f"{out}/xcodebuild-test.log", "w").write(t.stdout + t.stderr)
@@ -116,6 +127,12 @@ def main():
             own = [l for l in lg.splitlines() if f"[{bid}:" in l]
             errs = [l for l in own if re.search(r"\s[EF]\s", l[:60])]
             add("PASS" if own else "WARN", "앱 로그 수집", f"자체 로그 {len(own)}줄, 그중 오류 {len(errs)}줄")
+            for name, rx, least in cfg.get("log_expect", []):
+                hit = [l for l in own if re.search(rx, l)]
+                add("PASS" if len(hit) >= least else "FAIL", f"로그: {name}", f"{len(hit)}건(기대 {least}건 이상)" + (" — " + hit[-1].split("] ", 1)[-1][:220] if hit else ""))
+            for name, rx in cfg.get("log_forbid", []):
+                hit = [l for l in own if re.search(rx, l)]
+                add("FAIL" if hit else "PASS", f"로그: {name}", hit[0].split("] ", 1)[-1][:300] if hit else "0건")
             if errs:
                 add("WARN", "앱 오류 로그", errs[0][-200:])
             simctl("shutdown", udid, check=False); simctl("delete", udid, check=False)

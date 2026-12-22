@@ -37,6 +37,7 @@ final class TVProbe: XCTestCase {
     func testScenario() throws {
         let path = try XCTUnwrap(env["TVDEV_SCENARIO"], "TVDEV_SCENARIO 없음")
         let steps = try JSONDecoder().decode([Step].self, from: Data(contentsOf: URL(fileURLWithPath: path)))
+        app.launchArguments = (env["TVDEV_ARGS"] ?? "").split(separator: "\n").map(String.init)
         app.launch()
         for (i, s) in steps.enumerated() {
             let t0 = Date()
@@ -106,8 +107,12 @@ final class TVProbe: XCTestCase {
         }
         if let n = s.shot { snap(n) }
         if s.state == "exited" {
+            // app.state 를 되풀이해 읽기만 하면 옛 값이 남는다. wait(for:) 로 갱신시킨다.
             let end = Date().addingTimeInterval(limit)
-            while app.state == .runningForeground { if Date() > end { return (false, "앱이 계속 전면에 있음") }; usleep(300_000) }
+            while !(app.wait(for: .runningBackground, timeout: 1) || app.wait(for: .runningBackgroundSuspended, timeout: 1)
+                    || app.wait(for: .notRunning, timeout: 1)) {
+                if Date() > end { return (false, "앱이 계속 전면에 있음") }
+            }
             notes.append(Self.label(app.state))
         } else if app.state != .runningForeground {
             return (false, "앱이 전면에 없음: \(Self.label(app.state))")

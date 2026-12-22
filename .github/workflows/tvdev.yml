@@ -15,7 +15,7 @@ jobs:
   sim:
     if: inputs.mode != 'device'
     runs-on: macos-15
-    timeout-minutes: 60
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
       - id: cfg
@@ -34,21 +34,34 @@ jobs:
         if: inputs.runtime != ''
         env: {RT: "${{ inputs.runtime }}"}
         run: xcrun simctl list runtimes | grep -q "tvOS $RT" || xcodebuild -downloadPlatform tvOS -buildVersion "$RT"
+      - name: 엔진 캐시 찾기
+        id: pre
+        if: steps.cfg.outputs.prebuild != ''
+        uses: actions/cache/restore@v4
+        with: {path: target/prebuilt, key: "pre-${{ inputs.app }}-sim-${{ hashFiles(steps.cfg.outputs.cache_files, steps.cfg.outputs.prebuild) }}"}
+      - name: 엔진 등 사전 빌드
+        if: steps.cfg.outputs.prebuild != ''
+        env: {DIR: "${{ steps.cfg.outputs.dir }}", PRE: "${{ steps.cfg.outputs.prebuild }}"}
+        run: bash "$PRE" sim
+      - name: 엔진 캐시 저장(뒤 단계가 실패해도 남긴다)
+        if: steps.cfg.outputs.prebuild != '' && steps.pre.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with: {path: target/prebuilt, key: "${{ steps.pre.outputs.cache-primary-key }}"}
       - name: 시뮬레이터용 빌드
         env: {DIR: "${{ steps.cfg.outputs.dir }}", SCHEME: "${{ steps.cfg.outputs.scheme }}"}
         run: bash tools/build.sh sim
       - name: 설치·실행·리모컨 시험
-        env: {SCENARIO: "${{ steps.cfg.outputs.scenario }}", RT: "${{ inputs.runtime }}"}
+        env: {DIR: "${{ steps.cfg.outputs.dir }}", RT: "${{ inputs.runtime }}"}
         run: |
           (cd probe && xcodegen generate -q)
-          .venv/bin/python tools/tvsim.py --app "$(cat app-path.txt)" --scenario "$SCENARIO" --probe probe/TVProbe.xcodeproj --out out --runtime "$RT"
+          .venv/bin/python tools/tvsim.py --app "$(cat app-path.txt)" --config "apps/$APP.json" --dir "$DIR" --probe probe/TVProbe.xcodeproj --out out --runtime "$RT"
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: sim, path: "out\nbuild.log"}
   device:
     if: inputs.mode != 'sim'
     runs-on: macos-15
-    timeout-minutes: 60
+    timeout-minutes: 110
     permissions: {contents: write}
     steps:
       - uses: actions/checkout@v4
@@ -60,6 +73,19 @@ jobs:
       - run: |
           sudo xcode-select -s "$XCODE"
           brew install -q xcodegen ldid
+      - name: 엔진 캐시 찾기
+        id: pre
+        if: steps.cfg.outputs.prebuild != ''
+        uses: actions/cache/restore@v4
+        with: {path: target/prebuilt, key: "pre-${{ inputs.app }}-device-${{ hashFiles(steps.cfg.outputs.cache_files, steps.cfg.outputs.prebuild) }}"}
+      - name: 엔진 등 사전 빌드
+        if: steps.cfg.outputs.prebuild != ''
+        env: {DIR: "${{ steps.cfg.outputs.dir }}", PRE: "${{ steps.cfg.outputs.prebuild }}"}
+        run: bash "$PRE" device
+      - name: 엔진 캐시 저장(뒤 단계가 실패해도 남긴다)
+        if: steps.cfg.outputs.prebuild != '' && steps.pre.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with: {path: target/prebuilt, key: "${{ steps.pre.outputs.cache-primary-key }}"}
       - name: 실기기용 빌드
         env: {DIR: "${{ steps.cfg.outputs.dir }}", SCHEME: "${{ steps.cfg.outputs.scheme }}"}
         run: bash tools/build.sh device
