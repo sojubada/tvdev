@@ -1,0 +1,7 @@
+[
+ {"name": "포커스 있음", "focus": "*", "timeout": 30, "shot": "01-start"},
+ {"name": "아래 이동", "press": "down", "times": 2, "focus": "*", "shot": "02-down"},
+ {"name": "오른쪽 이동", "press": "right", "times": 2, "focus": "*", "shot": "03-right"},
+ {"name": "배경 전환 후 복귀", "background": 5, "focus": "*", "timeout": 20, "shot": "04-resume"},
+ {"name": "재시작", "relaunch": true, "focus": "*", "timeout": 30}
+]

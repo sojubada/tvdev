@@ -1,0 +1,82 @@
+name: tvdev
+on:
+  workflow_dispatch:
+    inputs:
+      app: {description: "apps/ 의 이름", type: string, default: tvlab}
+      mode: {description: "sim=시뮬레이터 시험, device=실기기용 tipa", type: choice, options: [both, sim, device], default: both}
+      runtime: {description: "시뮬레이터 tvOS 판(빈칸=설치된 최신). 예: 16.4 (내려받음)", type: string, default: ""}
+      release: {description: "tipa 를 릴리즈로 공개", type: boolean, default: false}
+permissions: {contents: read}
+concurrency: {group: "tvdev-${{ inputs.app }}", cancel-in-progress: true}
+env:
+  APP: ${{ inputs.app }}
+  XCODE: /Applications/Xcode_16.4.app
+jobs:
+  sim:
+    if: inputs.mode != 'device'
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - id: cfg
+        run: python3 tools/ci_config.py "$APP" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.cfg.outputs.repo != ''
+        with: {repository: "${{ steps.cfg.outputs.repo }}", ref: "${{ steps.cfg.outputs.ref }}", path: target, persist-credentials: false}
+      - name: 도구
+        run: |
+          sudo xcode-select -s "$XCODE"
+          xcodebuild -version
+          xcrun simctl list runtimes | grep -i tvos || true
+          brew install -q xcodegen
+          python3 -m venv .venv && .venv/bin/pip install -q pillow
+      - name: 요청한 tvOS 시뮬레이터 내려받기
+        if: inputs.runtime != ''
+        env: {RT: "${{ inputs.runtime }}"}
+        run: xcrun simctl list runtimes | grep -q "tvOS $RT" || xcodebuild -downloadPlatform tvOS -buildVersion "$RT"
+      - name: 시뮬레이터용 빌드
+        env: {DIR: "${{ steps.cfg.outputs.dir }}", SCHEME: "${{ steps.cfg.outputs.scheme }}"}
+        run: bash tools/build.sh sim
+      - name: 설치·실행·리모컨 시험
+        env: {SCENARIO: "${{ steps.cfg.outputs.scenario }}", RT: "${{ inputs.runtime }}"}
+        run: |
+          (cd probe && xcodegen generate -q)
+          .venv/bin/python tools/tvsim.py --app "$(cat app-path.txt)" --scenario "$SCENARIO" --probe probe/TVProbe.xcodeproj --out out --runtime "$RT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: sim, path: "out\nbuild.log"}
+  device:
+    if: inputs.mode != 'sim'
+    runs-on: macos-15
+    timeout-minutes: 60
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - id: cfg
+        run: python3 tools/ci_config.py "$APP" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.cfg.outputs.repo != ''
+        with: {repository: "${{ steps.cfg.outputs.repo }}", ref: "${{ steps.cfg.outputs.ref }}", path: target, persist-credentials: false}
+      - run: |
+          sudo xcode-select -s "$XCODE"
+          brew install -q xcodegen ldid
+      - name: 실기기용 빌드
+        env: {DIR: "${{ steps.cfg.outputs.dir }}", SCHEME: "${{ steps.cfg.outputs.scheme }}"}
+        run: bash tools/build.sh device
+      - name: 서명·포장·정적 검사
+        env: {ENT: "${{ steps.cfg.outputs.entitlements }}", SCHEME: "${{ steps.cfg.outputs.scheme }}"}
+        run: |
+          set -euo pipefail
+          A="$(cat app-path.txt)"
+          B="$A/$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$A/Info.plist")"
+          if [ -n "$ENT" ]; then ldid -S"$ENT" "$B"; else ldid -S "$B"; fi
+          mkdir -p Payload && cp -R "$A" Payload/ && zip -qry "$SCHEME.tipa" Payload
+          python3 tools/tvdev.py inspect "$SCHEME.tipa" | tee inspect.txt
+          { echo '## 실기기용 tipa 검사'; echo '```'; cat inspect.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: device, path: "*.tipa\ninspect.txt\nbuild.log"}
+      - name: 릴리즈
+        if: inputs.release
+        env: {GH_TOKEN: "${{ github.token }}", SCHEME: "${{ steps.cfg.outputs.scheme }}"}
+        run: gh release create "$APP-$GITHUB_RUN_NUMBER" "$SCHEME.tipa" --title "$SCHEME ($APP-$GITHUB_RUN_NUMBER)" --notes "TrollStore 용. $(shasum -a 256 "$SCHEME.tipa")"

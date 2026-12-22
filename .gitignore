@@ -1,0 +1,7 @@
+results/
+build*/
+out/
+__pycache__/
+*.xcodeproj/
+*.tipa
+.venv/

@@ -1,0 +1,15 @@
+[
+ {"name": "첫 화면 표시", "waitFor": "title", "timeout": 20},
+ {"name": "시작 포커스", "focus": "btn-count"},
+ {"name": "선택 버튼 3회 반영", "press": "select", "times": 3, "waitFor": "입력 횟수 3", "shot": "01-count"},
+ {"name": "아래로 포커스 이동", "press": "down", "focus": "btn-system"},
+ {"name": "기기 점검 화면 열기", "press": "select", "waitFor": "row-os", "shot": "02-system"},
+ {"name": "메뉴 버튼으로 복귀", "press": "menu", "waitFor": "btn-storage", "focus": "btn-system"},
+ {"name": "저장 경로 화면 열기", "press": "down", "focus": "btn-storage"},
+ {"name": "저장 경로 결과", "press": "select", "waitFor": "저장 경로 점검", "wait": 1, "shot": "03-storage"},
+ {"name": "첫 화면 복귀", "press": "menu", "waitFor": "btn-count"},
+ {"name": "배경 전환 후 복귀", "background": 5, "waitFor": "title", "shot": "04-resume"},
+ {"name": "무작위 입력 60회", "random": 60},
+ {"name": "재시작", "relaunch": true, "waitFor": "title", "timeout": 20},
+ {"name": "첫 화면에서 메뉴 버튼은 홈으로", "press": "menu", "state": "exited"}
+]
