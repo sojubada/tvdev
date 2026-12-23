@@ -100,4 +100,4 @@ jobs:
         run: |
           cd r && git init -q && git add -A
           git -c user.name=tvdev -c user.email=tvdev@users.noreply.github.com commit -qm "사이트 점검 결과 $GITHUB_RUN_ID"
-          git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/suite-results/sites-$GITHUB_RUN_ID"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/suite-results/sites-$GITHUB_RUN_ID"
