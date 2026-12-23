@@ -1,5 +1,6 @@
 // 시험용. CI 사본의 main.m 끝에만 붙는다(앱 저장소에는 넣지 않는다).
 // 사이트마다 앱 자신의 경로로 주소 열기 → 링 아래(화면 단위) 스크롤 → 포인터 클릭 → 뒤로를 하고 한 줄씩 기록한다.
+#import <ImageIO/ImageIO.h>
 #import <objc/message.h>
 #import <objc/runtime.h>
 #import "ViewController.h"
@@ -238,6 +239,17 @@ static SiteSurvey *gSurvey;
             [self shot:@"1" then:^{ if (opened) { [self scrollStep:0]; } else { self.row[@"click"] = @"not-opened"; [self finish]; } }];
         }];
     };
+    if (self.index == 0) {
+        // 앱 자신의 ImageIO 가 webp·avif 를 푸는지(엔진이 못 풀 때 앱이 대신 풀 수 있는지) 본다.
+        NSDictionary *samples = @{@"webp": @"UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoEAAQAAoBCJaACdLoB+AADsAD+73bX/hVuGIZqv/vYL7sF92C/1sAA", @"webp-lossless": @"UklGRhwAAABXRUJQVlA4TA8AAAAvA8AAAAcQ/Y/+ByKi/wEA", @"avif": @"AAAAIGZ0eXBhdmlmAAAAAGF2aWZtaWYxbWlhZk1BMUIAAADrbWV0YQAAAAAAAAAhaGRscgAAAAAAAAAAcGljdAAAAAAAAAAAAAAAAAAAAAAOcGl0bQAAAAAAAQAAAB5pbG9jAAAAAEQAAAEAAQAAAAEAAAETAAAAKgAAAChpaW5mAAAAAAABAAAAGmluZmUCAAAAAAEAAGF2MDFDb2xvcgAAAABqaXBycAAAAEtpcGNvAAAAFGlzcGUAAAAAAAAABAAAAAQAAAAQcGl4aQAAAAADCAgIAAAADGF2MUOBAAwAAAAAE2NvbHJuY2x4AAEADQAGgAAAABdpcG1hAAAAAAAAAAEAAQQBAoMEAAAAMm1kYXQSAAoIGAR9ogIaDQgyHBTHh4ZlAgggnlAAAABIWtlc1jIgMQsbXgqRN4A="};
+        NSMutableDictionary *io = [NSMutableDictionary dictionary];
+        for (NSString *k in samples) {
+            UIImage *image = [UIImage imageWithData:[[NSData alloc] initWithBase64EncodedString:samples[k] options:0]];
+            io[k] = @(image.size.width);
+        }
+        io[@"types"] = [(__bridge_transfer NSArray *)CGImageSourceCopyTypeIdentifiers() componentsJoinedByString:@" "];
+        self.row[@"imageIO"] = io;
+    }
     if (self.index % 25 == 0) {
         [self js:[self source:@"survey_features.js"] then:^(NSDictionary *f) { self.row[@"features"] = f ?: @{}; go(); }];
     } else { go(); }
