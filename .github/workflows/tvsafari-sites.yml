@@ -9,7 +9,7 @@ concurrency: {group: "tvsafari-sites-${{ github.run_id }}", cancel-in-progress: 
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}", os: "${{ steps.p.outputs.os }}", ab: "${{ steps.p.outputs.ab }}"}
+    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}", os: "${{ steps.p.outputs.os }}", ab: "${{ steps.p.outputs.ab }}", app: "${{ steps.p.outputs.app }}"}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -20,10 +20,12 @@ jobs:
           assert re.fullmatch(r"[\d,-]+", c["ids"]) and re.fullmatch(r"[\w./-]+", c.get("ref", "main"))
           print("ids=" + c["ids"]); print("shards=%d" % c["shards"]); print("list=" + json.dumps(list(range(c["shards"]))))
           print("control=" + str(bool(c.get("control"))).lower()); print("ref=" + c.get("ref", "main")); print("ab=" + ("--ab" if c.get("ab") else ""))
+          print("app=" + str(bool(c.get("app", True))).lower())
           assert c["os"] in ("macos-15", "macos-26"); print("os=" + c["os"])
           P
   build:
     needs: plan
+    if: needs.plan.outputs.app == 'true'
     runs-on: "${{ needs.plan.outputs.os }}"
     timeout-minutes: 40
     steps:

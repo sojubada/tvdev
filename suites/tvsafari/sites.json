@@ -1798,5 +1798,2105 @@
 "url": "archive.org",
 "name": "인터넷아카이브",
 "cat": "IT·개발·도구"
+},
+{
+"id": 301,
+"url": "washingtonpost.com",
+"name": "washingtonpost.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 302,
+"url": "wsj.com",
+"name": "wsj.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 303,
+"url": "usatoday.com",
+"name": "usatoday.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 304,
+"url": "latimes.com",
+"name": "latimes.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 305,
+"url": "nypost.com",
+"name": "nypost.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 306,
+"url": "foxnews.com",
+"name": "foxnews.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 307,
+"url": "nbcnews.com",
+"name": "nbcnews.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 308,
+"url": "cbsnews.com",
+"name": "cbsnews.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 309,
+"url": "abcnews.go.com",
+"name": "abcnews.go.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 310,
+"url": "npr.org",
+"name": "npr.org",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 311,
+"url": "apnews.com",
+"name": "apnews.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 312,
+"url": "politico.com",
+"name": "politico.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 313,
+"url": "axios.com",
+"name": "axios.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 314,
+"url": "time.com",
+"name": "time.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 315,
+"url": "newsweek.com",
+"name": "newsweek.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 316,
+"url": "theatlantic.com",
+"name": "theatlantic.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 317,
+"url": "newyorker.com",
+"name": "newyorker.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 318,
+"url": "vox.com",
+"name": "vox.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 319,
+"url": "slate.com",
+"name": "slate.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 320,
+"url": "businessinsider.com",
+"name": "businessinsider.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 321,
+"url": "forbes.com",
+"name": "forbes.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 322,
+"url": "fortune.com",
+"name": "fortune.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 323,
+"url": "cnbc.com",
+"name": "cnbc.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 324,
+"url": "marketwatch.com",
+"name": "marketwatch.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 325,
+"url": "huffpost.com",
+"name": "huffpost.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 326,
+"url": "cbc.ca",
+"name": "cbc.ca",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 327,
+"url": "theglobeandmail.com",
+"name": "theglobeandmail.com",
+"cat": "북미 뉴스",
+"region": "해외"
+},
+{
+"id": 328,
+"url": "dailymail.co.uk",
+"name": "dailymail.co.uk",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 329,
+"url": "telegraph.co.uk",
+"name": "telegraph.co.uk",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 330,
+"url": "independent.co.uk",
+"name": "independent.co.uk",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 331,
+"url": "thesun.co.uk",
+"name": "thesun.co.uk",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 332,
+"url": "mirror.co.uk",
+"name": "mirror.co.uk",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 333,
+"url": "ft.com",
+"name": "ft.com",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 334,
+"url": "economist.com",
+"name": "economist.com",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 335,
+"url": "news.sky.com",
+"name": "news.sky.com",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 336,
+"url": "euronews.com",
+"name": "euronews.com",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 337,
+"url": "france24.com",
+"name": "france24.com",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 338,
+"url": "lemonde.fr",
+"name": "lemonde.fr",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 339,
+"url": "lefigaro.fr",
+"name": "lefigaro.fr",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 340,
+"url": "spiegel.de",
+"name": "spiegel.de",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 341,
+"url": "bild.de",
+"name": "bild.de",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 342,
+"url": "welt.de",
+"name": "welt.de",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 343,
+"url": "zeit.de",
+"name": "zeit.de",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 344,
+"url": "dw.com",
+"name": "dw.com",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 345,
+"url": "tagesschau.de",
+"name": "tagesschau.de",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 346,
+"url": "elpais.com",
+"name": "elpais.com",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 347,
+"url": "elmundo.es",
+"name": "elmundo.es",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 348,
+"url": "corriere.it",
+"name": "corriere.it",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 349,
+"url": "repubblica.it",
+"name": "repubblica.it",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 350,
+"url": "nos.nl",
+"name": "nos.nl",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 351,
+"url": "politico.eu",
+"name": "politico.eu",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 352,
+"url": "swissinfo.ch",
+"name": "swissinfo.ch",
+"cat": "유럽 뉴스",
+"region": "해외"
+},
+{
+"id": 353,
+"url": "nhk.or.jp/news",
+"name": "nhk.or.jp/news",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 354,
+"url": "asahi.com",
+"name": "asahi.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 355,
+"url": "yomiuri.co.jp",
+"name": "yomiuri.co.jp",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 356,
+"url": "mainichi.jp",
+"name": "mainichi.jp",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 357,
+"url": "nikkei.com",
+"name": "nikkei.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 358,
+"url": "news.yahoo.co.jp",
+"name": "news.yahoo.co.jp",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 359,
+"url": "japantimes.co.jp",
+"name": "japantimes.co.jp",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 360,
+"url": "scmp.com",
+"name": "scmp.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 361,
+"url": "chinadaily.com.cn",
+"name": "chinadaily.com.cn",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 362,
+"url": "xinhuanet.com",
+"name": "xinhuanet.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 363,
+"url": "straitstimes.com",
+"name": "straitstimes.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 364,
+"url": "channelnewsasia.com",
+"name": "channelnewsasia.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 365,
+"url": "aljazeera.com",
+"name": "aljazeera.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 366,
+"url": "timesofindia.indiatimes.com",
+"name": "timesofindia.indiatimes.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 367,
+"url": "hindustantimes.com",
+"name": "hindustantimes.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 368,
+"url": "ndtv.com",
+"name": "ndtv.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 369,
+"url": "bangkokpost.com",
+"name": "bangkokpost.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 370,
+"url": "vnexpress.net",
+"name": "vnexpress.net",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 371,
+"url": "rappler.com",
+"name": "rappler.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 372,
+"url": "globo.com",
+"name": "globo.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 373,
+"url": "clarin.com",
+"name": "clarin.com",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 374,
+"url": "abc.net.au",
+"name": "abc.net.au",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 375,
+"url": "smh.com.au",
+"name": "smh.com.au",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 376,
+"url": "nzherald.co.nz",
+"name": "nzherald.co.nz",
+"cat": "아시아·중동·남미 뉴스",
+"region": "해외"
+},
+{
+"id": 377,
+"url": "techcrunch.com",
+"name": "techcrunch.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 378,
+"url": "wired.com",
+"name": "wired.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 379,
+"url": "arstechnica.com",
+"name": "arstechnica.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 380,
+"url": "engadget.com",
+"name": "engadget.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 381,
+"url": "cnet.com",
+"name": "cnet.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 382,
+"url": "zdnet.com",
+"name": "zdnet.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 383,
+"url": "gizmodo.com",
+"name": "gizmodo.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 384,
+"url": "tomshardware.com",
+"name": "tomshardware.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 385,
+"url": "pcmag.com",
+"name": "pcmag.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 386,
+"url": "techradar.com",
+"name": "techradar.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 387,
+"url": "androidauthority.com",
+"name": "androidauthority.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 388,
+"url": "9to5google.com",
+"name": "9to5google.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 389,
+"url": "appleinsider.com",
+"name": "appleinsider.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 390,
+"url": "theregister.com",
+"name": "theregister.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 391,
+"url": "news.ycombinator.com",
+"name": "news.ycombinator.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 392,
+"url": "slashdot.org",
+"name": "slashdot.org",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 393,
+"url": "digitaltrends.com",
+"name": "digitaltrends.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 394,
+"url": "notebookcheck.net",
+"name": "notebookcheck.net",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 395,
+"url": "gsmarena.com",
+"name": "gsmarena.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 396,
+"url": "anandtech.com",
+"name": "anandtech.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 397,
+"url": "techpowerup.com",
+"name": "techpowerup.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 398,
+"url": "nature.com",
+"name": "nature.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 399,
+"url": "science.org",
+"name": "science.org",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 400,
+"url": "scientificamerican.com",
+"name": "scientificamerican.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 401,
+"url": "newscientist.com",
+"name": "newscientist.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 402,
+"url": "livescience.com",
+"name": "livescience.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 403,
+"url": "space.com",
+"name": "space.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 404,
+"url": "nasa.gov",
+"name": "nasa.gov",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 405,
+"url": "howtogeek.com",
+"name": "howtogeek.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 406,
+"url": "lifehacker.com",
+"name": "lifehacker.com",
+"cat": "IT·과학",
+"region": "해외"
+},
+{
+"id": 407,
+"url": "gitlab.com",
+"name": "gitlab.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 408,
+"url": "bitbucket.org",
+"name": "bitbucket.org",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 409,
+"url": "npmjs.com",
+"name": "npmjs.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 410,
+"url": "pypi.org",
+"name": "pypi.org",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 411,
+"url": "docker.com",
+"name": "docker.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 412,
+"url": "kubernetes.io",
+"name": "kubernetes.io",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 413,
+"url": "python.org",
+"name": "python.org",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 414,
+"url": "react.dev",
+"name": "react.dev",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 415,
+"url": "vuejs.org",
+"name": "vuejs.org",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 416,
+"url": "angular.dev",
+"name": "angular.dev",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 417,
+"url": "nodejs.org",
+"name": "nodejs.org",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 418,
+"url": "developer.apple.com",
+"name": "developer.apple.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 419,
+"url": "learn.microsoft.com",
+"name": "learn.microsoft.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 420,
+"url": "cloudflare.com",
+"name": "cloudflare.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 421,
+"url": "vercel.com",
+"name": "vercel.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 422,
+"url": "netlify.com",
+"name": "netlify.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 423,
+"url": "digitalocean.com",
+"name": "digitalocean.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 424,
+"url": "aws.amazon.com",
+"name": "aws.amazon.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 425,
+"url": "cloud.google.com",
+"name": "cloud.google.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 426,
+"url": "huggingface.co",
+"name": "huggingface.co",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 427,
+"url": "kaggle.com",
+"name": "kaggle.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 428,
+"url": "codepen.io",
+"name": "codepen.io",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 429,
+"url": "jsfiddle.net",
+"name": "jsfiddle.net",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 430,
+"url": "w3schools.com",
+"name": "w3schools.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 431,
+"url": "geeksforgeeks.org",
+"name": "geeksforgeeks.org",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 432,
+"url": "freecodecamp.org",
+"name": "freecodecamp.org",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 433,
+"url": "leetcode.com",
+"name": "leetcode.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 434,
+"url": "dev.to",
+"name": "dev.to",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 435,
+"url": "css-tricks.com",
+"name": "css-tricks.com",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 436,
+"url": "web.dev",
+"name": "web.dev",
+"cat": "개발·도구",
+"region": "해외"
+},
+{
+"id": 437,
+"url": "dropbox.com",
+"name": "dropbox.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 438,
+"url": "zoom.us",
+"name": "zoom.us",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 439,
+"url": "slack.com",
+"name": "slack.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 440,
+"url": "trello.com",
+"name": "trello.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 441,
+"url": "atlassian.com",
+"name": "atlassian.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 442,
+"url": "asana.com",
+"name": "asana.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 443,
+"url": "evernote.com",
+"name": "evernote.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 444,
+"url": "adobe.com",
+"name": "adobe.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 445,
+"url": "grammarly.com",
+"name": "grammarly.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 446,
+"url": "deepl.com/translator",
+"name": "deepl.com/translator",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 447,
+"url": "wolframalpha.com",
+"name": "wolframalpha.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 448,
+"url": "perplexity.ai",
+"name": "perplexity.ai",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 449,
+"url": "openai.com",
+"name": "openai.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 450,
+"url": "wetransfer.com",
+"name": "wetransfer.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 451,
+"url": "office.com",
+"name": "office.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 452,
+"url": "proton.me",
+"name": "proton.me",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 453,
+"url": "1password.com",
+"name": "1password.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 454,
+"url": "mailchimp.com",
+"name": "mailchimp.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 455,
+"url": "hubspot.com",
+"name": "hubspot.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 456,
+"url": "salesforce.com",
+"name": "salesforce.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 457,
+"url": "paypal.com",
+"name": "paypal.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 458,
+"url": "stripe.com",
+"name": "stripe.com",
+"cat": "생산성·서비스",
+"region": "해외"
+},
+{
+"id": 459,
+"url": "pinterest.com",
+"name": "pinterest.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 460,
+"url": "tumblr.com",
+"name": "tumblr.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 461,
+"url": "threads.net",
+"name": "threads.net",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 462,
+"url": "bsky.app",
+"name": "bsky.app",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 463,
+"url": "mastodon.social",
+"name": "mastodon.social",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 464,
+"url": "discord.com",
+"name": "discord.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 465,
+"url": "telegram.org",
+"name": "telegram.org",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 466,
+"url": "whatsapp.com",
+"name": "whatsapp.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 467,
+"url": "flickr.com",
+"name": "flickr.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 468,
+"url": "imgur.com",
+"name": "imgur.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 469,
+"url": "9gag.com",
+"name": "9gag.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 470,
+"url": "buzzfeed.com",
+"name": "buzzfeed.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 471,
+"url": "deviantart.com",
+"name": "deviantart.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 472,
+"url": "artstation.com",
+"name": "artstation.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 473,
+"url": "behance.net",
+"name": "behance.net",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 474,
+"url": "dribbble.com",
+"name": "dribbble.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 475,
+"url": "substack.com",
+"name": "substack.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 476,
+"url": "patreon.com",
+"name": "patreon.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 477,
+"url": "producthunt.com",
+"name": "producthunt.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 478,
+"url": "weibo.com",
+"name": "weibo.com",
+"cat": "커뮤니티·SNS",
+"region": "해외"
+},
+{
+"id": 479,
+"url": "walmart.com",
+"name": "walmart.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 480,
+"url": "target.com",
+"name": "target.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 481,
+"url": "bestbuy.com",
+"name": "bestbuy.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 482,
+"url": "costco.com",
+"name": "costco.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 483,
+"url": "homedepot.com",
+"name": "homedepot.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 484,
+"url": "etsy.com",
+"name": "etsy.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 485,
+"url": "wayfair.com",
+"name": "wayfair.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 486,
+"url": "macys.com",
+"name": "macys.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 487,
+"url": "nordstrom.com",
+"name": "nordstrom.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 488,
+"url": "sephora.com",
+"name": "sephora.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 489,
+"url": "nike.com",
+"name": "nike.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 490,
+"url": "adidas.com",
+"name": "adidas.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 491,
+"url": "uniqlo.com/us/en",
+"name": "uniqlo.com/us/en",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 492,
+"url": "zara.com",
+"name": "zara.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 493,
+"url": "hm.com",
+"name": "hm.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 494,
+"url": "asos.com",
+"name": "asos.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 495,
+"url": "zalando.de",
+"name": "zalando.de",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 496,
+"url": "shein.com",
+"name": "shein.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 497,
+"url": "iherb.com",
+"name": "iherb.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 498,
+"url": "newegg.com",
+"name": "newegg.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 499,
+"url": "bhphotovideo.com",
+"name": "bhphotovideo.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 500,
+"url": "lego.com",
+"name": "lego.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 501,
+"url": "ikea.com/us/en",
+"name": "ikea.com/us/en",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 502,
+"url": "rakuten.co.jp",
+"name": "rakuten.co.jp",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 503,
+"url": "amazon.co.jp",
+"name": "amazon.co.jp",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 504,
+"url": "amazon.de",
+"name": "amazon.de",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 505,
+"url": "mercari.com",
+"name": "mercari.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 506,
+"url": "taobao.com",
+"name": "taobao.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 507,
+"url": "jd.com",
+"name": "jd.com",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 508,
+"url": "shopee.sg",
+"name": "shopee.sg",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 509,
+"url": "lazada.sg",
+"name": "lazada.sg",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 510,
+"url": "otto.de",
+"name": "otto.de",
+"cat": "쇼핑",
+"region": "해외"
+},
+{
+"id": 511,
+"url": "hulu.com",
+"name": "hulu.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 512,
+"url": "primevideo.com",
+"name": "primevideo.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 513,
+"url": "max.com",
+"name": "max.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 514,
+"url": "peacocktv.com",
+"name": "peacocktv.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 515,
+"url": "paramountplus.com",
+"name": "paramountplus.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 516,
+"url": "crunchyroll.com",
+"name": "crunchyroll.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 517,
+"url": "plex.tv",
+"name": "plex.tv",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 518,
+"url": "roku.com",
+"name": "roku.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 519,
+"url": "tubitv.com",
+"name": "tubitv.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 520,
+"url": "pluto.tv",
+"name": "pluto.tv",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 521,
+"url": "bilibili.com",
+"name": "bilibili.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 522,
+"url": "nicovideo.jp",
+"name": "nicovideo.jp",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 523,
+"url": "rottentomatoes.com",
+"name": "rottentomatoes.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 524,
+"url": "metacritic.com",
+"name": "metacritic.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 525,
+"url": "letterboxd.com",
+"name": "letterboxd.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 526,
+"url": "themoviedb.org",
+"name": "themoviedb.org",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 527,
+"url": "tidal.com",
+"name": "tidal.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 528,
+"url": "deezer.com",
+"name": "deezer.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 529,
+"url": "bandcamp.com",
+"name": "bandcamp.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 530,
+"url": "last.fm",
+"name": "last.fm",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 531,
+"url": "genius.com",
+"name": "genius.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 532,
+"url": "billboard.com",
+"name": "billboard.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 533,
+"url": "rollingstone.com",
+"name": "rollingstone.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 534,
+"url": "variety.com",
+"name": "variety.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 535,
+"url": "hollywoodreporter.com",
+"name": "hollywoodreporter.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 536,
+"url": "pitchfork.com",
+"name": "pitchfork.com",
+"cat": "영상·음악",
+"region": "해외"
+},
+{
+"id": 537,
+"url": "ign.com",
+"name": "ign.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 538,
+"url": "gamespot.com",
+"name": "gamespot.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 539,
+"url": "polygon.com",
+"name": "polygon.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 540,
+"url": "kotaku.com",
+"name": "kotaku.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 541,
+"url": "eurogamer.net",
+"name": "eurogamer.net",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 542,
+"url": "pcgamer.com",
+"name": "pcgamer.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 543,
+"url": "playstation.com",
+"name": "playstation.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 544,
+"url": "xbox.com",
+"name": "xbox.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 545,
+"url": "nintendo.com",
+"name": "nintendo.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 546,
+"url": "epicgames.com",
+"name": "epicgames.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 547,
+"url": "ea.com",
+"name": "ea.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 548,
+"url": "blizzard.com",
+"name": "blizzard.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 549,
+"url": "roblox.com",
+"name": "roblox.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 550,
+"url": "minecraft.net",
+"name": "minecraft.net",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 551,
+"url": "chess.com",
+"name": "chess.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 552,
+"url": "itch.io",
+"name": "itch.io",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 553,
+"url": "gog.com",
+"name": "gog.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 554,
+"url": "fandom.com",
+"name": "fandom.com",
+"cat": "게임",
+"region": "해외"
+},
+{
+"id": 555,
+"url": "espn.com",
+"name": "espn.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 556,
+"url": "nba.com",
+"name": "nba.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 557,
+"url": "mlb.com",
+"name": "mlb.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 558,
+"url": "nfl.com",
+"name": "nfl.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 559,
+"url": "nhl.com",
+"name": "nhl.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 560,
+"url": "fifa.com",
+"name": "fifa.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 561,
+"url": "uefa.com",
+"name": "uefa.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 562,
+"url": "premierleague.com",
+"name": "premierleague.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 563,
+"url": "skysports.com",
+"name": "skysports.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 564,
+"url": "bbc.com/sport",
+"name": "bbc.com/sport",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 565,
+"url": "bleacherreport.com",
+"name": "bleacherreport.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 566,
+"url": "cbssports.com",
+"name": "cbssports.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 567,
+"url": "marca.com",
+"name": "marca.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 568,
+"url": "lequipe.fr",
+"name": "lequipe.fr",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 569,
+"url": "formula1.com",
+"name": "formula1.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 570,
+"url": "olympics.com",
+"name": "olympics.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 571,
+"url": "flashscore.com",
+"name": "flashscore.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 572,
+"url": "transfermarkt.com",
+"name": "transfermarkt.com",
+"cat": "스포츠",
+"region": "해외"
+},
+{
+"id": 573,
+"url": "expedia.com",
+"name": "expedia.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 574,
+"url": "airbnb.com",
+"name": "airbnb.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 575,
+"url": "hotels.com",
+"name": "hotels.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 576,
+"url": "tripadvisor.com",
+"name": "tripadvisor.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 577,
+"url": "kayak.com",
+"name": "kayak.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 578,
+"url": "skyscanner.net",
+"name": "skyscanner.net",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 579,
+"url": "lonelyplanet.com",
+"name": "lonelyplanet.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 580,
+"url": "japan-guide.com",
+"name": "japan-guide.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 581,
+"url": "openstreetmap.org",
+"name": "openstreetmap.org",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 582,
+"url": "weather.com",
+"name": "weather.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 583,
+"url": "accuweather.com",
+"name": "accuweather.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 584,
+"url": "windy.com",
+"name": "windy.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 585,
+"url": "flightradar24.com",
+"name": "flightradar24.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 586,
+"url": "delta.com",
+"name": "delta.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 587,
+"url": "emirates.com",
+"name": "emirates.com",
+"cat": "여행·지도·날씨",
+"region": "해외"
+},
+{
+"id": 588,
+"url": "britannica.com",
+"name": "britannica.com",
+"cat": "교육·백과·공공",
+"region": "해외"
+},
+{
+"id": 589,
+"url": "ja.wikipedia.org",
+"name": "ja.wikipedia.org",
+"cat": "교육·백과·공공",
+"region": "해외"
+},
+{
+"id": 590,
+"url": "de.wikipedia.org",
+"name": "de.wikipedia.org",
+"cat": "교육·백과·공공",
+"region": "해외"
+},
+{
+"id": 591,
+"url": "merriam-webster.com",
+"name": "merriam-webster.com",
+"cat": "교육·백과·공공",
+"region": "해외"
+},
+{
+"id": 592,
+"url": "dictionary.com",
+"name": "dictionary.com",
+"cat": "교육·백과·공공",
+"region": "해외"
+},
+{
+"id": 593,
+"url": "coursera.org",
+"name": "coursera.org",
+"cat": "교육·백과·공공",
+"region": "해외"
+},
+{
+"id": 594,
+"url": "allrecipes.com",
+"name": "allrecipes.com",
+"cat": "생활·건강·금융",
+"region": "해외"
+},
+{
+"id": 595,
+"url": "webmd.com",
+"name": "webmd.com",
+"cat": "생활·건강·금융",
+"region": "해외"
+},
+{
+"id": 596,
+"url": "mayoclinic.org",
+"name": "mayoclinic.org",
+"cat": "생활·건강·금융",
+"region": "해외"
+},
+{
+"id": 597,
+"url": "coinmarketcap.com",
+"name": "coinmarketcap.com",
+"cat": "생활·건강·금융",
+"region": "해외"
+},
+{
+"id": 598,
+"url": "nasdaq.com",
+"name": "nasdaq.com",
+"cat": "생활·건강·금융",
+"region": "해외"
+},
+{
+"id": 599,
+"url": "zillow.com",
+"name": "zillow.com",
+"cat": "생활·건강·금융",
+"region": "해외"
+},
+{
+"id": 600,
+"url": "imf.org",
+"name": "imf.org",
+"cat": "생활·건강·금융",
+"region": "해외"
 }
 ]
