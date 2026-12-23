@@ -138,8 +138,7 @@ extension TVDevSuite {
         add(51) { t in
             try await t.open("body.hwpx"); try await t.korean(true); try await t.click(t.at(3)); await t.type("rk"); await t.key(HIDKey.escape)
             let after = try await t.para(3)
-            t.note("조합 중 Esc 뒤 글: '\(after)', 캐럿 \(t.editing ? "있음" : "없음")")
-            if t.editing { await t.key(HIDKey.escape); t.note("Esc 한 번 더 누르면 편집이 끝남") }
+            t.equal(after, "가", "조합 중 Esc: 글자가 굳음"); t.check(!t.editing, "Esc 한 번에 편집이 끝남")
             await t.sleep(700); t.check(!t.editing && t.caretView?.isHidden == true, "편집이 끝난 뒤 캐럿이 다시 생기지 않음"); t.equal(try await t.para(3), after, "글이 더 바뀌지 않음")
         }
         add(52) { t in

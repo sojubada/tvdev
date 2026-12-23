@@ -56,6 +56,7 @@ extension TVDevSuite {
             try await t.open("body.hwpx"); try await t.click(t.at(3)); try await t.press("표", "표 만들기"); try await t.waitAlert("표 만들기"); try await t.choose("3 × 3")
             await t.key(HIDKey.down, times: 5); t.check(t.caretCell == nil, "앱에서 만든 표: ↓ 다섯 번 뒤 \(t.caretCell.map { "칸 \($0)" } ?? "본문")")
             await t.key(HIDKey.up, times: 5); t.note("이어서 ↑ 다섯 번 뒤 \(t.caretCell.map { "칸 \($0)" } ?? "본문")")
+            await t.key(HIDKey.up, times: 3); t.check(t.caretCell == nil, "↑ 로 위 본문까지 나감")
             await t.key(HIDKey.pageDown, .control); t.check(t.caretCell == nil, "Ctrl+PgDn 으로는 나감")
         }
         add(124) { t in
@@ -109,7 +110,7 @@ extension TVDevSuite {
             await t.key(HIDKey.f10, .control); try await t.waitAlert("문자표"); try await t.choose("○"); t.equal(try await t.para(3), "○", "고른 기호")
         }
         add(134) { t in
-            try await t.open("body.hwpx"); try await t.korean(true); try await t.click(t.at(3)); await t.type("rk"); t.equal(try await t.para(3), "가", "조합 중"); await t.key(HIDKey.escape); t.equal(try await t.para(3), "", "Esc: 조합 취소"); t.check(t.editing, "편집은 그대로")
+            try await t.open("body.hwpx"); try await t.korean(true); try await t.click(t.at(3)); await t.type("rk"); t.equal(try await t.para(3), "가", "조합 중"); await t.key(HIDKey.escape); t.equal(try await t.para(3), "가", "Esc: 글자가 굳음"); t.check(!t.editing && t.viewer != nil, "보기로, 문서는 열려 있음")
             try await t.drag(t.at(1, 0), t.at(1, 2)); t.check(t.hasSelection, "블록 있음"); await t.key(HIDKey.escape); t.check(!t.hasSelection && t.editing, "Esc: 블록만 풀림"); await t.key(HIDKey.escape); t.check(!t.editing && t.viewer != nil && t.alert == nil, "Esc: 보기로, 문서는 열려 있음"); t.check(t.status.contains("[보기]"), "상태줄 '[보기]'")
         }
         add(135) { t in

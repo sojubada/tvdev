@@ -16,7 +16,8 @@ extension TVDevSuite {
             await t.key(HIDKey.end, .shift); t.equal(try await t.selected(), "둘 셋", "Shift+End"); await t.key(HIDKey.right, .shift, times: 2); t.equal(t.caretCell, 0, "끝을 넘어도 같은 칸"); await t.key(HIDKey.home, .shift); t.equal(try await t.selected(), "하나 ", "Shift+Home")
             try await t.click(t.at(1, cell: 3, 2)); await t.key(HIDKey.down, .shift); t.check(t.caretCell == 3 && t.hasSelection, "Shift+↓: 같은 칸에서 늘어남('\(try await t.selected())')"); await t.key(HIDKey.up, .shift); t.check(!t.hasSelection || t.caretCell == 3, "Shift+↑: 줄어듦")
             for _ in 0..<8 { await t.key(HIDKey.down, .shift) }
-            t.equal(t.caretCell, 3, "Shift+↓ 를 계속 눌러도 같은 칸")
+            t.equal(t.caretCell, 3, "Shift+↓ 를 계속 눌러도 같은 칸"); t.check(t.hasSelection, "선택이 남음('\(try await t.selected())')")
+            for _ in 0..<12 { await t.key(HIDKey.up, .shift) }; t.equal(t.caretCell, 3, "Shift+↑ 를 계속 눌러도 같은 칸"); t.check(t.hasSelection, "선택이 남음('\(try await t.selected())')")
         }
         add(83) { t in try await t.openTable(); try await t.click(t.at(1, cell: 4, 1)); await t.key("a", .control); t.equal(try await t.selected(), "abc ABC", "고른 글"); t.check(!t.selectionRects.isEmpty, "선택 표시") }
         add(84) { t in
@@ -32,7 +33,7 @@ extension TVDevSuite {
             let plain = t.ink(); var drawn: [String] = []; defer { t.note("화면: " + drawn.joined(separator: ", ")) }
             for (k, name) in [("b", "굵게"), ("i", "기울임"), ("u", "밑줄")] {
                 @MainActor func get(_ c: RhwpCharProperties) -> Bool { (k == "b" ? c.bold : k == "i" ? c.italic : c.underline) ?? false }
-                await t.key(Character(k), .control); t.equal(get(try await t.char(p)), true, "\(name) 켬"); drawn.append("\(name) \(t.ink() == plain ? "그림 그대로" : "그림 바뀜")"); await t.key(Character(k), .control); t.equal(get(try await t.char(p)), false, "\(name) 풀림")
+                await t.key(Character(k), .control); t.equal(get(try await t.char(p)), true, "\(name) 켬"); drawn.append("\(name) \(t.ink() == plain ? "그림 그대로" : "그림 바뀜")"); t.check(t.ink() != plain, "\(name): 화면 글자가 바뀜"); if k == "i" { t.shot("87-italic") }; await t.key(Character(k), .control); t.equal(get(try await t.char(p)), false, "\(name) 풀림")
             }
         }
         add(88) { t in

@@ -1,6 +1,6 @@
 {
  "repo": "sojubada/HWP4tvOS",
- "ref": "main",
+ "ref": "fix/sheet-failures",
  "scheme": "HWP4tvOS",
  "scenario": "scenarios/hwp4tvos.json",
  "prebuild": "prebuild/hwp4tvos.sh",
