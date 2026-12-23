@@ -128,7 +128,9 @@ final class TVProbe: XCTestCase {
     private func focused() -> String {
         let e = app.descendants(matching: .any).matching(NSPredicate(format: "hasFocus == true")).firstMatch
         guard e.exists else { return "" }
-        return "\(e.identifier)[\(e.label)]"
+        // 표의 줄은 자기 글자가 비어 있다. 안에 든 글자를 대신 읽는다.
+        let label = e.label.isEmpty ? e.staticTexts.allElementsBoundByIndex.prefix(2).map(\.label).joined(separator: " ") : e.label
+        return "\(e.identifier)[\(label)]"
     }
 
     private func snap(_ name: String) {

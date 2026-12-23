@@ -1,12 +1,47 @@
 {
- "repo": "sojubada/HWP4tvOS", "ref": "main", "scheme": "HWP4tvOS", "scenario": "scenarios/hwp4tvos.json",
- "prebuild": "prebuild/hwp4tvos.sh", "cache_files": "target/rust/**",
- "seed": {"prebuilt/seed/*": "Library/Caches/NasDocs"},
- "launch_args": ["-keyboard.setupOffered", "YES"],
- "log_expect": [
-  ["엔진 시작", "engine thread start", 1],
-  ["문서 열림", "\\] open \\|", 4],
-  ["쪽 그림", "\\] page \\| p=", 6]
+ "repo": "sojubada/HWP4tvOS",
+ "ref": "main",
+ "scheme": "HWP4tvOS",
+ "scenario": "scenarios/hwp4tvos.json",
+ "prebuild": "prebuild/hwp4tvos.sh",
+ "cache_files": "target/rust/**",
+ "seed": {
+  "prebuilt/seed/*": "Library/Caches/NasDocs"
+ },
+ "launch_args": [
+  "-keyboard.setupOffered",
+  "YES"
  ],
- "log_forbid": [["열기 실패", "open 실패"], ["쪽 그리기 실패", "page 실패"], ["엔진 거부", "엔진 거부"]]
+ "log_expect": [
+  [
+   "엔진 시작",
+   "engine thread start",
+   1
+  ],
+  [
+   "문서 열림",
+   "\\] open \\|",
+   4
+  ],
+  [
+   "쪽 그림",
+   "\\] page \\| p=",
+   6
+  ]
+ ],
+ "log_forbid": [
+  [
+   "열기 실패",
+   "open 실패"
+  ],
+  [
+   "쪽 그리기 실패",
+   "page 실패"
+  ],
+  [
+   "엔진 거부",
+   "엔진 거부"
+  ]
+ ],
+ "collect": "Library/Caches/Diag/*"
 }

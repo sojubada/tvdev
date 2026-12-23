@@ -58,7 +58,7 @@ def main():
         rows.append(dict(verdict=v, name=n, detail=str(d))); print(f"{v}  {n}: {d}", flush=True)
     info = plistlib.load(open(f"{a.app}/Info.plist", "rb"))
     bid, exe = info["CFBundleIdentifier"], info["CFBundleExecutable"]
-    udid = None; meta = dict(bundle_id=bid, version=info.get("CFBundleShortVersionString"))
+    udid = data = None; meta = dict(bundle_id=bid, version=info.get("CFBundleShortVersionString"))
     t_start = time.time()
     try:
         udid, dev, rt = pick_device(a.runtime)
@@ -125,13 +125,22 @@ def main():
                         f"{int((time.time() - t_start) / 60) + 1}m", "--predicate", pred, check=False, timeout=300).stdout
             open(f"{out}/app.log", "w").write(lg)
             own = [l for l in lg.splitlines() if f"[{bid}:" in l]
+            # 시스템 로그는 양이 많으면 버려진다. 앱이 파일로 남긴 로그가 있으면 그것을 기준으로 삼는다.
+            filed = []
+            if cfg.get("collect") and data:
+                for f in sorted(glob.glob(f"{data}/{cfg['collect']}", recursive=True)):
+                    if os.path.isfile(f):
+                        shutil.copy(f, f"{out}/file-{os.path.basename(f)}")
+                        filed += open(f, encoding="utf-8", errors="replace").read().splitlines()
+                add("PASS" if filed else "WARN", "앱 파일 로그", f"{len(filed)}줄")
+            judged = filed or own
             errs = [l for l in own if re.search(r"\s[EF]\s", l[:60])]
             add("PASS" if own else "WARN", "앱 로그 수집", f"자체 로그 {len(own)}줄, 그중 오류 {len(errs)}줄")
             for name, rx, least in cfg.get("log_expect", []):
-                hit = [l for l in own if re.search(rx, l)]
+                hit = [l for l in judged if re.search(rx, l)]
                 add("PASS" if len(hit) >= least else "FAIL", f"로그: {name}", f"{len(hit)}건(기대 {least}건 이상)" + (" — " + hit[-1].split("] ", 1)[-1][:220] if hit else ""))
             for name, rx in cfg.get("log_forbid", []):
-                hit = [l for l in own if re.search(rx, l)]
+                hit = [l for l in judged if re.search(rx, l)]
                 add("FAIL" if hit else "PASS", f"로그: {name}", hit[0].split("] ", 1)[-1][:300] if hit else "0건")
             if errs:
                 add("WARN", "앱 오류 로그", errs[0][-200:])
