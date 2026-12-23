@@ -19,6 +19,6 @@ jobs:
       - run: |
           sudo xcode-select -s /Applications/Xcode_16.4.app
           (find target/HWP4tvOS -name '*.swift'; ls suites/hwp4tvos/app/*.swift) > files.txt
-          xcrun --sdk appletvos swiftc -typecheck -swift-version 5 -target arm64-apple-tvos16.0 \
-            -import-objc-header target/HWP4tvOS/Bridge/rhwp_bridge.h -module-name HWP4tvOS @files.txt 2>&1 | grep -E "error" | sort -u | head -150 | tee out.txt
+          xcrun --sdk appletvos swiftc -typecheck -swift-version 5 -Xfrontend -warn-long-expression-type-checking=1500 -target arm64-apple-tvos16.0 \
+            -import-objc-header target/HWP4tvOS/Bridge/rhwp_bridge.h -module-name HWP4tvOS @files.txt 2>&1 | grep -E "error|expression took" | sort -u | head -150 | tee out.txt
           ! grep -q "error" out.txt
