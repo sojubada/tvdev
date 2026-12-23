@@ -5,6 +5,8 @@ on:
       app: {description: "apps/ 의 이름", type: string, default: tvlab}
       mode: {description: "sim=시뮬레이터 시험, device=실기기용 tipa", type: choice, options: [both, sim, device], default: both}
       runtime: {description: "시뮬레이터 tvOS 판. 16.4 = 실기기 16.6 과 가장 가까운 판, latest = 러너의 최신", type: string, default: "16.4"}
+      suite: {description: "suites/ 의 시험표(앱 안에서 도는 시험)를 돌린다", type: boolean, default: false}
+      only: {description: "시험표 번호를 쉼표로(비우면 전부)", type: string, default: ""}
       release: {description: "tipa 를 릴리즈로 공개", type: boolean, default: false}
 permissions: {contents: read}
 concurrency: {group: "tvdev-${{ inputs.app }}", cancel-in-progress: true}
@@ -47,10 +49,22 @@ jobs:
         if: steps.cfg.outputs.prebuild != '' && steps.pre.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with: {path: target/prebuilt, key: "${{ steps.pre.outputs.cache-primary-key }}"}
+      - name: 시험 코드를 받아 온 앱 사본에 넣기(앱 저장소는 그대로)
+        if: inputs.suite
+        env: {DIR: "${{ steps.cfg.outputs.dir }}", SCHEME: "${{ steps.cfg.outputs.scheme }}"}
+        run: |
+          mkdir -p fixtures && python3 "suites/$APP/fixtures.py" fixtures
+          bash "suites/$APP/samples.sh" fixtures
+          cp -R "suites/$APP/app" "$DIR/$SCHEME/TVDev"
       - name: 시뮬레이터용 빌드
         env: {DIR: "${{ steps.cfg.outputs.dir }}", SCHEME: "${{ steps.cfg.outputs.scheme }}"}
         run: bash tools/build.sh sim
+      - name: 시험표
+        if: inputs.suite
+        env: {RT: "${{ inputs.runtime }}", ONLY: "${{ inputs.only }}"}
+        run: python3 -u tools/suite.py --app "$(cat app-path.txt)" --fixtures fixtures --out out --runtime "${RT#latest}" --only "$ONLY"
       - name: 설치·실행·리모컨 시험
+        if: ${{ !inputs.suite }}
         env: {DIR: "${{ steps.cfg.outputs.dir }}", RT: "${{ inputs.runtime }}"}
         run: |
           (cd probe && xcodegen generate -q)
@@ -58,6 +72,20 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: sim, path: "out\nbuild.log"}
+  # 결과를 가지로 남긴다. 앱·엔진을 돌리는 위 작업에는 쓰기 권한을 주지 않는다.
+  suite-results:
+    if: always() && inputs.suite && inputs.mode != 'device'
+    needs: sim
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: sim, path: r}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd r && git init -q && git add -A
+          git -c user.name=tvdev -c user.email=tvdev@users.noreply.github.com commit -qm "시험표 결과 $GITHUB_RUN_ID"
+          git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/suite-results/$GITHUB_RUN_ID"
   device:
     if: inputs.mode != 'sim'
     runs-on: macos-15
