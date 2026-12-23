@@ -9,7 +9,7 @@ concurrency: {group: "tvsafari-sites-${{ github.run_id }}", cancel-in-progress: 
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}", os: "${{ steps.p.outputs.os }}"}
+    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}", os: "${{ steps.p.outputs.os }}", ab: "${{ steps.p.outputs.ab }}"}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -19,7 +19,7 @@ jobs:
           c = json.load(open("suites/tvsafari/run.json"))
           assert re.fullmatch(r"[\d,-]+", c["ids"]) and re.fullmatch(r"[\w./-]+", c.get("ref", "main"))
           print("ids=" + c["ids"]); print("shards=%d" % c["shards"]); print("list=" + json.dumps(list(range(c["shards"]))))
-          print("control=" + str(bool(c.get("control"))).lower()); print("ref=" + c.get("ref", "main"))
+          print("control=" + str(bool(c.get("control"))).lower()); print("ref=" + c.get("ref", "main")); print("ab=" + ("--ab" if c.get("ab") else ""))
           assert c["os"] in ("macos-15", "macos-26"); print("os=" + c["os"])
           P
   build:
@@ -62,8 +62,8 @@ jobs:
           sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
           python3 -m venv .venv && .venv/bin/pip install -q pillow
           xcrun simctl list runtimes | grep -q "tvOS 16.4" || xcodebuild -downloadPlatform tvOS -buildVersion 16.4
-      - env: {IDS: "${{ needs.plan.outputs.ids }}", N: "${{ needs.plan.outputs.shards }}", I: "${{ matrix.shard }}"}
-        run: .venv/bin/python -u suites/tvsafari/survey.py --app Orbrisa.app --ids "$IDS" --shards "$N" --shard "$I" --out out
+      - env: {IDS: "${{ needs.plan.outputs.ids }}", N: "${{ needs.plan.outputs.shards }}", I: "${{ matrix.shard }}", AB: "${{ needs.plan.outputs.ab }}"}
+        run: .venv/bin/python -u suites/tvsafari/survey.py --app Orbrisa.app --ids "$IDS" --shards "$N" --shard "$I" $AB --out out
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "r-shard${{ matrix.shard }}", path: out}
