@@ -1,0 +1,360 @@
+{
+ "device": "Apple TV 4K (3rd generation)",
+ "tvos": "16.4",
+ "note": [
+  "끝까지 돌았음"
+ ],
+ "minutes": 1.7,
+ "rows": [
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "상태줄 '저장됨 body (편집).hwpx · KB · ms'"
+    },
+    {
+     "ok": true,
+     "text": "저장본에 고친 글이 있음"
+    },
+    {
+     "ok": true,
+     "text": "원본 바이트=8915 bytes"
+    },
+    {
+     "ok": true,
+     "text": "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '저장' 은 탭 줄로 돌아서 감"
+    },
+    {
+     "ok": true,
+     "text": "리본 저장도 됨"
+    }
+   ],
+   "hold": "",
+   "ms": 4631,
+   "n": 41,
+   "ok": true,
+   "stopped": "",
+   "where": "창 '저장 검증 보고'"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '찾아가기' 은 탭 줄로 돌아서 감"
+    },
+    {
+     "ok": true,
+     "text": "간 쪽=5"
+    },
+    {
+     "ok": true,
+     "text": "범위 밖이면 그대로=5"
+    },
+    {
+     "ok": true,
+     "text": "안내 '쪽 1~8 로 넣으십시오'"
+    }
+   ],
+   "hold": "",
+   "ms": 7061,
+   "n": 110,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 5/8 · HWPX · 30MB · ⚠︎ 쪽 1~8 로 넣으십시오 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '문서 정보' 은 탭 줄로 돌아서 감"
+    },
+    {
+     "ok": true,
+     "text": "'파일: table.hwpx'"
+    },
+    {
+     "ok": true,
+     "text": "'크기:'"
+    },
+    {
+     "ok": true,
+     "text": "'쪽: 1'"
+    },
+    {
+     "ok": true,
+     "text": "'문단'"
+    },
+    {
+     "ok": true,
+     "text": "'글자'"
+    },
+    {
+     "ok": true,
+     "text": "'낱말'"
+    },
+    {
+     "ok": true,
+     "text": "'표 1'"
+    },
+    {
+     "ok": true,
+     "text": "'그림 0'"
+    },
+    {
+     "ok": true,
+     "text": "리본 문서 통계도 뜸"
+    },
+    {
+     "ok": true,
+     "text": "고른 글 3자"
+    }
+   ],
+   "hold": "",
+   "ms": 9494,
+   "n": 112,
+   "ok": true,
+   "stopped": "",
+   "where": "창 '문서 정보'"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '사본 저장' 은 탭 줄로 돌아서 감"
+    },
+    {
+     "ok": true,
+     "text": "보고 '원본 덮어쓰기'"
+    },
+    {
+     "ok": true,
+     "text": "원본이 바뀜"
+    },
+    {
+     "ok": true,
+     "text": ".bak = 옛 원본"
+    }
+   ],
+   "hold": "",
+   "ms": 14501,
+   "n": 114,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 첫 화면 — 창 '저장 검증 보고'",
+   "where": "창 '저장 검증 보고'"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '내보내기' 은 탭 줄로 돌아서 감"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 '내보냄 pages.pdf · 58KB · NAS 올림'"
+    },
+    {
+     "ok": true,
+     "text": "진행이 보임"
+    },
+    {
+     "ok": true,
+     "text": "NAS 의 PDF 쪽 수=8"
+    },
+    {
+     "ok": true,
+     "text": "· PC 대신 이 PDF 를 따로 열어 확인"
+    }
+   ],
+   "hold": "",
+   "ms": 3814,
+   "n": 115,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1/8 · HWPX · 34MB · ⚠︎ 내보냄 pages.pdf · 58KB · NAS 올림 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '내보내기' 은 탭 줄로 돌아서 감"
+    },
+    {
+     "ok": true,
+     "text": "'표 위 문단'"
+    },
+    {
+     "ok": true,
+     "text": "'하나 둘 셋'"
+    },
+    {
+     "ok": true,
+     "text": "'마지막 칸'"
+    },
+    {
+     "ok": true,
+     "text": "'본문 끝'"
+    }
+   ],
+   "hold": "",
+   "ms": 3241,
+   "n": 116,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 34MB · ⚠︎ 내보냄 table.txt · 0KB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 칸 6 의 0번째에서 엔진의 '아래' 답: 칸 6 의 0번째"
+    },
+    {
+     "ok": true,
+     "text": "· 칸 끝에서 → 를 누르면 칸 6"
+    },
+    {
+     "ok": false,
+     "text": "↓ 로 지나간 자리: 칸0 → 칸3 → 칸6"
+    },
+    {
+     "ok": true,
+     "text": "↑ 로 다시 표 안으로"
+    }
+   ],
+   "hold": "",
+   "ms": 2062,
+   "n": 123,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 34MB · 칸 A2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "떠 있는 표 블록+Delete: 물어봄, 취소하면 그대로"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "떠 있는 표 블록+Delete: 함께 지우기로 지워짐"
+    },
+    {
+     "ok": true,
+     "text": "떠 있는 표 블록+Delete: Ctrl+Z 로 돌아옴"
+    },
+    {
+     "ok": true,
+     "text": "화면도 그대로(어두운 점 277677→277677)"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "떠 있는 표 Ctrl+Y: 물어봄, 취소하면 그대로"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "떠 있는 표 Ctrl+Y: 함께 지우기로 지워짐"
+    },
+    {
+     "ok": true,
+     "text": "떠 있는 표 Ctrl+Y: Ctrl+Z 로 돌아옴"
+    },
+    {
+     "ok": true,
+     "text": "화면도 그대로(어두운 점 277677→277677)"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 3, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "그림 블록+Delete: 물어봄, 취소하면 그대로"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 3, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "그림 블록+Delete: 함께 지우기로 지워짐"
+    },
+    {
+     "ok": true,
+     "text": "그림 블록+Delete: Ctrl+Z 로 돌아옴"
+    },
+    {
+     "ok": true,
+     "text": "화면도 그대로(어두운 점 277677→277677)"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 3, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "그림 Ctrl+Y: 물어봄, 취소하면 그대로"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 3, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "그림 Ctrl+Y: 함께 지우기로 지워짐"
+    },
+    {
+     "ok": true,
+     "text": "그림 Ctrl+Y: Ctrl+Z 로 돌아옴"
+    },
+    {
+     "ok": true,
+     "text": "화면도 그대로(어두운 점 277677→277677)"
+    }
+   ],
+   "hold": "",
+   "ms": 18927,
+   "n": 140,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1/1 · HWPX · 132MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "앱에서 만든 표: ↓ 다섯 번 뒤 칸 6"
+    },
+    {
+     "ok": true,
+     "text": "· 이어서 ↑ 다섯 번 뒤 칸 0"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+PgDn 으로는 나감"
+    }
+   ],
+   "hold": "",
+   "ms": 3975,
+   "n": 1230,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 149MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  }
+ ]
+}

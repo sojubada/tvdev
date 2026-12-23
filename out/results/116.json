@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '내보내기' 은 탭 줄로 돌아서 감"
+    },
+    {
+      "ok" : true,
+      "text" : "'표 위 문단'"
+    },
+    {
+      "ok" : true,
+      "text" : "'하나 둘 셋'"
+    },
+    {
+      "ok" : true,
+      "text" : "'마지막 칸'"
+    },
+    {
+      "ok" : true,
+      "text" : "'본문 끝'"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3241,
+  "n" : 116,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 34MB · ⚠︎ 내보냄 table.txt · 0KB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

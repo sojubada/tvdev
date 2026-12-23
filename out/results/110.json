@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '찾아가기' 은 탭 줄로 돌아서 감"
+    },
+    {
+      "ok" : true,
+      "text" : "간 쪽=5"
+    },
+    {
+      "ok" : true,
+      "text" : "범위 밖이면 그대로=5"
+    },
+    {
+      "ok" : true,
+      "text" : "안내 '쪽 1~8 로 넣으십시오'"
+    }
+  ],
+  "hold" : "",
+  "ms" : 7061,
+  "n" : 110,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 5\/8 · HWPX · 30MB · ⚠︎ 쪽 1~8 로 넣으십시오 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

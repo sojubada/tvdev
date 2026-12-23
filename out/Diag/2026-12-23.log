@@ -1,0 +1,291 @@
+2026-12-23T03:51:31.419+0000 [Lifecycle] info [-] app launch | stage=1
+2026-12-23T03:51:31.432+0000 [Input] info [-] key router start | path=uiPress gcAvailable=0 swGC=1
+2026-12-23T03:51:31.433+0000 [Input] info [-] app keyboard | installed=1
+2026-12-23T03:51:31.434+0000 [Input] info [-] gcmouse probe start | present=0
+2026-12-23T03:51:31.437+0000 [Input] info [-] x1 state | state=2
+2026-12-23T03:51:31.437+0000 [Input] info [-] x1 start | speed=0.4
+2026-12-23T03:51:31.454+0000 [Lifecycle] info [-] diag start | app=0.1.0(1) model=Apple TV tvos=16.4 dir=Diag freeMB=39803 webdav=-
+2026-12-23T03:51:31.545+0000 [UI] info [-] screen enter | screen=root
+2026-12-23T03:51:31.636+0000 [Input] info [-] pointer | available=0
+2026-12-23T03:51:31.654+0000 [Input] info [-] gc keyboard attach | vendor=Generic Keyboard path=gcKeyboard
+2026-12-23T03:51:34.273+0000 [Lifecycle] info [-] tvdev test | n=41 begin=1
+2026-12-23T03:51:34.358+0000 [Lifecycle] info [-] engine thread start | stack=4194304 qos=userInitiated
+2026-12-23T03:51:34.363+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-23T03:51:34.516+0000 [Parse] info [dh99n58] format | format=hwpx readonly=0 bytes=8915
+2026-12-23T03:51:34.593+0000 [Parse] info [dh99n58] open | handle=1 bytes=8915 pages=1 rev=0 pw=0 ms=76
+2026-12-23T03:51:34.600+0000 [Render] info [-] 번들 글꼴 | n=4 이름=NanumMyeongjo-Bold.ttf,NanumMyeongjo-Regular.ttf,Pretendard-Bold.otf,Pretendard-Regular.otf
+2026-12-23T03:51:34.843+0000 [Render] info [huhuj9i] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=4 engineMs=222 rasterMs=21 stale버림=0 ms=243
+2026-12-23T03:51:34.849+0000 [Edit] info [vc94kb2] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=5
+2026-12-23T03:51:35.093+0000 [Edit] info [-] input mode | korean=0
+2026-12-23T03:51:35.186+0000 [Input] info [-] pointer stats | moves=2 content=1 focus=0 dropped=0 in=DocumentViewerViewController
+2026-12-23T03:51:35.292+0000 [Edit] info [fiucwqb] edit | intent=replace rev=1 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=3
+2026-12-23T03:51:35.371+0000 [Render] info [nu4anyp] page | p=1 scale=2.0 rev=1 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34947 fonts=4 engineMs=67 rasterMs=10 stale버림=1 ms=78
+2026-12-23T03:51:35.373+0000 [Edit] info [s4mkvak] edit | intent=replace rev=2 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=2
+2026-12-23T03:51:35.460+0000 [Render] info [mkfc7cp] page | p=1 scale=2.0 rev=2 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34956 fonts=4 engineMs=76 rasterMs=9 stale버림=1 ms=86
+2026-12-23T03:51:35.462+0000 [Edit] info [yg4iuid] edit | intent=replace rev=3 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=2
+2026-12-23T03:51:35.464+0000 [Edit] info [kd2duq8] edit | intent=replace rev=4 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=2
+2026-12-23T03:51:35.467+0000 [Edit] info [24iybbj] edit | intent=replace rev=5 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=2
+2026-12-23T03:51:35.544+0000 [Render] info [x7u3g7d] page | p=1 scale=2.0 rev=5 fg=0 pt=794x1122 px=1587x2245 pdfBytes=35839 fonts=4 engineMs=67 rasterMs=9 stale버림=1 ms=76
+2026-12-23T03:51:35.603+0000 [Parse] info [4yvkurt] open | handle=7 bytes=9009 pages=1 rev=0 pw=0 ms=3
+2026-12-23T03:51:35.603+0000 [Lifecycle] info [-] session close | handle=7
+2026-12-23T03:51:35.604+0000 [Storage] info [4yvkurt] save | file=body (편집).hwpx bytes=9009 pages=1 rev=5 caretSaved=0 ms=10 mode=copy zipEntries=12 zipOK=1
+2026-12-23T03:51:36.561+0000 [Input] info [-] alert action | title=확인 enabled=1
+2026-12-23T03:51:37.218+0000 [Parse] info [ughq9ru] open | handle=8 bytes=9009 pages=1 rev=0 pw=0 ms=3
+2026-12-23T03:51:37.219+0000 [Lifecycle] info [-] session close | handle=8
+2026-12-23T03:51:37.221+0000 [Edit] info [8njwjx6] edit | intent=replace rev=6 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=2
+2026-12-23T03:51:37.307+0000 [Render] info [xdf7nx4] page | p=1 scale=2.0 rev=6 fg=0 pt=794x1122 px=1587x2245 pdfBytes=35855 fonts=4 engineMs=75 rasterMs=9 stale버림=1 ms=85
+2026-12-23T03:51:37.357+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-23T03:51:37.527+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-23T03:51:37.644+0000 [Input] info [-] focus moved | target=RibbonActionButton in=DocumentViewerViewController focused=RibbonActionButton requests=1 misses=0
+2026-12-23T03:51:38.000+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-23T03:51:38.005+0000 [Parse] info [evxwyce] open | handle=11 bytes=9010 pages=1 rev=0 pw=0 ms=2
+2026-12-23T03:51:38.005+0000 [Lifecycle] info [-] session close | handle=11
+2026-12-23T03:51:38.007+0000 [Storage] info [evxwyce] save | file=body (편집).hwpx bytes=9010 pages=1 rev=6 caretSaved=0 ms=5 mode=copy zipEntries=12 zipOK=1
+2026-12-23T03:51:38.862+0000 [Parse] info [ubp7eza] open | handle=12 bytes=9010 pages=1 rev=0 pw=0 ms=3
+2026-12-23T03:51:38.863+0000 [Lifecycle] info [-] session close | handle=12
+2026-12-23T03:51:38.905+0000 [Lifecycle] info [-] tvdev test | n=41 ok=1
+2026-12-23T03:51:38.906+0000 [Lifecycle] info [-] tvdev test | n=110 begin=1
+2026-12-23T03:51:38.910+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:51:38.910+0000 [Lifecycle] info [-] session close | handle=1
+2026-12-23T03:51:39.118+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-23T03:51:39.219+0000 [Parse] info [jyhztn4] format | format=hwpx readonly=0 bytes=8789
+2026-12-23T03:51:39.222+0000 [Parse] info [jyhztn4] open | handle=13 bytes=8789 pages=8 rev=0 pw=0 ms=2
+2026-12-23T03:51:39.254+0000 [Render] info [kjahrcx] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8622 fonts=4 engineMs=13 rasterMs=10 stale버림=0 ms=23
+2026-12-23T03:51:39.257+0000 [Edit] info [s6qdmdd] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=2
+2026-12-23T03:51:39.275+0000 [Render] info [9x3kmcy] page | p=2 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8510 fonts=4 engineMs=10 rasterMs=7 stale버림=0 ms=18
+2026-12-23T03:51:39.787+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-23T03:51:40.025+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-23T03:51:40.682+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-23T03:51:41.634+0000 [Input] info [-] alert action | title=가기 enabled=1
+2026-12-23T03:51:42.145+0000 [Input] info [-] goto page | page=5/8
+2026-12-23T03:51:42.201+0000 [Render] info [nvr6rz7] page | p=5 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8744 fonts=4 engineMs=18 rasterMs=33 stale버림=0 ms=52
+2026-12-23T03:51:42.202+0000 [Edit] info [xbh78m3] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=5 rects=0 cell=- pages=- ms=0
+2026-12-23T03:51:42.236+0000 [Render] info [xsut243] page | p=6 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8898 fonts=4 engineMs=16 rasterMs=17 stale버림=0 ms=34
+2026-12-23T03:51:42.299+0000 [Input] info [-] viewer mode | mode=document
+2026-12-23T03:51:42.614+0000 [Input] info [-] pointer dropped | reason=transition n=1
+2026-12-23T03:51:43.642+0000 [Input] info [-] alert action | title=찾아가기… enabled=1
+2026-12-23T03:51:44.171+0000 [Input] info [-] context menu | action=찾아가기…
+2026-12-23T03:51:45.267+0000 [Input] info [-] alert action | title=가기 enabled=1
+2026-12-23T03:51:45.969+0000 [Lifecycle] info [-] tvdev test | n=110 ok=1
+2026-12-23T03:51:45.970+0000 [Lifecycle] info [-] tvdev test | n=112 begin=1
+2026-12-23T03:51:45.972+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:51:45.972+0000 [Lifecycle] info [-] session close | handle=13
+2026-12-23T03:51:46.181+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-23T03:51:46.288+0000 [Parse] info [ex7te73] format | format=hwpx readonly=0 bytes=9304
+2026-12-23T03:51:46.297+0000 [Parse] info [ex7te73] open | handle=18 bytes=9304 pages=1 rev=0 pw=0 ms=9
+2026-12-23T03:51:46.343+0000 [Render] info [6kga6rz] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=19637 fonts=4 engineMs=30 rasterMs=8 stale버림=0 ms=38
+2026-12-23T03:51:46.344+0000 [Edit] info [w3fnjhw] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-23T03:51:46.852+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-23T03:51:47.027+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-23T03:51:47.723+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-23T03:51:47.725+0000 [Edit] info [csfrti5] doc stats | paragraphs=4 chars=90 tables=1 selected=-1
+2026-12-23T03:51:48.608+0000 [Input] info [-] alert action | title=닫기 enabled=1
+2026-12-23T03:51:49.270+0000 [Input] info [-] viewer mode | mode=document
+2026-12-23T03:51:49.322+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-23T03:51:50.133+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-23T03:51:50.332+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-23T03:51:50.333+0000 [Edit] info [v9p9yz8] doc stats | paragraphs=4 chars=90 tables=1 selected=-1
+2026-12-23T03:51:51.171+0000 [Input] info [-] alert action | title=닫기 enabled=1
+2026-12-23T03:51:51.829+0000 [Input] info [-] viewer mode | mode=document
+2026-12-23T03:51:52.540+0000 [Input] info [-] pointer dropped | reason=transition n=2
+2026-12-23T03:51:53.919+0000 [Input] info [-] alert action | title=문서 정보… enabled=1
+2026-12-23T03:51:54.430+0000 [Input] info [-] context menu | action=문서 정보…
+2026-12-23T03:51:54.431+0000 [Edit] info [7u8byup] doc stats | paragraphs=4 chars=90 tables=1 selected=3
+2026-12-23T03:51:55.467+0000 [Lifecycle] info [-] tvdev test | n=112 ok=1
+2026-12-23T03:51:55.469+0000 [Lifecycle] info [-] tvdev test | n=114 begin=1
+2026-12-23T03:51:55.477+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:51:55.477+0000 [Lifecycle] info [-] session close | handle=18
+2026-12-23T03:51:55.680+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-23T03:51:55.784+0000 [Parse] info [h6gkfde] format | format=hwpx readonly=0 bytes=8915
+2026-12-23T03:51:55.786+0000 [Parse] info [h6gkfde] open | handle=20 bytes=8915 pages=1 rev=0 pw=0 ms=2
+2026-12-23T03:51:55.935+0000 [Render] info [6yycb4z] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=4 engineMs=123 rasterMs=16 stale버림=0 ms=140
+2026-12-23T03:51:55.936+0000 [Edit] info [pfw4ut3] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:51:56.504+0000 [Edit] info [qr6zxnx] edit | intent=replace rev=1 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=5
+2026-12-23T03:51:56.590+0000 [Render] info [hdvzgyx] page | p=1 scale=2.0 rev=1 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34931 fonts=4 engineMs=76 rasterMs=9 stale버림=1 ms=86
+2026-12-23T03:51:56.593+0000 [Edit] info [x9jiggi] edit | intent=replace rev=2 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=2
+2026-12-23T03:51:56.595+0000 [Edit] info [67pexw3] edit | intent=replace rev=3 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=2
+2026-12-23T03:51:56.685+0000 [Render] info [zwetggc] page | p=1 scale=2.0 rev=3 fg=0 pt=794x1122 px=1587x2245 pdfBytes=35420 fonts=4 engineMs=79 rasterMs=10 stale버림=1 ms=89
+2026-12-23T03:51:56.687+0000 [Edit] info [3xqgkbs] edit | intent=replace rev=4 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=2
+2026-12-23T03:51:56.771+0000 [Render] info [zsg5ccd] page | p=1 scale=2.0 rev=4 fg=0 pt=794x1122 px=1587x2245 pdfBytes=35733 fonts=4 engineMs=73 rasterMs=9 stale버림=1 ms=83
+2026-12-23T03:51:56.804+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-23T03:51:56.977+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-23T03:51:57.512+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-23T03:51:58.403+0000 [Input] info [-] alert action | title=원본 덮어쓰기 (원본은 .bak 로 남김) enabled=1
+2026-12-23T03:51:58.937+0000 [Parse] info [t7wkijm] open | handle=26 bytes=9008 pages=1 rev=0 pw=0 ms=7
+2026-12-23T03:51:58.937+0000 [Lifecycle] info [-] session close | handle=26
+2026-12-23T03:51:58.940+0000 [Storage] info [t7wkijm] save | file=body.hwpx bytes=9008 pages=1 rev=4 caretSaved=0 ms=25 mode=overwrite zipEntries=12 zipOK=1
+2026-12-23T03:51:59.849+0000 [Parse] info [u76yvsm] open | handle=27 bytes=9008 pages=1 rev=0 pw=0 ms=4
+2026-12-23T03:51:59.850+0000 [Lifecycle] info [-] session close | handle=27
+2026-12-23T03:51:59.858+0000 [Lifecycle] info [-] diag webdav changed | host=127.0.0.1 user=있음 insecure=0 keychain=fallback(-34018)
+2026-12-23T03:52:01.438+0000 [Input] info [-] x1 stats | xy=0 merged=0 buttons=0 clicks=0 wheel=0 dist=0 speed=0.4 state=블루투스 꺼짐
+2026-12-23T03:52:09.972+0000 [Lifecycle] info [-] tvdev test | n=114 ok=0
+2026-12-23T03:52:09.972+0000 [Lifecycle] info [-] tvdev test | n=115 begin=1
+2026-12-23T03:52:09.976+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:52:09.977+0000 [Lifecycle] info [-] session close | handle=20
+2026-12-23T03:52:10.182+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-23T03:52:10.183+0000 [Lifecycle] info [-] diag webdav changed | host=127.0.0.1 user=있음 insecure=0 keychain=fallback(-34018)
+2026-12-23T03:52:10.220+0000 [Input] info [-] activate | control=UIButton event=primary
+2026-12-23T03:52:10.253+0000 [Storage] info [jb48knt] nas list | path=dav dirs=0 docs=1 hidden=0 ms=20
+2026-12-23T03:52:10.760+0000 [Input] info [-] activate | table row=0/0
+2026-12-23T03:52:10.775+0000 [Storage] info [jb48knt] nas download | file=pages.hwpx bytes=8789 ms=9 cached=0
+2026-12-23T03:52:10.799+0000 [Parse] info [qcxhcj6] format | format=hwpx readonly=0 bytes=8789
+2026-12-23T03:52:10.803+0000 [Parse] info [qcxhcj6] open | handle=28 bytes=8789 pages=8 rev=0 pw=0 ms=4
+2026-12-23T03:52:10.843+0000 [Render] info [wnwfba8] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8622 fonts=4 engineMs=15 rasterMs=10 stale버림=0 ms=26
+2026-12-23T03:52:10.845+0000 [Edit] info [etmxnhz] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-23T03:52:10.863+0000 [Render] info [xn4d2id] page | p=2 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8510 fonts=4 engineMs=9 rasterMs=9 stale버림=0 ms=18
+2026-12-23T03:52:11.380+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-23T03:52:11.549+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-23T03:52:12.131+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-23T03:52:12.961+0000 [Input] info [-] alert action | title=PDF enabled=1
+2026-12-23T03:52:13.620+0000 [Storage] info [6weqz7g] export | kind=pdf pages=8 bytes=59890 ms=143
+2026-12-23T03:52:13.669+0000 [Input] info [-] viewer mode | mode=document
+2026-12-23T03:52:13.788+0000 [Lifecycle] info [-] tvdev test | n=115 ok=1
+2026-12-23T03:52:13.789+0000 [Lifecycle] info [-] tvdev test | n=116 begin=1
+2026-12-23T03:52:13.790+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:52:13.790+0000 [Lifecycle] info [-] session close | handle=28
+2026-12-23T03:52:13.999+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-23T03:52:14.106+0000 [Parse] info [hf97dab] format | format=hwpx readonly=0 bytes=9304
+2026-12-23T03:52:14.111+0000 [Parse] info [hf97dab] open | handle=39 bytes=9304 pages=1 rev=0 pw=0 ms=5
+2026-12-23T03:52:14.154+0000 [Render] info [heehmfq] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=19637 fonts=4 engineMs=24 rasterMs=11 stale버림=0 ms=35
+2026-12-23T03:52:14.156+0000 [Edit] info [gmp8fv6] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-23T03:52:14.672+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-23T03:52:14.846+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-23T03:52:15.422+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-23T03:52:16.300+0000 [Input] info [-] alert action | title=글(txt) enabled=1
+2026-12-23T03:52:16.818+0000 [Storage] info [hzk5hs4] export | kind=txt pages=0 bytes=225 ms=6
+2026-12-23T03:52:16.954+0000 [Input] info [-] viewer mode | mode=document
+2026-12-23T03:52:17.031+0000 [Lifecycle] info [-] tvdev test | n=116 ok=1
+2026-12-23T03:52:17.032+0000 [Lifecycle] info [-] tvdev test | n=123 begin=1
+2026-12-23T03:52:17.034+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:52:17.034+0000 [Lifecycle] info [-] session close | handle=39
+2026-12-23T03:52:17.242+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-23T03:52:17.340+0000 [Parse] info [jr93mn5] format | format=hwpx readonly=0 bytes=9304
+2026-12-23T03:52:17.343+0000 [Parse] info [jr93mn5] open | handle=41 bytes=9304 pages=1 rev=0 pw=0 ms=2
+2026-12-23T03:52:17.400+0000 [Render] info [d73pbnj] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=19637 fonts=4 engineMs=31 rasterMs=15 stale버림=0 ms=46
+2026-12-23T03:52:17.401+0000 [Edit] info [ves8gpq] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-23T03:52:17.914+0000 [Edit] error [-] ERR 엔진 거부 | op=executeCommand code=unsupported msg=native editor currently supports body text only; cell editing is not supported
+2026-12-23T03:52:17.915+0000 [Edit] info [i2gzbks] step over | from=0 to=1 cell=1
+2026-12-23T03:52:19.096+0000 [Lifecycle] info [-] tvdev test | n=123 ok=0
+2026-12-23T03:52:19.096+0000 [Lifecycle] info [-] tvdev test | n=140 begin=1
+2026-12-23T03:52:19.097+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:52:19.097+0000 [Lifecycle] info [-] session close | handle=41
+2026-12-23T03:52:19.309+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-23T03:52:19.411+0000 [Parse] info [gtgkuw9] format | format=hwpx readonly=0 bytes=9479
+2026-12-23T03:52:19.419+0000 [Parse] info [gtgkuw9] open | handle=43 bytes=9479 pages=1 rev=0 pw=0 ms=7
+2026-12-23T03:52:19.465+0000 [Render] info [gaxvywv] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=11813 fonts=4 engineMs=27 rasterMs=13 stale버림=0 ms=40
+2026-12-23T03:52:19.467+0000 [Edit] info [dzcyn32] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-23T03:52:20.013+0000 [Edit] info [xwjumnm] edit | intent=docStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:20.063+0000 [Edit] info [7uj2bkg] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:20.162+0000 [Edit] info [z4zy836] edit | intent=jump.wordStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:20.162+0000 [Edit] info [duimcxu] edit | intent=jump.wordEnd rev=0 changed=0 history=0 compose=- caretPage=- rects=1 cell=- pages=- ms=0
+2026-12-23T03:52:20.213+0000 [Edit] info [25cfyh9] edit | intent=jump.paraStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:20.214+0000 [Edit] info [wfpswnh] edit | intent=jump.paraEnd rev=0 changed=0 history=0 compose=- caretPage=- rects=1 cell=- pages=- ms=0
+2026-12-23T03:52:20.266+0000 [Edit] info [u2q5hga] objects at risk | intent=deleteForward 표 1개
+2026-12-23T03:52:21.118+0000 [Input] info [-] alert action | title=취소 enabled=1
+2026-12-23T03:52:21.772+0000 [Edit] info [ndx2i8f] edit | intent=docStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:21.823+0000 [Edit] info [mjhder7] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:21.923+0000 [Edit] info [n8dyxs6] edit | intent=jump.wordStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:21.923+0000 [Edit] info [tndhinp] edit | intent=jump.wordEnd rev=0 changed=0 history=0 compose=- caretPage=- rects=1 cell=- pages=- ms=0
+2026-12-23T03:52:21.974+0000 [Edit] info [6f9izcx] edit | intent=jump.paraStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:21.974+0000 [Edit] info [ak3thup] edit | intent=jump.paraEnd rev=0 changed=0 history=0 compose=- caretPage=- rects=1 cell=- pages=- ms=0
+2026-12-23T03:52:22.024+0000 [Edit] info [pifzhqm] objects at risk | intent=deleteForward 표 1개
+2026-12-23T03:52:23.161+0000 [Input] info [-] alert action | title=함께 지우기 enabled=1
+2026-12-23T03:52:23.668+0000 [Input] info [-] objects delete confirmed | count=1 what=표 1개
+2026-12-23T03:52:23.669+0000 [Edit] info [t85x3mh] edit | intent=confirmed.deleteForward rev=1 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=1
+2026-12-23T03:52:23.692+0000 [Render] info [evmh3ib] page | p=1 scale=2.0 rev=1 fg=0 pt=794x1122 px=1587x2245 pdfBytes=9237 fonts=4 engineMs=9 rasterMs=9 stale버림=1 ms=19
+2026-12-23T03:52:23.814+0000 [Edit] info [jxim5zf] edit | intent=undo rev=2 changed=1 history=1 compose=- caretPage=- rects=1 cell=- pages=1 ms=3
+2026-12-23T03:52:23.838+0000 [Render] info [guiepfn] page | p=1 scale=2.0 rev=2 fg=0 pt=794x1122 px=1587x2245 pdfBytes=11813 fonts=4 engineMs=10 rasterMs=12 stale버림=1 ms=23
+2026-12-23T03:52:23.919+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:52:23.919+0000 [Lifecycle] info [-] session close | handle=43
+2026-12-23T03:52:24.153+0000 [Parse] info [kee9nfg] format | format=hwpx readonly=0 bytes=9479
+2026-12-23T03:52:24.156+0000 [Parse] info [kee9nfg] open | handle=47 bytes=9479 pages=1 rev=0 pw=0 ms=2
+2026-12-23T03:52:24.198+0000 [Render] info [f5tjgmf] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=11813 fonts=4 engineMs=16 rasterMs=15 stale버림=0 ms=31
+2026-12-23T03:52:24.199+0000 [Edit] info [drmbvx6] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:24.781+0000 [Edit] info [xnmui6v] edit | intent=docStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:24.831+0000 [Edit] info [p3bpz9r] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:24.881+0000 [Edit] info [kcgyhsz] objects at risk | intent=delete.line 표 1개
+2026-12-23T03:52:25.720+0000 [Input] info [-] alert action | title=취소 enabled=1
+2026-12-23T03:52:26.374+0000 [Edit] info [ry9bep7] edit | intent=docStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:26.425+0000 [Edit] info [xkct22r] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:26.475+0000 [Edit] info [guhf2k2] objects at risk | intent=delete.line 표 1개
+2026-12-23T03:52:27.581+0000 [Input] info [-] alert action | title=함께 지우기 enabled=1
+2026-12-23T03:52:28.094+0000 [Input] info [-] objects delete confirmed | count=1 what=표 1개
+2026-12-23T03:52:28.098+0000 [Edit] info [pqxr3hs] edit | intent=confirmed.delete.line rev=1 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=1
+2026-12-23T03:52:28.131+0000 [Render] info [wztwz55] page | p=1 scale=2.0 rev=1 fg=0 pt=794x1122 px=1587x2245 pdfBytes=9237 fonts=4 engineMs=9 rasterMs=19 stale버림=1 ms=28
+2026-12-23T03:52:28.234+0000 [Edit] info [p5e3gd6] edit | intent=undo rev=2 changed=1 history=1 compose=- caretPage=- rects=1 cell=- pages=1 ms=1
+2026-12-23T03:52:28.261+0000 [Render] info [wvkmfng] page | p=1 scale=2.0 rev=2 fg=0 pt=794x1122 px=1587x2245 pdfBytes=11813 fonts=4 engineMs=13 rasterMs=13 stale버림=1 ms=27
+2026-12-23T03:52:28.345+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:52:28.345+0000 [Lifecycle] info [-] session close | handle=47
+2026-12-23T03:52:28.581+0000 [Parse] info [qw4a3hn] format | format=hwpx readonly=0 bytes=9479
+2026-12-23T03:52:28.585+0000 [Parse] info [qw4a3hn] open | handle=51 bytes=9479 pages=1 rev=0 pw=0 ms=3
+2026-12-23T03:52:28.631+0000 [Render] info [c747xjd] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=11813 fonts=4 engineMs=18 rasterMs=15 stale버림=0 ms=33
+2026-12-23T03:52:28.633+0000 [Edit] info [6st24fq] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-23T03:52:29.188+0000 [Edit] info [ki6pybp] edit | intent=docStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:29.239+0000 [Edit] info [6mm5pmf] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:29.289+0000 [Edit] info [ffpic6p] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:29.340+0000 [Edit] info [sgre9mw] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:29.438+0000 [Edit] info [xp5b5hf] edit | intent=jump.wordStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:29.439+0000 [Edit] info [4rcfxm7] edit | intent=jump.wordEnd rev=0 changed=0 history=0 compose=- caretPage=- rects=1 cell=- pages=- ms=0
+2026-12-23T03:52:29.489+0000 [Edit] info [2abvpts] edit | intent=jump.paraStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:29.490+0000 [Edit] info [dygjs8r] edit | intent=jump.paraEnd rev=0 changed=0 history=0 compose=- caretPage=- rects=1 cell=- pages=- ms=0
+2026-12-23T03:52:29.540+0000 [Edit] info [7q87rmd] objects at risk | intent=deleteForward 그림 1개
+2026-12-23T03:52:30.379+0000 [Input] info [-] alert action | title=취소 enabled=1
+2026-12-23T03:52:31.049+0000 [Edit] info [em4u9ta] edit | intent=docStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-23T03:52:31.100+0000 [Edit] info [768iy3b] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:31.149+0000 [Edit] info [8y7f7q7] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:31.198+0000 [Edit] info [pcmwmgk] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:31.297+0000 [Edit] info [zjm58mi] edit | intent=jump.wordStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:31.297+0000 [Edit] info [ncjnxse] edit | intent=jump.wordEnd rev=0 changed=0 history=0 compose=- caretPage=- rects=1 cell=- pages=- ms=0
+2026-12-23T03:52:31.348+0000 [Edit] info [nn9vewk] edit | intent=jump.paraStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:31.349+0000 [Edit] info [aiac6cj] edit | intent=jump.paraEnd rev=0 changed=0 history=0 compose=- caretPage=- rects=1 cell=- pages=- ms=0
+2026-12-23T03:52:31.399+0000 [Edit] info [j5wjsfw] objects at risk | intent=deleteForward 그림 1개
+2026-12-23T03:52:31.437+0000 [Input] info [-] x1 stats | xy=0 merged=0 buttons=0 clicks=0 wheel=0 dist=0 speed=0.4 state=블루투스 꺼짐
+2026-12-23T03:52:32.527+0000 [Input] info [-] alert action | title=함께 지우기 enabled=1
+2026-12-23T03:52:33.034+0000 [Input] info [-] objects delete confirmed | count=1 what=그림 1개
+2026-12-23T03:52:33.043+0000 [Edit] info [ii4jm9f] edit | intent=confirmed.deleteForward rev=1 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=1
+2026-12-23T03:52:33.060+0000 [Render] info [j3u54jp] page | p=1 scale=2.0 rev=1 fg=0 pt=794x1122 px=1587x2245 pdfBytes=10771 fonts=4 engineMs=8 rasterMs=8 stale버림=1 ms=17
+2026-12-23T03:52:33.183+0000 [Edit] info [ajuiepw] edit | intent=undo rev=2 changed=1 history=1 compose=- caretPage=- rects=1 cell=- pages=1 ms=3
+2026-12-23T03:52:33.219+0000 [Render] info [ym3b8xd] page | p=1 scale=2.0 rev=2 fg=0 pt=794x1122 px=1587x2245 pdfBytes=11813 fonts=4 engineMs=18 rasterMs=18 stale버림=1 ms=36
+2026-12-23T03:52:33.362+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:52:33.362+0000 [Lifecycle] info [-] session close | handle=51
+2026-12-23T03:52:33.595+0000 [Parse] info [zyarc5z] format | format=hwpx readonly=0 bytes=9479
+2026-12-23T03:52:33.597+0000 [Parse] info [zyarc5z] open | handle=55 bytes=9479 pages=1 rev=0 pw=0 ms=1
+2026-12-23T03:52:33.643+0000 [Render] info [ywb69iy] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=11813 fonts=4 engineMs=15 rasterMs=15 stale버림=0 ms=31
+2026-12-23T03:52:33.643+0000 [Edit] info [fim5w93] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:34.195+0000 [Edit] info [5i3uk2a] edit | intent=docStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:34.246+0000 [Edit] info [93d9srm] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:34.295+0000 [Edit] info [byvsu9w] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:34.345+0000 [Edit] info [f7u54vy] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:34.393+0000 [Edit] info [6cppgmy] objects at risk | intent=delete.line 그림 1개
+2026-12-23T03:52:35.235+0000 [Input] info [-] alert action | title=취소 enabled=1
+2026-12-23T03:52:35.889+0000 [Edit] info [dpghqk9] edit | intent=docStart rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:35.938+0000 [Edit] info [4ujawea] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:35.987+0000 [Edit] info [zck4ume] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:36.037+0000 [Edit] info [8f744zh] edit | intent=jump.paraDown rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:36.086+0000 [Edit] info [tfi86yp] objects at risk | intent=delete.line 그림 1개
+2026-12-23T03:52:37.218+0000 [Input] info [-] alert action | title=함께 지우기 enabled=1
+2026-12-23T03:52:37.728+0000 [Input] info [-] objects delete confirmed | count=1 what=그림 1개
+2026-12-23T03:52:37.733+0000 [Edit] info [serv43d] edit | intent=confirmed.delete.line rev=1 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=3
+2026-12-23T03:52:37.780+0000 [Render] info [cathd7x] page | p=1 scale=2.0 rev=1 fg=0 pt=794x1122 px=1587x2245 pdfBytes=10771 fonts=4 engineMs=20 rasterMs=21 stale버림=1 ms=41
+2026-12-23T03:52:37.879+0000 [Edit] info [czgaygi] edit | intent=undo rev=2 changed=1 history=1 compose=- caretPage=- rects=1 cell=- pages=1 ms=5
+2026-12-23T03:52:37.916+0000 [Render] info [vzxmfji] page | p=1 scale=2.0 rev=2 fg=0 pt=794x1122 px=1587x2245 pdfBytes=11813 fonts=4 engineMs=21 rasterMs=14 stale버림=1 ms=36
+2026-12-23T03:52:38.025+0000 [Lifecycle] info [-] tvdev test | n=140 ok=1
+2026-12-23T03:52:38.026+0000 [Lifecycle] info [-] tvdev test | n=1230 begin=1
+2026-12-23T03:52:38.027+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:52:38.027+0000 [Lifecycle] info [-] session close | handle=55
+2026-12-23T03:52:38.237+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-23T03:52:38.341+0000 [Parse] info [p74vrtm] format | format=hwpx readonly=0 bytes=8915
+2026-12-23T03:52:38.345+0000 [Parse] info [p74vrtm] open | handle=59 bytes=8915 pages=1 rev=0 pw=0 ms=3
+2026-12-23T03:52:38.474+0000 [Render] info [ausk27y] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=4 engineMs=104 rasterMs=16 stale버림=0 ms=121
+2026-12-23T03:52:38.475+0000 [Edit] info [dis7yuc] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:39.051+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-23T03:52:39.554+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-23T03:52:39.774+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-23T03:52:40.670+0000 [Input] info [-] alert action | title=3 × 3 enabled=1
+2026-12-23T03:52:41.192+0000 [Edit] info [6xjjqkf] edit | intent=table.create rev=1 changed=1 history=1 compose=- caretPage=1 rects=0 cell=3/0.0.0:0 pages=1 ms=11
+2026-12-23T03:52:41.336+0000 [Render] info [h45x3t8] page | p=1 scale=2.0 rev=1 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34920 fonts=4 engineMs=130 rasterMs=13 stale버림=1 ms=143
+2026-12-23T03:52:41.385+0000 [Input] info [-] viewer mode | mode=document
+2026-12-23T03:52:41.935+0000 [Edit] info [esth9mf] edit | intent=docEnd rev=1 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-23T03:52:42.002+0000 [Lifecycle] info [-] tvdev test | n=1230 ok=0
+2026-12-23T03:52:42.003+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-23T03:52:42.003+0000 [Lifecycle] info [-] session close | handle=59
