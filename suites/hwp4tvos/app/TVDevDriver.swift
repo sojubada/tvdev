@@ -54,6 +54,8 @@ struct AnyJSON: Decodable {
 @MainActor
 final class TVDriver {
     var checks: [(ok: Bool, text: String)] = []
+    var perfs: [[String: Any]] = []         // 성능: 이름·ms·기준·메모리
+    var pressMs = 0                         // 창에서 고른 뒤 화면이 따라오기까지
     var seen = false                        // 잠깐 보였다 사라지는 것을 지켜본 결과
     var hold: String?                       // 사람이나 다른 장비가 있어야 하는 까닭
     var caches: URL { FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0] }
@@ -327,9 +329,11 @@ final class TVDriver {
             await sleep(45)
         }
         guard reached else { throw TVError("'\(title)' 까지 포커스가 가지 않음") }
+        let pressed = Date()
         await tap(HIDKey.returnKey)
         try await gone(a)
         await settle()
+        pressMs = Int(Date().timeIntervalSince(pressed) * 1000)
         if !stay { await leaveRibbon() }
     }
 
@@ -345,7 +349,7 @@ final class TVDriver {
     }
 
     /// 창이 닫히는 움직임까지 끝나기를 기다린다. 앱은 그 뒤에야 고른 일을 한다.
-    private func gone(_ a: UIAlertController) async throws {
+    func gone(_ a: UIAlertController) async throws {
         try await wait("창 닫힘") { a.presentingViewController == nil && a.viewIfLoaded?.window == nil && !FocusDriver.shared.isTransitioning }
         await sleep(80)
     }

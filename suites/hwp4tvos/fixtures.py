@@ -91,6 +91,19 @@ def docs():
                     f'<hp:p id="{nid()}" paraPrIDRef="0" styleIDRef="0" pageBreak="0" columnBreak="0" merged="0">{field("부서", "부서를 넣으십시오", "총무과")}<hp:linesegarray></hp:linesegarray></hp:p>',
                     p("필드 밖 문단"), p(extra=table([["칸 하나", ""], ["셋", "넷"]])), p("끝")]
 
+CALC = [["이름", "점수", "금액"], ["나나", "30", "1000"], ["가가", "10", "2000"], ["다다", "20", "3000"], ["합계", "", ""]]
+def more():
+    """5~7단계(성능평가) 문서."""
+    yield "calc", [p("표 위 문단"), p(extra=table(CALC)), p("표 아래 문단"), p("본문 끝")]
+    yield "lines", [p("제목 문단"), p("이름,나이,도시"), p("홍길동,30,서울"), p("김철수,25,부산"), p("숫자 10 20 30 끝"), p("大韓民國 만세"), p("전화 010-1234-5678 과 02-333-4444"), p("끝")]
+
+def write_files(out):
+    """가져오기·병합·그림 파일."""
+    w = lambda n, d: open(f"{out}/{n}", "wb").write(d if isinstance(d, bytes) else d.encode())
+    w("test.png", png(400, 300)); w("other.png", png(300, 300, (200, 60, 40))); w("large.png", png(2400, 1800, (90, 160, 90)))
+    w("import.txt", "가져온 첫 줄\n둘째 줄 Hello\n셋째 줄\n"); w("import949.txt", "옛 한글 글\n둘째".encode("cp949"))
+    w("merge.csv", "성명,부서\n김하나,총무과\n이둘,기획과\n박셋,감사과\n")
+
 def main(out):
     os.makedirs(out, exist_ok=True)
     src = zipfile.ZipFile(f"{HERE}/base/fields.hwpx")
@@ -110,7 +123,8 @@ def main(out):
     n = int(re.search(r'<hh:paraProperties itemCnt="(\d+)"', head)[1]); assert n == 20, n
     head = head.replace('<hh:paraProperties itemCnt="20"', '<hh:paraProperties itemCnt="21"').replace("</hh:paraProperties>", pp + "</hh:paraProperties>")
     opf = opf.replace('<opf:item id="section0"', '<opf:item id="image1" href="BinData/image1.png" media-type="image/png" isEmbeded="1"/><opf:item id="section0"')
-    for name, paras in docs():
+    write_files(out)
+    for name, paras in [*docs(), *more()]:
         first = paras[0].replace('merged="0">', f'merged="0">{secpr}', 1)
         body = start + first + "".join(paras[1:]) + "</hs:sec>"
         files = dict(parts)

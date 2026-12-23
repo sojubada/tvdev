@@ -10,7 +10,7 @@ final class TVDevSuite: NSObject {
 
     @objc static func start() {
         Task { @MainActor in
-            sheet1(); sheet2(); sheet3(); sheet4()
+            sheet1(); sheet2(); sheet3(); sheet4(); perf1(); perf2(); perf3()
             await run()
         }
     }
@@ -26,10 +26,11 @@ final class TVDevSuite: NSObject {
             if fm.fileExists(atPath: file.path) { continue }
             try? Data("\(n)".utf8).write(to: out.appendingPathComponent("current"), options: .atomic)
             DiagLog.info(.lifecycle, "tvdev test", detail: "n=\(n) begin=1")
-            t.checks = []; t.hold = nil
+            t.checks = []; t.hold = nil; t.perfs = []
             let started = Date()
             var stopped: String?
             await t.goHome()
+            t.resetFeatures()
             t.profile(.control)
             UserDefaults.standard.set(true, forKey: "keyboard.setupOffered")
             do { try await tests[n]!(t) } catch { stopped = "\(error)" }
@@ -37,7 +38,7 @@ final class TVDevSuite: NSObject {
             let ok = stopped == nil && !t.checks.isEmpty && t.checks.allSatisfy(\.ok)
             let row: [String: Any] = ["n": n, "ok": ok, "hold": t.hold ?? "", "stopped": stopped ?? "",
                                       "checks": t.checks.map { ["ok": $0.ok, "text": $0.text] as [String: Any] },
-                                      "ms": Int(Date().timeIntervalSince(started) * 1000), "where": t.whereAmI]
+                                      "perf": t.perfs, "ms": Int(Date().timeIntervalSince(started) * 1000), "where": t.whereAmI]
             if let d = try? JSONSerialization.data(withJSONObject: row, options: [.prettyPrinted, .sortedKeys]) {
                 try? d.write(to: file, options: .atomic)
             }
