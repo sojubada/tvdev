@@ -5,7 +5,7 @@ on:
     branches: [suite/tvsafari-sites]
     paths: [suites/tvsafari/run.json]
 permissions: {contents: read}
-concurrency: {group: tvsafari-sites, cancel-in-progress: true}
+concurrency: {group: "tvsafari-sites-${{ github.run_id }}", cancel-in-progress: false}
 jobs:
   plan:
     runs-on: ubuntu-latest
