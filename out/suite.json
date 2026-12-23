@@ -1,0 +1,64 @@
+{
+ "device": "Apple TV 4K (3rd generation)",
+ "tvos": "16.4",
+ "note": [
+  "끝까지 돌았음"
+ ],
+ "minutes": 0.9,
+ "rows": [
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '사본 저장' 은 탭 줄로 돌아서 감"
+    },
+    {
+     "ok": true,
+     "text": "보고 '원본 덮어쓰기'"
+    },
+    {
+     "ok": true,
+     "text": "원본이 바뀜"
+    },
+    {
+     "ok": true,
+     "text": ".bak = 옛 원본"
+    },
+    {
+     "ok": true,
+     "text": "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '사본 저장' 은 탭 줄로 돌아서 감"
+    },
+    {
+     "ok": true,
+     "text": "NAS: body.hwpx, body.hwpx.bak"
+    },
+    {
+     "ok": true,
+     "text": "NAS .bak = 옛 원본"
+    },
+    {
+     "ok": true,
+     "text": "NAS 원본이 바뀜"
+    },
+    {
+     "ok": true,
+     "text": "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '사본 저장' 은 탭 줄로 돌아서 감"
+    },
+    {
+     "ok": true,
+     "text": "hwp 원본은 메뉴에 없음"
+    },
+    {
+     "ok": true,
+     "text": "· 리본 이름은 '다른 이름으로 저장'이 아니라 '사본 저장'"
+    }
+   ],
+   "hold": "",
+   "ms": 12907,
+   "n": 114,
+   "ok": true,
+   "stopped": "",
+   "where": "창 '저장'"
+  }
+ ]
+}
