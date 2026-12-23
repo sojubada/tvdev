@@ -6,6 +6,17 @@
   "shot": "r01-start"
  },
  {
+  "name": "재생/일시정지",
+  "press": "playPause",
+  "waitFor": "PAUSED",
+  "shot": "r06-pause"
+ },
+ {
+  "name": "다시 재생",
+  "press": "playPause",
+  "gone": "PAUSED"
+ },
+ {
   "name": "리모컨 오른쪽 길게",
   "press": "right",
   "hold": 2.0,
@@ -26,17 +37,6 @@
   "name": "리모컨 아래(수류탄)",
   "press": "down",
   "shot": "r05-down"
- },
- {
-  "name": "재생/일시정지",
-  "press": "playPause",
-  "waitFor": "PAUSED",
-  "shot": "r06-pause"
- },
- {
-  "name": "다시 재생",
-  "press": "playPause",
-  "gone": "PAUSED"
  },
  {
   "name": "길게 눌러 장갑차",

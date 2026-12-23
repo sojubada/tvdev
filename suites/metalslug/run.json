@@ -7,7 +7,8 @@
     "-bot",
     "play"
    ],
-   "seconds": 30
+   "seconds": 45,
+   "every": 1
   }
  ]
 }
