@@ -4,7 +4,7 @@ on:
     inputs:
       app: {description: "apps/ 의 이름", type: string, default: tvlab}
       mode: {description: "sim=시뮬레이터 시험, device=실기기용 tipa", type: choice, options: [both, sim, device], default: both}
-      runtime: {description: "시뮬레이터 tvOS 판(빈칸=설치된 최신). 예: 16.4 (내려받음)", type: string, default: ""}
+      runtime: {description: "시뮬레이터 tvOS 판. 16.4 = 실기기 16.6 과 가장 가까운 판, latest = 러너의 최신", type: string, default: "16.4"}
       release: {description: "tipa 를 릴리즈로 공개", type: boolean, default: false}
 permissions: {contents: read}
 concurrency: {group: "tvdev-${{ inputs.app }}", cancel-in-progress: true}
@@ -31,7 +31,7 @@ jobs:
           brew install -q xcodegen
           python3 -m venv .venv && .venv/bin/pip install -q pillow
       - name: 요청한 tvOS 시뮬레이터 내려받기
-        if: inputs.runtime != ''
+        if: inputs.runtime != 'latest'
         env: {RT: "${{ inputs.runtime }}"}
         run: xcrun simctl list runtimes | grep -q "tvOS $RT" || xcodebuild -downloadPlatform tvOS -buildVersion "$RT"
       - name: 엔진 캐시 찾기
@@ -54,7 +54,7 @@ jobs:
         env: {DIR: "${{ steps.cfg.outputs.dir }}", RT: "${{ inputs.runtime }}"}
         run: |
           (cd probe && xcodegen generate -q)
-          .venv/bin/python tools/tvsim.py --app "$(cat app-path.txt)" --config "apps/$APP.json" --dir "$DIR" --probe probe/TVProbe.xcodeproj --out out --runtime "$RT"
+          .venv/bin/python tools/tvsim.py --app "$(cat app-path.txt)" --config "apps/$APP.json" --dir "$DIR" --probe probe/TVProbe.xcodeproj --out out --runtime "${RT#latest}"
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: sim, path: "out\nbuild.log"}

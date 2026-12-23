@@ -126,7 +126,7 @@ q = s.add_parser("check"); q.add_argument("dir")
 q = s.add_parser("inspect"); q.add_argument("ipa"); q.add_argument("--target", default="16.6")
 q = s.add_parser("new"); q.add_argument("name"); q.add_argument("--dest", default=".")
 q = s.add_parser("run"); q.add_argument("app"); q.add_argument("--repo", required=True); q.add_argument("--ref", default="main")
-q.add_argument("--mode", default="both", choices=["sim", "device", "both"]); q.add_argument("--runtime", default="")
+q.add_argument("--mode", default="both", choices=["sim", "device", "both"]); q.add_argument("--runtime", default="16.4")
 q.add_argument("--release", action="store_true"); q.add_argument("--wait", type=int, default=540)
 if __name__ == "__main__":
     a = p.parse_args(); sys.exit(globals()["cmd_" + a.c](a))
