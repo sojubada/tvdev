@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "합친 뒤 칸 수=8"
+    },
+    {
+      "ok" : true,
+      "text" : "저장본 구조 정상(항목 12개, mimetype 첫 항목·무압축)"
+    },
+    {
+      "ok" : true,
+      "text" : "앱에서 다시 연 표의 칸=[\"m1\\nm2\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"]"
+    },
+    {
+      "ok" : true,
+      "text" : "· PC 한글 확인은 못 함"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6299,
+  "n" : 80,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body (편집).hwpx · 쪽 1\/1 · HWPX · 377MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

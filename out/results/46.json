@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "① 안내"
+    },
+    {
+      "ok" : true,
+      "text" : "키를 누르자 바로 ②로"
+    },
+    {
+      "ok" : true,
+      "text" : "다른 키도 바로 기록됨: 오른쪽 Ctrl 자리 = 키20 (Ctrl 아님)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 983,
+  "n" : 46,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "KeyboardSetupViewController"
+}

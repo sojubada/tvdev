@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+N, T: 표 만들기"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+M, R: 글자 색=#FF0000"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+G, W: 맞춤=fitWidth"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Q, I: 문서 정보"
+    },
+    {
+      "ok" : true,
+      "text" : "글은 그대로=가나다 ABC abc 123"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4526,
+  "n" : 129,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "창 '문서 정보'"
+}

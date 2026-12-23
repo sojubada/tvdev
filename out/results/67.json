@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "넣은 단어=한글"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Z 한 번 뒤="
+    },
+    {
+      "ok" : true,
+      "text" : "· 캐럿은 칸 2 에 있음(144번에서 '칸에 남음'으로 바뀐 규칙)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1729,
+  "n" : 67,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 354MB · 칸 C1 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

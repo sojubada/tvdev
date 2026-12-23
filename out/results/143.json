@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Tab 뒤=  바나나 사과 포도 사과"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Z 한 번 뒤=사과 바나나 사과 포도 사과"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1726,
+  "n" : 143,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 916MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

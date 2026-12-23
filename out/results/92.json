@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "들여쓰기: 첫 줄 113→126, 둘째 줄 126→126"
+    },
+    {
+      "ok" : true,
+      "text" : "없애기: 첫 줄 113"
+    },
+    {
+      "ok" : true,
+      "text" : "내어쓰기: 첫 줄 113, 둘째 줄 139"
+    },
+    {
+      "ok" : true,
+      "text" : "없애면 원래대로"
+    }
+  ],
+  "hold" : "",
+  "ms" : 11406,
+  "n" : 92,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 478MB · ⚠︎ 들여쓰기 없앰 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

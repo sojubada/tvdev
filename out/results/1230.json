@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "앱에서 만든 표: ↓ 다섯 번 뒤 본문"
+    },
+    {
+      "ok" : true,
+      "text" : "· 이어서 ↑ 다섯 번 뒤 칸 2"
+    },
+    {
+      "ok" : true,
+      "text" : "↑ 로 위 본문까지 나감"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+PgDn 으로는 나감"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4380,
+  "n" : 1230,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 916MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

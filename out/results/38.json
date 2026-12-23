@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+L=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 7, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+L 한 번 더=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 13, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Q, L(거꾸로)=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 7, cellPath: [])"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2739,
+  "n" : 38,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 333MB · ⚠︎ 찾음 · 모두 3곳 · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

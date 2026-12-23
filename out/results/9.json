@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "처음 [편집 한]"
+    },
+    {
+      "ok" : true,
+      "text" : "한\/영 키(LANG1) → 영"
+    },
+    {
+      "ok" : true,
+      "text" : "오른쪽 Alt 홀로 → 한"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Space → 영"
+    },
+    {
+      "ok" : true,
+      "text" : "Caps Lock(설정 전 기본값) → 한"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1368,
+  "n" : 9,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 40MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

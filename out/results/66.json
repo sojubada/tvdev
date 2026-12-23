@@ -1,0 +1,38 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "←=1"
+    },
+    {
+      "ok" : true,
+      "text" : "→=2"
+    },
+    {
+      "ok" : true,
+      "text" : "Home=0"
+    },
+    {
+      "ok" : true,
+      "text" : "End=6"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 줄에서 ↑ → 본문 편집으로(지금 본문)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 칸 처음에서 ← 를 누르면 본문으로 나감"
+    },
+    {
+      "ok" : true,
+      "text" : "본문에서 이어 입력됨"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1678,
+  "n" : 66,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 350MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

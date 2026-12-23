@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "쪽=2"
+    },
+    {
+      "ok" : true,
+      "text" : "보기로 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "안내: 이 쪽에는 캐럿을 둘 글이 없습니다 — 다른 쪽에서 Enter"
+    },
+    {
+      "ok" : true,
+      "text" : "앞 쪽 글=첫 쪽 글\n\n셋째 쪽 글\n"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1128,
+  "n" : 148,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: picpage.hwpx · 쪽 2\/3 · HWPX · 914MB · ⚠︎ 이 쪽에는 캐럿을 둘 글이 없습니다 — 다른 쪽에서 Enter · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+}

@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '내보내기' 은 탭 줄로 돌아서 감"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '내보냄 pages.pdf · 58KB · NAS 올림'"
+    },
+    {
+      "ok" : true,
+      "text" : "진행이 보임"
+    },
+    {
+      "ok" : true,
+      "text" : "NAS 의 PDF 쪽 수=8"
+    },
+    {
+      "ok" : true,
+      "text" : "· PC 대신 이 PDF 를 따로 열어 확인"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3984,
+  "n" : 115,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1\/8 · HWPX · 745MB · ⚠︎ 내보냄 pages.pdf · 58KB · NAS 올림 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

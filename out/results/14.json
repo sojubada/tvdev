@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "0.3초에 지운 글자=1"
+    },
+    {
+      "ok" : true,
+      "text" : "1.3초에 지운 글자 19"
+    },
+    {
+      "ok" : true,
+      "text" : "뗀 뒤 글자 수=421"
+    },
+    {
+      "ok" : true,
+      "text" : "→ 1.3초에 19칸 이동"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4507,
+  "n" : 14,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 56MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+PgUp 뒤 캐럿=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "→ 두 번 뒤=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 2, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "← 뒤=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 1, cellPath: [])"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1375,
+  "n" : 145,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 912MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,38 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'줄 추가' 켜짐"
+    },
+    {
+      "ok" : true,
+      "text" : "'칸 추가' 켜짐"
+    },
+    {
+      "ok" : true,
+      "text" : "'합치기' 켜짐"
+    },
+    {
+      "ok" : true,
+      "text" : "'나누기' 켜짐"
+    },
+    {
+      "ok" : true,
+      "text" : "'줄 삭제' 켜짐"
+    },
+    {
+      "ok" : true,
+      "text" : "'칸 삭제' 켜짐"
+    },
+    {
+      "ok" : true,
+      "text" : "· 본문에서는 '줄 추가' 꺼짐"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2749,
+  "n" : 138,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 789MB · [리본] Esc·Tab=문서로"
+}

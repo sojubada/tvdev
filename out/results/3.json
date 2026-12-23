@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "control 설정, 다른 수식키+Z 뒤 글=x"
+    },
+    {
+      "ok" : true,
+      "text" : "control+Z 뒤 글="
+    },
+    {
+      "ok" : true,
+      "text" : "command 설정, 다른 수식키+Z 뒤 글=x"
+    },
+    {
+      "ok" : true,
+      "text" : "command+Z 뒤 글="
+    }
+  ],
+  "hold" : "",
+  "ms" : 2046,
+  "n" : 3,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 28MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

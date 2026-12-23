@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+Z 뒤(영문은 한 글자씩)=사과ab"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 칸=1"
+    },
+    {
+      "ok" : true,
+      "text" : "이어서 입력=사과abxy"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1540,
+  "n" : 144,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 911MB · 칸 B1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

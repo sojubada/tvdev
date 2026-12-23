@@ -1,0 +1,42 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "문단 0 머리=Bullet"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 1 머리=Bullet"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 2 머리=Bullet"
+    },
+    {
+      "ok" : true,
+      "text" : "글머리표가 그려짐(39574→40678)"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 0 머리 없앰=None"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 1 머리 없앰=None"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 2 머리 없앰=None"
+    },
+    {
+      "ok" : true,
+      "text" : "그림도 원래대로=39574"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3927,
+  "n" : 93,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 522MB · ⚠︎ 글머리표 켜기\/끄기 · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

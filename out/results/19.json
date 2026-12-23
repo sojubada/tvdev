@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+Z 한 번=한"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Z 두 번="
+    }
+  ],
+  "hold" : "",
+  "ms" : 1873,
+  "n" : 19,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 62MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

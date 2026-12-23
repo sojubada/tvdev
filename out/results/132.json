@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Tab 뒤 문단의 글자 수=1"
+    },
+    {
+      "ok" : true,
+      "text" : "탭 간격 113→166"
+    },
+    {
+      "ok" : true,
+      "text" : "Shift+Enter 뒤 문단(탭·줄 나눔은 빈칸으로 읽음)= ab cd"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 수 그대로=8"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤 글이 다음 줄에 있음 y 196→218"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1838,
+  "n" : 132,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 782MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

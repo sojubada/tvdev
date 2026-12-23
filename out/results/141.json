@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "본문 Home(줄 2\/9 처음)=49"
+    },
+    {
+      "ok" : true,
+      "text" : "본문 End: 줄 끝 100, 캐럿 100"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 Home(줄 2\/3 처음)=16"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 End: 줄 끝 31, 캐럿 30"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2620,
+  "n" : 141,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 904MB · 칸 A2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

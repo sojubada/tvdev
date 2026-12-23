@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "오려둔 뒤= ABC abc 123"
+    },
+    {
+      "ok" : true,
+      "text" : "붙인 뒤=가나다 ABC abc 123"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1818,
+  "n" : 22,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 75MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

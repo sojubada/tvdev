@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'방식: 사본'"
+    },
+    {
+      "ok" : true,
+      "text" : "'저장 경로:'"
+    },
+    {
+      "ok" : true,
+      "text" : "'다시 열어 1쪽'"
+    },
+    {
+      "ok" : true,
+      "text" : "'hwpx 구조:'"
+    },
+    {
+      "ok" : true,
+      "text" : "'(정상)'"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2209,
+  "n" : 113,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "창 '저장 검증 보고'"
+}

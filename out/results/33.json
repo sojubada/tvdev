@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+] 뒤=1100"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '글자 크기 11pt'"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+[ 뒤=1000"
+    },
+    {
+      "ok" : true,
+      "text" : "리본 크기 +2pt 뒤=1200"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4089,
+  "n" : 33,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 299MB · ⚠︎ 글자 크기 12pt · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

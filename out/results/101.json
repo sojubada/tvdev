@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "값="
+    },
+    {
+      "ok" : true,
+      "text" : "안내문=이름을 넣으십시오"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄"
+    },
+    {
+      "ok" : true,
+      "text" : "안내문이 빨간 글로 보임(점 627)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5190,
+  "n" : 101,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1\/1 · HWPX · 596MB · ⚠︎ 누름틀 비움 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

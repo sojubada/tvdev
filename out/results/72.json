@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "줄 0 안내"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 40 안내"
+    },
+    {
+      "ok" : true,
+      "text" : "표 안 생김=0"
+    },
+    {
+      "ok" : true,
+      "text" : "표 수=1"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 수(7×2)=14"
+    }
+  ],
+  "hold" : "",
+  "ms" : 13962,
+  "n" : 72,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 362MB · 칸 A1 · ⚠︎ 표 7×2 만듦 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

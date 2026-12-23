@@ -1,0 +1,14 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "붙인 문단=가나다다음 문단입니다 검사용"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1859,
+  "n" : 21,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 66MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

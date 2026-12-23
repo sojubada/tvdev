@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "본문 줄 간격=100"
+    },
+    {
+      "ok" : true,
+      "text" : "본문 줄 간격=200"
+    },
+    {
+      "ok" : true,
+      "text" : "아래 문단 자리 338→458"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 줄 간격=100"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 줄 간격=200"
+    }
+  ],
+  "hold" : "",
+  "ms" : 11716,
+  "n" : 90,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 473MB · 칸 A2 · ⚠︎ 줄 간격 200% · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

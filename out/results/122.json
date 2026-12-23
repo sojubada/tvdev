@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "쪽=2"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿=RhwpTextPosition(section: 0, paragraph: 4, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "그 쪽 첫 글: p22쪽 첫 문단입니다"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1197,
+  "n" : 122,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2\/8 · HWPX · 758MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "고른 글=하나 둘"
+    },
+    {
+      "ok" : true,
+      "text" : "선택 색 칠해짐"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 숨음"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1527,
+  "n" : 81,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 399MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

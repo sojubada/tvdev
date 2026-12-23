@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "건너뛴 단축키 = 둘 다"
+    },
+    {
+      "ok" : true,
+      "text" : "한자 기록"
+    },
+    {
+      "ok" : true,
+      "text" : "끝에서 Esc: 처음부터, 앞 기록 지워짐"
+    },
+    {
+      "ok" : true,
+      "text" : "앞에서 넣은 한자·오른쪽 Ctrl 이 남지 않음"
+    },
+    {
+      "ok" : true,
+      "text" : "저장된 단축키=either"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1439,
+  "n" : 47,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "RootViewController"
+}

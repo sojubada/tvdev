@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "저장본 구조 정상(항목 12개, mimetype 첫 항목·무압축)"
+    },
+    {
+      "ok" : true,
+      "text" : "저장본에 고친 칸 글"
+    },
+    {
+      "ok" : true,
+      "text" : "표 수=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2391,
+  "n" : 70,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "창 '저장 검증 보고'"
+}

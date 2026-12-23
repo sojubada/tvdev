@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "캐럿 없음"
+    },
+    {
+      "ok" : true,
+      "text" : "고른 글=사과"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 번째 자리=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2593,
+  "n" : 58,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 338MB · ⚠︎ 찾음 · 모두 3곳 · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

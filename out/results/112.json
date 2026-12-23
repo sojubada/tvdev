@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 리본: → 를 눌러 가다가 '편집' 탭으로 튀어, '문서 정보' 은 탭 줄로 돌아서 감"
+    },
+    {
+      "ok" : true,
+      "text" : "'파일: table.hwpx'"
+    },
+    {
+      "ok" : true,
+      "text" : "'크기:'"
+    },
+    {
+      "ok" : true,
+      "text" : "'쪽: 1'"
+    },
+    {
+      "ok" : true,
+      "text" : "'문단'"
+    },
+    {
+      "ok" : true,
+      "text" : "'글자'"
+    },
+    {
+      "ok" : true,
+      "text" : "'낱말'"
+    },
+    {
+      "ok" : true,
+      "text" : "'표 1'"
+    },
+    {
+      "ok" : true,
+      "text" : "'그림 0'"
+    },
+    {
+      "ok" : true,
+      "text" : "리본 문서 통계도 뜸"
+    },
+    {
+      "ok" : true,
+      "text" : "고른 글 3자"
+    }
+  ],
+  "hold" : "",
+  "ms" : 9687,
+  "n" : 112,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "창 '문서 정보'"
+}

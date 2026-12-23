@@ -1,0 +1,106 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "떠 있는 표 블록+Delete: 물어봄, 취소하면 그대로"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "떠 있는 표 블록+Delete: 함께 지우기로 지워짐"
+    },
+    {
+      "ok" : true,
+      "text" : "떠 있는 표 블록+Delete: Ctrl+Z 로 돌아옴"
+    },
+    {
+      "ok" : true,
+      "text" : "화면도 그대로(어두운 점 277677→277677)"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "떠 있는 표 Ctrl+Y: 물어봄, 취소하면 그대로"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "떠 있는 표 Ctrl+Y: 함께 지우기로 지워짐"
+    },
+    {
+      "ok" : true,
+      "text" : "떠 있는 표 Ctrl+Y: Ctrl+Z 로 돌아옴"
+    },
+    {
+      "ok" : true,
+      "text" : "화면도 그대로(어두운 점 277677→277677)"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 3, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "그림 블록+Delete: 물어봄, 취소하면 그대로"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 3, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "그림 블록+Delete: 함께 지우기로 지워짐"
+    },
+    {
+      "ok" : true,
+      "text" : "그림 블록+Delete: Ctrl+Z 로 돌아옴"
+    },
+    {
+      "ok" : true,
+      "text" : "화면도 그대로(어두운 점 277677→277677)"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 3, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "그림 Ctrl+Y: 물어봄, 취소하면 그대로"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 문단=RhwpTextPosition(section: 0, paragraph: 3, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "그림 Ctrl+Y: 함께 지우기로 지워짐"
+    },
+    {
+      "ok" : true,
+      "text" : "그림 Ctrl+Y: Ctrl+Z 로 돌아옴"
+    },
+    {
+      "ok" : true,
+      "text" : "화면도 그대로(어두운 점 277677→277677)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 19575,
+  "n" : 140,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 889MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}
