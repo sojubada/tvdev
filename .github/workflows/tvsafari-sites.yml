@@ -9,7 +9,7 @@ concurrency: {group: "tvsafari-sites-${{ github.run_id }}", cancel-in-progress: 
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}", os: "${{ steps.p.outputs.os }}", ab: "${{ steps.p.outputs.ab }}", app: "${{ steps.p.outputs.app }}"}
+    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}", os: "${{ steps.p.outputs.os }}", ab: "${{ steps.p.outputs.ab }}", app: "${{ steps.p.outputs.app }}", reuse: "${{ steps.p.outputs.reuse }}"}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -21,11 +21,12 @@ jobs:
           print("ids=" + c["ids"]); print("shards=%d" % c["shards"]); print("list=" + json.dumps(list(range(c["shards"]))))
           print("control=" + str(bool(c.get("control"))).lower()); print("ref=" + c.get("ref", "main")); print("ab=" + ("--ab" if c.get("ab") else ""))
           print("app=" + str(bool(c.get("app", True))).lower())
+          print("reuse=%s" % (int(c["reuse"]) if c.get("reuse") else ""))
           assert c["os"] in ("macos-15", "macos-26"); print("os=" + c["os"])
           P
   build:
     needs: plan
-    if: needs.plan.outputs.app == 'true'
+    if: needs.plan.outputs.app == 'true' && needs.plan.outputs.reuse == ''
     runs-on: "${{ needs.plan.outputs.os }}"
     timeout-minutes: 40
     steps:
@@ -49,6 +50,9 @@ jobs:
         with: {name: r-build, path: build.log}
   survey:
     needs: [plan, build]
+    # reuse: 앞선 실행에서 만든 앱을 다시 쓴다(빌드 생략)
+    if: ${{ !cancelled() && (needs.build.result == 'success' || needs.plan.outputs.reuse != '') }}
+    permissions: {contents: read, actions: read}
     runs-on: "${{ needs.plan.outputs.os }}"
     timeout-minutes: 120
     strategy:
@@ -58,7 +62,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: {name: app}
+        with: {name: app, run-id: "${{ needs.plan.outputs.reuse || github.run_id }}", github-token: "${{ github.token }}"}
       - run: |
           tar xzf app.tgz
           sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
