@@ -1,0 +1,677 @@
+12-23 18:51:40  session  --- launch v1.4.6 (26) tvOS 16.4  mem 53MB used, 0MB left  disk 93273MB free ---
+12-23 18:51:41  INFO Media  [-] media-safety | privacyStance=stubbed avfSwitch=yes media=on adblock=on
+12-23 18:51:41  INFO Storage  [-] storage | siteData=own(9)
+12-23 18:51:41  INFO Media  [-] settings | fullscreenVideo=on fitPageWidth=on pageZoom=150% thickerText=on
+12-23 18:51:41  INFO Storage  [-] adblock | store in Caches/BrowserContentRules
+12-23 18:51:41  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 18:51:41  INFO Media  [-] capture handler | protocol=MISSING conforms=no receives=yes
+12-23 18:51:41  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 18:51:41  INFO Input  [-] keyboard | connected
+12-23 18:51:43  load  mem 79MB used, 0MB left  https://www.google.com/
+12-23 18:51:43  INFO Storage  [-] adblock | compiled; added to open pages, active from their next load
+12-23 18:51:43  INFO Storage  [-] adblock | rule list added to an open page
+12-23 18:51:45  SITE  24 chzzk.naver.com
+12-23 18:51:46  done  mem 62MB used, 0MB left  https://chzzk.naver.com/
+12-23 18:51:46  load  mem 62MB used, 0MB left  https://chzzk.naver.com/
+12-23 18:51:50  done  mem 63MB used, 0MB left  https://chzzk.naver.com/
+12-23 18:51:50  INFO UI  [-] fit page width | chzzk.naver.com column=1240 of 1280 (97%, n=29) at 150% -> 150% (page fills the width: zoom kept)
+12-23 18:51:51  INFO Media  [-] page | top EVENT error #-1
+12-23 18:51:54  INFO Media  [-] page | top Anfrage: livecloud.akamaized.net/chzzk/lip2_kr/cflexnmss2u0190/pccbvf9ohzdkf1tm
+12-23 18:51:54  INFO Media  [-] page | top EVENT emptied #0
+12-23 18:51:54  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=673 rs=0
+12-23 18:51:55  INFO Media  [-] page | top Anfrage: livecloud.akamaized.net/chzzk/lip2_kr/cflexnmss2u0190/pccbvf9ohzdkf1tm
+12-23 18:51:55  INFO Media  [-] page | top EVENT emptied #0
+12-23 18:51:55  INFO Media  [-] page | top VIDEOS #0 data:application/x-mpegURL,%23EXTM3U%0 d=- t=0 P w=673 m rs=0
+12-23 18:51:56  INFO Media  [-] page | top EVENT abort #0
+12-23 18:51:56  INFO Media  [-] page | top EVENT emptied #0
+12-23 18:52:02  INFO Media  [-] page | top EVENT stalled #0
+12-23 18:52:07  INFO Media  [-] page | top EVENT abort #0
+12-23 18:52:07  INFO Media  [-] page | top EVENT emptied #0
+12-23 18:52:08  media-process  died 2 times  chzzk.naver.com
+12-23 18:52:08  INFO Media  [-] media-off-site | chzzk.naver.com sites=1
+12-23 18:52:08  INFO Media  [-] page | top VIDEOS keine
+12-23 18:52:09  load  mem 64MB used, 0MB left  https://chzzk.naver.com/live/4de764d9dad3b25602284be6db3ac647
+12-23 18:52:12  done  mem 64MB used, 0MB left  https://chzzk.naver.com/live/4de764d9dad3b25602284be6db3ac647
+12-23 18:52:12  INFO Media  [-] page | top EVENT error #-1
+12-23 18:52:13  INFO UI  [-] fit page width | chzzk.naver.com column=200 of 1280 (16%, n=14) at 150% -> 160% (fit)
+12-23 18:52:14  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-23 18:52:15  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=606 rs=0
+12-23 18:52:15  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=606 rs=0 | #1  d=- t=0 P w=0 rs=0 | #2  d=- t=0 P w=0 rs=0
+12-23 18:52:15  INFO Media  [-] page | frm: EVENT error #-1
+12-23 18:52:15  INFO Media  [-] page | top EVENT error #1 err=4
+12-23 18:52:15  INFO Media  [-] page | top EVENT error #2 err=4
+12-23 18:52:16  INFO Media  [-] page | top EVENT emptied #3 err=4
+12-23 18:52:16  INFO Media  [-] page | top EVENT error #3 err=4
+12-23 18:52:16  INFO Media  [-] page | top EVENT emptied #3 err=4
+12-23 18:52:16  INFO Media  [-] page | top EVENT error #3 err=4
+12-23 18:52:16  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=606 rs=0 | #1  d=- t=0 P w=0 rs=0 | #2  d=- t=0 P w=0 rs=0 | #3  d=- t=0 P w=0 m rs=0
+12-23 18:52:17  INFO Media  [-] page | top EVENT error #-1
+12-23 18:52:17  INFO Media  [-] page | top VIDEOS keine
+12-23 18:52:25  SITE  28 map.kakao.com
+12-23 18:52:25  load  mem 64MB used, 0MB left  https://map.kakao.com/
+12-23 18:52:26  INFO UI  [-] image-fallback | repaired=0 refused=1 host=livecloud-thumb.akamaized.net
+12-23 18:52:27  INFO Media  [-] page | top EVENT error #-1
+12-23 18:52:33  INFO Media  [-] page | top VIDEOS #0 t1.kakaocdn.net/localimg/localimages/0 d=- t=0 P w=0 rs=0
+12-23 18:52:33  INFO Media  [-] page | top EVENT error #-1
+12-23 18:52:38  INFO Media  [-] page | top EVENT abort #0
+12-23 18:52:38  INFO Media  [-] page | top EVENT emptied #0
+12-23 18:52:39  INFO Media  [-] page | top EVENT abort #0
+12-23 18:52:39  INFO Media  [-] page | top EVENT emptied #0
+12-23 18:52:39  CRASH  deaths=1  consecutive=1  mem 65MB used, 0MB left  https://map.kakao.com/
+12-23 18:52:39  INFO Media  [-] media-off-site | map.kakao.com sites=2
+12-23 18:52:40  load  mem 65MB used, 0MB left  https://map.kakao.com/
+12-23 18:52:40  INFO Media  [-] page | top EVENT error #-1
+12-23 18:52:45  done  mem 65MB used, 0MB left  https://map.kakao.com/
+12-23 18:52:45  INFO Media  [-] page | top EVENT error #0 err=4
+12-23 18:52:45  INFO Media  [-] page | top VIDEOS #0 t1.kakaocdn.net/localimg/localimages/0 d=- t=0 P w=0 rs=0
+12-23 18:52:45  INFO Media  [-] page | top EVENT error #-1
+12-23 18:52:45  INFO UI  [-] fit page width | map.kakao.com column=1306 of 1024 (128%, n=42) at 150% -> 150% (page fills the width: zoom kept)
+12-23 18:52:58  INFO Lifecycle  [-] popup | web view made from the opener's configuration ok=1
+12-23 18:52:59  INFO Lifecycle  [-] popup-tab | tabs=2 opener=1 host=map.kakao.com
+12-23 18:52:59  INFO Lifecycle  [-] popup-open | navType=-1 made=1 host=map.kakao.com
+12-23 18:52:59  load  mem 65MB used, 0MB left  https://map.kakao.com/iptargeting/form
+12-23 18:53:00  done  mem 65MB used, 0MB left  https://map.kakao.com/iptargeting/form
+12-23 18:53:01  INFO UI  [-] fit page width | map.kakao.com too few blocks (n=1); measuring again in 1.5 s
+12-23 18:53:02  INFO UI  [-] fit page width | map.kakao.com too few blocks (n=1); measuring again in 1.5 s
+12-23 18:53:03  INFO UI  [-] back | no history: closing this tab
+12-23 18:53:04  SITE  59 kbs.co.kr
+12-23 18:53:04  load  mem 65MB used, 0MB left  https://kbs.co.kr/
+12-23 18:53:04  INFO UI  [-] fit page width | map.kakao.com too few blocks (n=1); zoom stays 150%
+12-23 18:53:08  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT error #-1
+12-23 18:53:09  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 rs=0
+12-23 18:53:09  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 18:53:09  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0  d=- t=0 P w=508 m rs=0
+12-23 18:53:09  INFO Media  [-] page | top EVENT error #-1
+12-23 18:53:09  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0  d=- t=0 P w=508 m rs=0
+12-23 18:53:09  INFO Media  [-] page | frm:www.youtube.com EVENT emptied #0
+12-23 18:53:09  INFO Media  [-] page | top EVENT error #-1
+12-23 18:53:09  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=508 m rs=0
+12-23 18:53:10  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0 bbsvod.gscdn.kbs.co.kr/T2019-0296-04-8 d=- t=0 P w=508 m rs=0
+12-23 18:53:10  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0 bbsvod.gscdn.kbs.co.kr/T2010-1657-04-6 d=- t=0 P w=508 m rs=0
+12-23 18:53:10  done  mem 66MB used, 0MB left  https://www.kbs.co.kr/
+12-23 18:53:11  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0
+12-23 18:53:11  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-23 18:53:11  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0
+12-23 18:53:11  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-23 18:53:11  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0
+12-23 18:53:11  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-23 18:53:18  INFO UI  [-] fit page width | www.kbs.co.kr column=1200 of 1280 (94%, n=38) at 150% -> 150% (keep)
+12-23 18:53:21  media-process  died 2 times  www.kbs.co.kr
+12-23 18:53:21  INFO Media  [-] media-off-site | www.kbs.co.kr sites=3
+12-23 18:53:22  load  mem 66MB used, 0MB left  https://www.kbs.co.kr/
+12-23 18:53:22  INFO Media  [-] page | top EVENT error #-1
+12-23 18:53:24  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT error #-1
+12-23 18:53:24  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0
+12-23 18:53:24  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-23 18:53:24  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0
+12-23 18:53:24  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-23 18:53:24  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0
+12-23 18:53:24  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-23 18:53:26  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 rs=0
+12-23 18:53:26  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0  d=- t=0 P w=508 m rs=0
+12-23 18:53:26  INFO Media  [-] page | top EVENT error #-1
+12-23 18:53:26  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0  d=- t=0 P w=508 m rs=0
+12-23 18:53:27  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 18:53:27  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0  d=- t=0 > w=508 m rs=0
+12-23 18:53:27  INFO Media  [-] page | frm:www.youtube.com EVENT error #0 err=4
+12-23 18:53:28  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=508 m rs=0
+12-23 18:53:31  done  mem 67MB used, 0MB left  https://www.kbs.co.kr/
+12-23 18:53:31  INFO UI  [-] fit page width | www.kbs.co.kr column=1200 of 1280 (94%, n=38) at 150% -> 150% (fit)
+12-23 18:53:42  SITE  71 ebs.co.kr
+12-23 18:53:42  load  mem 67MB used, 0MB left  https://ebs.co.kr/
+12-23 18:53:43  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0 bbsvod.gscdn.kbs.co.kr/T2019-0296-04-8 d=- t=0 > w=508 m rs=0
+12-23 18:53:43  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0 bbsvod.gscdn.kbs.co.kr/T2010-1657-04-6 d=- t=0 > w=508 m rs=0
+12-23 18:53:43  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0 bbsvod.gscdn.kbs.co.kr/T2019-0296-04-8 d=- t=0 > w=508 m rs=0
+12-23 18:53:43  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0
+12-23 18:53:43  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-23 18:53:46  media-process  died 2 times  www.kbs.co.kr
+12-23 18:53:46  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0
+12-23 18:53:46  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-23 18:53:46  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0
+12-23 18:53:46  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-23 18:53:46  CRASH  deaths=1  consecutive=1  mem 67MB used, 0MB left  https://ebs.co.kr
+12-23 18:53:46  INFO UI  [-] color-mix-off | deaths=1 host=ebs.co.kr
+12-23 18:53:49  load  mem 67MB used, 0MB left  https://ebs.co.kr/
+12-23 18:53:55  done  mem 69MB used, 0MB left  https://www.ebs.co.kr/main
+12-23 18:53:56  INFO UI  [-] fit page width | www.ebs.co.kr column=619 of 1280 (48%, n=26) at 150% -> 160% (fit)
+12-23 18:53:57  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-23 18:54:02  load  mem 69MB used, 0MB left  https://www.ebs.co.kr/tv/show
+12-23 18:54:09  done  mem 67MB used, 0MB left  https://home.ebs.co.kr/greatminds/vodReplay/vodReplayView
+12-23 18:54:09  INFO UI  [-] fit page width | home.ebs.co.kr column=1165 of 1200 (97%, n=16) at 160% -> 150% (page fills the width: zoom kept)
+12-23 18:54:10  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 18:54:15  load  mem 67MB used, 0MB left  https://www.ebs.co.kr/main
+12-23 18:54:15  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.ebs.co.kr/main
+12-23 18:54:16  SITE  75 sedaily.com
+12-23 18:54:16  load  mem 67MB used, 0MB left  https://sedaily.com/
+12-23 18:54:19  INFO Media  [-] page | top EVENT error #-1
+12-23 18:54:22  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 18:54:24  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=595 rs=0
+12-23 18:54:25  done  mem 67MB used, 0MB left  https://www.sedaily.com/
+12-23 18:54:26  INFO UI  [-] fit page width | www.sedaily.com column=2241 of 1280 (175%, n=162) at 150% -> 150% (page fills the width: zoom kept)
+12-23 18:54:27  INFO UI  [-] fit page width | www.sedaily.com page=1395 window=1280 at 150% -> at most 137% (right edge was cut off)
+12-23 18:54:29  INFO UI  [-] page zoom | applied=137% via=viewScale layoutWidth=1401 expected=1401 screen=1920 ok
+12-23 18:54:38  load  mem 68MB used, 0MB left  https://www.sedaily.com/article/20130406
+12-23 18:54:39  INFO Media  [-] page | top EVENT error #-1
+12-23 18:54:45  done  mem 68MB used, 0MB left  https://www.sedaily.com/article/20130406
+12-23 18:54:45  INFO UI  [-] fit page width | www.sedaily.com column=1429 of 1401 (102%, n=90) at 137% -> 137% (page fills the width: zoom kept)
+12-23 18:54:46  INFO UI  [-] fit page width | www.sedaily.com page=1456 window=1401 at 137% -> at most 131% (right edge was cut off)
+12-23 18:54:47  INFO UI  [-] page zoom | applied=131% via=viewScale layoutWidth=1401 expected=1466 screen=1920 ok
+12-23 18:54:49  load  mem 68MB used, 0MB left  https://www.sedaily.com/
+12-23 18:54:50  done  mem 68MB used, 0MB left  https://www.sedaily.com/
+12-23 18:54:50  SITE  91 sports.chosun.com
+12-23 18:54:50  load  mem 68MB used, 0MB left  https://sports.chosun.com/
+12-23 18:54:51  INFO UI  [-] fit page width | sports.chosun.com column=1305 of 1466 (89%, n=190) at 131% -> 131% (fit)
+12-23 18:54:51  load-fail  -1202 The certificate for this server is invalid. You might be connecting to a server that is pretending to be “sports.chosun.com” which could put your confidential information at risk.  https://www.sedaily.com/
+12-23 18:54:51  INFO Network  [-] www-retry | code=-1202 host=www.sports.chosun.com
+12-23 18:54:51  load  mem 68MB used, 0MB left  https://www.sports.chosun.com/
+12-23 18:54:51  load-fail  -1003 A server with the specified hostname could not be found.  https://www.sedaily.com/
+12-23 18:54:51  WARN UI  [-] alert shown | title="Could Not Load Webpage" message="A server with the specified hostname could not be found." actions=[Google This Page, Reload Page, ?]
+12-23 18:54:52  INFO UI  [-] fit page width | www.sedaily.com page=1488 window=1466 at 131% -> at most 129% (right edge was cut off)
+12-23 18:54:53  INFO UI  [-] page zoom | applied=129% via=viewScale layoutWidth=1466 expected=1488 screen=1920 ok
+12-23 18:54:57  SITE  117 coolenjoy.net
+12-23 18:54:57  load  mem 69MB used, 0MB left  https://coolenjoy.net/
+12-23 18:55:27  stuck  no answer in 30s, replacing the web view  https://coolenjoy.net
+12-23 18:55:27  INFO Network  [-] www-retry | code=0 host=www.coolenjoy.net
+12-23 18:55:29  load  mem 68MB used, 0MB left  https://www.coolenjoy.net/
+12-23 18:55:30  WARN UI  [-] page zoom | applied=150% via=viewScale layoutWidth=653 expected=1280 screen=1920 NO EFFECT
+12-23 18:55:33  SITE  146 zigzag.kr
+12-23 18:55:33  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://zigzag.kr/
+12-23 18:55:33  load  mem 68MB used, 0MB left  https://zigzag.kr/
+12-23 18:55:37  INFO UI  [-] image-fallback | repaired=9 refused=17 host=cf.image-farm.s.zigzag.kr
+12-23 18:55:42  done  mem 69MB used, 0MB left  https://zigzag.kr/
+12-23 18:55:43  INFO UI  [-] fit page width | zigzag.kr column=23619 of 1280 (1845%, n=188) at 150% -> 150% (page fills the width: zoom kept)
+12-23 18:55:55  load  mem 68MB used, 0MB left  https://zigzag.kr/catalog/products/168688249
+12-23 18:55:57  INFO UI  [-] image-fallback | repaired=34 refused=17 host=cf.product-image.s.zigzag.kr
+12-23 18:55:58  done  mem 69MB used, 0MB left  https://zigzag.kr/catalog/products/168688249
+12-23 18:55:59  INFO UI  [-] fit page width | zigzag.kr column=3533 of 1280 (276%, n=23) at 150% -> 150% (page fills the width: zoom kept)
+12-23 18:56:03  load  mem 70MB used, 0MB left  https://zigzag.kr/
+12-23 18:56:03  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://zigzag.kr/
+12-23 18:56:04  SITE  158 amazon.com
+12-23 18:56:04  load  mem 72MB used, 0MB left  https://amazon.com/
+12-23 18:56:06  INFO Media  [-] page | top VIDEOS #0 m.media-amazon.com/images/I/91jxnQwLeD d=- t=0 P w=306 m rs=0 | #1 m.media-amazon.com/images/I/A1meQ4GLNl d=- t=0 P w=306 m rs=0 | #2 m.media-amazon.com/images/I/A1CtcOgIrZ d=- t=0 P w=306 m rs=0 | #3 m.media-amazon.com/images/I/B1+E2MWiNi d=- t=0 P w=306 m rs=0 | #4 m.media-amazon.com/images/I/B12sZ-I9Ej d=- t=0 P w=306 m rs=0
+12-23 18:56:07  INFO Media  [-] page | top EVENT emptied #0
+12-23 18:56:07  INFO Media  [-] page | top EVENT emptied #1
+12-23 18:56:07  INFO Media  [-] page | top EVENT emptied #2
+12-23 18:56:07  INFO Media  [-] page | top EVENT emptied #3
+12-23 18:56:07  INFO Media  [-] page | top EVENT emptied #4
+12-23 18:56:08  INFO Media  [-] page | top VIDEOS #0 m.media-amazon.com/images/I/91jxnQwLeD d=- t=0 P w=306 m rs=0 | #1 m.media-amazon.com/images/I/A1meQ4GLNl d=- t=0 P w=306 m rs=0 | #2 m.media-amazon.com/images/I/A1CtcOgIrZ d=- t=0 P w=306 m rs=0 | #3 m.media-amazon.com/images/I/B1+E2MWiNi d=- t=0 P w=306 m rs=0 | #4 m.media-amazon.com/images/I/B12sZ-I9Ej d=- t=0 P w=306 m rs=0 | #5 m.media-amazon.com/images/I/E1ayAijR5X d=- t=0 P w=
+12-23 18:56:08  INFO Media  [-] page | top EVENT emptied #0
+12-23 18:56:08  INFO Media  [-] page | top EVENT emptied #1
+12-23 18:56:08  INFO Media  [-] page | top EVENT emptied #2
+12-23 18:56:08  INFO Media  [-] page | top EVENT emptied #3
+12-23 18:56:08  INFO Media  [-] page | top EVENT emptied #4
+12-23 18:56:08  INFO Media  [-] page | top EVENT emptied #5
+12-23 18:56:08  INFO Media  [-] page | top VIDEOS #0 m.media-amazon.com/images/I/91jxnQwLeD d=- t=0 > w=306 m rs=0 | #1 m.media-amazon.com/images/I/A1meQ4GLNl d=- t=0 > w=306 m rs=0 | #2 m.media-amazon.com/images/I/A1CtcOgIrZ d=- t=0 > w=306 m rs=0 | #3 m.media-amazon.com/images/I/B1+E2MWiNi d=- t=0 > w=306 m rs=0 | #4 m.media-amazon.com/images/I/B12sZ-I9Ej d=- t=0 > w=306 m rs=0 | #5 m.media-amazon.com/images/I/E1ayAijR5X d=- t=0 > w=
+12-23 18:56:34  slow  not finished in 30s, stopped loading  https://amazon.com
+12-23 18:57:19  SITE  201 flyasiana.com
+12-23 18:57:27  stuck  page process silent for 8s
+12-23 18:57:27  stuck  no answer in 30s, replacing the web view  https://flyasiana.com
+12-23 18:57:27  INFO Network  [-] www-retry | code=0 host=www.flyasiana.com
+12-23 18:57:28  load  mem 75MB used, 0MB left  https://www.flyasiana.com/
+12-23 18:57:28  INFO Media  [-] page | top EVENT error #-1
+12-23 18:57:32  done  mem 75MB used, 0MB left  https://www.koreanair.com/
+12-23 18:57:33  INFO UI  [-] fit page width | www.koreanair.com too few blocks (n=0); measuring again in 1.5 s
+12-23 18:57:34  INFO UI  [-] fit page width | www.koreanair.com too few blocks (n=0); measuring again in 1.5 s
+12-23 18:57:36  INFO UI  [-] fit page width | www.koreanair.com too few blocks (n=0); zoom stays 150%
+12-23 18:57:48  SITE  207 airbnb.co.kr
+12-23 18:57:48  load  mem 75MB used, 0MB left  https://airbnb.co.kr/
+12-23 18:57:51  done  mem 76MB used, 0MB left  https://www.airbnb.co.kr/
+12-23 18:57:52  INFO UI  [-] fit page width | www.airbnb.co.kr column=934 of 1280 (73%, n=5) at 150% -> 181% (fit)
+12-23 18:57:55  INFO UI  [-] page zoom | applied=181% via=viewScale layoutWidth=1061 expected=1061 screen=1920 ok
+12-23 18:57:55  INFO UI  [-] image-fallback | repaired=59 refused=17 host=a0.muscache.com
+12-23 18:57:59  INFO UI  [-] image-fallback | repaired=84 refused=17 host=a0.muscache.com
+12-23 18:58:07  INFO UI  [-] image-fallback | repaired=109 refused=17 host=a0.muscache.com
+12-23 18:58:10  load  mem 79MB used, 0MB left  https://www.airbnb.co.kr/rooms/1253655700431755917
+12-23 18:58:12  done  mem 79MB used, 0MB left  https://www.airbnb.co.kr/rooms/1253655700431755917
+12-23 18:58:13  INFO UI  [-] fit page width | www.airbnb.co.kr column=1120 of 1280 (88%, n=7) at 150% -> 151% (fit)
+12-23 18:58:14  INFO UI  [-] page zoom | applied=151% via=viewScale layoutWidth=1280 expected=1273 screen=1920 ok
+12-23 18:58:15  INFO UI  [-] image-fallback | repaired=134 refused=17 host=a0.muscache.com
+12-23 18:58:18  INFO UI  [-] page-popup | closed=1 by=button host=www.airbnb.co.kr
+12-23 18:58:22  INFO UI  [-] back | no history: closing this tab
+12-23 18:58:30  SITE  215 ex.co.kr
+12-23 18:58:39  stuck  page process silent for 8s
+12-23 18:58:39  stuck  no answer in 30s, replacing the web view  https://ex.co.kr
+12-23 18:58:39  INFO Network  [-] www-retry | code=0 host=www.ex.co.kr
+12-23 18:58:39  load  mem 78MB used, 0MB left  https://www.ex.co.kr/
+12-23 18:58:41  WARN UI  [-] page zoom | applied=150% via=viewScale layoutWidth=653 expected=1280 screen=1920 NO EFFECT
+12-23 18:58:42  SITE  234 megabox.co.kr
+12-23 18:58:42  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://megabox.co.kr/
+12-23 18:58:42  load  mem 78MB used, 0MB left  https://megabox.co.kr/
+12-23 18:59:12  stuck  no answer in 30s, replacing the web view  https://megabox.co.kr
+12-23 18:59:12  INFO Network  [-] www-retry | code=0 host=www.megabox.co.kr
+12-23 18:59:14  load  mem 79MB used, 0MB left  https://www.megabox.co.kr/
+12-23 18:59:16  WARN UI  [-] page zoom | applied=150% via=viewScale layoutWidth=653 expected=1280 screen=1920 NO EFFECT
+12-23 18:59:19  SITE  251 jobkorea.co.kr
+12-23 18:59:19  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://jobkorea.co.kr/
+12-23 18:59:19  load  mem 79MB used, 0MB left  https://jobkorea.co.kr/
+12-23 18:59:20  load-fail  -1202 The certificate for this server is invalid. You might be connecting to a server that is pretending to be “jobkorea.co.kr” which could put your confidential information at risk.  https://jobkorea.co.kr/
+12-23 18:59:20  INFO Network  [-] www-retry | code=-1202 host=www.jobkorea.co.kr
+12-23 18:59:20  load  mem 79MB used, 0MB left  https://www.jobkorea.co.kr/
+12-23 18:59:22  done  mem 79MB used, 0MB left  https://www.jobkorea.co.kr/
+12-23 18:59:23  INFO UI  [-] fit page width | www.jobkorea.co.kr column=771 of 1280 (60%, n=10) at 150% -> 160% (fit)
+12-23 18:59:23  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-23 18:59:24  INFO UI  [-] fit page width | www.jobkorea.co.kr page=1295 window=1200 at 160% -> at most 148% (right edge was cut off)
+12-23 18:59:24  INFO UI  [-] page zoom | applied=148% via=viewScale layoutWidth=1200 expected=1297 screen=1920 ok
+12-23 18:59:40  load  mem 80MB used, 0MB left  https://www.jobkorea.co.kr/OnePick/JobList
+12-23 18:59:46  done  mem 80MB used, 0MB left  https://www.jobkorea.co.kr/OnePick/JobList
+12-23 18:59:47  INFO UI  [-] fit page width | www.jobkorea.co.kr column=1240 of 1297 (96%, n=48) at 148% -> 148% (page fills the width: zoom kept)
+12-23 18:59:51  load  mem 80MB used, 0MB left  https://www.jobkorea.co.kr/
+12-23 18:59:52  done  mem 80MB used, 0MB left  https://www.jobkorea.co.kr/
+12-23 18:59:52  SITE  267 cjlogistics.com
+12-23 18:59:53  load  mem 80MB used, 0MB left  https://cjlogistics.com/
+12-23 18:59:53  INFO UI  [-] fit page width | cjlogistics.com column=770 of 1297 (59%, n=10) at 148% -> 148% (keep)
+12-23 18:59:55  done  mem 80MB used, 0MB left  https://cjlogistics.com/
+12-23 18:59:55  load  mem 80MB used, 0MB left  https://cjlogistics.com/ko/main
+12-23 19:00:01  load  mem 80MB used, 0MB left  https://www.cjlogistics.com/ko/main
+12-23 19:00:01  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 19:00:02  INFO Media  [-] page | top EVENT error #-1
+12-23 19:00:02  INFO Media  [-] page | frm:www.youtube.com EVENT emptied #0
+12-23 19:00:02  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=1340 m rs=0
+12-23 19:00:03  INFO Media  [-] page | top EVENT error #-1
+12-23 19:00:08  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 19:00:08  INFO Media  [-] page | frm:www.youtube.com EVENT emptied #0
+12-23 19:00:09  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=1340 m rs=0
+12-23 19:00:10  done  mem 80MB used, 0MB left  https://www.cjlogistics.com/ko/main
+12-23 19:00:11  INFO UI  [-] fit page width | www.cjlogistics.com column=1035 of 1280 (81%, n=121) at 150% -> 150% (keep)
+12-23 19:00:12  INFO UI  [-] fit page width | www.cjlogistics.com page=1400 window=1280 at 150% -> at most 137% (right edge was cut off)
+12-23 19:00:13  INFO UI  [-] page zoom | applied=137% via=viewScale layoutWidth=1401 expected=1401 screen=1920 ok
+12-23 19:00:22  load  mem 80MB used, 0MB left  https://www.cjlogistics.com/ko/newsroom/news/NR_00001420
+12-23 19:00:22  INFO Media  [-] page | top EVENT error #-1
+12-23 19:00:25  done  mem 80MB used, 0MB left  https://www.cjlogistics.com/ko/newsroom/news/NR_00001420
+12-23 19:00:26  INFO UI  [-] fit page width | www.cjlogistics.com column=1015 of 1401 (72%, n=111) at 137% -> 137% (keep)
+12-23 19:00:28  load  mem 80MB used, 0MB left  https://www.cjlogistics.com/ko/main
+12-23 19:00:28  done  mem 80MB used, 0MB left  https://www.cjlogistics.com/ko/main
+12-23 19:00:29  SITE  279 facebook.com
+12-23 19:00:29  load  mem 80MB used, 0MB left  https://facebook.com/
+12-23 19:00:29  INFO UI  [-] fit page width | facebook.com column=4604 of 1401 (329%, n=68) at 137% -> 137% (page fills the width: zoom kept)
+12-23 19:00:30  done  mem 80MB used, 0MB left  https://www.facebook.com/
+12-23 19:00:31  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 19:00:32  INFO UI  [-] fit page width | www.facebook.com too few blocks (n=2); measuring again in 1.5 s
+12-23 19:00:33  INFO UI  [-] fit page width | www.facebook.com too few blocks (n=2); measuring again in 1.5 s
+12-23 19:00:35  INFO UI  [-] fit page width | www.facebook.com too few blocks (n=2); zoom stays 150%
+12-23 19:00:43  load  mem 80MB used, 0MB left  https://www.facebook.com/help/637205020878504
+12-23 19:00:45  INFO UI  [-] image-fallback | repaired=159 refused=17 host=static.xx.fbcdn.net
+12-23 19:00:45  done  mem 80MB used, 0MB left  https://www.facebook.com/help/637205020878504
+12-23 19:00:46  INFO UI  [-] fit page width | www.facebook.com column=736 of 1280 (57%, n=12) at 150% -> 150% (keep)
+12-23 19:00:49  load  mem 80MB used, 0MB left  https://www.facebook.com/
+12-23 19:00:55  load  mem 80MB used, 0MB left  https://www.cjlogistics.com/ko/main
+12-23 19:00:55  SITE  285 apple.com/kr
+12-23 19:00:55  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://apple.com/kr
+12-23 19:00:55  load  mem 81MB used, 0MB left  https://apple.com/kr
+12-23 19:00:59  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=1160 m rs=0
+12-23 19:01:01  INFO Media  [-] page | top EVENT abort #0
+12-23 19:01:01  INFO Media  [-] page | top EVENT emptied #0
+12-23 19:01:01  INFO Media  [-] page | top VIDEOS #0 www.apple.com/105/media/us/homepage/20 d=- t=0 P w=1160 m rs=0
+12-23 19:01:02  INFO Media  [-] page | top EVENT abort #0
+12-23 19:01:02  INFO Media  [-] page | top EVENT emptied #0
+12-23 19:01:03  CRASH  deaths=1  consecutive=1  mem 80MB used, 0MB left  https://www.apple.com/kr/
+12-23 19:01:03  INFO Media  [-] media-off-site | www.apple.com sites=4
+12-23 19:01:04  load  mem 80MB used, 0MB left  https://www.apple.com/kr/
+12-23 19:01:05  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=1160 m rs=0
+12-23 19:01:05  done  mem 80MB used, 0MB left  https://www.apple.com/kr/
+12-23 19:01:06  INFO UI  [-] fit page width | www.apple.com column=635 of 1280 (50%, n=223) at 150% -> 160% (fit)
+12-23 19:01:07  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-23 19:01:07  INFO Media  [-] page | top EVENT error #0 err=4
+12-23 19:01:07  INFO Media  [-] page | top EVENT emptied #0 err=4
+12-23 19:01:07  INFO Media  [-] page | top EVENT error #0 err=4
+12-23 19:01:07  INFO Media  [-] page | top VIDEOS keine
+12-23 19:01:17  load  mem 80MB used, 0MB left  https://www.apple.com/kr/airpods-pro/
+12-23 19:01:18  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=1200 m rs=0 | #1  d=- t=0 P w=1260 m rs=0 | #2  d=- t=0 P w=1728 m rs=0 | #3  d=- t=0 P w=1728 m rs=0 | #4  d=- t=0 P w=1728 m rs=0 | #5  d=- t=0 P w=1728 m rs=0 | #6  d=- t=0 P w=1728 m rs=0 | #7  d=- t=0 P w=1440 m rs=0 | #8  d=- t=0 P w=1200 m rs=0 | #9  d=- t=0 P w=965 m rs=0 | #10  d=- t=0 P w=490 m rs=0 | #11  d=- t=0 P w=1050 m rs=0
+12-23 19:01:18  done  mem 80MB used, 0MB left  https://www.apple.com/kr/airpods-pro/
+12-23 19:01:19  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=1200 m rs=0 | #1  d=- t=0 P w=1260 m rs=0 | #2  d=- t=0 P w=1728 m rs=0 | #3  d=- t=0 P w=1728 m rs=0 | #4  d=- t=0 P w=1728 m rs=0 | #5  d=- t=0 P w=1728 m rs=0 | #6  d=- t=0 P w=1728 m rs=0 | #7  d=- t=0 P w=1440 m rs=0 | #8  d=- t=0 P w=1200 m rs=0 | #9  d=- t=0 P w=965 m rs=0 | #10  d=- t=0 P w=490 m rs=0 | #11  d=- t=0 P w=1050 m rs=0 | #12  d=- t=0 P w=0 rs=0
+12-23 19:01:19  INFO UI  [-] fit page width | www.apple.com column=666 of 1200 (56%, n=231) at 160% -> 160% (keep)
+12-23 19:01:20  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=1200 m rs=0 | #1  d=- t=0 P w=1260 m rs=0 | #2  d=- t=0 P w=1728 m rs=0 | #3  d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=0 m rs=0 | #6  d=- t=0 P w=0 m rs=0 | #7  d=- t=0 P w=1440 m rs=0 | #8  d=- t=0 P w=1200 m rs=0 | #9  d=- t=0 P w=965 m rs=0 | #10  d=- t=0 P w=490 m rs=0 | #11  d=- t=0 P w=1050 m rs=0 | #12  d=- t=0 P w=0 rs=0
+12-23 19:01:20  INFO Media  [-] page | top EVENT emptied #0 err=4
+12-23 19:01:20  INFO Media  [-] page | top EVENT error #0 err=4
+12-23 19:01:21  INFO Media  [-] page | top VIDEOS #0 www.apple.com/105/media/us/airpods-pro d=- t=0 P w=0 m rs=0 | #1  d=- t=0 P w=1260 m rs=0 | #2  d=- t=0 P w=1728 m rs=0 | #3  d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=0 m rs=0 | #6  d=- t=0 P w=0 m rs=0 | #7  d=- t=0 P w=1440 m rs=0 | #8  d=- t=0 P w=1200 m rs=0 | #9  d=- t=0 P w=965 m rs=0 | #10  d=- t=0 P w=490 m rs=0 | #11  d=- t=0 P w=1050 m rs=0 | #12  d
+12-23 19:01:22  load  mem 80MB used, 0MB left  https://www.apple.com/kr/
+12-23 19:01:22  done  mem 80MB used, 0MB left  https://www.apple.com/kr/
+12-23 19:01:23  SITE  317 newyorker.com
+12-23 19:01:23  load  mem 80MB used, 0MB left  https://newyorker.com/
+12-23 19:01:23  INFO UI  [-] fit page width | newyorker.com column=635 of 1200 (53%, n=225) at 160% -> 160% (keep)
+12-23 19:01:25  INFO Media  [-] page | top EVENT error #-1
+12-23 19:01:26  INFO Media  [-] page | top VIDEOS #0 media.newyorker.com/clips/6b2ad5294674 d=- t=0 P w=1104 m rs=0 | #1 dcdcsl55x0411.cloudfront.net/6b1836b32 d=- t=0 P w=240 m rs=0 | #2 dcdcsl55x0411.cloudfront.net/6b1c5f276 d=- t=0 P w=240 m rs=0 | #3 dcdcsl55x0411.cloudfront.net/6b1c5dc42 d=- t=0 P w=240 m rs=0 | #4 dcdcsl55x0411.cloudfront.net/6b1c7aa71 d=- t=0 P w=240 m rs=0 | #5 dcdcsl55x0411.cloudfront.net/6b18376a2 d=- t=0 P w
+12-23 19:01:27  INFO Media  [-] page | top EVENT error #-1
+12-23 19:01:31  INFO Media  [-] page | top EVENT abort #7
+12-23 19:01:32  INFO Media  [-] page | top EVENT emptied #7
+12-23 19:01:32  INFO Media  [-] page | top EVENT abort #6
+12-23 19:01:32  INFO Media  [-] page | top EVENT emptied #6
+12-23 19:01:32  INFO Media  [-] page | top EVENT abort #5
+12-23 19:01:32  INFO Media  [-] page | top EVENT emptied #5
+12-23 19:01:32  INFO Media  [-] page | top EVENT abort #4
+12-23 19:01:32  INFO Media  [-] page | top EVENT emptied #4
+12-23 19:01:32  INFO Media  [-] page | top EVENT abort #0
+12-23 19:01:32  INFO Media  [-] page | top EVENT emptied #0
+12-23 19:01:32  INFO Media  [-] page | top EVENT abort #1
+12-23 19:01:32  INFO Media  [-] page | top EVENT emptied #1
+12-23 19:01:32  INFO Media  [-] page | top EVENT abort #8
+12-23 19:01:32  INFO Media  [-] page | top EVENT emptied #8
+12-23 19:01:32  INFO Media  [-] page | top EVENT abort #3
+12-23 19:01:32  INFO Media  [-] page | top EVENT emptied #3
+12-23 19:01:32  INFO Media  [-] page | top EVENT abort #2
+12-23 19:01:32  INFO Media  [-] page | top EVENT emptied #2
+12-23 19:01:33  INFO Media  [-] page | top EVENT abort #5
+12-23 19:01:33  INFO Media  [-] page | top EVENT emptied #5
+12-23 19:01:33  INFO Media  [-] page | top EVENT abort #1
+12-23 19:01:33  INFO Media  [-] page | top EVENT emptied #1
+12-23 19:01:33  INFO Media  [-] page | top EVENT abort #6
+12-23 19:01:33  INFO Media  [-] page | top EVENT emptied #6
+12-23 19:01:33  INFO Media  [-] page | top EVENT abort #4
+12-23 19:01:33  INFO Media  [-] page | top EVENT emptied #4
+12-23 19:01:33  INFO Media  [-] page | top EVENT abort #3
+12-23 19:01:33  INFO Media  [-] page | top EVENT emptied #3
+12-23 19:01:33  INFO Media  [-] page | top EVENT abort #8
+12-23 19:01:33  INFO Media  [-] page | top EVENT emptied #8
+12-23 19:01:33  INFO Media  [-] page | top EVENT abort #7
+12-23 19:01:33  INFO Media  [-] page | top EVENT emptied #7
+12-23 19:01:33  INFO Media  [-] page | top EVENT abort #0
+12-23 19:01:33  INFO Media  [-] page | top EVENT emptied #0
+12-23 19:01:33  INFO Media  [-] page | top EVENT abort #2
+12-23 19:01:33  INFO Media  [-] page | top EVENT emptied #2
+12-23 19:01:33  media-process  died 2 times  www.newyorker.com
+12-23 19:01:33  INFO Media  [-] media-off-site | www.newyorker.com sites=5
+12-23 19:01:34  load  mem 82MB used, 0MB left  https://www.newyorker.com/
+12-23 19:01:34  INFO Media  [-] page | top EVENT error #-1
+12-23 19:01:38  INFO Media  [-] page | top VIDEOS #0 dcdcsl55x0411.cloudfront.net/6b1836b32 d=- t=0 P w=240 m rs=0 | #1 dcdcsl55x0411.cloudfront.net/6b1c5f276 d=- t=0 P w=240 m rs=0 | #2 dcdcsl55x0411.cloudfront.net/6b1c5dc42 d=- t=0 P w=240 m rs=0 | #3 dcdcsl55x0411.cloudfront.net/6b1c7aa71 d=- t=0 P w=240 m rs=0 | #4 dcdcsl55x0411.cloudfront.net/6b18376a2 d=- t=0 P w=240 m rs=0 | #5 dcdcsl55x0411.cloudfront.net/6b1c79de6 d=- t=0 P w=
+12-23 19:01:38  INFO Media  [-] page | top EVENT error #-1
+12-23 19:01:38  done  mem 82MB used, 0MB left  https://www.newyorker.com/
+12-23 19:01:39  INFO UI  [-] fit page width | www.newyorker.com column=1210 of 1280 (95%, n=25) at 150% -> 150% (fit)
+12-23 19:01:49  load  mem 81MB used, 0MB left  https://www.newyorker.com/magazine/2010/03/08/out-of-the-west-6
+12-23 19:01:51  done  mem 81MB used, 0MB left  https://www.newyorker.com/magazine/2010/03/08/out-of-the-west-6
+12-23 19:01:52  INFO UI  [-] fit page width | www.newyorker.com column=978 of 1280 (76%, n=14) at 150% -> 173% (fit)
+12-23 19:01:52  INFO UI  [-] page zoom | applied=173% via=viewScale layoutWidth=1111 expected=1111 screen=1920 ok
+12-23 19:01:53  load  mem 81MB used, 0MB left  https://www.newyorker.com/
+12-23 19:01:54  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.newyorker.com/
+12-23 19:01:54  INFO Media  [-] page | top EVENT abort #4 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT emptied #4 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT abort #3 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT emptied #3 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT abort #2 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT emptied #2 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT abort #6 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT emptied #6 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT abort #7 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT emptied #7 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT abort #0 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT emptied #0 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT abort #5 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT emptied #5 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT abort #1 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT emptied #1 err=1
+12-23 19:01:54  INFO Media  [-] page | top EVENT error #4 err=4
+12-23 19:01:54  INFO Media  [-] page | top EVENT error #3 err=4
+12-23 19:01:54  INFO Media  [-] page | top EVENT error #2 err=4
+12-23 19:01:54  INFO Media  [-] page | top EVENT error #6 err=4
+12-23 19:01:54  INFO Media  [-] page | top EVENT error #7 err=4
+12-23 19:01:54  INFO Media  [-] page | top EVENT error #0 err=4
+12-23 19:01:54  INFO Media  [-] page | top EVENT error #5 err=4
+12-23 19:01:54  INFO Media  [-] page | top EVENT error #1 err=4
+12-23 19:01:54  SITE  346 elpais.com
+12-23 19:01:54  load  mem 81MB used, 0MB left  https://elpais.com/
+12-23 19:01:56  done  mem 81MB used, 0MB left  https://elpais.com/us/
+12-23 19:01:57  INFO UI  [-] fit page width | elpais.com too few blocks (n=0); measuring again in 1.5 s
+12-23 19:01:59  INFO UI  [-] fit page width | elpais.com too few blocks (n=0); measuring again in 1.5 s
+12-23 19:02:01  INFO UI  [-] fit page width | elpais.com too few blocks (n=0); zoom stays 173%
+12-23 19:02:09  SITE  371 rappler.com
+12-23 19:02:09  load  mem 81MB used, 0MB left  https://rappler.com/
+12-23 19:02:11  INFO Media  [-] page | top EVENT error #-1
+12-23 19:02:12  done  mem 81MB used, 0MB left  https://www.rappler.com/
+12-23 19:02:12  load  mem 81MB used, 0MB left  https://sso.rappler.com/realms/rappler/protocol/openid-connect/auth
+12-23 19:02:13  done  mem 81MB used, 0MB left  https://www.rappler.com/
+12-23 19:02:14  INFO UI  [-] fit page width | www.rappler.com column=2854 of 1111 (257%, n=192) at 173% -> 150% (page fills the width: zoom kept)
+12-23 19:02:14  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 19:02:24  load  mem 83MB used, 0MB left  https://www.rappler.com/philippines/tito-sotto-new-vice-president/
+12-23 19:02:26  done  mem 83MB used, 0MB left  https://www.rappler.com/philippines/tito-sotto-new-vice-president/
+12-23 19:02:26  load  mem 83MB used, 0MB left  https://sso.rappler.com/realms/rappler/protocol/openid-connect/auth
+12-23 19:02:27  done  mem 83MB used, 0MB left  https://www.rappler.com/philippines/tito-sotto-new-vice-president/
+12-23 19:02:28  INFO UI  [-] fit page width | www.rappler.com column=2628 of 1280 (205%, n=190) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:02:30  INFO UI  [-] page-popup | closed=1 by=button host=www.rappler.com
+12-23 19:02:33  load  mem 82MB used, 0MB left  https://www.rappler.com/philippines/tito-sotto-new-vice-president/
+12-23 19:02:33  done  mem 83MB used, 0MB left  https://www.rappler.com/philippines/tito-sotto-new-vice-president/
+12-23 19:02:34  INFO UI  [-] fit page width | www.rappler.com column=2628 of 1280 (205%, n=190) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:02:42  SITE  378 wired.com
+12-23 19:02:42  load  mem 83MB used, 0MB left  https://wired.com/
+12-23 19:02:45  INFO UI  [-] image-fallback | repaired=184 refused=17 host=media.wired.com
+12-23 19:02:51  done  mem 83MB used, 0MB left  https://www.wired.com/
+12-23 19:02:52  INFO UI  [-] image-fallback | repaired=209 refused=17 host=media.wired.com
+12-23 19:02:52  INFO UI  [-] fit page width | www.wired.com column=2877 of 1280 (225%, n=54) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:03:05  INFO UI  [-] image-fallback | repaired=234 refused=17 host=media.wired.com
+12-23 19:03:32  SITE  386 techradar.com
+12-23 19:03:40  stuck  page process silent for 8s
+12-23 19:03:40  stuck  no answer in 30s, replacing the web view  https://techradar.com
+12-23 19:03:40  INFO Network  [-] www-retry | code=0 host=www.techradar.com
+12-23 19:03:41  load  mem 80MB used, 0MB left  https://www.techradar.com/
+12-23 19:03:51  INFO Media  [-] page | frm:2.stg.html-load.com VIDEOS #0 stg.html-load.com/negotiate/v4/video?w d=- t=0 P w=300 rs=0
+12-23 19:03:52  INFO Media  [-] page | top EVENT error #-1
+12-23 19:03:54  INFO Media  [-] page | frm:2.stg.html-load.com EVENT abort #0
+12-23 19:03:54  INFO Media  [-] page | frm:2.stg.html-load.com EVENT emptied #0
+12-23 19:03:54  done  mem 81MB used, 0MB left  https://www.techradar.com/
+12-23 19:03:55  media-process  died 2 times  www.techradar.com
+12-23 19:03:55  INFO Media  [-] media-off-site | www.techradar.com sites=6
+12-23 19:03:56  load  mem 82MB used, 0MB left  https://www.techradar.com/
+12-23 19:03:56  INFO Media  [-] page | top EVENT error #-1
+12-23 19:03:58  INFO Media  [-] page | frm:2.stg.html-load.com EVENT abort #0
+12-23 19:03:58  INFO UI  [-] fit page width | www.techradar.com column=1112 of 1280 (87%, n=43) at 150% -> 152% (fit)
+12-23 19:03:58  INFO Media  [-] page | frm:2.stg.html-load.com EVENT emptied #0
+12-23 19:04:00  INFO Media  [-] page | top EVENT error #-1
+12-23 19:04:07  done  mem 85MB used, 0MB left  https://www.techradar.com/
+12-23 19:04:10  INFO UI  [-] fit page width | www.techradar.com column=1112 of 1280 (87%, n=50) at 150% -> 152% (fit)
+12-23 19:04:11  INFO UI  [-] page zoom | applied=152% via=viewScale layoutWidth=1280 expected=1264 screen=1920 ok
+12-23 19:04:13  load  mem 82MB used, 0MB left  https://www.techradar.com/news/mobile-computing/laptops/best-laptops-1304361
+12-23 19:04:14  CRASH  deaths=1  consecutive=1  mem 82MB used, 0MB left  https://www.techradar.com/news/mobile-computing/laptops/best-laptops-1304361
+12-23 19:04:14  INFO UI  [-] color-mix-off | deaths=1 host=www.techradar.com
+12-23 19:04:18  load  mem 82MB used, 0MB left  https://www.techradar.com/news/mobile-computing/laptops/best-laptops-1304361
+12-23 19:04:21  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.techradar.com/news/mobile-computing/laptops/best-laptops-1304361
+12-23 19:04:21  load  mem 83MB used, 0MB left  https://www.techradar.com/news/mobile-computing/laptops/best-laptops-1304361
+12-23 19:04:24  done  mem 87MB used, 0MB left  https://www.techradar.com/news/mobile-computing/laptops/best-laptops-1304361
+12-23 19:04:26  INFO UI  [-] fit page width | www.techradar.com column=1183 of 1264 (94%, n=39) at 152% -> 152% (keep)
+12-23 19:04:26  load  mem 85MB used, 0MB left  https://www.techradar.com/
+12-23 19:04:27  SITE  405 howtogeek.com
+12-23 19:04:28  load  mem 85MB used, 0MB left  https://howtogeek.com/
+12-23 19:04:29  load-fail  -1005 The network connection was lost.  https://www.techradar.com/
+12-23 19:04:29  WARN UI  [-] alert shown | title="Could Not Load Webpage" message="The network connection was lost." actions=[Google This Page, Reload Page, ?]
+12-23 19:04:31  INFO Media  [-] page | frm:2.stg.html-load.com VIDEOS #0 stg.html-load.com/negotiate/v4/video?w d=- t=0 P w=300 rs=0
+12-23 19:04:33  INFO Media  [-] page | frm:2.stg.html-load.com EVENT abort #0
+12-23 19:04:33  INFO Media  [-] page | frm:2.stg.html-load.com EVENT emptied #0
+12-23 19:04:35  CRASH  deaths=2  consecutive=1  mem 85MB used, 0MB left  https://www.techradar.com/
+12-23 19:04:35  load  mem 85MB used, 0MB left  https://www.techradar.com/
+12-23 19:04:35  SITE  426 huggingface.co
+12-23 19:04:35  INFO Media  [-] page | top EVENT error #-1
+12-23 19:04:36  load  mem 85MB used, 0MB left  https://huggingface.co/
+12-23 19:04:38  done  mem 88MB used, 0MB left  https://huggingface.co/
+12-23 19:04:38  INFO UI  [-] image-fallback | repaired=252 refused=24 host=huggingface.co
+12-23 19:04:39  INFO UI  [-] fit page width | huggingface.co column=968 of 1264 (77%, n=50) at 152% -> 175% (fit)
+12-23 19:04:39  INFO Media  [-] page | frm:js.stripe.com EVENT error #-1
+12-23 19:04:39  INFO Media  [-] page | frm:m.stripe.network EVENT error #-1
+12-23 19:04:39  INFO UI  [-] page zoom | applied=175% via=viewScale layoutWidth=1100 expected=1100 screen=1920 ok
+12-23 19:04:48  load  mem 85MB used, 0MB left  https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+12-23 19:04:51  INFO Media  [-] page | frm:js.stripe.com EVENT error #-1
+12-23 19:04:51  INFO Media  [-] page | frm:m.stripe.network EVENT error #-1
+12-23 19:04:51  done  mem 85MB used, 0MB left  https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+12-23 19:04:53  INFO UI  [-] fit page width | huggingface.co column=992 of 1100 (90%, n=52) at 175% -> 175% (keep)
+12-23 19:04:54  load  mem 85MB used, 0MB left  https://huggingface.co/
+12-23 19:04:55  done  mem 85MB used, 0MB left  https://huggingface.co/
+12-23 19:04:55  SITE  442 asana.com
+12-23 19:04:55  load  mem 85MB used, 0MB left  https://asana.com/
+12-23 19:04:56  INFO UI  [-] fit page width | asana.com column=968 of 1100 (88%, n=52) at 175% -> 175% (keep)
+12-23 19:05:00  INFO Media  [-] page | top EVENT error #-1
+12-23 19:05:03  INFO Media  [-] page | frm:app.qualified.com EVENT error #-1
+12-23 19:05:04  CRASH  deaths=3  consecutive=1  mem 85MB used, 0MB left  https://asana.com/ko
+12-23 19:05:04  INFO Media  [-] media-off-site | asana.com sites=7
+12-23 19:05:04  load  mem 86MB used, 0MB left  https://asana.com/ko
+12-23 19:05:07  INFO Media  [-] page | top EVENT error #-1
+12-23 19:05:08  INFO UI  [-] image-fallback | repaired=277 refused=24 host=assets.asana.biz
+12-23 19:05:08  INFO Media  [-] page | frm:app.qualified.com EVENT error #-1
+12-23 19:05:08  done  mem 125MB used, 0MB left  https://asana.com/ko
+12-23 19:05:09  INFO UI  [-] fit page width | asana.com too few blocks (n=0); measuring again in 1.5 s
+12-23 19:05:10  INFO Media  [-] page | top EVENT error #-1
+12-23 19:05:10  INFO UI  [-] fit page width | asana.com too few blocks (n=0); measuring again in 1.5 s
+12-23 19:05:12  INFO UI  [-] fit page width | asana.com too few blocks (n=0); zoom stays 150%
+12-23 19:05:21  SITE  460 tumblr.com
+12-23 19:05:21  load  mem 85MB used, 0MB left  https://tumblr.com/
+12-23 19:05:22  done  mem 85MB used, 0MB left  https://www.tumblr.com/
+12-23 19:05:23  INFO UI  [-] fit page width | www.tumblr.com column=1828 of 1280 (143%, n=28) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:05:39  INFO Media  [-] page | top VIDEOS #0 va.media.tumblr.com/tumblr_rdeg1ae9wc1 d=- t=0 P w=540 m rs=0
+12-23 19:05:40  INFO Media  [-] page | top EVENT abort #0
+12-23 19:05:40  INFO Media  [-] page | top EVENT emptied #0
+12-23 19:05:41  CRASH  deaths=1  consecutive=1  mem 86MB used, 0MB left  https://www.tumblr.com/skrytch/836631241351626752
+12-23 19:05:41  INFO Media  [-] media-off-site | www.tumblr.com sites=8
+12-23 19:05:42  load  mem 86MB used, 0MB left  https://www.tumblr.com/skrytch/836631241351626752
+12-23 19:05:43  INFO Media  [-] page | top EVENT error #-1
+12-23 19:05:44  done  mem 86MB used, 0MB left  https://www.tumblr.com/
+12-23 19:05:45  INFO UI  [-] fit page width | www.tumblr.com column=1200 of 1280 (94%, n=36) at 150% -> 150% (fit)
+12-23 19:05:45  SITE  480 target.com
+12-23 19:05:46  load  mem 86MB used, 0MB left  https://target.com/
+12-23 19:05:48  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=540 m rs=0
+12-23 19:05:48  INFO Media  [-] page | top EVENT error #-1
+12-23 19:05:48  INFO Media  [-] page | top EVENT error #0
+12-23 19:05:48  INFO Media  [-] page | top EVENT error #-1
+12-23 19:05:48  INFO UI  [-] image-fallback | repaired=299 refused=27 host=assets.tumblr.com
+12-23 19:05:48  INFO Media  [-] page | top EVENT error #0
+12-23 19:05:48  INFO Media  [-] page | top VIDEOS #0 va.media.tumblr.com/tumblr_rdeg1ae9wc1 d=- t=0 P w=540 m rs=0
+12-23 19:05:49  INFO Media  [-] page | top VIDEOS keine
+12-23 19:05:49  INFO Media  [-] page | top EVENT error #-1
+12-23 19:05:54  INFO Media  [-] page | top EVENT emptied #0
+12-23 19:05:54  INFO Media  [-] page | top EVENT error #-1
+12-23 19:05:54  INFO Media  [-] page | top VIDEOS #0 target.scene7.com/is/content/Target/GU d=- t=0 > w=1200 m rs=0
+12-23 19:05:55  INFO Media  [-] page | top EVENT abort #0
+12-23 19:05:55  INFO Media  [-] page | top EVENT emptied #0
+12-23 19:05:55  media-process  died 2 times  www.target.com
+12-23 19:05:55  INFO Media  [-] media-off-site | www.target.com sites=9
+12-23 19:05:56  load  mem 87MB used, 0MB left  https://www.target.com/
+12-23 19:05:56  INFO Media  [-] page | top EVENT error #-1
+12-23 19:06:02  done  mem 87MB used, 0MB left  https://www.target.com/
+12-23 19:06:04  INFO UI  [-] fit page width | www.target.com column=1447 of 1280 (113%, n=34) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:06:21  SITE  506 taobao.com
+12-23 19:06:21  load  mem 86MB used, 0MB left  https://taobao.com/
+12-23 19:06:25  INFO Media  [-] page | frm:www.taobao.com EVENT error #-1
+12-23 19:06:25  INFO Media  [-] page | top EVENT error #-1
+12-23 19:06:26  INFO Media  [-] page | frm:www.taobao.com EVENT error #-1
+12-23 19:06:29  INFO UI  [-] image-fallback | repaired=315 refused=36 host=gw.alicdn.com
+12-23 19:06:30  INFO UI  [-] image-fallback | repaired=340 refused=36 host=img.alicdn.com
+12-23 19:06:30  INFO UI  [-] image-fallback | repaired=365 refused=36 host=img.alicdn.com
+12-23 19:06:30  INFO UI  [-] image-fallback | repaired=390 refused=36 host=img.alicdn.com
+12-23 19:06:30  INFO UI  [-] image-fallback | repaired=415 refused=36 host=img.alicdn.com
+12-23 19:06:32  INFO UI  [-] image-fallback | repaired=440 refused=36 host=img.alicdn.com
+12-23 19:06:32  done  mem 86MB used, 0MB left  https://www.taobao.com/
+12-23 19:06:33  INFO UI  [-] image-fallback | repaired=465 refused=36 host=img.alicdn.com
+12-23 19:06:33  INFO UI  [-] fit page width | www.taobao.com column=1096 of 1200 (91%, n=76) at 150% -> 150% (keep)
+12-23 19:06:44  INFO Lifecycle  [-] popup | web view made from the opener's configuration ok=1
+12-23 19:06:44  INFO Lifecycle  [-] popup-tab | tabs=2 opener=1 host=fanyi.taobao.com
+12-23 19:06:44  INFO Lifecycle  [-] popup-open | navType=0 made=1 host=fanyi.taobao.com
+12-23 19:06:44  load  mem 87MB used, 0MB left  https://fanyi.taobao.com/
+12-23 19:06:45  done  mem 87MB used, 0MB left  https://fanyi.taobao.com/
+12-23 19:06:45  INFO Media  [-] page | top EVENT error #-1
+12-23 19:06:46  INFO UI  [-] image-fallback | repaired=490 refused=36 host=img.alicdn.com
+12-23 19:06:46  INFO UI  [-] fit page width | fanyi.taobao.com column=1040 of 1280 (81%, n=21) at 150% -> 162% (fit)
+12-23 19:06:47  INFO UI  [-] page zoom | applied=162% via=viewScale layoutWidth=1182 expected=1182 screen=1920 ok
+12-23 19:06:47  INFO UI  [-] fit page width | fanyi.taobao.com page=1200 window=1182 at 162% -> at most 160% (right edge was cut off)
+12-23 19:06:48  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-23 19:06:48  INFO UI  [-] back | no history: closing this tab
+12-23 19:06:49  SITE  514 peacocktv.com
+12-23 19:06:49  load  mem 87MB used, 0MB left  https://peacocktv.com/
+12-23 19:06:53  done  mem 87MB used, 0MB left  https://www.peacocktv.com/
+12-23 19:06:53  INFO UI  [-] fit page width | www.peacocktv.com column=4720 of 1280 (369%, n=49) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:07:06  load  mem 87MB used, 0MB left  https://www.taobao.com/
+12-23 19:07:06  done  mem 87MB used, 0MB left  https://www.taobao.com/
+12-23 19:07:07  INFO UI  [-] fit page width | www.taobao.com column=1088 of 1200 (91%, n=10) at 150% -> 150% (keep)
+12-23 19:07:10  load  mem 87MB used, 0MB left  https://www.target.com/
+12-23 19:07:10  done  mem 87MB used, 0MB left  https://www.target.com/
+12-23 19:07:10  INFO UI  [-] fit page width | www.target.com column=1248 of 1280 (98%, n=18) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:07:18  SITE  521 bilibili.com
+12-23 19:07:18  load  mem 87MB used, 0MB left  https://bilibili.com/
+12-23 19:07:22  done  mem 87MB used, 0MB left  https://www.bilibili.com/zh-Hans
+12-23 19:07:22  INFO UI  [-] fit page width | www.bilibili.com column=1144 of 1280 (89%, n=57) at 150% -> 150% (keep)
+12-23 19:07:35  SITE  526 themoviedb.org
+12-23 19:07:35  load  mem 87MB used, 0MB left  https://themoviedb.org/
+12-23 19:07:35  CRASH  deaths=1  consecutive=1  mem 87MB used, 0MB left  https://www.themoviedb.org/
+12-23 19:07:35  INFO Media  [-] media-off-site | www.themoviedb.org sites=10
+12-23 19:07:36  load  mem 87MB used, 0MB left  https://www.themoviedb.org/
+12-23 19:07:37  CRASH  deaths=1  consecutive=2  mem 87MB used, 0MB left  https://www.themoviedb.org/
+12-23 19:07:37  INFO UI  [-] color-mix-off | deaths=1 host=www.themoviedb.org
+12-23 19:07:37  load  mem 87MB used, 0MB left  https://www.themoviedb.org/
+12-23 19:07:38  done  mem 87MB used, 0MB left  https://www.themoviedb.org/
+12-23 19:07:39  INFO UI  [-] fit page width | www.themoviedb.org column=2077 of 1280 (162%, n=75) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:07:55  INFO UI  [-] image-fallback | repaired=515 refused=36 host=media.themoviedb.org
+12-23 19:08:00  load  mem 87MB used, 0MB left  https://www.themoviedb.org/movie/1584720-recep-ivedik-8-bolum-1-veresiye
+12-23 19:08:01  INFO UI  [-] image-fallback | repaired=540 refused=36 host=media.themoviedb.org
+12-23 19:08:01  done  mem 87MB used, 0MB left  https://www.themoviedb.org/movie/1584720-recep-ivedik-8-bolum-1-veresiye
+12-23 19:08:02  INFO UI  [-] fit page width | www.themoviedb.org column=1232 of 1280 (96%, n=72) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:08:04  load  mem 87MB used, 0MB left  https://www.themoviedb.org/
+12-23 19:08:04  done  mem 87MB used, 0MB left  https://www.themoviedb.org/
+12-23 19:08:05  SITE  542 pcgamer.com
+12-23 19:08:05  load  mem 87MB used, 0MB left  https://pcgamer.com/
+12-23 19:08:05  INFO UI  [-] fit page width | www.pcgamer.com column=5190 of 1280 (405%, n=170) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:08:06  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/1Rw3zuot.m3u8
+12-23 19:08:06  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/kMhOcbIP.m3u8
+12-23 19:08:06  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/3YnGQa46.m3u8
+12-23 19:08:06  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/xQ4QJObo.m3u8
+12-23 19:08:06  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/ReazXpvZ.m3u8
+12-23 19:08:08  INFO Media  [-] page | top EVENT error #-1
+12-23 19:08:11  done  mem 86MB used, 0MB left  https://www.pcgamer.com/
+12-23 19:08:11  INFO UI  [-] fit page width | www.pcgamer.com column=908 of 1280 (71%, n=42) at 150% -> 186% (fit)
+12-23 19:08:12  INFO UI  [-] page zoom | applied=186% via=viewScale layoutWidth=1032 expected=1032 screen=1920 ok
+12-23 19:08:12  INFO Media  [-] page | frm:4.html-load.com VIDEOS #0 html-load.com/negotiate/v4/video?width d=- t=0 P w=300 rs=0
+12-23 19:08:12  INFO Media  [-] page | top EVENT error #-1
+12-23 19:08:15  INFO Media  [-] page | frm:4.html-load.com EVENT abort #0
+12-23 19:08:15  INFO Media  [-] page | frm:4.html-load.com EVENT emptied #0
+12-23 19:08:16  INFO Media  [-] page | frm:4.html-load.com EVENT abort #0
+12-23 19:08:16  INFO Media  [-] page | frm:4.html-load.com EVENT emptied #0
+12-23 19:08:16  CRASH  deaths=2  consecutive=1  mem 86MB used, 0MB left  https://www.pcgamer.com/
+12-23 19:08:16  INFO Media  [-] media-off-site | www.pcgamer.com sites=11
+12-23 19:08:17  load  mem 87MB used, 0MB left  https://www.pcgamer.com/
+12-23 19:08:17  INFO Media  [-] page | top EVENT error #-1
+12-23 19:08:19  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/1Rw3zuot.m3u8
+12-23 19:08:19  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/kMhOcbIP.m3u8
+12-23 19:08:19  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/3YnGQa46.m3u8
+12-23 19:08:19  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/xQ4QJObo.m3u8
+12-23 19:08:19  INFO Media  [-] page | top Stream in Seite gefunden: cdn.jwplayer.com/manifests/ReazXpvZ.m3u8
+12-23 19:08:19  INFO Media  [-] page | top EVENT error #-1
+12-23 19:08:20  done  mem 87MB used, 0MB left  https://www.pcgamer.com/
+12-23 19:08:21  INFO UI  [-] fit page width | www.pcgamer.com column=922 of 1280 (72%, n=37) at 150% -> 183% (fit)
+12-23 19:08:23  INFO UI  [-] page zoom | applied=183% via=viewScale layoutWidth=1048 expected=1048 screen=1920 ok
+12-23 19:08:25  load  mem 86MB used, 0MB left  https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/
+12-23 19:08:25  CRASH  deaths=1  consecutive=1  mem 86MB used, 0MB left  https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/
+12-23 19:08:25  INFO UI  [-] color-mix-off | deaths=1 host=www.pcgamer.com
+12-23 19:08:25  load  mem 86MB used, 0MB left  https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/
+12-23 19:08:32  done  mem 86MB used, 0MB left  https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/
+12-23 19:08:34  INFO UI  [-] fit page width | www.pcgamer.com column=1493 of 1048 (142%, n=34) at 183% -> 150% (page fills the width: zoom kept)
+12-23 19:08:34  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 19:08:34  INFO Media  [-] page | frm:0.html-load.com EVENT error #-1
+12-23 19:08:36  load  mem 86MB used, 0MB left  https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/
+12-23 19:08:36  INFO Media  [-] page | top EVENT error #-1
+12-23 19:08:37  done  mem 86MB used, 0MB left  https://www.pcgamer.com/games/pc-gamers-game-of-the-year-awards-2026/
+12-23 19:08:39  INFO UI  [-] fit page width | www.pcgamer.com column=1524 of 1280 (119%, n=36) at 150% -> 150% (page fills the width: zoom kept)
+12-23 19:08:39  load  mem 86MB used, 0MB left  https://www.pcgamer.com/
+12-23 19:08:41  SITE  574 airbnb.com
+12-23 19:08:41  load  mem 86MB used, 0MB left  https://airbnb.com/
+12-23 19:08:42  done  mem 86MB used, 0MB left  https://www.airbnb.com/
+12-23 19:08:42  load  mem 86MB used, 0MB left  https://ko.airbnb.com/v2/domain_switch/handoff
+12-23 19:08:44  done  mem 87MB used, 0MB left  https://ko.airbnb.com/
+12-23 19:08:44  INFO UI  [-] fit page width | ko.airbnb.com column=934 of 1280 (73%, n=5) at 150% -> 181% (fit)
+12-23 19:08:47  INFO UI  [-] image-fallback | repaired=562 refused=39 host=a0.muscache.com
+12-23 19:08:47  INFO UI  [-] page zoom | applied=181% via=viewScale layoutWidth=1061 expected=1061 screen=1920 ok
+12-23 19:08:48  INFO UI  [-] image-fallback | repaired=587 refused=39 host=a0.muscache.com
+12-23 19:08:54  INFO UI  [-] image-fallback | repaired=612 refused=39 host=a0.muscache.com
+12-23 19:08:57  INFO UI  [-] image-fallback | repaired=637 refused=39 host=a0.muscache.com
+12-23 19:08:59  load  mem 87MB used, 0MB left  https://ko.airbnb.com/rooms/1770600087215895407
+12-23 19:09:01  INFO UI  [-] image-fallback | repaired=662 refused=39 host=a0.muscache.com
+12-23 19:09:01  done  mem 88MB used, 0MB left  https://ko.airbnb.com/rooms/1770600087215895407
+12-23 19:09:02  INFO UI  [-] fit page width | ko.airbnb.com too few blocks (n=2); measuring again in 1.5 s
+12-23 19:09:03  INFO UI  [-] fit page width | ko.airbnb.com column=888 of 1280 (69%, n=5) at 150% -> 190% (fit)
+12-23 19:09:06  INFO UI  [-] page zoom | applied=190% via=viewScale layoutWidth=1009 expected=1009 screen=1920 ok
+12-23 19:09:07  INFO UI  [-] image-fallback | repaired=687 refused=39 host=a0.muscache.com
+12-23 19:09:08  INFO UI  [-] page-popup | closed=1 by=button host=ko.airbnb.com
+12-23 19:09:08  INFO UI  [-] image-fallback | repaired=712 refused=39 host=a0.muscache.com
+12-23 19:09:11  INFO UI  [-] page-popup | closed=1 by=hidden host=ko.airbnb.com
+12-23 19:09:28  SITE  585 flightradar24.com
+12-23 19:09:36  stuck  page process silent for 8s
+12-23 19:09:36  stuck  no answer in 30s, replacing the web view  https://flightradar24.com
+12-23 19:09:36  INFO Network  [-] www-retry | code=0 host=www.flightradar24.com
+12-23 19:09:37  load  mem 87MB used, 0MB left  https://www.flightradar24.com/
+12-23 19:09:39  INFO Media  [-] page | top JSON www.flightradar24.com/build/assets/menu_playback-selected-BLUKl5LB.js -> 0 stream(s)
+12-23 19:09:39  INFO Media  [-] page | top JSON www.flightradar24.com/build/assets/menu_playback-BQXlH9ha.js -> 0 stream(s)
+12-23 19:09:39  INFO Media  [-] page | top EVENT error #-1
+12-23 19:09:40  done  mem 87MB used, 0MB left  https://www.flightradar24.com/
+12-23 19:09:41  INFO UI  [-] fit page width | www.flightradar24.com column=332 of 1280 (26%, n=15) at 150% -> 160% (fit)
+12-23 19:09:42  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1280 expected=1200 screen=1920 ok
