@@ -1,0 +1,1327 @@
+[
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:18.1720 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 8494
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:23:26.2230 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 3512
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:30.5797 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 8671
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:13.4569 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 8423
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:44.3336 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 8975
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:39.3264 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 8778
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:25:15.3387 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 6642
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:40.2973 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 8957
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:48.9231 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 9081
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:28:05.7230 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 11352
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:25:30.4866 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 6868
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:31.6280 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 8691
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:23:37.4142 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 3811
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:47.8403 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 9012
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:25:11.0499 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 5150
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:23:39.0309 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 4092
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:35.4983 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 8706
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:24:01.1370 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 4295
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:25:19.9096 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 6715
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:08.3090 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 7228
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:28:02.0569 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 9158
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:29:45.5169 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 13310
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:26:12.7660 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 8413
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:23:48.3817 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 4100
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 04:24:13.0605 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 4613
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ }
+]
