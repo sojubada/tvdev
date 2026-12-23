@@ -1,0 +1,29 @@
+name: suite-engine
+# 시뮬레이터용 엔진만 먼저 만들어 캐시에 둔다. arm64 실행기가 모자랄 때 인텔 실행기로 돌려, 시험 작업은 캐시를 받아 바로 시작한다.
+# 캐시 열쇠와 경로는 tvdev.yml 의 '엔진 캐시' 와 같아야 한다.
+on:
+  push:
+    branches: ["suite/hwp4tvos-**"]
+    paths: [".github/workflows/suite-engine.yml", "suites/hwp4tvos/engine.stamp"]
+permissions: {contents: read}
+concurrency: {group: "suite-engine-${{ github.ref }}", cancel-in-progress: true}
+jobs:
+  engine:
+    runs-on: macos-15-intel
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - id: cfg
+        run: python3 tools/ci_config.py hwp4tvos >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with: {repository: "${{ steps.cfg.outputs.repo }}", ref: "${{ steps.cfg.outputs.ref }}", path: target, persist-credentials: false}
+      - run: sudo xcode-select -s /Applications/Xcode_16.4.app
+      - id: pre
+        uses: actions/cache/restore@v4
+        with: {path: target/prebuilt, key: "pre-hwp4tvos-sim-${{ hashFiles(steps.cfg.outputs.cache_files, steps.cfg.outputs.prebuild) }}"}
+      - if: steps.pre.outputs.cache-hit != 'true'
+        env: {DIR: "${{ steps.cfg.outputs.dir }}", PRE: "${{ steps.cfg.outputs.prebuild }}"}
+        run: bash "$PRE" sim
+      - if: steps.pre.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with: {path: target/prebuilt, key: "${{ steps.pre.outputs.cache-primary-key }}"}
