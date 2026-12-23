@@ -1,0 +1,6 @@
+Apple TV 4K (3rd generation) 16.4
+play 생존 MB [71.0, 73.0, 73.0]
+god 생존 MB [70.0, 74.0, 71.0, 72.0, 74.0, 72.0]
+slug 생존 MB [71.0, 73.0]
+walk 생존 MB [67.0, 69.0]
+pause 생존 MB [67.0]

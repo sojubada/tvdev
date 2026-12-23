@@ -1,0 +1,380 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test -project probe/TVProbe.xcodeproj -scheme TVProbe -destination id=5CC86A95-9CC9-4A7C-B15D-6448499F6DEA -derivedDataPath build-probe CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'TVProbe' in project 'TVProbe' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 6575b01913fbb077b1b9e461a39439d5
+Build description path: /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/XCBuildData/6575b01913fbb077b1b9e461a39439d5.xcbuilddata
+CreateBuildDirectory /Users/runner/work/tvdev/tvdev/build-probe/Build/Products
+    cd /Users/runner/work/tvdev/tvdev/probe/TVProbe.xcodeproj
+    builtin-create-build-directory /Users/runner/work/tvdev/tvdev/build-probe/Build/Products
+
+CreateBuildDirectory /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex
+    cd /Users/runner/work/tvdev/tvdev/probe/TVProbe.xcodeproj
+    builtin-create-build-directory /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk /Users/runner/work/tvdev/tvdev/build-probe/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache
+    cd /Users/runner/work/tvdev/tvdev/probe/TVProbe.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -o /Users/runner/work/tvdev/tvdev/build-probe/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator
+    cd /Users/runner/work/tvdev/tvdev/probe/TVProbe.xcodeproj
+    builtin-create-build-directory /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe-af6f6faeb929bb961450b7a286553161-VFS-appletvsimulator/all-product-headers.yaml
+    cd /Users/runner/work/tvdev/tvdev/probe/TVProbe.xcodeproj
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe-af6f6faeb929bb961450b7a286553161-VFS-appletvsimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-appletvsimulator
+    cd /Users/runner/work/tvdev/tvdev/probe/TVProbe.xcodeproj
+    builtin-create-build-directory /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-appletvsimulator
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/empty-TVProbe.plist (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/empty-TVProbe.plist
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe.hmap (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe.DependencyStaticMetadataFileList (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe.DependencyMetadataFileList (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-project-headers.hmap (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-own-target-headers.hmap (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-generated-files.hmap (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-all-target-headers.hmap (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-all-non-framework-target-headers.hmap (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/ProductTypeInfoPlistAdditions.plist (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe_const_extract_protocols.json (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.SwiftFileList (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.SwiftConstValuesFileList (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.LinkFileList (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-OutputFileMap.json (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    write-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-OutputFileMap.json
+
+MkDir /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    /bin/mkdir -p /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest
+
+ProcessInfoPlistFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/Info.plist /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/empty-TVProbe.plist (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-infoPlistUtility /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/empty-TVProbe.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform appletvsimulator -additionalcontentfile /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/Info.plist
+
+SwiftDriver TVProbe normal arm64 com.apple.xcode.tools.swift.compiler (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name TVProbe -Onone -enforce-exclusivity\=checked @/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -target arm64-apple-tvos16.0-simulator -g -module-cache-path /Users/runner/work/tvdev/tvdev/build-probe/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/tvdev/tvdev/build-probe/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/usr/lib -F /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/tvdev/tvdev/build-probe/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -output-file-map /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/tvdev/tvdev/build-probe/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-generated-files.hmap -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-own-target-headers.hmap -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-project-headers.hmap -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/include -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-Swift.h -working-directory /Users/runner/work/tvdev/tvdev/probe -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ TVProbe (in target 'TVProbe' from project 'TVProbe')
+
+SwiftCompile normal arm64 /Users/runner/work/tvdev/tvdev/probe/Sources/TVProbe.swift (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    
+
+SwiftCompile normal arm64 Compiling\ TVProbe.swift /Users/runner/work/tvdev/tvdev/probe/Sources/TVProbe.swift (in target 'TVProbe' from project 'TVProbe')
+SwiftCompile normal arm64 /Users/runner/work/tvdev/tvdev/probe/Sources/TVProbe.swift (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for TVProbe (in target 'TVProbe' from project 'TVProbe')
+
+SwiftDriver\ Compilation\ Requirements TVProbe normal arm64 com.apple.xcode.tools.swift.compiler (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name TVProbe -Onone -enforce-exclusivity\=checked @/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -target arm64-apple-tvos16.0-simulator -g -module-cache-path /Users/runner/work/tvdev/tvdev/build-probe/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/tvdev/tvdev/build-probe/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/usr/lib -F /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/tvdev/tvdev/build-probe/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -output-file-map /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/tvdev/tvdev/build-probe/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-generated-files.hmap -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-own-target-headers.hmap -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-project-headers.hmap -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/include -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-Swift.h -working-directory /Users/runner/work/tvdev/tvdev/probe -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources/TVProbe-Swift.h /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-Swift.h (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-Swift.h -o /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources/TVProbe-Swift.h
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe.swiftmodule/arm64-apple-tvos-simulator.swiftmodule /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftmodule (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftmodule /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe.swiftmodule/arm64-apple-tvos-simulator.swiftmodule
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe.swiftmodule/arm64-apple-tvos-simulator.swiftdoc /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftdoc (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftdoc /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe.swiftmodule/arm64-apple-tvos-simulator.swiftdoc
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe.swiftmodule/arm64-apple-tvos-simulator.abi.json /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.abi.json (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.abi.json /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe.swiftmodule/arm64-apple-tvos-simulator.abi.json
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe.swiftmodule/Project/arm64-apple-tvos-simulator.swiftsourceinfo /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftsourceinfo (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftsourceinfo /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe.swiftmodule/Project/arm64-apple-tvos-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling TVProbe.swift (in target 'TVProbe' from project 'TVProbe')
+
+SwiftDriver\ Compilation TVProbe normal arm64 com.apple.xcode.tools.swift.compiler (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name TVProbe -Onone -enforce-exclusivity\=checked @/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -target arm64-apple-tvos16.0-simulator -g -module-cache-path /Users/runner/work/tvdev/tvdev/build-probe/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/tvdev/tvdev/build-probe/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/usr/lib -F /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/tvdev/tvdev/build-probe/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -output-file-map /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/tvdev/tvdev/build-probe/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-generated-files.hmap -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-own-target-headers.hmap -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe-project-headers.hmap -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/include -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe-Swift.h -working-directory /Users/runner/work/tvdev/tvdev/probe -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/TVProbe normal (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-tvos16.0-simulator -bundle -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -O0 -L/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-appletvsimulator -L/Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator -L/Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/usr/lib -F/Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-appletvsimulator -F/Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/appletvsimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.swiftmodule -framework XCTest -lXCTestSwiftSupport -o /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/TVProbe
+
+CopySwiftLibs /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/TVProbe --scan-folder /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/Frameworks --scan-folder /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/PlugIns --scan-folder /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/SystemExtensions --scan-folder /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/Extensions --platform appletvsimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name TVProbe --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk --xcode-version 16F6 --platform-family tvOS --deployment-target 16.0 --bundle-identifier com.sojubada.tvprobe --output /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest --target-triple arm64-apple-tvos16.0-simulator --binary-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/TVProbe --dependency-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe_dependency_info.dat --stringsdata-file /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.SwiftFileList --metadata-file-list /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/TVProbe.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/tvdev/tvdev/build-probe/Build/Intermediates.noindex/TVProbe.build/Debug-appletvsimulator/TVProbe.build/Objects-normal/arm64/TVProbe.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-23 06:03:07.194 appintentsmetadataprocessor[22767:69454] Starting appintentsmetadataprocessor export
+2026-12-23 06:03:07.200 appintentsmetadataprocessor[22767:69454] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+MkDir /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    /bin/mkdir -p /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app
+
+CopyPlistFile /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Info.plist /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME TVProbe-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER com.sojubada.tvprobe.xctrunner --macro-expansion TESTPRODUCTNAME TVProbe --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER com.sojubada.tvprobe --copy-value UIDeviceFamily /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest/Info.plist --outdir /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app -- /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/TVProbe-Runner (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/TVProbe-Runner -extract arm64
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PkgInfo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks
+
+Copy /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks/Testing.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    builtin-RegisterExecutionPolicyException /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest
+
+Touch /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest (in target 'TVProbe' from project 'TVProbe')
+    cd /Users/runner/work/tvdev/tvdev/probe
+    /usr/bin/touch -c /Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/TVProbe-Runner.app/PlugIns/TVProbe.xctest
+
+2026-12-23 06:03:13.996242+0000 TVProbe-Runner[22786:69673] [Default] Running tests...
+Test Suite 'All tests' started at 2026-12-23 06:03:15.140.
+Test Suite 'TVProbe.xctest' started at 2026-12-23 06:03:15.141.
+Test Suite 'TVProbe' started at 2026-12-23 06:03:15.141.
+Test Case '-[TVProbe.TVProbe testScenario]' started.
+    t =     0.00s Start Test at 2026-12-23 06:03:15.142
+    t =     0.09s Set Up
+    t =     0.10s Open com.tvos166.metalslug.original
+    t =     0.16s     Launch com.tvos166.metalslug.original
+2026-12-23 06:03:15.320104+0000 TVProbe-Runner[22786:69673] [Default] Continuing to run tests in the background with task ID 2
+    t =     0.24s         Setting up automation session
+    t =     0.36s         Wait for com.tvos166.metalslug.original to idle
+    t =     2.08s Waiting 8.0s for Any (First Match) to exist
+2026-12-23 06:03:17.226833+0000 TVProbe-Runner[22786:69773] [Common] Snapshot request 0x600000af30c0 complete with error: <NSError: 0x600000ae8600; domain: FBSSceneSnapshotErrorDomain; code: 4; reason: "an unrelated condition or state was not satisfied">
+2026-12-23 06:03:17.228710+0000 TVProbe-Runner[22786:69773] [Common] Snapshot request 0x600000ae8960 complete with error: <NSError: 0x600000ae3000; domain: FBSSceneSnapshotErrorDomain; code: 4; reason: "an unrelated condition or state was not satisfied">
+    t =     3.14s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =     3.14s         Checking existence of `Any (First Match)`
+    t =     3.45s Pressing and holding Right button for 2.0s
+    t =     6.43s Pressing Up button
+    t =     7.30s Pressing Select button
+    t =     7.92s Pressing Select button
+    t =     8.55s Pressing Select button
+    t =     9.40s Pressing Down button
+    t =    10.26s Pressing Play/Pause button
+    t =    10.88s Waiting 10.0s for Any (First Match) to exist
+    t =    11.89s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    11.89s         Checking existence of `Any (First Match)`
+    t =    12.13s Pressing Play/Pause button
+    t =    12.75s Checking existence of `Any (First Match)`
+    t =    12.76s Pressing and holding Play/Pause button for 0.9s
+    t =    15.50s Pressing Menu button
+    t =    16.12s Waiting 10.0s for Any (First Match) to exist
+    t =    17.14s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    17.14s         Checking existence of `Any (First Match)`
+    t =    17.37s Pressing Play/Pause button
+    t =    18.00s Checking existence of `Any (First Match)`
+    t =    18.02s Pressing Home button
+    t =    18.28s Wait for com.tvos166.metalslug.original to become Running Background
+    t =    28.29s Wait for com.tvos166.metalslug.original to become Running Background Suspended
+    t =    32.30s Open com.tvos166.metalslug.original
+    t =    32.39s     Activate com.tvos166.metalslug.original
+    t =    32.48s         Wait for com.tvos166.metalslug.original to idle
+    t =    32.59s Wait for com.tvos166.metalslug.original to become Running Foreground
+    t =    32.59s Waiting 10.0s for Any (First Match) to exist
+    t =    33.64s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    33.64s         Checking existence of `Any (First Match)`
+    t =    34.02s Pressing Left button
+    t =    34.45s Pressing Select button
+    t =    34.87s Pressing Select button
+    t =    35.29s Pressing Down button
+2026-12-23 06:03:50.432802+0000 TVProbe-Runner[22786:69673] [BackgroundTask] Background Task 2 ("Called by UIKitCore, from -[UIApplication _deactivateForReason:notify:]"), was created over 30 seconds ago. In applications running in the background, this creates a risk of termination. Remember to call UIApplication.endBackgroundTask(_:) for your task in a timely manner to avoid this.
+    t =    35.71s Pressing Up button
+    t =    36.13s Pressing Down button
+    t =    36.55s Pressing Play/Pause button
+    t =    36.96s Pressing Down button
+    t =    37.39s Pressing Play/Pause button
+    t =    37.81s Pressing Left button
+    t =    38.22s Pressing Up button
+    t =    38.65s Pressing Up button
+    t =    39.07s Pressing Play/Pause button
+    t =    39.48s Pressing Play/Pause button
+    t =    39.90s Pressing Down button
+    t =    40.31s Pressing Left button
+    t =    40.73s Pressing Up button
+    t =    41.14s Pressing Left button
+    t =    41.56s Pressing Play/Pause button
+    t =    41.99s Pressing Right button
+    t =    42.41s Pressing Left button
+    t =    42.82s Pressing Select button
+    t =    43.24s Pressing Right button
+    t =    43.66s Pressing Play/Pause button
+    t =    44.08s Pressing Up button
+    t =    44.51s Pressing Select button
+    t =    44.94s Pressing Select button
+    t =    45.37s Pressing Play/Pause button
+    t =    45.81s Pressing Right button
+    t =    46.22s Pressing Select button
+    t =    46.65s Pressing Down button
+    t =    47.09s Pressing Left button
+    t =    47.50s Pressing Down button
+    t =    47.93s Pressing Right button
+    t =    48.35s Pressing Up button
+    t =    48.76s Pressing Select button
+    t =    49.29s Pressing Up button
+    t =    49.71s Pressing Up button
+    t =    50.13s Pressing Right button
+    t =    50.56s Pressing Play/Pause button
+    t =    51.26s Terminate com.tvos166.metalslug.original:22799
+    t =    52.31s Open com.tvos166.metalslug.original
+    t =    52.37s     Launch com.tvos166.metalslug.original
+    t =    52.45s         Setting up automation session
+    t =    52.65s         Wait for com.tvos166.metalslug.original to idle
+    t =    54.19s Waiting 15.0s for Any (First Match) to exist
+    t =    55.25s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    55.25s         Checking existence of `Any (First Match)`
+    t =    55.28s Pressing Menu button
+    t =    55.91s Waiting 10.0s for Any (First Match) to exist
+    t =    56.97s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    56.97s         Checking existence of `Any (First Match)`
+    t =    56.98s Pressing Menu button
+    t =    57.61s Wait for com.tvos166.metalslug.original to become Running Background
+    t =    58.62s Wait for com.tvos166.metalslug.original to become Running Background Suspended
+    t =    59.62s Wait for com.tvos166.metalslug.original to become Not Running
+    t =    60.63s Wait for com.tvos166.metalslug.original to become Running Background
+    t =    61.64s Wait for com.tvos166.metalslug.original to become Running Background Suspended
+    t =    62.65s Wait for com.tvos166.metalslug.original to become Not Running
+    t =    63.66s Wait for com.tvos166.metalslug.original to become Running Background
+    t =    64.67s Wait for com.tvos166.metalslug.original to become Running Background Suspended
+    t =    65.68s Wait for com.tvos166.metalslug.original to become Not Running
+    t =    66.69s Wait for com.tvos166.metalslug.original to become Running Background
+    t =    67.70s Wait for com.tvos166.metalslug.original to become Running Background Suspended
+    t =    68.71s Wait for com.tvos166.metalslug.original to become Not Running
+/Users/runner/work/tvdev/tvdev/probe/Sources/TVProbe.swift:52: error: -[TVProbe.TVProbe testScenario] : XCTAssertTrue failed - 실패 1건: 메뉴 두 번: 나가기
+    t =    70.07s Tear Down
+Test Case '-[TVProbe.TVProbe testScenario]' failed (70.273 seconds).
+Test Suite 'TVProbe' failed at 2026-12-23 06:04:25.415.
+	 Executed 1 test, with 1 failure (0 unexpected) in 70.273 (70.274) seconds
+Test Suite 'TVProbe.xctest' failed at 2026-12-23 06:04:25.416.
+	 Executed 1 test, with 1 failure (0 unexpected) in 70.273 (70.275) seconds
+Test Suite 'All tests' failed at 2026-12-23 06:04:25.416.
+	 Executed 1 test, with 1 failure (0 unexpected) in 70.273 (70.276) seconds
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/tvdev/tvdev/build-probe/Logs/Test/Test-TVProbe-2026.12.23_06-02-45-+0000.xcresult
+
+Testing started
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:tvOS Simulator, arch:arm64, id:5CC86A95-9CC9-4A7C-B15D-6448499F6DEA, OS:16.4, name:tvdev }
+{ platform:tvOS Simulator, arch:x86_64, id:5CC86A95-9CC9-4A7C-B15D-6448499F6DEA, OS:16.4, name:tvdev }
+2026-12-23 06:04:44.370 xcodebuild[21576:66430] [MT] IDETestOperationsObserverDebug: 97.056 elapsed -- Testing started completed.
+2026-12-23 06:04:44.370 xcodebuild[21576:66430] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-23 06:04:44.371 xcodebuild[21576:66430] [MT] IDETestOperationsObserverDebug: 97.056 sec, +97.056 sec -- end
+Failing tests:
+	TVProbe.testScenario()
+
+** TEST FAILED **
+
