@@ -7,41 +7,7 @@
     "-bot",
     "play"
    ],
-   "seconds": 70
-  },
-  {
-   "name": "god",
-   "args": [
-    "-bot",
-    "play",
-    "-god",
-    "YES"
-   ],
-   "seconds": 150
-  },
-  {
-   "name": "slug",
-   "args": [
-    "-bot",
-    "slug"
-   ],
    "seconds": 30
-  },
-  {
-   "name": "walk",
-   "args": [
-    "-bot",
-    "walk"
-   ],
-   "seconds": 45
-  },
-  {
-   "name": "pause",
-   "args": [
-    "-bot",
-    "pause"
-   ],
-   "seconds": 12
   }
  ]
 }
