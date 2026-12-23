@@ -1,0 +1,1802 @@
+[
+{
+"id": 1,
+"url": "naver.com",
+"name": "네이버",
+"cat": "포털·검색"
+},
+{
+"id": 2,
+"url": "daum.net",
+"name": "다음",
+"cat": "포털·검색"
+},
+{
+"id": 3,
+"url": "nate.com",
+"name": "네이트",
+"cat": "포털·검색"
+},
+{
+"id": 4,
+"url": "zum.com",
+"name": "줌",
+"cat": "포털·검색"
+},
+{
+"id": 5,
+"url": "google.com",
+"name": "구글",
+"cat": "포털·검색"
+},
+{
+"id": 6,
+"url": "bing.com",
+"name": "빙",
+"cat": "포털·검색"
+},
+{
+"id": 7,
+"url": "search.naver.com/search.naver?query=%EC%95%A0%ED%94%8CTV",
+"name": "네이버검색",
+"cat": "포털·검색"
+},
+{
+"id": 8,
+"url": "google.com/search?q=apple+tv",
+"name": "구글검색",
+"cat": "포털·검색"
+},
+{
+"id": 9,
+"url": "search.daum.net/search?q=%EC%95%A0%ED%94%8CTV",
+"name": "다음검색",
+"cat": "포털·검색"
+},
+{
+"id": 10,
+"url": "yahoo.com",
+"name": "야후",
+"cat": "포털·검색"
+},
+{
+"id": 11,
+"url": "duckduckgo.com",
+"name": "덕덕고",
+"cat": "포털·검색"
+},
+{
+"id": 12,
+"url": "msn.com/ko-kr",
+"name": "MSN",
+"cat": "포털·검색"
+},
+{
+"id": 13,
+"url": "blog.naver.com",
+"name": "네이버블로그",
+"cat": "포털 서비스"
+},
+{
+"id": 14,
+"url": "section.cafe.naver.com",
+"name": "네이버카페",
+"cat": "포털 서비스"
+},
+{
+"id": 15,
+"url": "map.naver.com",
+"name": "네이버지도",
+"cat": "포털 서비스"
+},
+{
+"id": 16,
+"url": "finance.naver.com",
+"name": "네이버증권",
+"cat": "포털 서비스"
+},
+{
+"id": 17,
+"url": "shopping.naver.com",
+"name": "네이버쇼핑",
+"cat": "포털 서비스"
+},
+{
+"id": 18,
+"url": "comic.naver.com",
+"name": "네이버웹툰",
+"cat": "포털 서비스"
+},
+{
+"id": 19,
+"url": "sports.naver.com",
+"name": "네이버스포츠",
+"cat": "포털 서비스"
+},
+{
+"id": 20,
+"url": "dict.naver.com",
+"name": "네이버사전",
+"cat": "포털 서비스"
+},
+{
+"id": 21,
+"url": "kin.naver.com",
+"name": "지식iN",
+"cat": "포털 서비스"
+},
+{
+"id": 22,
+"url": "weather.naver.com",
+"name": "네이버날씨",
+"cat": "포털 서비스"
+},
+{
+"id": 23,
+"url": "tv.naver.com",
+"name": "네이버TV",
+"cat": "포털 서비스"
+},
+{
+"id": 24,
+"url": "chzzk.naver.com",
+"name": "치지직",
+"cat": "포털 서비스"
+},
+{
+"id": 25,
+"url": "papago.naver.com",
+"name": "파파고",
+"cat": "포털 서비스"
+},
+{
+"id": 26,
+"url": "terms.naver.com",
+"name": "지식백과",
+"cat": "포털 서비스"
+},
+{
+"id": 27,
+"url": "land.naver.com",
+"name": "네이버부동산",
+"cat": "포털 서비스"
+},
+{
+"id": 28,
+"url": "map.kakao.com",
+"name": "카카오맵",
+"cat": "포털 서비스"
+},
+{
+"id": 29,
+"url": "webtoon.kakao.com",
+"name": "카카오웹툰",
+"cat": "포털 서비스"
+},
+{
+"id": 30,
+"url": "page.kakao.com",
+"name": "카카오페이지",
+"cat": "포털 서비스"
+},
+{
+"id": 31,
+"url": "sports.daum.net",
+"name": "다음스포츠",
+"cat": "포털 서비스"
+},
+{
+"id": 32,
+"url": "cafe.daum.net",
+"name": "다음카페",
+"cat": "포털 서비스"
+},
+{
+"id": 33,
+"url": "translate.google.com",
+"name": "구글번역",
+"cat": "포털 서비스"
+},
+{
+"id": 34,
+"url": "google.com/maps",
+"name": "구글지도",
+"cat": "포털 서비스"
+},
+{
+"id": 35,
+"url": "chosun.com",
+"name": "조선일보",
+"cat": "종합 뉴스"
+},
+{
+"id": 36,
+"url": "joongang.co.kr",
+"name": "중앙일보",
+"cat": "종합 뉴스"
+},
+{
+"id": 37,
+"url": "donga.com",
+"name": "동아일보",
+"cat": "종합 뉴스"
+},
+{
+"id": 38,
+"url": "hani.co.kr",
+"name": "한겨레",
+"cat": "종합 뉴스"
+},
+{
+"id": 39,
+"url": "khan.co.kr",
+"name": "경향신문",
+"cat": "종합 뉴스"
+},
+{
+"id": 40,
+"url": "hankookilbo.com",
+"name": "한국일보",
+"cat": "종합 뉴스"
+},
+{
+"id": 41,
+"url": "seoul.co.kr",
+"name": "서울신문",
+"cat": "종합 뉴스"
+},
+{
+"id": 42,
+"url": "kmib.co.kr",
+"name": "국민일보",
+"cat": "종합 뉴스"
+},
+{
+"id": 43,
+"url": "segye.com",
+"name": "세계일보",
+"cat": "종합 뉴스"
+},
+{
+"id": 44,
+"url": "munhwa.com",
+"name": "문화일보",
+"cat": "종합 뉴스"
+},
+{
+"id": 45,
+"url": "yna.co.kr",
+"name": "연합뉴스",
+"cat": "종합 뉴스"
+},
+{
+"id": 46,
+"url": "newsis.com",
+"name": "뉴시스",
+"cat": "종합 뉴스"
+},
+{
+"id": 47,
+"url": "news1.kr",
+"name": "뉴스1",
+"cat": "종합 뉴스"
+},
+{
+"id": 48,
+"url": "nocutnews.co.kr",
+"name": "노컷뉴스",
+"cat": "종합 뉴스"
+},
+{
+"id": 49,
+"url": "ohmynews.com",
+"name": "오마이뉴스",
+"cat": "종합 뉴스"
+},
+{
+"id": 50,
+"url": "pressian.com",
+"name": "프레시안",
+"cat": "종합 뉴스"
+},
+{
+"id": 51,
+"url": "news.daum.net",
+"name": "다음뉴스",
+"cat": "종합 뉴스"
+},
+{
+"id": 52,
+"url": "news.nate.com",
+"name": "네이트뉴스",
+"cat": "종합 뉴스"
+},
+{
+"id": 53,
+"url": "dailian.co.kr",
+"name": "데일리안",
+"cat": "종합 뉴스"
+},
+{
+"id": 54,
+"url": "busan.com",
+"name": "부산일보",
+"cat": "종합 뉴스"
+},
+{
+"id": 55,
+"url": "kyeonggi.com",
+"name": "경기일보",
+"cat": "종합 뉴스"
+},
+{
+"id": 56,
+"url": "wikitree.co.kr",
+"name": "위키트리",
+"cat": "종합 뉴스"
+},
+{
+"id": 57,
+"url": "insight.co.kr",
+"name": "인사이트",
+"cat": "종합 뉴스"
+},
+{
+"id": 58,
+"url": "news.kbs.co.kr",
+"name": "KBS뉴스",
+"cat": "방송"
+},
+{
+"id": 59,
+"url": "kbs.co.kr",
+"name": "KBS",
+"cat": "방송"
+},
+{
+"id": 60,
+"url": "imnews.imbc.com",
+"name": "MBC뉴스",
+"cat": "방송"
+},
+{
+"id": 61,
+"url": "imbc.com",
+"name": "MBC",
+"cat": "방송"
+},
+{
+"id": 62,
+"url": "news.sbs.co.kr",
+"name": "SBS뉴스",
+"cat": "방송"
+},
+{
+"id": 63,
+"url": "sbs.co.kr",
+"name": "SBS",
+"cat": "방송"
+},
+{
+"id": 64,
+"url": "jtbc.co.kr",
+"name": "JTBC",
+"cat": "방송"
+},
+{
+"id": 65,
+"url": "news.jtbc.co.kr",
+"name": "JTBC뉴스",
+"cat": "방송"
+},
+{
+"id": 66,
+"url": "ytn.co.kr",
+"name": "YTN",
+"cat": "방송"
+},
+{
+"id": 67,
+"url": "yonhapnewstv.co.kr",
+"name": "연합뉴스TV",
+"cat": "방송"
+},
+{
+"id": 68,
+"url": "ichannela.com",
+"name": "채널A",
+"cat": "방송"
+},
+{
+"id": 69,
+"url": "tvchosun.com",
+"name": "TV조선",
+"cat": "방송"
+},
+{
+"id": 70,
+"url": "mbn.co.kr",
+"name": "MBN",
+"cat": "방송"
+},
+{
+"id": 71,
+"url": "ebs.co.kr",
+"name": "EBS",
+"cat": "방송"
+},
+{
+"id": 72,
+"url": "cbs.co.kr",
+"name": "CBS",
+"cat": "방송"
+},
+{
+"id": 73,
+"url": "mk.co.kr",
+"name": "매일경제",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 74,
+"url": "hankyung.com",
+"name": "한국경제",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 75,
+"url": "sedaily.com",
+"name": "서울경제",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 76,
+"url": "mt.co.kr",
+"name": "머니투데이",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 77,
+"url": "edaily.co.kr",
+"name": "이데일리",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 78,
+"url": "asiae.co.kr",
+"name": "아시아경제",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 79,
+"url": "fnnews.com",
+"name": "파이낸셜뉴스",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 80,
+"url": "heraldcorp.com",
+"name": "헤럴드경제",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 81,
+"url": "biz.chosun.com",
+"name": "조선비즈",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 82,
+"url": "etnews.com",
+"name": "전자신문",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 83,
+"url": "zdnet.co.kr",
+"name": "지디넷코리아",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 84,
+"url": "bloter.net",
+"name": "블로터",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 85,
+"url": "ddaily.co.kr",
+"name": "디지털데일리",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 86,
+"url": "itworld.co.kr",
+"name": "ITWorld",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 87,
+"url": "bodnara.co.kr",
+"name": "보드나라",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 88,
+"url": "news.hada.io",
+"name": "긱뉴스",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 89,
+"url": "yozm.wishket.com",
+"name": "요즘IT",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 90,
+"url": "sisain.co.kr",
+"name": "시사IN",
+"cat": "경제·IT 뉴스"
+},
+{
+"id": 91,
+"url": "sports.chosun.com",
+"name": "스포츠조선",
+"cat": "스포츠·연예"
+},
+{
+"id": 92,
+"url": "sportsseoul.com",
+"name": "스포츠서울",
+"cat": "스포츠·연예"
+},
+{
+"id": 93,
+"url": "isplus.com",
+"name": "일간스포츠",
+"cat": "스포츠·연예"
+},
+{
+"id": 94,
+"url": "osen.co.kr",
+"name": "OSEN",
+"cat": "스포츠·연예"
+},
+{
+"id": 95,
+"url": "xportsnews.com",
+"name": "엑스포츠뉴스",
+"cat": "스포츠·연예"
+},
+{
+"id": 96,
+"url": "dispatch.co.kr",
+"name": "디스패치",
+"cat": "스포츠·연예"
+},
+{
+"id": 97,
+"url": "koreabaseball.com",
+"name": "KBO",
+"cat": "스포츠·연예"
+},
+{
+"id": 98,
+"url": "kleague.com",
+"name": "K리그",
+"cat": "스포츠·연예"
+},
+{
+"id": 99,
+"url": "spotvnow.co.kr",
+"name": "스포티비나우",
+"cat": "스포츠·연예"
+},
+{
+"id": 100,
+"url": "goal.com/kr",
+"name": "골닷컴",
+"cat": "스포츠·연예"
+},
+{
+"id": 101,
+"url": "dcinside.com",
+"name": "디시인사이드",
+"cat": "커뮤니티"
+},
+{
+"id": 102,
+"url": "gall.dcinside.com",
+"name": "디시갤러리",
+"cat": "커뮤니티"
+},
+{
+"id": 103,
+"url": "fmkorea.com",
+"name": "에펨코리아",
+"cat": "커뮤니티"
+},
+{
+"id": 104,
+"url": "clien.net",
+"name": "클리앙",
+"cat": "커뮤니티"
+},
+{
+"id": 105,
+"url": "ruliweb.com",
+"name": "루리웹",
+"cat": "커뮤니티"
+},
+{
+"id": 106,
+"url": "bobaedream.co.kr",
+"name": "보배드림",
+"cat": "커뮤니티"
+},
+{
+"id": 107,
+"url": "ppomppu.co.kr",
+"name": "뽐뿌",
+"cat": "커뮤니티"
+},
+{
+"id": 108,
+"url": "theqoo.net",
+"name": "더쿠",
+"cat": "커뮤니티"
+},
+{
+"id": 109,
+"url": "mlbpark.donga.com",
+"name": "엠엘비파크",
+"cat": "커뮤니티"
+},
+{
+"id": 110,
+"url": "inven.co.kr",
+"name": "인벤",
+"cat": "커뮤니티"
+},
+{
+"id": 111,
+"url": "todayhumor.co.kr",
+"name": "오늘의유머",
+"cat": "커뮤니티"
+},
+{
+"id": 112,
+"url": "humoruniv.com",
+"name": "웃긴대학",
+"cat": "커뮤니티"
+},
+{
+"id": 113,
+"url": "82cook.com",
+"name": "82쿡",
+"cat": "커뮤니티"
+},
+{
+"id": 114,
+"url": "pann.nate.com",
+"name": "네이트판",
+"cat": "커뮤니티"
+},
+{
+"id": 115,
+"url": "slrclub.com",
+"name": "SLR클럽",
+"cat": "커뮤니티"
+},
+{
+"id": 116,
+"url": "quasarzone.com",
+"name": "퀘이사존",
+"cat": "커뮤니티"
+},
+{
+"id": 117,
+"url": "coolenjoy.net",
+"name": "쿨엔조이",
+"cat": "커뮤니티"
+},
+{
+"id": 118,
+"url": "meeco.kr",
+"name": "미코",
+"cat": "커뮤니티"
+},
+{
+"id": 119,
+"url": "instiz.net",
+"name": "인스티즈",
+"cat": "커뮤니티"
+},
+{
+"id": 120,
+"url": "arca.live",
+"name": "아카라이브",
+"cat": "커뮤니티"
+},
+{
+"id": 121,
+"url": "damoang.net",
+"name": "다모앙",
+"cat": "커뮤니티"
+},
+{
+"id": 122,
+"url": "dogdrip.net",
+"name": "개드립",
+"cat": "커뮤니티"
+},
+{
+"id": 123,
+"url": "blind.com/kr",
+"name": "블라인드",
+"cat": "커뮤니티"
+},
+{
+"id": 124,
+"url": "okky.kr",
+"name": "OKKY",
+"cat": "커뮤니티"
+},
+{
+"id": 125,
+"url": "dvdprime.com",
+"name": "DVD프라임",
+"cat": "커뮤니티"
+},
+{
+"id": 126,
+"url": "namu.wiki",
+"name": "나무위키",
+"cat": "블로그·백과"
+},
+{
+"id": 127,
+"url": "ko.wikipedia.org",
+"name": "위키백과",
+"cat": "블로그·백과"
+},
+{
+"id": 128,
+"url": "en.wikipedia.org",
+"name": "Wikipedia",
+"cat": "블로그·백과"
+},
+{
+"id": 129,
+"url": "tistory.com",
+"name": "티스토리",
+"cat": "블로그·백과"
+},
+{
+"id": 130,
+"url": "brunch.co.kr",
+"name": "브런치",
+"cat": "블로그·백과"
+},
+{
+"id": 131,
+"url": "velog.io",
+"name": "벨로그",
+"cat": "블로그·백과"
+},
+{
+"id": 132,
+"url": "medium.com",
+"name": "미디엄",
+"cat": "블로그·백과"
+},
+{
+"id": 133,
+"url": "wordpress.com",
+"name": "워드프레스",
+"cat": "블로그·백과"
+},
+{
+"id": 134,
+"url": "coupang.com",
+"name": "쿠팡",
+"cat": "쇼핑"
+},
+{
+"id": 135,
+"url": "gmarket.co.kr",
+"name": "G마켓",
+"cat": "쇼핑"
+},
+{
+"id": 136,
+"url": "auction.co.kr",
+"name": "옥션",
+"cat": "쇼핑"
+},
+{
+"id": 137,
+"url": "11st.co.kr",
+"name": "11번가",
+"cat": "쇼핑"
+},
+{
+"id": 138,
+"url": "ssg.com",
+"name": "SSG닷컴",
+"cat": "쇼핑"
+},
+{
+"id": 139,
+"url": "lotteon.com",
+"name": "롯데온",
+"cat": "쇼핑"
+},
+{
+"id": 140,
+"url": "kurly.com",
+"name": "컬리",
+"cat": "쇼핑"
+},
+{
+"id": 141,
+"url": "musinsa.com",
+"name": "무신사",
+"cat": "쇼핑"
+},
+{
+"id": 142,
+"url": "oliveyoung.co.kr",
+"name": "올리브영",
+"cat": "쇼핑"
+},
+{
+"id": 143,
+"url": "danawa.com",
+"name": "다나와",
+"cat": "쇼핑"
+},
+{
+"id": 144,
+"url": "enuri.com",
+"name": "에누리",
+"cat": "쇼핑"
+},
+{
+"id": 145,
+"url": "ohou.se",
+"name": "오늘의집",
+"cat": "쇼핑"
+},
+{
+"id": 146,
+"url": "zigzag.kr",
+"name": "지그재그",
+"cat": "쇼핑"
+},
+{
+"id": 147,
+"url": "29cm.co.kr",
+"name": "29CM",
+"cat": "쇼핑"
+},
+{
+"id": 148,
+"url": "daangn.com/kr",
+"name": "당근",
+"cat": "쇼핑"
+},
+{
+"id": 149,
+"url": "bunjang.co.kr",
+"name": "번개장터",
+"cat": "쇼핑"
+},
+{
+"id": 150,
+"url": "joongna.com",
+"name": "중고나라",
+"cat": "쇼핑"
+},
+{
+"id": 151,
+"url": "gsshop.com",
+"name": "GS샵",
+"cat": "쇼핑"
+},
+{
+"id": 152,
+"url": "cjonstyle.com",
+"name": "CJ온스타일",
+"cat": "쇼핑"
+},
+{
+"id": 153,
+"url": "hmall.com",
+"name": "현대H몰",
+"cat": "쇼핑"
+},
+{
+"id": 154,
+"url": "e-himart.co.kr",
+"name": "롯데하이마트",
+"cat": "쇼핑"
+},
+{
+"id": 155,
+"url": "homeplus.co.kr",
+"name": "홈플러스",
+"cat": "쇼핑"
+},
+{
+"id": 156,
+"url": "ikea.com/kr/ko",
+"name": "이케아",
+"cat": "쇼핑"
+},
+{
+"id": 157,
+"url": "costco.co.kr",
+"name": "코스트코",
+"cat": "쇼핑"
+},
+{
+"id": 158,
+"url": "amazon.com",
+"name": "아마존",
+"cat": "쇼핑"
+},
+{
+"id": 159,
+"url": "ko.aliexpress.com",
+"name": "알리익스프레스",
+"cat": "쇼핑"
+},
+{
+"id": 160,
+"url": "ebay.com",
+"name": "이베이",
+"cat": "쇼핑"
+},
+{
+"id": 161,
+"url": "temu.com/kr",
+"name": "테무",
+"cat": "쇼핑"
+},
+{
+"id": 162,
+"url": "kbstar.com",
+"name": "KB국민은행",
+"cat": "은행·금융"
+},
+{
+"id": 163,
+"url": "shinhan.com",
+"name": "신한은행",
+"cat": "은행·금융"
+},
+{
+"id": 164,
+"url": "wooribank.com",
+"name": "우리은행",
+"cat": "은행·금융"
+},
+{
+"id": 165,
+"url": "kebhana.com",
+"name": "하나은행",
+"cat": "은행·금융"
+},
+{
+"id": 166,
+"url": "nhbank.com",
+"name": "NH농협은행",
+"cat": "은행·금융"
+},
+{
+"id": 167,
+"url": "ibk.co.kr",
+"name": "IBK기업은행",
+"cat": "은행·금융"
+},
+{
+"id": 168,
+"url": "kakaobank.com",
+"name": "카카오뱅크",
+"cat": "은행·금융"
+},
+{
+"id": 169,
+"url": "toss.im",
+"name": "토스",
+"cat": "은행·금융"
+},
+{
+"id": 170,
+"url": "kbcard.com",
+"name": "KB국민카드",
+"cat": "은행·금융"
+},
+{
+"id": 171,
+"url": "shinhancard.com",
+"name": "신한카드",
+"cat": "은행·금융"
+},
+{
+"id": 172,
+"url": "samsungcard.com",
+"name": "삼성카드",
+"cat": "은행·금융"
+},
+{
+"id": 173,
+"url": "hyundaicard.com",
+"name": "현대카드",
+"cat": "은행·금융"
+},
+{
+"id": 174,
+"url": "upbit.com",
+"name": "업비트",
+"cat": "은행·금융"
+},
+{
+"id": 175,
+"url": "bithumb.com",
+"name": "빗썸",
+"cat": "은행·금융"
+},
+{
+"id": 176,
+"url": "krx.co.kr",
+"name": "한국거래소",
+"cat": "은행·금융"
+},
+{
+"id": 177,
+"url": "investing.com",
+"name": "인베스팅",
+"cat": "은행·금융"
+},
+{
+"id": 178,
+"url": "kr.tradingview.com",
+"name": "트레이딩뷰",
+"cat": "은행·금융"
+},
+{
+"id": 179,
+"url": "finance.yahoo.com",
+"name": "야후파이낸스",
+"cat": "은행·금융"
+},
+{
+"id": 180,
+"url": "gov.kr",
+"name": "정부24",
+"cat": "공공·정부"
+},
+{
+"id": 181,
+"url": "hometax.go.kr",
+"name": "홈택스",
+"cat": "공공·정부"
+},
+{
+"id": 182,
+"url": "nhis.or.kr",
+"name": "건강보험공단",
+"cat": "공공·정부"
+},
+{
+"id": 183,
+"url": "nps.or.kr",
+"name": "국민연금",
+"cat": "공공·정부"
+},
+{
+"id": 184,
+"url": "korea.kr",
+"name": "정책브리핑",
+"cat": "공공·정부"
+},
+{
+"id": 185,
+"url": "weather.go.kr",
+"name": "기상청",
+"cat": "공공·정부"
+},
+{
+"id": 186,
+"url": "airkorea.or.kr",
+"name": "에어코리아",
+"cat": "공공·정부"
+},
+{
+"id": 187,
+"url": "epeople.go.kr",
+"name": "국민신문고",
+"cat": "공공·정부"
+},
+{
+"id": 188,
+"url": "law.go.kr",
+"name": "법령정보",
+"cat": "공공·정부"
+},
+{
+"id": 189,
+"url": "safekorea.go.kr",
+"name": "국민재난안전포털",
+"cat": "공공·정부"
+},
+{
+"id": 190,
+"url": "efine.go.kr",
+"name": "이파인",
+"cat": "공공·정부"
+},
+{
+"id": 191,
+"url": "wetax.go.kr",
+"name": "위택스",
+"cat": "공공·정부"
+},
+{
+"id": 192,
+"url": "scourt.go.kr",
+"name": "대법원",
+"cat": "공공·정부"
+},
+{
+"id": 193,
+"url": "president.go.kr",
+"name": "대통령실",
+"cat": "공공·정부"
+},
+{
+"id": 194,
+"url": "seoul.go.kr",
+"name": "서울시",
+"cat": "공공·정부"
+},
+{
+"id": 195,
+"url": "kosis.kr",
+"name": "국가통계포털",
+"cat": "공공·정부"
+},
+{
+"id": 196,
+"url": "data.go.kr",
+"name": "공공데이터포털",
+"cat": "공공·정부"
+},
+{
+"id": 197,
+"url": "g2b.go.kr",
+"name": "나라장터",
+"cat": "공공·정부"
+},
+{
+"id": 198,
+"url": "letskorail.com",
+"name": "코레일",
+"cat": "교통·여행"
+},
+{
+"id": 199,
+"url": "srail.kr",
+"name": "SRT",
+"cat": "교통·여행"
+},
+{
+"id": 200,
+"url": "koreanair.com",
+"name": "대한항공",
+"cat": "교통·여행"
+},
+{
+"id": 201,
+"url": "flyasiana.com",
+"name": "아시아나",
+"cat": "교통·여행"
+},
+{
+"id": 202,
+"url": "jejuair.net",
+"name": "제주항공",
+"cat": "교통·여행"
+},
+{
+"id": 203,
+"url": "yanolja.com",
+"name": "야놀자",
+"cat": "교통·여행"
+},
+{
+"id": 204,
+"url": "goodchoice.kr",
+"name": "여기어때",
+"cat": "교통·여행"
+},
+{
+"id": 205,
+"url": "agoda.com/ko-kr",
+"name": "아고다",
+"cat": "교통·여행"
+},
+{
+"id": 206,
+"url": "booking.com",
+"name": "부킹닷컴",
+"cat": "교통·여행"
+},
+{
+"id": 207,
+"url": "airbnb.co.kr",
+"name": "에어비앤비",
+"cat": "교통·여행"
+},
+{
+"id": 208,
+"url": "skyscanner.co.kr",
+"name": "스카이스캐너",
+"cat": "교통·여행"
+},
+{
+"id": 209,
+"url": "hanatour.com",
+"name": "하나투어",
+"cat": "교통·여행"
+},
+{
+"id": 210,
+"url": "modetour.com",
+"name": "모두투어",
+"cat": "교통·여행"
+},
+{
+"id": 211,
+"url": "trip.com",
+"name": "트립닷컴",
+"cat": "교통·여행"
+},
+{
+"id": 212,
+"url": "tripadvisor.co.kr",
+"name": "트립어드바이저",
+"cat": "교통·여행"
+},
+{
+"id": 213,
+"url": "kobus.co.kr",
+"name": "고속버스",
+"cat": "교통·여행"
+},
+{
+"id": 214,
+"url": "visitkorea.or.kr",
+"name": "대한민국구석구석",
+"cat": "교통·여행"
+},
+{
+"id": 215,
+"url": "ex.co.kr",
+"name": "한국도로공사",
+"cat": "교통·여행"
+},
+{
+"id": 216,
+"url": "netflix.com/kr",
+"name": "넷플릭스",
+"cat": "영상·음악·게임"
+},
+{
+"id": 217,
+"url": "tving.com",
+"name": "티빙",
+"cat": "영상·음악·게임"
+},
+{
+"id": 218,
+"url": "wavve.com",
+"name": "웨이브",
+"cat": "영상·음악·게임"
+},
+{
+"id": 219,
+"url": "watcha.com",
+"name": "왓챠",
+"cat": "영상·음악·게임"
+},
+{
+"id": 220,
+"url": "coupangplay.com",
+"name": "쿠팡플레이",
+"cat": "영상·음악·게임"
+},
+{
+"id": 221,
+"url": "disneyplus.com/ko-kr",
+"name": "디즈니+",
+"cat": "영상·음악·게임"
+},
+{
+"id": 222,
+"url": "laftel.net",
+"name": "라프텔",
+"cat": "영상·음악·게임"
+},
+{
+"id": 223,
+"url": "sooplive.co.kr",
+"name": "SOOP",
+"cat": "영상·음악·게임"
+},
+{
+"id": 224,
+"url": "twitch.tv",
+"name": "트위치",
+"cat": "영상·음악·게임"
+},
+{
+"id": 225,
+"url": "vimeo.com",
+"name": "비메오",
+"cat": "영상·음악·게임"
+},
+{
+"id": 226,
+"url": "dailymotion.com",
+"name": "데일리모션",
+"cat": "영상·음악·게임"
+},
+{
+"id": 227,
+"url": "melon.com",
+"name": "멜론",
+"cat": "영상·음악·게임"
+},
+{
+"id": 228,
+"url": "genie.co.kr",
+"name": "지니뮤직",
+"cat": "영상·음악·게임"
+},
+{
+"id": 229,
+"url": "bugs.co.kr",
+"name": "벅스",
+"cat": "영상·음악·게임"
+},
+{
+"id": 230,
+"url": "music.apple.com/kr",
+"name": "애플뮤직",
+"cat": "영상·음악·게임"
+},
+{
+"id": 231,
+"url": "open.spotify.com",
+"name": "스포티파이",
+"cat": "영상·음악·게임"
+},
+{
+"id": 232,
+"url": "soundcloud.com",
+"name": "사운드클라우드",
+"cat": "영상·음악·게임"
+},
+{
+"id": 233,
+"url": "cgv.co.kr",
+"name": "CGV",
+"cat": "영상·음악·게임"
+},
+{
+"id": 234,
+"url": "megabox.co.kr",
+"name": "메가박스",
+"cat": "영상·음악·게임"
+},
+{
+"id": 235,
+"url": "lottecinema.co.kr",
+"name": "롯데시네마",
+"cat": "영상·음악·게임"
+},
+{
+"id": 236,
+"url": "imdb.com",
+"name": "IMDb",
+"cat": "영상·음악·게임"
+},
+{
+"id": 237,
+"url": "store.steampowered.com",
+"name": "스팀",
+"cat": "영상·음악·게임"
+},
+{
+"id": 238,
+"url": "nexon.com",
+"name": "넥슨",
+"cat": "영상·음악·게임"
+},
+{
+"id": 239,
+"url": "plaync.com",
+"name": "엔씨",
+"cat": "영상·음악·게임"
+},
+{
+"id": 240,
+"url": "leagueoflegends.com/ko-kr",
+"name": "롤",
+"cat": "영상·음악·게임"
+},
+{
+"id": 241,
+"url": "op.gg",
+"name": "OPGG",
+"cat": "영상·음악·게임"
+},
+{
+"id": 242,
+"url": "kyobobook.co.kr",
+"name": "교보문고",
+"cat": "교육·도서·취업"
+},
+{
+"id": 243,
+"url": "yes24.com",
+"name": "예스24",
+"cat": "교육·도서·취업"
+},
+{
+"id": 244,
+"url": "aladin.co.kr",
+"name": "알라딘",
+"cat": "교육·도서·취업"
+},
+{
+"id": 245,
+"url": "ridibooks.com",
+"name": "리디",
+"cat": "교육·도서·취업"
+},
+{
+"id": 246,
+"url": "millie.co.kr",
+"name": "밀리의서재",
+"cat": "교육·도서·취업"
+},
+{
+"id": 247,
+"url": "megastudy.net",
+"name": "메가스터디",
+"cat": "교육·도서·취업"
+},
+{
+"id": 248,
+"url": "inflearn.com",
+"name": "인프런",
+"cat": "교육·도서·취업"
+},
+{
+"id": 249,
+"url": "class101.net",
+"name": "클래스101",
+"cat": "교육·도서·취업"
+},
+{
+"id": 250,
+"url": "saramin.co.kr",
+"name": "사람인",
+"cat": "교육·도서·취업"
+},
+{
+"id": 251,
+"url": "jobkorea.co.kr",
+"name": "잡코리아",
+"cat": "교육·도서·취업"
+},
+{
+"id": 252,
+"url": "wanted.co.kr",
+"name": "원티드",
+"cat": "교육·도서·취업"
+},
+{
+"id": 253,
+"url": "ted.com",
+"name": "TED",
+"cat": "교육·도서·취업"
+},
+{
+"id": 254,
+"url": "zigbang.com",
+"name": "직방",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 255,
+"url": "hogangnono.com",
+"name": "호갱노노",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 256,
+"url": "kbland.kr",
+"name": "KB부동산",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 257,
+"url": "10000recipe.com",
+"name": "만개의레시피",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 258,
+"url": "encar.com",
+"name": "엔카",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 259,
+"url": "kcar.com",
+"name": "케이카",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 260,
+"url": "samsung.com/sec",
+"name": "삼성전자",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 261,
+"url": "lge.co.kr",
+"name": "LG전자",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 262,
+"url": "hyundai.com/kr/ko",
+"name": "현대자동차",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 263,
+"url": "kia.com/kr",
+"name": "기아",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 264,
+"url": "tworld.co.kr",
+"name": "T월드",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 265,
+"url": "kt.com",
+"name": "KT",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 266,
+"url": "lguplus.com",
+"name": "LG유플러스",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 267,
+"url": "cjlogistics.com",
+"name": "CJ대한통운",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 268,
+"url": "epost.go.kr",
+"name": "우체국",
+"cat": "생활·부동산·기업"
+},
+{
+"id": 269,
+"url": "cnn.com",
+"name": "CNN",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 270,
+"url": "bbc.com",
+"name": "BBC",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 271,
+"url": "bbc.com/korean",
+"name": "BBC코리아",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 272,
+"url": "nytimes.com",
+"name": "뉴욕타임스",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 273,
+"url": "theguardian.com",
+"name": "가디언",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 274,
+"url": "reuters.com",
+"name": "로이터",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 275,
+"url": "bloomberg.com",
+"name": "블룸버그",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 276,
+"url": "reddit.com",
+"name": "레딧",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 277,
+"url": "x.com",
+"name": "엑스",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 278,
+"url": "instagram.com",
+"name": "인스타그램",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 279,
+"url": "facebook.com",
+"name": "페이스북",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 280,
+"url": "pinterest.co.kr",
+"name": "핀터레스트",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 281,
+"url": "tiktok.com",
+"name": "틱톡",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 282,
+"url": "linkedin.com",
+"name": "링크드인",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 283,
+"url": "quora.com",
+"name": "쿼라",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 284,
+"url": "theverge.com",
+"name": "더버지",
+"cat": "해외 뉴스·커뮤니티"
+},
+{
+"id": 285,
+"url": "apple.com/kr",
+"name": "애플",
+"cat": "IT·개발·도구"
+},
+{
+"id": 286,
+"url": "microsoft.com/ko-kr",
+"name": "마이크로소프트",
+"cat": "IT·개발·도구"
+},
+{
+"id": 287,
+"url": "github.com",
+"name": "깃허브",
+"cat": "IT·개발·도구"
+},
+{
+"id": 288,
+"url": "stackoverflow.com",
+"name": "스택오버플로",
+"cat": "IT·개발·도구"
+},
+{
+"id": 289,
+"url": "chatgpt.com",
+"name": "챗GPT",
+"cat": "IT·개발·도구"
+},
+{
+"id": 290,
+"url": "claude.ai",
+"name": "클로드",
+"cat": "IT·개발·도구"
+},
+{
+"id": 291,
+"url": "gemini.google.com",
+"name": "제미나이",
+"cat": "IT·개발·도구"
+},
+{
+"id": 292,
+"url": "notion.com/ko",
+"name": "노션",
+"cat": "IT·개발·도구"
+},
+{
+"id": 293,
+"url": "figma.com",
+"name": "피그마",
+"cat": "IT·개발·도구"
+},
+{
+"id": 294,
+"url": "canva.com/ko_kr",
+"name": "캔바",
+"cat": "IT·개발·도구"
+},
+{
+"id": 295,
+"url": "developer.mozilla.org/ko",
+"name": "MDN",
+"cat": "IT·개발·도구"
+},
+{
+"id": 296,
+"url": "9to5mac.com",
+"name": "9to5Mac",
+"cat": "IT·개발·도구"
+},
+{
+"id": 297,
+"url": "macrumors.com",
+"name": "맥루머스",
+"cat": "IT·개발·도구"
+},
+{
+"id": 298,
+"url": "speedtest.net",
+"name": "스피드테스트",
+"cat": "IT·개발·도구"
+},
+{
+"id": 299,
+"url": "synology.com/ko-kr",
+"name": "시놀로지",
+"cat": "IT·개발·도구"
+},
+{
+"id": 300,
+"url": "archive.org",
+"name": "인터넷아카이브",
+"cat": "IT·개발·도구"
+}
+]

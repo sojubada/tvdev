@@ -1,0 +1,96 @@
+# tvOS Browser(TV-safari) 사이트 점검. 이 가지에서 run.json 을 고쳐 올리면 돈다. 앱 저장소는 읽기만 한다.
+name: tvsafari-sites
+on:
+  push:
+    branches: [suite/tvsafari-sites]
+    paths: [suites/tvsafari/run.json]
+permissions: {contents: read}
+concurrency: {group: tvsafari-sites, cancel-in-progress: true}
+env: {XCODE: /Applications/Xcode_26.3.app}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'P'
+          import json, re
+          c = json.load(open("suites/tvsafari/run.json"))
+          assert re.fullmatch(r"[\d,-]+", c["ids"]) and re.fullmatch(r"[\w./-]+", c.get("ref", "main"))
+          print("ids=" + c["ids"]); print("shards=%d" % c["shards"]); print("list=" + json.dumps(list(range(c["shards"]))))
+          print("control=" + str(bool(c.get("control"))).lower()); print("ref=" + c.get("ref", "main"))
+          P
+  build:
+    needs: plan
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {repository: sojubada/TV-safari, ref: "${{ needs.plan.outputs.ref }}", path: target, persist-credentials: false}
+      - name: 시험 코드를 앱 사본에 붙이기
+        run: |
+          git -C target log -1 --format='%H %s' | tee app-commit.txt
+          cp suites/tvsafari/app/SiteSurvey.m target/Orbrisa/
+          echo '#import "SiteSurvey.m"' >> target/Orbrisa/main.m
+      - run: sudo xcode-select -s "$XCODE" && xcodebuild -version
+      - env: {DIR: target, SCHEME: Orbrisa}
+        run: bash tools/build.sh sim
+      - run: tar czf app.tgz -C "$(dirname "$(cat app-path.txt)")" "$(basename "$(cat app-path.txt)")"
+      - uses: actions/upload-artifact@v4
+        with: {name: app, path: "app.tgz\napp-commit.txt"}
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: {name: r-build, path: build.log}
+  survey:
+    needs: [plan, build]
+    runs-on: macos-15
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: {shard: "${{ fromJSON(needs.plan.outputs.list) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: app}
+      - run: |
+          tar xzf app.tgz
+          sudo xcode-select -s "$XCODE"
+          python3 -m venv .venv && .venv/bin/pip install -q pillow
+          xcrun simctl list runtimes | grep -q "tvOS 16.4" || xcodebuild -downloadPlatform tvOS -buildVersion 16.4
+      - env: {IDS: "${{ needs.plan.outputs.ids }}", N: "${{ needs.plan.outputs.shards }}", I: "${{ matrix.shard }}"}
+        run: .venv/bin/python -u suites/tvsafari/survey.py --app Orbrisa.app --ids "$IDS" --shards "$N" --shard "$I" --out out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "r-shard${{ matrix.shard }}", path: out}
+  control:
+    needs: plan
+    if: needs.plan.outputs.control == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q playwright && playwright install --with-deps webkit > /dev/null
+          sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+      - env: {IDS: "${{ needs.plan.outputs.ids }}"}
+        run: python3 -u suites/tvsafari/control.py "$IDS"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: r-control, path: control}
+  results:
+    if: always()
+    needs: [build, survey, control]
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {pattern: "r-*", path: r}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd r && git init -q && git add -A
+          git -c user.name=tvdev -c user.email=tvdev@users.noreply.github.com commit -qm "사이트 점검 결과 $GITHUB_RUN_ID"
+          git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/suite-results/sites-$GITHUB_RUN_ID"
