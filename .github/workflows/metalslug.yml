@@ -1,0 +1,45 @@
+name: metalslug
+on: {push: {branches: [suite/metalslug]}}
+permissions: {contents: read}
+concurrency: {group: metalslug, cancel-in-progress: true}
+jobs:
+  sim:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: echo "ref=$(python3 -c 'import json;print(json.load(open("suites/metalslug/run.json"))["ref"])')" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with: {repository: sojubada/metalslug4tvOS, ref: "${{ steps.r.outputs.ref }}", path: target, persist-credentials: false}
+      - run: |
+          sudo xcode-select -s /Applications/Xcode_16.4.app
+          brew install -q xcodegen
+          python3 -m venv .venv && .venv/bin/pip install -q pillow
+          xcrun simctl list runtimes | grep -q "tvOS 16.4" || xcodebuild -downloadPlatform tvOS -buildVersion 16.4
+          cp suites/metalslug/app/* target/platforms/tvos/
+          grep -q '16.6' target/platforms/tvos/project.yml && sed -i '' 's/"16.6"/"16.0"/' target/platforms/tvos/project.yml
+          DIR=target/platforms/tvos SCHEME=MetalSlugOriginal bash tools/build.sh sim
+          grep -E 'warning:' build.log | sort -u > warnings.txt || true
+      - run: mkdir -p out && .venv/bin/python -u suites/metalslug/play.py --app "$(cat app-path.txt)" --out out --run suites/metalslug/run.json 2>&1 | tee out/play.txt
+      - if: always()
+        run: |
+          (cd probe && xcodegen generate -q)
+          .venv/bin/python tools/tvsim.py --app "$(cat app-path.txt)" --config apps/metalslug.json --probe probe/TVProbe.xcodeproj --out out/remote --runtime 16.4 || true
+          sips -Z 960 out/remote/*.png >/dev/null; cp warnings.txt build.log out/ || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: sim, path: out}
+  results:
+    if: always()
+    needs: sim
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: sim, path: r}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd r && git init -q && git add -A
+          git -c user.name=tvdev -c user.email=tvdev@users.noreply.github.com commit -qm "메탈슬러그 시험 결과 $GITHUB_RUN_ID"
+          git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/suite-results/metalslug-$GITHUB_RUN_ID"

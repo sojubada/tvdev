@@ -1,0 +1,10 @@
+[
+ {"name": "시작 화면", "wait": 3, "shot": "r01-start"},
+ {"name": "리모컨 오른쪽 길게", "press": "right", "hold": 2.0, "shot": "r02-right"},
+ {"name": "리모컨 위", "press": "up", "shot": "r03-up"},
+ {"name": "리모컨 선택", "press": "select", "times": 3, "shot": "r04-select"},
+ {"name": "재생/일시정지", "press": "playPause", "wait": 1, "shot": "r05-pause"},
+ {"name": "다시 재생", "press": "playPause", "wait": 1, "shot": "r06-resume"},
+ {"name": "배경 전환", "background": 4, "wait": 1, "shot": "r07-back"},
+ {"name": "무작위 입력", "random": 40, "seed": 4, "shot": "r08-random"}
+]

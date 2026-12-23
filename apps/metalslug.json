@@ -1,0 +1,2 @@
+{"repo": "sojubada/metalslug4tvOS", "ref": "main", "path": "platforms/tvos", "scheme": "MetalSlugOriginal", "scenario": "scenarios/metalslug.json",
+ "collect": "Documents/DiagLog/*"}

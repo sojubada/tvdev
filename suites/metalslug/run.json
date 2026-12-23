@@ -1,0 +1,6 @@
+{"ref": "main", "sessions": [
+ {"name": "play", "args": ["-bot", "play"], "seconds": 60},
+ {"name": "god", "args": ["-bot", "play", "-god", "YES"], "seconds": 110},
+ {"name": "walk", "args": ["-bot", "walk", "-god", "YES"], "seconds": 40},
+ {"name": "pause", "args": ["-bot", "pause"], "seconds": 12}
+]}
