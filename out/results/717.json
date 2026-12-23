@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'사각형 속성' 창 열기 563ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "그림자·투명도 적용 671ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "그림자·투명도: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "그림자=4"
+    },
+    {
+      "ok" : true,
+      "text" : "그림자 색=#7F7F7F"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3998,
+  "n" : 717,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 120,
+      "ms" : 563,
+      "name" : "'사각형 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 150,
+      "ms" : 671,
+      "name" : "그림자·투명도 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 133MB · ⚠︎ 사각형 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

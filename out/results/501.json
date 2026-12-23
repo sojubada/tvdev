@@ -1,0 +1,58 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "작업 창 열기 136ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "스타일 23줄: 바탕글, 본문, 개요 1, 개요 2"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 자리 1920→1480"
+    },
+    {
+      "ok" : true,
+      "text" : "스타일 적용 243ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 스타일 번호 2"
+    },
+    {
+      "ok" : true,
+      "text" : "작업 창 닫기 55ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "닫은 뒤 폭=1920.0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2397,
+  "n" : 501,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 63,
+      "ms" : 136,
+      "name" : "작업 창 열기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 63,
+      "ms" : 243,
+      "name" : "스타일 적용"
+    },
+    {
+      "limit" : 700,
+      "mb" : 63,
+      "ms" : 55,
+      "name" : "작업 창 닫기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 63MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

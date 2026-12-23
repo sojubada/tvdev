@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'사용자 단축키' 창 열기 547ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "정한 키 245ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "굵게=true"
+    },
+    {
+      "ok" : true,
+      "text" : "· [\"Ctrl+Alt+9\": \"CH-03\"]"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3759,
+  "n" : 743,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 98,
+      "ms" : 547,
+      "name" : "'사용자 단축키' 창 열기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 105,
+      "ms" : 245,
+      "name" : "정한 키"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 97MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

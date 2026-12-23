@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "블록 정렬 74ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "네 칸=[\"right\", \"right\", \"right\", \"right\"]"
+    },
+    {
+      "ok" : true,
+      "text" : "블록 밖은 그대로"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1499,
+  "n" : 527,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 78,
+      "ms" : 74,
+      "name" : "블록 정렬"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 80MB · 칸 C3 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

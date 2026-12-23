@@ -1,0 +1,45 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "위에 추가 뒤 칸 수=12"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿은 원래 칸=abc ABC"
+    },
+    {
+      "ok" : true,
+      "text" : "원래 칸의 줄 번호=2"
+    },
+    {
+      "ok" : true,
+      "text" : "새 칸은 빔="
+    },
+    {
+      "ok" : true,
+      "text" : "아래에 추가 뒤 칸 수=15"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿은 원래 칸=abc ABC"
+    },
+    {
+      "ok" : true,
+      "text" : "원래 칸의 줄 번호=2"
+    },
+    {
+      "ok" : true,
+      "text" : "새 칸은 빔="
+    }
+  ],
+  "hold" : "",
+  "ms" : 6143,
+  "n" : 73,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 34MB · 칸 B3 · ⚠︎ 아래에 줄 추가 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

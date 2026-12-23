@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "고친 글이 들어감"
+    },
+    {
+      "ok" : true,
+      "text" : "저장본에는 고친 글이 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "원본 .hwp 바이트=18432 bytes"
+    },
+    {
+      "ok" : true,
+      "text" : "다시 연 원본의 글=\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2927,
+  "n" : 45,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: form.hwp · 쪽 1\/1 · HWP5 · 33MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

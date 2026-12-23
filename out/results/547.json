@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "메모 넣기 799ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "메모=고칠 곳"
+    },
+    {
+      "ok" : true,
+      "text" : "본문 표시"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3160,
+  "n" : 547,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 89,
+      "ms" : 799,
+      "name" : "메모 넣기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 72MB · ⚠︎ 메모를 넣었습니다 · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

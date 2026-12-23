@@ -1,0 +1,33 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "처음 쪽 수=1"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 수 2"
+    },
+    {
+      "ok" : true,
+      "text" : "보이는 쪽=2"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 쪽=2"
+    },
+    {
+      "ok" : true,
+      "text" : "다음 쪽에서 이어 입력"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1416,
+  "n" : 26,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 2\/2 · HWPX · 31MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,33 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "구분 끔: 모두 2곳"
+    },
+    {
+      "ok" : true,
+      "text" : "단추가 '켬'으로"
+    },
+    {
+      "ok" : true,
+      "text" : "구분 켬: 모두 1곳"
+    },
+    {
+      "ok" : true,
+      "text" : "고른 글=ABC"
+    },
+    {
+      "ok" : true,
+      "text" : "다시 찾아도 'ABC' 자리=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 4, cellPath: [])"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6135,
+  "n" : 109,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 50MB · ⚠︎ 찾음 · 모두 1곳 · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

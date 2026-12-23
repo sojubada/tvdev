@@ -1,0 +1,25 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "넘긴 쪽=5"
+    },
+    {
+      "ok" : true,
+      "text" : "닫음"
+    },
+    {
+      "ok" : true,
+      "text" : "다시 열린 쪽=5"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3368,
+  "n" : 118,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 5\/8 · HWPX · 37MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

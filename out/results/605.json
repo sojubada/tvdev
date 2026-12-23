@@ -1,0 +1,72 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "정규식 찾기 657ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "찾은 곳=11"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 곳=30"
+    },
+    {
+      "ok" : true,
+      "text" : "다음 찾기(F4) 103ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "둘째 곳=25"
+    },
+    {
+      "ok" : true,
+      "text" : "정규식 바꾸기 653ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "바꾼 글=전화 5678-010 과 4444-02"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리기 101ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 뒤 글=전화 010-1234-5678 과 02-333-4444"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6845,
+  "n" : 605,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 72,
+      "ms" : 657,
+      "name" : "정규식 찾기"
+    },
+    {
+      "limit" : 700,
+      "mb" : 79,
+      "ms" : 103,
+      "name" : "다음 찾기(F4)"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 79,
+      "ms" : 653,
+      "name" : "정규식 바꾸기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 79,
+      "ms" : 101,
+      "name" : "되돌리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: lines.hwpx · 쪽 1\/1 · HWPX · 79MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

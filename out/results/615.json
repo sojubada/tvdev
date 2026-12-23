@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "배분 정렬 776ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "정렬=distribute"
+    },
+    {
+      "ok" : true,
+      "text" : "셋째 글자 자리 139→667"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2748,
+  "n" : 615,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 776,
+      "name" : "배분 정렬"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 65MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

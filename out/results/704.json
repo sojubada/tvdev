@@ -1,0 +1,50 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'글자 모양' 창 열기 564ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "미리보기(0.35초 모음 포함) 552ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "취소 262ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "취소 뒤 크기=1000"
+    },
+    {
+      "ok" : true,
+      "text" : "처음 그림"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3027,
+  "n" : 704,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 111,
+      "ms" : 564,
+      "name" : "'글자 모양' 창 열기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 119,
+      "ms" : 552,
+      "name" : "미리보기(0.35초 모음 포함)"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 105,
+      "ms" : 262,
+      "name" : "취소"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 119MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

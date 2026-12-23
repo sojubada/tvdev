@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "새로 누른 문단=가다음 문단입니다 검사용"
+    },
+    {
+      "ok" : true,
+      "text" : "앞 자리 문단=사과 바나나 사과 포도 사과"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1266,
+  "n" : 53,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 34MB · [편집 한] Esc=굳히고 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

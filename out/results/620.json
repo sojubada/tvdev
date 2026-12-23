@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "문단 앞 쪽 나눔 69ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 수=2"
+    },
+    {
+      "ok" : true,
+      "text" : "그 문단의 쪽=2"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리기 213ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 뒤 쪽 수=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1593,
+  "n" : 620,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 69,
+      "name" : "문단 앞 쪽 나눔"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 213,
+      "name" : "되돌리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 65MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

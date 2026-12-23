@@ -1,0 +1,17 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "옮긴 거리 2834 (10mm = 2835)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1975,
+  "n" : 748,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 149MB · ⚠︎ 사각형 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

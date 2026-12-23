@@ -1,0 +1,34 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 그림 1개 압축: 16KB → 12KB"
+    },
+    {
+      "ok" : true,
+      "text" : "너비=Optional(42520)"
+    },
+    {
+      "ok" : true,
+      "text" : "연결 모드 안내 54ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "안내: tvOS 앱은 바깥 파일을 이어 둘 수 없어 그림은 늘 문서 안에 넣습니다"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6933,
+  "n" : 724,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 149,
+      "ms" : 54,
+      "name" : "연결 모드 안내"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 149MB · ⚠︎ tvOS 앱은 바깥 파일을 이어 둘 수 없어 그림은 늘 문서 안에 넣습니다 · [개체]"
+}

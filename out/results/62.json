@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "칸 글=사과abc12"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿이 있는 칸=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1526,
+  "n" : 62,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 33MB · 칸 B1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

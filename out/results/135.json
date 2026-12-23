@@ -1,0 +1,41 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "보기"
+    },
+    {
+      "ok" : true,
+      "text" : "Enter: 다시 편집"
+    },
+    {
+      "ok" : true,
+      "text" : "글은 그대로=8"
+    },
+    {
+      "ok" : true,
+      "text" : "고치지 않았으면 Esc 두 번에 닫힘"
+    },
+    {
+      "ok" : true,
+      "text" : "Esc 한 번: 보기"
+    },
+    {
+      "ok" : true,
+      "text" : "고쳤으면 저장을 물음"
+    },
+    {
+      "ok" : true,
+      "text" : "취소하면 문서가 남음"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5155,
+  "n" : 135,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 47MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+}

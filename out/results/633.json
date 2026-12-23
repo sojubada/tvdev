@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "사각형 126ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "사각형=1"
+    },
+    {
+      "ok" : true,
+      "text" : "타원 114ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "타원=1"
+    },
+    {
+      "ok" : true,
+      "text" : "호 113ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "호=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1939,
+  "n" : 633,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 66,
+      "ms" : 126,
+      "name" : "사각형"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 114,
+      "name" : "타원"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 113,
+      "name" : "호"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 65MB · ⚠︎ 넣었습니다 — F11 로 고릅니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

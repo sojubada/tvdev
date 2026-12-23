@@ -1,0 +1,25 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "칸에서 고른 글 없이 Ctrl+B 안내: 칸 안 글자를 먼저 고르십시오(끌기 또는 Shift+화살표)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 칸 안 Ctrl+A 는 이제 됨(83번): '하나 둘 셋' 선택"
+    },
+    {
+      "ok" : true,
+      "text" : "표 안의 표 안내: 편집 불가(표 안의 표는 아직 안 됨)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2409,
+  "n" : 69,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: nested.hwpx · 쪽 1\/1 · HWPX · 34MB · ⚠︎ 편집 불가(표 안의 표는 아직 안 됨) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

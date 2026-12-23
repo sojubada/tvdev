@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "도형 안으로 169ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "도형 글 [\"in\"]"
+    },
+    {
+      "ok" : true,
+      "text" : "세로 글상자 129ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "개체=2"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2833,
+  "n" : 723,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 169,
+      "name" : "도형 안으로"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 129,
+      "name" : "세로 글상자"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 90MB · 칸 A1 · ⚠︎ 넣었습니다 — F11 로 고릅니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

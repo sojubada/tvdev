@@ -1,0 +1,33 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 리본: → 를 눌러 가다가 '수식·차트' 탭으로 튀어, '누름틀 목록' 은 탭 줄로 돌아서 감"
+    },
+    {
+      "ok" : true,
+      "text" : "창에 지금 값=홍길동"
+    },
+    {
+      "ok" : true,
+      "text" : "누름틀 값=김철수"
+    },
+    {
+      "ok" : true,
+      "text" : "본문 글이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Z 뒤 값=홍길동"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5696,
+  "n" : 99,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1\/1 · HWPX · 35MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

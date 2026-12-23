@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "F1: 단축키 표"
+    },
+    {
+      "ok" : true,
+      "text" : "Esc 로 닫힘(문서는 열려 있음)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 12306,
+  "n" : 133,
+  "ok" : false,
+  "perf" : [
+
+  ],
+  "stopped" : "10초 안에 안 됨: 창 '문자표' — SymbolPicker 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 61MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "SymbolPicker 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 61MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

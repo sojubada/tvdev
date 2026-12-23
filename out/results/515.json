@@ -1,0 +1,52 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'글자 모양' 창 열기 556ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "밑줄·취소선 적용 726ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "밑줄: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "밑줄 위치=Top"
+    },
+    {
+      "ok" : true,
+      "text" : "밑줄 모양=2"
+    },
+    {
+      "ok" : true,
+      "text" : "취소선=true"
+    },
+    {
+      "ok" : true,
+      "text" : "취소선 모양=7"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2613,
+  "n" : 515,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 71,
+      "ms" : 556,
+      "name" : "'글자 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 78,
+      "ms" : 726,
+      "name" : "밑줄·취소선 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 84MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

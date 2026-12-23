@@ -1,0 +1,64 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'칸 속성' 창 열기 549ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "글자 방향 적용 619ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "세로 글자: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "방향=1"
+    },
+    {
+      "ok" : true,
+      "text" : "'칸 속성' 창 열기 544ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "셀 보호 적용 625ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "보호=true"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4162,
+  "n" : 711,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 549,
+      "name" : "'칸 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 90,
+      "ms" : 619,
+      "name" : "글자 방향 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 104,
+      "ms" : 544,
+      "name" : "'칸 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 90,
+      "ms" : 625,
+      "name" : "셀 보호 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 104MB · 칸 C2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,33 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "열자마자 캐럿 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 자리=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '[편집…'"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '[편집 한]'"
+    },
+    {
+      "ok" : true,
+      "text" : "넣은 글=가가나다 ABC abc 123"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2155,
+  "n" : 120,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 38MB · [편집 한] Esc=굳히고 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

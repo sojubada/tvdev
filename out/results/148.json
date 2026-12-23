@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "쪽=2"
+    },
+    {
+      "ok" : false,
+      "text" : "보기로 바뀜"
+    },
+    {
+      "ok" : false,
+      "text" : "안내: picpage.hwpx · 쪽 2\/3 · HWPX · 63MB"
+    },
+    {
+      "ok" : false,
+      "text" : "앞 쪽 글: 기대 첫 쪽 글\n\n셋째 쪽 글\n, 실제 첫 쪽 글\nzz\n셋째 쪽 글\n"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1135,
+  "n" : 148,
+  "ok" : false,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: picpage.hwpx · 쪽 2\/3 · HWPX · 63MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

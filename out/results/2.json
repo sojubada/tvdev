@@ -1,0 +1,25 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "처음 클릭에 안내 창이 뜸"
+    },
+    {
+      "ok" : true,
+      "text" : "두 번째 클릭에는 안 뜸"
+    },
+    {
+      "ok" : true,
+      "text" : "다시 열어 클릭해도 안 뜸"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4986,
+  "n" : 2,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 26MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

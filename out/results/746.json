@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "개요 보기 57ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "개요 탭=1"
+    },
+    {
+      "ok" : true,
+      "text" : "글자 탭 74ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "글꼴, 크기, 굵게, 기울임, 밑줄, 취소선, 글자 색, 글자 모양 모두…, 언어별 글자 모양…, 글자 모양 지우기"
+    },
+    {
+      "ok" : true,
+      "text" : "굵게 229ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "굵게=true"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2045,
+  "n" : 746,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 92,
+      "ms" : 57,
+      "name" : "개요 보기"
+    },
+    {
+      "limit" : 700,
+      "mb" : 104,
+      "ms" : 74,
+      "name" : "글자 탭"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 104,
+      "ms" : 229,
+      "name" : "굵게"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 97MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

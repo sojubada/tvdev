@@ -1,0 +1,52 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "쪽 번호 513ms (기준 3000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "머리말 189ms (기준 3000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "도형 194ms (기준 3000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "용지 여백 1032ms (기준 3000ms)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3239,
+  "n" : 803,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 3000,
+      "mb" : 130,
+      "ms" : 513,
+      "name" : "쪽 번호"
+    },
+    {
+      "limit" : 3000,
+      "mb" : 147,
+      "ms" : 189,
+      "name" : "머리말"
+    },
+    {
+      "limit" : 3000,
+      "mb" : 166,
+      "ms" : 194,
+      "name" : "도형"
+    },
+    {
+      "limit" : 3000,
+      "mb" : 186,
+      "ms" : 1032,
+      "name" : "용지 여백"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: big.hwp · 쪽 1\/182 · HWP5 · 183MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

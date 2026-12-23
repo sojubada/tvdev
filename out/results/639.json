@@ -1,0 +1,58 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "왼쪽 맞춤 705ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "왼쪽 자리 [113, 113]"
+    },
+    {
+      "ok" : true,
+      "text" : "묶기 206ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "묶음=1"
+    },
+    {
+      "ok" : true,
+      "text" : "풀기 183ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "푼 뒤 묶음=0"
+    },
+    {
+      "ok" : true,
+      "text" : "사각형=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6189,
+  "n" : 639,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 80,
+      "ms" : 705,
+      "name" : "왼쪽 맞춤"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 72,
+      "ms" : 206,
+      "name" : "묶기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 183,
+      "name" : "풀기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 95MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+}

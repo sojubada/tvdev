@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "조합 중이던 글이 굳음=가"
+    },
+    {
+      "ok" : true,
+      "text" : "문서가 닫힘"
+    },
+    {
+      "ok" : true,
+      "text" : "Esc 로도 닫힘"
+    },
+    {
+      "ok" : true,
+      "text" : "로그에 닫힌 세션 오류 없음"
+    }
+  ],
+  "hold" : "",
+  "ms" : 9183,
+  "n" : 52,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "RootViewController"
+}

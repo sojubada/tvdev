@@ -1,0 +1,48 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "장평 적용 854ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "장평=50"
+    },
+    {
+      "ok" : true,
+      "text" : "글 폭 줄어듦"
+    },
+    {
+      "ok" : true,
+      "text" : "고르지 않은 글=100"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리기 246ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 뒤 장평=100"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3213,
+  "n" : 513,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 78,
+      "ms" : 854,
+      "name" : "장평 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 78,
+      "ms" : 246,
+      "name" : "되돌리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 78MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

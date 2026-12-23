@@ -1,0 +1,72 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "외곽선 221ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "외곽선: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "외곽선 값"
+    },
+    {
+      "ok" : true,
+      "text" : "외곽선 끄기 181ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "그림자 179ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "그림자: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "그림자 값"
+    },
+    {
+      "ok" : true,
+      "text" : "양각 793ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "양각=true"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3965,
+  "n" : 611,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 80,
+      "ms" : 221,
+      "name" : "외곽선"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 79,
+      "ms" : 181,
+      "name" : "외곽선 끄기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 79,
+      "ms" : 179,
+      "name" : "그림자"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 79,
+      "ms" : 793,
+      "name" : "양각"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 86MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

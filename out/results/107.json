@@ -1,0 +1,37 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "보이는 쪽=2"
+    },
+    {
+      "ok" : true,
+      "text" : "앞 글=사과 바나나"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤 글= 사과 포도 사과"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿=RhwpTextPosition(section: 0, paragraph: 2, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤 글이 있는 쪽=2"
+    },
+    {
+      "ok" : true,
+      "text" : "리본 쪽 나눔 뒤 쪽=3"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2735,
+  "n" : 107,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 3\/3 · HWPX · 35MB · ⚠︎ 쪽 나눔 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,58 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "문단 지우기 102ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 수=7"
+    },
+    {
+      "ok" : true,
+      "text" : "당겨진 문단=김철수,25,부산"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리기 92ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 뒤 문단 수=8"
+    },
+    {
+      "ok" : true,
+      "text" : "줄 지우기 91ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "줄이 지워짐"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1836,
+  "n" : 509,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 102,
+      "name" : "문단 지우기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 70,
+      "ms" : 92,
+      "name" : "되돌리기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 63,
+      "ms" : 91,
+      "name" : "줄 지우기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: lines.hwpx · 쪽 1\/1 · HWPX · 63MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "자동 채우기 60ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "채운 값=[\"2월\", \"3월\", \"4월\", \"5월\"]"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1683,
+  "n" : 630,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 87,
+      "ms" : 60,
+      "name" : "자동 채우기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: tableonly.hwpx · 쪽 1\/1 · HWPX · 87MB · 칸 B5 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

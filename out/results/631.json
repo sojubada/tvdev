@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "표 마당 653ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "제목 글 색=#FFFFFF"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리기 128ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리면 처음 그림"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3069,
+  "n" : 631,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 653,
+      "name" : "표 마당"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 128,
+      "name" : "되돌리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 78MB · 칸 A1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

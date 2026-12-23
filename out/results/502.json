@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "개요 탭 열기 57ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "개요 줄: 1. 3쪽 2번째 문단"
+    },
+    {
+      "ok" : true,
+      "text" : "개요로 가기 111ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "간 문단=9"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3677,
+  "n" : 502,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 62,
+      "ms" : 57,
+      "name" : "개요 탭 열기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 62,
+      "ms" : 111,
+      "name" : "개요로 가기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 3\/8 · HWPX · 62MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "대소문자 813ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "바뀐 글=가나다 abc ABC 123"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리기 244ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 뒤 글=가나다 ABC abc 123"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3274,
+  "n" : 613,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 80,
+      "ms" : 813,
+      "name" : "대소문자"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 79,
+      "ms" : 244,
+      "name" : "되돌리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 79MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

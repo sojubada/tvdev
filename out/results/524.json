@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "테두리 적용 644ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "빨간 점 0→10198"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2657,
+  "n" : 524,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 78,
+      "ms" : 644,
+      "name" : "테두리 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 85MB · 칸 C3 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

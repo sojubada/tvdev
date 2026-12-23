@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "회전 678ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "각도=90"
+    },
+    {
+      "ok" : true,
+      "text" : "화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤집기 664ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤집기=true"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5721,
+  "n" : 637,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 124,
+      "ms" : 678,
+      "name" : "회전"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 124,
+      "ms" : 664,
+      "name" : "뒤집기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 108MB · ⚠︎ 그림 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

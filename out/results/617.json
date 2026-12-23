@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'문단 모양' 창 열기 569ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 테두리·배경 737ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "빨간 점 819→6635"
+    },
+    {
+      "ok" : true,
+      "text" : "노란 점 0→42546"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2734,
+  "n" : 617,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 569,
+      "name" : "'문단 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 737,
+      "name" : "문단 테두리·배경"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 79MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

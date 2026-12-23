@@ -1,0 +1,64 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'스타일 관리' 창 열기 551ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "다음 문단 스타일 809ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "'스타일 관리' 창 열기 554ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "개요 수준 연결 784ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "다음 스타일=0"
+    },
+    {
+      "ok" : true,
+      "text" : "개요=Outline"
+    },
+    {
+      "ok" : true,
+      "text" : "수준=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 10236,
+  "n" : 709,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 551,
+      "name" : "'스타일 관리' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 90,
+      "ms" : 809,
+      "name" : "다음 문단 스타일"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 554,
+      "name" : "'스타일 관리' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 90,
+      "ms" : 784,
+      "name" : "개요 수준 연결"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 90MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

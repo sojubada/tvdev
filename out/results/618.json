@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "widowOrphan 183ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "widowOrphan=true"
+    },
+    {
+      "ok" : true,
+      "text" : "keepLines 175ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "keepLines=true"
+    },
+    {
+      "ok" : true,
+      "text" : "keepWithNext 179ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "keepWithNext=true"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2109,
+  "n" : 618,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 183,
+      "name" : "widowOrphan"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 175,
+      "name" : "keepLines"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 179,
+      "name" : "keepWithNext"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 64MB · ⚠︎ 다음 문단과 함께: 켬 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,25 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "조합 중"
+    },
+    {
+      "ok" : true,
+      "text" : "입력 결과=가 "
+    },
+    {
+      "ok" : true,
+      "text" : "조합이 굳음"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1656,
+  "n" : 11,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 29MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

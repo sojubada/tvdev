@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "고른 글=abc ABC"
+    },
+    {
+      "ok" : true,
+      "text" : "선택 표시"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1189,
+  "n" : 83,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 35MB · 칸 B2 · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

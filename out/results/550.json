@@ -1,0 +1,58 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "작성자=검토자"
+    },
+    {
+      "ok" : true,
+      "text" : "'메모 모양' 창 열기 525ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "메모 모양 적용 782ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "배경=#C6EFCE"
+    },
+    {
+      "ok" : true,
+      "text" : "너비 17008"
+    },
+    {
+      "ok" : true,
+      "text" : "메모 숨기기 51ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "표시 2→0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6393,
+  "n" : 550,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 131,
+      "ms" : 525,
+      "name" : "'메모 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 139,
+      "ms" : 782,
+      "name" : "메모 모양 적용"
+    },
+    {
+      "limit" : 700,
+      "mb" : 108,
+      "ms" : 51,
+      "name" : "메모 숨기기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 168MB · ⚠︎ 메모 표시: 숨김 · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

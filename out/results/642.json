@@ -1,0 +1,50 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "새 번호 659ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "번호가 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "'이 쪽에서 감추기' 창 열기 541ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "번호 감추기 593ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "번호가 사라짐"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4293,
+  "n" : 642,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 659,
+      "name" : "새 번호"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 79,
+      "ms" : 541,
+      "name" : "'이 쪽에서 감추기' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 593,
+      "name" : "번호 감추기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 3\/8 · HWPX · 79MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

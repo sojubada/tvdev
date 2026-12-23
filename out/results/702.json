@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "합 넣기 654ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "본문 숫자 10 20 30 60 끝"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2608,
+  "n" : 702,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 90,
+      "ms" : 654,
+      "name" : "합 넣기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: lines.hwpx · 쪽 1\/1 · HWPX · 98MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

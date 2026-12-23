@@ -1,0 +1,60 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'도형' 창 열기 543ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "별 5 644ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "'도형' 창 열기 536ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "오른쪽 화살표 660ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "다각형=2"
+    },
+    {
+      "ok" : true,
+      "text" : "· 도형 32종 + 기본 5종 + 연결선 6종(한컴의 187종 가운데 자주 쓰는 것)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4002,
+  "n" : 635,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 543,
+      "name" : "'도형' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 644,
+      "name" : "별 5"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 536,
+      "name" : "'도형' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 660,
+      "name" : "오른쪽 화살표"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 65MB · ⚠︎ 넣었습니다 — F11 로 고릅니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

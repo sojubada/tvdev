@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'탭 설정' 창 열기 525ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "탭 적용 726ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "탭 자리=28346"
+    },
+    {
+      "ok" : true,
+      "text" : "글이 188 옮겨짐(50mm = 189)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4250,
+  "n" : 616,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 525,
+      "name" : "'탭 설정' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 726,
+      "name" : "탭 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 65MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

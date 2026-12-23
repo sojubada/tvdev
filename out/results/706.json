@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "글머리표: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "자동 들여쓰기 켜기 51ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "들여쓰기 13.3"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4757,
+  "n" : 706,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 103,
+      "ms" : 51,
+      "name" : "자동 들여쓰기 켜기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 103MB · ⚠︎ 첫 줄 들여쓰기 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

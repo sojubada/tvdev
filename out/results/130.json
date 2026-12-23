@@ -1,0 +1,41 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+Shift+L=left"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Shift+C=center"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Shift+R=right"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Shift+M=justify"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+Shift+Z 줄 간격=170.0"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+Shift+A 줄 간격=160.0"
+    },
+    {
+      "ok" : true,
+      "text" : "왼쪽 여백 Ctrl+Shift+G\/E: 글 자리 113→126→113"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2764,
+  "n" : 130,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 45MB · ⚠︎ 왼쪽 여백 줄임 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

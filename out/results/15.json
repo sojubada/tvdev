@@ -1,0 +1,37 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "←=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 4, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "→ 두 번=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 6, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Home=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "End=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 15, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "↑ 문단=0"
+    },
+    {
+      "ok" : true,
+      "text" : "↓ 두 번 문단=2"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1526,
+  "n" : 15,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 30MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

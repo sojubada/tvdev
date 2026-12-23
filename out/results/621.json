@@ -1,0 +1,58 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "개요 번호 795ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "개요=Outline"
+    },
+    {
+      "ok" : true,
+      "text" : "수준 내리기 193ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "수준=1"
+    },
+    {
+      "ok" : true,
+      "text" : "번호 모양 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "수준 올리기 236ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "수준=0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3607,
+  "n" : 621,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 795,
+      "name" : "개요 번호"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 193,
+      "name" : "수준 내리기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 236,
+      "name" : "수준 올리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 78MB · ⚠︎ 1수준 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

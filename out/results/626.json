@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "표 나누기 65ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "표 수=2"
+    },
+    {
+      "ok" : true,
+      "text" : "표 붙이기 71ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "표 수=1"
+    },
+    {
+      "ok" : true,
+      "text" : "넷째 줄 첫 칸=다다"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1728,
+  "n" : 626,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 66,
+      "ms" : 65,
+      "name" : "표 나누기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 71,
+      "name" : "표 붙이기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 65MB · 칸 A1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

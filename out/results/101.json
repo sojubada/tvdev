@@ -1,0 +1,33 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 리본: → 를 눌러 가다가 '수식·차트' 탭으로 튀어, '누름틀 목록' 은 탭 줄로 돌아서 감"
+    },
+    {
+      "ok" : true,
+      "text" : "값="
+    },
+    {
+      "ok" : true,
+      "text" : "안내문=이름을 넣으십시오"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄"
+    },
+    {
+      "ok" : true,
+      "text" : "안내문이 빨간 글로 보임(점 749)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5660,
+  "n" : 101,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1\/1 · HWPX · 35MB · ⚠︎ 누름틀 비움 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

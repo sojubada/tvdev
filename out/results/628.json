@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'캡션' 창 열기 515ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "캡션 적용 590ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "캡션: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2482,
+  "n" : 628,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 515,
+      "name" : "'캡션' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 79,
+      "ms" : 590,
+      "name" : "캡션 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 79MB · ⚠︎ 필드 오류: 개체를 먼저 고르세요. · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

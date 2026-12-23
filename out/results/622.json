@@ -1,0 +1,60 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'새 스타일' 창 열기 540ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "스타일 만들기 743ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "'스타일' 창 열기 541ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "새 스타일 적용 761ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "굵게=true"
+    },
+    {
+      "ok" : true,
+      "text" : "색=#FF0000"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4173,
+  "n" : 622,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 540,
+      "name" : "'새 스타일' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 743,
+      "name" : "스타일 만들기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 541,
+      "name" : "'스타일' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 761,
+      "name" : "새 스타일 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 65MB · ⚠︎ 스타일 강조틀 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

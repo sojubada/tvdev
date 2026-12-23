@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "바탕쪽 보임"
+    },
+    {
+      "ok" : true,
+      "text" : "'바탕쪽' 창 열기 543ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "이 쪽만 빼기 596ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "이 쪽에는 안 보임"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2537,
+  "n" : 733,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 104,
+      "ms" : 543,
+      "name" : "'바탕쪽' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 90,
+      "ms" : 596,
+      "name" : "이 쪽만 빼기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2\/8 · HWPX · 104MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

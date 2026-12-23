@@ -1,0 +1,48 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'표 속성' 창 열기 543ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "표 속성 적용 620ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되풀이=true"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 나눔=1"
+    },
+    {
+      "ok" : true,
+      "text" : "글자처럼=false"
+    },
+    {
+      "ok" : true,
+      "text" : "어울림=Square"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2518,
+  "n" : 627,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 543,
+      "name" : "'표 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 620,
+      "name" : "표 속성 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 65MB · 칸 A1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

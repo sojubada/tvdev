@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "문자표 열기 563ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "기호 넣기 206ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "본문=가가가※½"
+    },
+    {
+      "ok" : true,
+      "text" : "Esc 로 닫힘"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2518,
+  "n" : 510,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 66,
+      "ms" : 563,
+      "name" : "문자표 열기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 66,
+      "ms" : 206,
+      "name" : "기호 넣기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 66MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

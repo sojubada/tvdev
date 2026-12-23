@@ -1,0 +1,41 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "평소 접혀 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "F10: 펼쳐짐"
+    },
+    {
+      "ok" : true,
+      "text" : "문서 자리(위에 덮임)=(0.0, 40.0, 1920.0, 1006.0)"
+    },
+    {
+      "ok" : true,
+      "text" : "Esc: 접힘"
+    },
+    {
+      "ok" : true,
+      "text" : "Shift+Tab: 펼쳐짐"
+    },
+    {
+      "ok" : true,
+      "text" : "문서 자리(위에 덮임)=(0.0, 40.0, 1920.0, 1006.0)"
+    },
+    {
+      "ok" : true,
+      "text" : "Esc: 접힘"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2456,
+  "n" : 136,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 48MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

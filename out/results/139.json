@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "↓ 70번 뒤 문단=70"
+    },
+    {
+      "ok" : true,
+      "text" : "70번 내내 캐럿이 화면 안(지금 2쪽)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5390,
+  "n" : 139,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: flow.hwpx · 쪽 2\/3 · HWPX · 46MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

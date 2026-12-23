@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "상태줄 '내보냄 pages.pdf · 43KB · NAS 올림'"
+    },
+    {
+      "ok" : true,
+      "text" : "진행이 보임"
+    },
+    {
+      "ok" : true,
+      "text" : "NAS 의 PDF 쪽 수=8"
+    },
+    {
+      "ok" : true,
+      "text" : "· PC 대신 이 PDF 를 따로 열어 확인"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4032,
+  "n" : 115,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1\/8 · HWPX · 37MB · ⚠︎ 내보냄 pages.pdf · 43KB · NAS 올림 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

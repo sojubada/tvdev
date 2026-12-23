@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "메모 탭 열기 69ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 줄 확인할 것"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3457,
+  "n" : 504,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 130,
+      "ms" : 69,
+      "name" : "메모 탭 열기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 70MB · ⚠︎ 메모를 넣었습니다 · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

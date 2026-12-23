@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'글자 모양' 창 열기 564ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "굵게 적용 747ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "글자=true"
+    },
+    {
+      "ok" : true,
+      "text" : "빈칸=false"
+    },
+    {
+      "ok" : true,
+      "text" : "빈칸 뒤 글자=true"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2583,
+  "n" : 516,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 71,
+      "ms" : 564,
+      "name" : "'글자 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 78,
+      "ms" : 747,
+      "name" : "굵게 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 71MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

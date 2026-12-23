@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "개체 탭 54ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "표, 그림"
+    },
+    {
+      "ok" : true,
+      "text" : "개체 고르기 111ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "고른 개체=picture"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1904,
+  "n" : 747,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 90,
+      "ms" : 54,
+      "name" : "개체 탭"
+    },
+    {
+      "limit" : 700,
+      "mb" : 113,
+      "ms" : 111,
+      "name" : "개체 고르기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 90MB · ⚠︎ 그림 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

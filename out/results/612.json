@@ -1,0 +1,48 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "글자 위치 771ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "올림: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "위치=20"
+    },
+    {
+      "ok" : true,
+      "text" : "강조점 771ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "강조점: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "강조점=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4662,
+  "n" : 612,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 80,
+      "ms" : 771,
+      "name" : "글자 위치"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 80,
+      "ms" : 771,
+      "name" : "강조점"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 86MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

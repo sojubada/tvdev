@@ -1,0 +1,25 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "2분 안팎에 상태줄 '자동 저장'"
+    },
+    {
+      "ok" : true,
+      "text" : "저장하지 않고 닫음"
+    },
+    {
+      "ok" : true,
+      "text" : "복구한 글=auto"
+    }
+  ],
+  "hold" : "",
+  "ms" : 126709,
+  "n" : 117,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.autosave.hwpx · 쪽 1\/1 · HWPX · 37MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

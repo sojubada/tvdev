@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "상태줄 'NAS 올림'"
+    },
+    {
+      "ok" : true,
+      "text" : "NAS 폴더: HWP4tvOS, body (편집).hwpx, body.hwpx"
+    },
+    {
+      "ok" : true,
+      "text" : "NAS 에 올라간 파일에 고친 글이 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "· 시험용 WebDAV 서버 사용"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5655,
+  "n" : 42,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 33MB · ⚠︎ 저장됨 body (편집).hwpx · 8KB · 23ms · NAS 올림 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

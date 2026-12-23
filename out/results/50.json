@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "한 글자 덮어씀=ㄱ 바나나 사과 포도 사과"
+    },
+    {
+      "ok" : true,
+      "text" : "자모를 다 지운 뒤= 바나나 사과 포도 사과"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2072,
+  "n" : 50,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 33MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

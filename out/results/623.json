@@ -1,0 +1,60 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'스타일 관리' 창 열기 553ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "스타일 고치기 736ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 크기=2000"
+    },
+    {
+      "ok" : true,
+      "text" : "'스타일 관리' 창 열기 544ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "스타일 지우기 818ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 스타일=0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 10190,
+  "n" : 623,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 553,
+      "name" : "'스타일 관리' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 736,
+      "name" : "스타일 고치기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 544,
+      "name" : "'스타일 관리' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 818,
+      "name" : "스타일 지우기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 65MB · ⚠︎ 스타일 '강조틀' 을 지웠습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

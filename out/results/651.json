@@ -1,0 +1,50 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'빠른 교정' 창 열기 574ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "4글자 치기 600ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "켬=© "
+    },
+    {
+      "ok" : true,
+      "text" : "'빠른 교정' 창 열기 560ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "끔=© (c) "
+    }
+  ],
+  "hold" : "",
+  "ms" : 4896,
+  "n" : 651,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 574,
+      "name" : "'빠른 교정' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 600,
+      "name" : "4글자 치기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 560,
+      "name" : "'빠른 교정' 창 열기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 65MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

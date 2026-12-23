@@ -1,0 +1,68 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'글자 모양' 창 열기 563ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "확장 적용 723ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "확장 탭: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "위 첨자=true"
+    },
+    {
+      "ok" : true,
+      "text" : "음각=true"
+    },
+    {
+      "ok" : true,
+      "text" : "'글자 모양' 창 열기 557ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "테두리 적용 721ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "테두리 탭: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4162,
+  "n" : 703,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 98,
+      "ms" : 563,
+      "name" : "'글자 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 105,
+      "ms" : 723,
+      "name" : "확장 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 111,
+      "ms" : 557,
+      "name" : "'글자 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 105,
+      "ms" : 721,
+      "name" : "테두리 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 111MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

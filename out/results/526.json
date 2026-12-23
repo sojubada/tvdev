@@ -1,0 +1,76 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'칸 속성' 창 열기 549ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "높이·위 적용 615ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "'칸 속성' 창 열기 549ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "세로 정렬 1 602ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "'칸 속성' 창 열기 548ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "세로 정렬 2 620ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "글 높이 [189, 237, 285]"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5424,
+  "n" : 526,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 549,
+      "name" : "'칸 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 64,
+      "ms" : 615,
+      "name" : "높이·위 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 549,
+      "name" : "'칸 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 64,
+      "ms" : 602,
+      "name" : "세로 정렬 1"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 548,
+      "name" : "'칸 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 64,
+      "ms" : 620,
+      "name" : "세로 정렬 2"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 64MB · 칸 B2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

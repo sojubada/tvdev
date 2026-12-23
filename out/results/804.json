@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "hwp 저장·검증 571ms (기준 10000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 저장됨 big (편집).hwp · 1506KB · 문단 13206 · 글자 115576 확인"
+    },
+    {
+      "ok" : true,
+      "text" : "비교 928ms (기준 5000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 연 때의 문서과 견줌: 다른 곳 1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3039,
+  "n" : 804,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 10000,
+      "mb" : 137,
+      "ms" : 571,
+      "name" : "hwp 저장·검증"
+    },
+    {
+      "limit" : 5000,
+      "mb" : 183,
+      "ms" : 928,
+      "name" : "비교"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: big.hwp · 쪽 1\/178 · HWP5 · 154MB · ⚠︎ 연 때의 문서과 견줌: 다른 곳 1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

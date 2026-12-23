@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "굵게=true"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Z 뒤 굵게=false"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1944,
+  "n" : 36,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 47MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

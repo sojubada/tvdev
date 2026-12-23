@@ -1,0 +1,25 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Shift+PgDn: 0~4문단"
+    },
+    {
+      "ok" : true,
+      "text" : "한 번 더=RhwpTextPosition(section: 0, paragraph: 8, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Shift+PgUp: 앞 쪽 첫 자리로"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1110,
+  "n" : 147,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2\/8 · HWPX · 63MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

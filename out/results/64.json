@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Delete 뒤=하 둘 셋"
+    },
+    {
+      "ok" : true,
+      "text" : "Backspace 뒤= 둘 셋"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 맨 앞 Backspace 뒤= 둘 셋"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 칸=0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1357,
+  "n" : 64,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 33MB · 칸 A1 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

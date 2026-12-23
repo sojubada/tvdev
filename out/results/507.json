@@ -1,0 +1,52 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'열린 문서' 창 열기 552ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 목록에서 골라 열기까지 2304ms"
+    },
+    {
+      "ok" : true,
+      "text" : "열린 문서=2"
+    },
+    {
+      "ok" : true,
+      "text" : "둘째 문서가 보임"
+    },
+    {
+      "ok" : true,
+      "text" : "문서 바꾸기 163ms (기준 3000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 문서로 돌아옴"
+    },
+    {
+      "ok" : true,
+      "text" : "고친 글이 남음: 가가가zz"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5939,
+  "n" : 507,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 63,
+      "ms" : 552,
+      "name" : "'열린 문서' 창 열기"
+    },
+    {
+      "limit" : 3000,
+      "mb" : 64,
+      "ms" : 163,
+      "name" : "문서 바꾸기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx (문서 2개) · 쪽 1\/1 · HWPX · 64MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

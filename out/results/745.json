@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'사용자 글자판' 창 열기 545ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "글자판 적용 609ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "친 글=카"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2889,
+  "n" : 745,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 545,
+      "name" : "'사용자 글자판' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 90,
+      "ms" : 609,
+      "name" : "글자판 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 90MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+}

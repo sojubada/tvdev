@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "숫자 서식 663ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "값=[\"1,000\", \"2,000\", \"3,000\"]"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2947,
+  "n" : 713,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 105,
+      "ms" : 663,
+      "name" : "숫자 서식"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 98MB · 칸 C4 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

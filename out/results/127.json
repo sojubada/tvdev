@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "F3 뒤 → 두 번=나나"
+    },
+    {
+      "ok" : true,
+      "text" : "F3 2번=바나나"
+    },
+    {
+      "ok" : true,
+      "text" : "F3 3번=사과 바나나 사과 포도 사과"
+    },
+    {
+      "ok" : true,
+      "text" : "F3 네 번: 전체(0~7문단)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2412,
+  "n" : 127,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 53MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

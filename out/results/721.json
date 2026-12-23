@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "그림 번호 192ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "그림 번호: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "수식 번호 191ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "수식 번호: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1842,
+  "n" : 721,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 91,
+      "ms" : 192,
+      "name" : "그림 번호"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 191,
+      "name" : "수식 번호"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 103MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

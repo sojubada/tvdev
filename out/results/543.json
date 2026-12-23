@@ -1,0 +1,64 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'머리말' 창 열기 562ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "머리말 적용 606ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "머리말: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "머리말 글"
+    },
+    {
+      "ok" : true,
+      "text" : "'꼬리말' 창 열기 541ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "꼬리말 적용 615ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "꼬리말 글=꼬리 글"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3910,
+  "n" : 543,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 562,
+      "name" : "'머리말' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 64,
+      "ms" : 606,
+      "name" : "머리말 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 78,
+      "ms" : 541,
+      "name" : "'꼬리말' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 64,
+      "ms" : 615,
+      "name" : "꼬리말 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1\/8 · HWPX · 78MB · ⚠︎ 꼬리말을 넣었습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

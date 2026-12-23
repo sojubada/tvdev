@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "흔적 켜기 49ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "표시 0→2"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1530,
+  "n" : 735,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 91,
+      "ms" : 49,
+      "name" : "흔적 켜기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2\/8 · HWPX · 91MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

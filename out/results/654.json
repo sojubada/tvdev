@@ -1,0 +1,60 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'상태줄 항목' 창 열기 532ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 적용 607ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄: float.hwpx · 쪽 1\/1 · HWPX · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+      "ok" : true,
+      "text" : "'부호 종류별 표시' 창 열기 541ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "부호 종류 적용 593ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "표시 0→2"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4024,
+  "n" : 654,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 532,
+      "name" : "'상태줄 항목' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 65,
+      "ms" : 607,
+      "name" : "상태줄 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 65,
+      "ms" : 541,
+      "name" : "'부호 종류별 표시' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 73,
+      "ms" : 593,
+      "name" : "부호 종류 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "조합 글=각"
+    },
+    {
+      "ok" : true,
+      "text" : "Backspace 뒤=가"
+    },
+    {
+      "ok" : true,
+      "text" : "Backspace 뒤=ㄱ"
+    },
+    {
+      "ok" : true,
+      "text" : "Backspace 뒤="
+    }
+  ],
+  "hold" : "",
+  "ms" : 2048,
+  "n" : 8,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 29MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

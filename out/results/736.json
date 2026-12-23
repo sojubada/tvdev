@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'용지·여백' 창 열기 538ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤 구역만 가로 590ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "앞 구역 가로=false, 뒤 구역 가로=true"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2504,
+  "n" : 736,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 538,
+      "name" : "'용지·여백' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 90,
+      "ms" : 590,
+      "name" : "뒤 구역만 가로"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 2\/2 · HWPX · 90MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

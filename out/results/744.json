@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "3건 병합 665ms (기준 5000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "둘째 파일 글"
+    },
+    {
+      "ok" : true,
+      "text" : "연 문서는 그대로"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5255,
+  "n" : 744,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 5000,
+      "mb" : 91,
+      "ms" : 665,
+      "name" : "3건 병합"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1\/1 · HWPX · 91MB · ⚠︎ 병합 3건 만듦(누름틀 6곳) — 기기 안 문서 '내보낸 것'에 있습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

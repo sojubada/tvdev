@@ -1,0 +1,68 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "조판 부호 켜기 299ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "조판 부호: 그림 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "조판 부호 끄기 208ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "끄면 처음 그림"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 기호 켜기 291ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 기호: 그림 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 기호 끄기 200ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "끄면 처음 그림"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2871,
+  "n" : 505,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 63,
+      "ms" : 299,
+      "name" : "조판 부호 켜기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 62,
+      "ms" : 208,
+      "name" : "조판 부호 끄기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 62,
+      "ms" : 291,
+      "name" : "문단 기호 켜기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 62,
+      "ms" : 200,
+      "name" : "문단 기호 끄기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 63MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

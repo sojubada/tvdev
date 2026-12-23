@@ -1,0 +1,48 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'용지·여백' 창 열기 560ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "여백 적용 731ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "왼쪽=11339"
+    },
+    {
+      "ok" : true,
+      "text" : "제본=2835"
+    },
+    {
+      "ok" : true,
+      "text" : "제본 모양=1"
+    },
+    {
+      "ok" : true,
+      "text" : "글 자리 113→189"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2559,
+  "n" : 541,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 560,
+      "name" : "'용지·여백' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 64,
+      "ms" : 731,
+      "name" : "여백 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 64MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,69 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "리본 번호=Number"
+    },
+    {
+      "ok" : true,
+      "text" : "번호가 그려짐"
+    },
+    {
+      "ok" : true,
+      "text" : "왼쪽 정렬=left"
+    },
+    {
+      "ok" : true,
+      "text" : "가운데 정렬=center"
+    },
+    {
+      "ok" : true,
+      "text" : "오른쪽 정렬=right"
+    },
+    {
+      "ok" : true,
+      "text" : "양쪽 정렬=justify"
+    },
+    {
+      "ok" : true,
+      "text" : "줄 간격…=200"
+    },
+    {
+      "ok" : true,
+      "text" : "왼쪽 여백 늘리기\/왼쪽 여백 줄이기: 0.0→13.3→0.0"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 줄 들여쓰기\/첫 줄 내어쓰기: 0.0→13.3→0.0"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 위 간격 +5pt\/문단 위 간격 −5pt: 0.0→13.3→0.0"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 아래 간격 +5pt\/문단 아래 간격 −5pt: 0.0→13.3→0.0"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 줄 모양 없애기=0.0"
+    },
+    {
+      "ok" : true,
+      "text" : "글머리표=Bullet"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 번호=Number"
+    }
+  ],
+  "hold" : "",
+  "ms" : 85757,
+  "n" : 94,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 36MB · ⚠︎ 문단 번호 켜기\/끄기 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

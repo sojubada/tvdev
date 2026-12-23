@@ -1,0 +1,33 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "클릭 전 캐럿 없음"
+    },
+    {
+      "ok" : true,
+      "text" : "클릭으로 캐럿 생김"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 자리=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 4, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 [편집 한\/영]"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿이 깜박임"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2796,
+  "n" : 4,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 29MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

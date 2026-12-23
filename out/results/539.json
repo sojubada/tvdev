@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "복제 180ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "사각형=2"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리기 141ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 뒤 사각형=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2396,
+  "n" : 539,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 123,
+      "ms" : 180,
+      "name" : "복제"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 145,
+      "ms" : 141,
+      "name" : "되돌리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 123MB · [개체]"
+}

@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "그림으로 바꾸기 654ms (기준 2000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "수식=0"
+    },
+    {
+      "ok" : true,
+      "text" : "그림=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2449,
+  "n" : 729,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 2000,
+      "mb" : 90,
+      "ms" : 654,
+      "name" : "그림으로 바꾸기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 90MB · ⚠︎ 수식을(를) 그림으로 바꿨습니다(되돌리기 두 번) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

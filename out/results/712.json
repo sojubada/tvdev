@@ -1,0 +1,66 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "줄 아래로 76ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "둘째 줄=가가"
+    },
+    {
+      "ok" : true,
+      "text" : "셋째 줄=나나"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 오른쪽으로 75ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 칸=점수"
+    },
+    {
+      "ok" : true,
+      "text" : "줄·칸 바꾸기 71ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 상태: calc.hwpx · 쪽 1\/1 · HWPX · 90MB · 칸 A1"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤집은 줄 수=3"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤집은 첫 줄 둘째 칸=가가"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2077,
+  "n" : 712,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 91,
+      "ms" : 76,
+      "name" : "줄 아래로"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 75,
+      "name" : "칸 오른쪽으로"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 90,
+      "ms" : 71,
+      "name" : "줄·칸 바꾸기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 90MB · 칸 A1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

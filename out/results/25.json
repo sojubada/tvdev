@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "첫 Esc: 캐럿만 사라지고 문서는 열려 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "두 번째 Esc: 문서 닫힘"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2439,
+  "n" : 25,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "RootViewController"
+}
