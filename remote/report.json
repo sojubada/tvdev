@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "bundle_id": "com.tvos166.metalslug.original",
+  "version": "0.5.0",
+  "device": "Apple TV 4K (3rd generation)",
+  "tvos": "16.4"
+ },
+ "summary": {
+  "PASS": 26,
+  "WARN": 1,
+  "FAIL": 1
+ },
+ "rows": [
+  {
+   "verdict": "PASS",
+   "name": "시뮬레이터 부팅",
+   "detail": "Apple TV 4K (3rd generation), tvOS 16.4, 16초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "설치",
+   "detail": "com.tvos166.metalslug.original"
+  },
+  {
+   "verdict": "PASS",
+   "name": "실행 8초 후 생존",
+   "detail": "pid 7882"
+  },
+  {
+   "verdict": "PASS",
+   "name": "첫 화면이 비어 있지 않음",
+   "detail": "3840×2160, 밝기 편차 62.0"
+  },
+  {
+   "verdict": "PASS",
+   "name": "메모리(시작 직후)",
+   "detail": "25.0MB / 기기 상한 2097MB (footprint)"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 01 시작 화면",
+   "detail": "'MISSION 1' 표시, 1.2초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 02 리모컨 오른쪽 길게",
+   "detail": "right×1, 2.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 03 리모컨 위(점프)",
+   "detail": "up×1, 0.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 04 리모컨 선택(발사)",
+   "detail": "select×3, 2.0초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 05 리모컨 아래(수류탄)",
+   "detail": "down×1, 0.8초"
+  },
+  {
+   "verdict": "FAIL",
+   "name": "리모컨 06 재생/일시정지",
+   "detail": "'PAUSED' 가 10초 안에 나타나지 않음, 10.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 07 다시 재생",
+   "detail": "playPause×1, 'PAUSED' 사라짐, 0.6초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 08 길게 눌러 장갑차",
+   "detail": "playPause×1, 2.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 09 메뉴는 일시정지",
+   "detail": "menu×1, 'PAUSED' 표시, 1.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 10 이어서",
+   "detail": "playPause×1, 'PAUSED' 사라짐, 0.6초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 11 배경에 갔다 오면 멈춰 있음",
+   "detail": "4초 뒤 복귀, 'PAUSED' 표시, 15.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 12 무작위 입력",
+   "detail": "무작위 40회, 18.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 13 새로 시작",
+   "detail": "'MISSION 1' 표시, 4.2초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 14 메뉴 한 번: 멈춤",
+   "detail": "menu×1, 'PAUSED' 표시, 1.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 15 메뉴 두 번: 나가기",
+   "detail": "menu×1, 배경, 1.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "메모리(시나리오 후)",
+   "detail": "23.0MB / 기기 상한 2097MB (footprint)"
+  },
+  {
+   "verdict": "PASS",
+   "name": "크래시 리포트",
+   "detail": "0건"
+  },
+  {
+   "verdict": "PASS",
+   "name": "앱 파일 로그",
+   "detail": "124줄"
+  },
+  {
+   "verdict": "WARN",
+   "name": "앱 로그 수집",
+   "detail": "자체 로그 0줄, 그중 오류 0줄"
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 그림 전부 적재",
+   "detail": "3건(기대 1건 이상) — info   asset  스프라이트 점검 끝 성공=27 실패=0 번들=/Users/runner/Library/Developer/CoreSimulator/Devices/B24D9772-ED6E-46D1-A0F9-C773E3BC134A/data/Containers/Bundle/Application/89D02760-82DE-4B73-9DB4-D69C594DEB06/MetalSlugOriginal."
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 소리 전부 적재",
+   "detail": "3건(기대 1건 이상) — info   audio  효과음 준비 끝 성공=9 실패=0 음악=2 (소리당 4성부)"
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 음악 재생",
+   "detail": "10건(기대 1건 이상) — info   audio  음악 bgm_stage 재생=1"
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 오류",
+   "detail": "0건"
+  }
+ ]
+}

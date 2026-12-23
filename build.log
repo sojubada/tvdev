@@ -1,0 +1,733 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project ./MetalSlugOriginal.xcodeproj -scheme MetalSlugOriginal -configuration Release -sdk appletvsimulator -destination "generic/platform=tvOS Simulator" -derivedDataPath /Users/runner/work/tvdev/tvdev/build-sim ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGN_IDENTITY= CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    ONLY_ACTIVE_ARCH = NO
+    SDKROOT = appletvsimulator18.5
+
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'MetalSlugOriginal' in project 'MetalSlugOriginal' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/tvdev/tvdev/target/platforms/tvos/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 9ef8850fa6f5500f6e1b96b2a57d9df9
+Build description path: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/XCBuildData/9ef8850fa6f5500f6e1b96b2a57d9df9.xcbuilddata
+CreateBuildDirectory /Users/runner/work/tvdev/tvdev/build-sim/Build/Products
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MetalSlugOriginal.xcodeproj
+    builtin-create-build-directory /Users/runner/work/tvdev/tvdev/build-sim/Build/Products
+
+CreateBuildDirectory /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MetalSlugOriginal.xcodeproj
+    builtin-create-build-directory /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MetalSlugOriginal.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -o /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal-e2e465a81714dd577f614dc241c69a80-VFS-appletvsimulator/all-product-headers.yaml
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MetalSlugOriginal.xcodeproj
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal-e2e465a81714dd577f614dc241c69a80-VFS-appletvsimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/EagerLinkingTBDs/Release-appletvsimulator
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MetalSlugOriginal.xcodeproj
+    builtin-create-build-directory /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/EagerLinkingTBDs/Release-appletvsimulator
+
+CreateBuildDirectory /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MetalSlugOriginal.xcodeproj
+    builtin-create-build-directory /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+-target arm64-apple-tvos16.0-simulator '-std=gnu11' -fobjc-arc -fobjc-weak -fmodules -gmodules '-fmodules-cache-path=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex' -fpascal-strings -Os -fno-common '-DNS_BLOCK_ASSERTIONS=1' '-DOBJC_OLD_DISPATCH_PROTOTYPES=0' -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -g '-fvisibility=hidden' '-fobjc-abi-version=2' -fobjc-legacy-dispatch -iquote /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-generated-files.hmap -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-own-target-headers.hmap -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-all-target-headers.hmap -iquote /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-project-headers.hmap -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/include -I/Users/runner/work/tvdev/tvdev/target/core/include -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources-normal/arm64 -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources/arm64 -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources -F/Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MetalSlugOriginal.LinkFileList (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MetalSlugOriginal.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+-target arm64-apple-tvos16.0-simulator '-std=gnu11' -fmodules -gmodules '-fmodules-cache-path=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex' -fpascal-strings -Os -fno-common -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -g '-fvisibility=hidden' -iquote /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-generated-files.hmap -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-own-target-headers.hmap -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-all-target-headers.hmap -iquote /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-project-headers.hmap -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/include -I/Users/runner/work/tvdev/tvdev/target/core/include -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources-normal/arm64 -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources/arm64 -I/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources -F/Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal.hmap (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal.DependencyStaticMetadataFileList (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal.DependencyMetadataFileList (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-project-headers.hmap (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-own-target-headers.hmap (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-generated-files.hmap (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-all-target-headers.hmap (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-all-non-framework-target-headers.hmap (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    write-file /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/MetalSlugOriginal-all-non-framework-target-headers.hmap
+
+MkDir /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    /bin/mkdir -p /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app
+
+MkDir /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_output/unthinned (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    /bin/mkdir -p /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_output/thinned (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    /bin/mkdir -p /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/tvdev/tvdev/target/platforms/tvos/Assets.xcassets (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/tvdev/tvdev/target/platforms/tvos/Assets.xcassets --compile /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_generated_info.plist --app-icon App\ Icon\ \&\ Top\ Shelf\ Image --launch-image LaunchImage --compress-pngs --enable-on-demand-resources YES --development-region en --leaderboard-identifier-prefix MetalSlugOriginal.game-center.leaderboard. --leaderboard-set-identifier-prefix MetalSlugOriginal.game-center.leaderboard-set. --target-device tv --minimum-deployment-target 16.0 --platform appletvsimulator --bundle-identifier com.tvos166.metalslug.original --generate-objc-asset-symbols /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/DerivedSources/GeneratedAssetSymbols.h
+
+
+CpResource /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app/assets /Users/runner/work/tvdev/tvdev/target/assets (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/tvdev/tvdev/target/assets /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app /Users/runner/work/tvdev/tvdev/target/platforms/tvos/Assets.xcassets (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/tvdev/tvdev/target/platforms/tvos/Assets.xcassets --compile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_generated_info.plist_thinned --app-icon App\ Icon\ \&\ Top\ Shelf\ Image --launch-image LaunchImage --compress-pngs --enable-on-demand-resources YES --development-region en --leaderboard-identifier-prefix MetalSlugOriginal.game-center.leaderboard. --leaderboard-set-identifier-prefix MetalSlugOriginal.game-center.leaderboard-set. --target-device tv --minimum-deployment-target 16.0 --platform appletvsimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_output/thinned/Assets.car
+
+
+ScanDependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/ms_game.o /Users/runner/work/tvdev/tvdev/target/core/src/ms_game.c normal arm64 c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/ms_game.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Werror\=deprecated-objc-isa-usage -Werror\=objc-root-class -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -fstrict-aliasing -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/ms_game.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/ms_game.dia -c /Users/runner/work/tvdev/tvdev/target/core/src/ms_game.c -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/ms_game.o
+
+ScanDependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/main.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/main.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/main.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/main.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/main.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/main.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/main.o
+
+ScanDependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVOSGameBridge.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/TVOSGameBridge.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVOSGameBridge.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVOSGameBridge.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVOSGameBridge.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/TVOSGameBridge.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVOSGameBridge.o
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-ECFKSLCCIWQDNSNCO2EZ37EHA.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-ECFKSLCCIWQDNSNCO2EZ37EHA.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-1920URTICMV04HW5QZFKTWFA3.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-1920URTICMV04HW5QZFKTWFA3.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-3UKERY3APBZ4LT147Z4GFA02T.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-3UKERY3APBZ4LT147Z4GFA02T.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-E74NPWZCEFKJWMK83RB91CFUB.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-E74NPWZCEFKJWMK83RB91CFUB.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_iso646-7KWFA7TWHJZ0X9GFV519MVVVB.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_iso646-7KWFA7TWHJZ0X9GFV519MVVVB.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-68OHPMLD4SRP28CY422QBSZAT.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-68OHPMLD4SRP28CY422QBSZAT.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-C3O6X1VZMARB3T2VIZB5SB0HZ.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-C3O6X1VZMARB3T2VIZB5SB0HZ.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-3MEOO5U17QQK3POIKM371RE15.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-3MEOO5U17QQK3POIKM371RE15.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_fenv-8AUNP5KTYIYO7VVQQQ8HLSMBP.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_fenv-8AUNP5KTYIYO7VVQQQ8HLSMBP.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-5QHGJ17T0I6RKBJ20JHGCHHP5.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-5QHGJ17T0I6RKBJ20JHGCHHP5.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-8XQND45GDNEUSNCYGQ5GF89JN.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-8XQND45GDNEUSNCYGQ5GF89JN.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_float-17V9C0J26MF1LKIJYNUS072MJ.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_float-17V9C0J26MF1LKIJYNUS072MJ.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/TargetConditionals-9QLHTEZOSBLZJ9LGRW89YSUP1.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/TargetConditionals-9QLHTEZOSBLZJ9LGRW89YSUP1.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-90MN1A5TD3JNDLYZYHBN95OR9.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-90MN1A5TD3JNDLYZYHBN95OR9.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-CCU39MCI0GPCHYQIHC1UXI24J.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-CCU39MCI0GPCHYQIHC1UXI24J.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-27WGNEGQ4ERY8K8BR8I2XO1QN.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability_internal-27WGNEGQ4ERY8K8BR8I2XO1QN.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/AvailabilityMacros-3DXHTU1Q3LHSK8HQ3JK7TKX1E.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/AvailabilityMacros-3DXHTU1Q3LHSK8HQ3JK7TKX1E.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-3EPX4VJ5HZJKJNUZQUI8VRZIY.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-3EPX4VJ5HZJKJNUZQUI8VRZIY.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-E9L04N7Y89I7AQZ3P05PFCNYO.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_availability-E9L04N7Y89I7AQZ3P05PFCNYO.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-DNPN8O3GUIXQ0DI6BZ43VX53U.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-DNPN8O3GUIXQ0DI6BZ43VX53U.scan
+
+ScanDependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVDevBot.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/TVDevBot.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVDevBot.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVDevBot.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVDevBot.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/TVDevBot.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVDevBot.o
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-8VMGN1F47N2ARIRT4IZ17A8TS.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/DarwinFoundation-8VMGN1F47N2ARIRT4IZ17A8TS.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/uuid-3LYZY0ATHXUC3SYS6V153UCTJ.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/uuid-3LYZY0ATHXUC3SYS6V153UCTJ.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_time-CSN3JOXWVY550C71U0P78GJZ7.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_time-CSN3JOXWVY550C71U0P78GJZ7.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_limits-AGE0QW2EB9AHI56NKG27ZJMKI.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_limits-AGE0QW2EB9AHI56NKG27ZJMKI.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-9LSXT6ZMOJV70I5BWPP5WZRTJ.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-9LSXT6ZMOJV70I5BWPP5WZRTJ.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-HSLFPRLD6DZS96NY3QIBKC0Z.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-HSLFPRLD6DZS96NY3QIBKC0Z.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-9KKQIE83OPY6ERG5E333DELQI.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-9KKQIE83OPY6ERG5E333DELQI.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_complex-9TMZCH81RLS0EMLY0P0VXE26S.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_complex-9TMZCH81RLS0EMLY0P0VXE26S.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_assert-8ZWDHC9COQXZ6RMNG2772NL3O.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_assert-8ZWDHC9COQXZ6RMNG2772NL3O.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-206AYXG4FFKBFDYWKO1F2Q194.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_sys_select-206AYXG4FFKBFDYWKO1F2Q194.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-8SP0D8NEVZ9OBCWJSWA5GS636.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-8SP0D8NEVZ9OBCWJSWA5GS636.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-1RDYXS6ZEK3KXYRU0BKYIARPS.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-1RDYXS6ZEK3KXYRU0BKYIARPS.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-9CDOYBS28PX09YAFQKFOT1E34.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-9CDOYBS28PX09YAFQKFOT1E34.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/alloca-54IEHW6CEB0JCT874TKWMCV5P.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/alloca-54IEHW6CEB0JCT874TKWMCV5P.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_locale-9LRPYXO5LUXRP7C91UXQINUG2.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_locale-9LRPYXO5LUXRP7C91UXQINUG2.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-CUVEBRYX12DHGF0M5U6WHVH2H.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-CUVEBRYX12DHGF0M5U6WHVH2H.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-CZPLTTNS3N9YOBNIJRHYMS0DO.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdint-CZPLTTNS3N9YOBNIJRHYMS0DO.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/xlocale-2718JJ2BJRZ754PU8NCMKBMQA.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/xlocale-2718JJ2BJRZ754PU8NCMKBMQA.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-E5JIEK21HXVGMSF9O3WJ84G97.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-E5JIEK21HXVGMSF9O3WJ84G97.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-2JL28TZ4FO603JU7YF2VSX3PI.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-2JL28TZ4FO603JU7YF2VSX3PI.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_inttypes-DIB8STZRAISC0VH13Y9RWXMLE.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_inttypes-DIB8STZRAISC0VH13Y9RWXMLE.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-BO6F6O379ZDX7HKXRXGA2BR7Q.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_errno-BO6F6O379ZDX7HKXRXGA2BR7Q.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-19A8CXMJQ4PTTMBWXVDZ86VRT.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/netinet_in-19A8CXMJQ4PTTMBWXVDZ86VRT.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-DXIB7IEWPXGI3FDC2V1L2KFZY.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-DXIB7IEWPXGI3FDC2V1L2KFZY.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-BHYSWCU3ICB4K4ZDJZMPRNF4C.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_useconds_t-BHYSWCU3ICB4K4ZDJZMPRNF4C.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-4Z0NC60R4BVEAOP7EULI78WZI.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-4Z0NC60R4BVEAOP7EULI78WZI.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/runetype-1DU4UPP1ZAFZBSWWXTCIAC1WP.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/runetype-1DU4UPP1ZAFZBSWWXTCIAC1WP.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/mach-C1CABHR02WKQX4I6VBGGHZYEV.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/mach-C1CABHR02WKQX4I6VBGGHZYEV.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_ctype-3X8AMYLK73L0NF0P1G4BPQPQ.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_ctype-3X8AMYLK73L0NF0P1G4BPQPQ.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/nl_types-1ZL9IOXH5G2ZKILCUMVTV9ENE.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/nl_types-1ZL9IOXH5G2ZKILCUMVTV9ENE.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_resource-8N53H083OPP293OPR9IETLMY0.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_resource-8N53H083OPP293OPR9IETLMY0.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_signal-72OVX9FLTARXU9Y7D5KK60KYO.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_signal-72OVX9FLTARXU9Y7D5KK60KYO.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/__wctype-3T2TANN31WYSUTPLAIZ8R4MWX.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/__wctype-3T2TANN31WYSUTPLAIZ8R4MWX.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-Y3WRA4WKIRSBVVOZD316NZG5.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-Y3WRA4WKIRSBVVOZD316NZG5.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_wait-6RX0M8TLKFNEZ9D21B6LG2P5C.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_wait-6RX0M8TLKFNEZ9D21B6LG2P5C.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wctype-BJE2AW09Q26FL9DJ3RL6ATYC2.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wctype-BJE2AW09Q26FL9DJ3RL6ATYC2.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-4UGH1J01Q0HP7DTMKI93LTW88.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-4UGH1J01Q0HP7DTMKI93LTW88.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdlib-LD3SOV4HDTVU24G5JZZDSU3X.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdlib-LD3SOV4HDTVU24G5JZZDSU3X.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-2BZLD068R0H563VM6GLUSEERJ.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_types-2BZLD068R0H563VM6GLUSEERJ.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-35PHTW3032XM8VIOGJHYAC31B.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_strings-35PHTW3032XM8VIOGJHYAC31B.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_setjmp-D4HWDBHBEOACH3A62PVHNFQ1W.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_setjmp-D4HWDBHBEOACH3A62PVHNFQ1W.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-6SLP4F2GAT3FD7RYJ7G90KJ13.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_stdio-6SLP4F2GAT3FD7RYJ7G90KJ13.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-QNP6DKADKXC6WJAFNTBS6BXT.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_string-QNP6DKADKXC6WJAFNTBS6BXT.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-AH8MCSFKWJVB9F354265XAV3A.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-AH8MCSFKWJVB9F354265XAV3A.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-3556I6ZNVDLMCXYB3NB62Z5I8.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_math-3556I6ZNVDLMCXYB3NB62Z5I8.scan
+
+CompileC /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/ms_game.o /Users/runner/work/tvdev/tvdev/target/core/src/ms_game.c normal arm64 c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Werror\=deprecated-objc-isa-usage -Werror\=objc-root-class -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -fstrict-aliasing -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/ms_game.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/ms_game.dia -c /Users/runner/work/tvdev/tvdev/target/core/src/ms_game.c -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/ms_game.o
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_time-ARUDN2W5YOEN9TBY2OJ6UPVXG.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_time-ARUDN2W5YOEN9TBY2OJ6UPVXG.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_tgmath-DYOF2PQ1AKR51TM00V0THE1XO.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_tgmath-DYOF2PQ1AKR51TM00V0THE1XO.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_select-7F18IZU9XO8T6BIKI9SEGVPX8.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/sys_select-7F18IZU9XO8T6BIKI9SEGVPX8.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-4U5DI2BO751LFYH7VN3ZNAZ10.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-4U5DI2BO751LFYH7VN3ZNAZ10.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/pthread-BXARDKLIHHX0VZKYT78LQBN2F.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/pthread-BXARDKLIHHX0VZKYT78LQBN2F.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/gethostuuid-97LZYG0FMLLV0R8YXJAGMR4NJ.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/gethostuuid-97LZYG0FMLLV0R8YXJAGMR4NJ.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wchar-4PGZKOPPSPTMMOPQDOJ008YDW.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_wchar-4PGZKOPPSPTMMOPQDOJ008YDW.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/unistd-25SCC768VN0QYMWDIRB0TGQA0.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/unistd-25SCC768VN0QYMWDIRB0TGQA0.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdatomic-EYNSI74MZT61IOVWHT7KPOJ6E.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdatomic-EYNSI74MZT61IOVWHT7KPOJ6E.scan
+
+ScanDependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSSprite.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSSprite.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSSprite.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSSprite.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSSprite.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSSprite.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSSprite.o
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-7AALE3KL4XKUW05QS84CCOJUZ.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-7AALE3KL4XKUW05QS84CCOJUZ.scan
+
+ScanDependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSLog.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSLog.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSLog.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSLog.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSLog.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSLog.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSLog.o
+
+ScanDependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSAudio.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSAudio.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSAudio.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSAudio.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSAudio.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSAudio.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSAudio.o
+
+ScanDependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/GameViewController.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/GameViewController.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/GameViewController.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/GameViewController.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/GameViewController.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/GameViewController.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/GameViewController.o
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-56JKU2O653PK2CJCQ3NSU2ZVH.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-56JKU2O653PK2CJCQ3NSU2ZVH.scan
+
+ScanDependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/AppDelegate.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/AppDelegate.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/AppDelegate.o.scan -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/AppDelegate.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/AppDelegate.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/AppDelegate.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/AppDelegate.o
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-6F7CZC430X0YHKGB1YABCCF2K.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-6F7CZC430X0YHKGB1YABCCF2K.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_intrinsics-8PJ3REEW11BGE6TEK06UWOOZK.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_intrinsics-8PJ3REEW11BGE6TEK06UWOOZK.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-7KV4MC2UA5BOMKJOA9PE6RY43.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-7KV4MC2UA5BOMKJOA9PE6RY43.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-2ZKBAVB17ETNQI7FLWTWIBBE.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-2ZKBAVB17ETNQI7FLWTWIBBE.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-5S25YOETUFDHSLYKV2UTUWH0.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-5S25YOETUFDHSLYKV2UTUWH0.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-86KFEFKQ2TB6RSPGYPEBRSSAV.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-86KFEFKQ2TB6RSPGYPEBRSSAV.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-647KMLUA68JJ6SAEDDF1ZH95Y.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-647KMLUA68JJ6SAEDDF1ZH95Y.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/simd-13E0T5SZKH1V82INBBHKX6PU9.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/simd-13E0T5SZKH1V82INBBHKX6PU9.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreAudioTypes-8D23JEVYY03PBTVLJR9LZAXOA.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreAudioTypes-8D23JEVYY03PBTVLJR9LZAXOA.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-2FRIZ1FLZGMBKD2R5K1XSZ5FK.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-2FRIZ1FLZGMBKD2R5K1XSZ5FK.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreAudio-6U8MGNFNCWR5LBM7N8I0LBKD4.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreAudio-6U8MGNFNCWR5LBM7N8I0LBKD4.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-AQJI9EA5GEP3AVF8HIC1JRQF5.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-AQJI9EA5GEP3AVF8HIC1JRQF5.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-36I1IYDOFBYFB4WVZPATK1DFP.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-36I1IYDOFBYFB4WVZPATK1DFP.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-1SVCVN1CTLPB5RB0WXLAH02DY.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-1SVCVN1CTLPB5RB0WXLAH02DY.scan
+
+CompileC /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSLog.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSLog.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSLog.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSLog.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSLog.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSLog.o
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreMIDI-CU7YYQVAOBRA96OIYXL9LF7OW.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreMIDI-CU7YYQVAOBRA96OIYXL9LF7OW.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/OpenGLES-DD4NBUJFFQG27GC17KKE11FWK.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/OpenGLES-DD4NBUJFFQG27GC17KKE11FWK.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-IRVQ7MC0MSDBB00PK6RR06M2.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-IRVQ7MC0MSDBB00PK6RR06M2.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/AudioToolbox-6Q2LQKO81NBFCN6VO47DRET6L.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/AudioToolbox-6Q2LQKO81NBFCN6VO47DRET6L.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-CEE6K2V0Y5MNSANTTB0R5C99Z.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-CEE6K2V0Y5MNSANTTB0R5C99Z.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-4V1HSDJ6EZN3NTGHLEWJR0ON5.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-4V1HSDJ6EZN3NTGHLEWJR0ON5.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-ELHDDTBZ4LDDY5Y65CC3GS8TN.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-ELHDDTBZ4LDDY5Y65CC3GS8TN.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/UniformTypeIdentifiers-NICJ1NUCEFH7XFBLP6DG0DJF.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/UniformTypeIdentifiers-NICJ1NUCEFH7XFBLP6DG0DJF.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-6X70JCTJHE0QWT8SKB2O3HVYY.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-6X70JCTJHE0QWT8SKB2O3HVYY.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-8KB1FOFXI9E3ENJA2G39Q4SR0.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-8KB1FOFXI9E3ENJA2G39Q4SR0.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreMedia-DTGSLTF4TSO0VUKYB3Q9XSXTZ.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreMedia-DTGSLTF4TSO0VUKYB3Q9XSXTZ.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-1BQEVTVZBY80MDZVQB821S718.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-1BQEVTVZBY80MDZVQB821S718.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVFAudio-EKUDIKR6KV9494PE9KLFIL2KC.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVFAudio-EKUDIKR6KV9494PE9KLFIL2KC.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/MediaToolbox-BY0MC1NMXFTVMORB43VLC6FL3.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/MediaToolbox-BY0MC1NMXFTVMORB43VLC6FL3.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-A3LXP6SVOPBM09K5W3DS4HYZ1.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-A3LXP6SVOPBM09K5W3DS4HYZ1.scan
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVFoundation-AHP5A0D8VICCXQXGI3J64Z2QP.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVFoundation-AHP5A0D8VICCXQXGI3J64Z2QP.scan
+
+CompileC /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSAudio.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSAudio.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSAudio.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSAudio.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSAudio.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSAudio.o
+
+CompileC /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/main.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/main.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/main.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/main.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/main.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/main.o
+
+CompileC /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSSprite.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSSprite.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSSprite.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSSprite.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/MSSprite.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MSSprite.o
+
+PrecompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/GameController-8K3V6K66T9TNC7J59XRUD1GLT.scan
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-precompileModule /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/ExplicitPrecompiledModules/GameController-8K3V6K66T9TNC7J59XRUD1GLT.scan
+
+CompileC /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVDevBot.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/TVDevBot.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVDevBot.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVDevBot.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/TVDevBot.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVDevBot.o
+
+CompileC /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVOSGameBridge.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/TVOSGameBridge.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVOSGameBridge.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVOSGameBridge.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/TVOSGameBridge.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/TVOSGameBridge.o
+
+CompileC /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/GameViewController.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/GameViewController.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/GameViewController.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/GameViewController.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/GameViewController.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/GameViewController.o
+
+CompileC /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/AppDelegate.o /Users/runner/work/tvdev/tvdev/target/platforms/tvos/AppDelegate.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    
+    Using response file: /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/tvdev/tvdev/build-sim/SDKStatCaches.noindex/appletvsimulator18.5-22L572-45e3d637a49aeea14e0d712efcf6049d.sdkstatcache -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/tvdev/tvdev/build-sim/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/AppDelegate.d --serialize-diagnostics /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/AppDelegate.dia -c /Users/runner/work/tvdev/tvdev/target/platforms/tvos/AppDelegate.m -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/AppDelegate.o
+
+Ld /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app/MetalSlugOriginal normal (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-tvos16.0-simulator -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/AppleTVSimulator.platform/Developer/SDKs/AppleTVSimulator18.5.sdk -Os -L/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/EagerLinkingTBDs/Release-appletvsimulator -L/Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator -F/Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/EagerLinkingTBDs/Release-appletvsimulator -F/Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator -filelist /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MetalSlugOriginal.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MetalSlugOriginal_lto.o -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/Objects-normal/arm64/MetalSlugOriginal_dependency_info.dat -fobjc-arc -fobjc-link-runtime -framework UIKit -framework GameController -framework QuartzCore -framework AVFoundation -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app/MetalSlugOriginal
+
+LinkAssetCatalog /Users/runner/work/tvdev/tvdev/target/platforms/tvos/Assets.xcassets (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-linkAssetCatalog --thinned /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app --plist-output /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app/Assets.car (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+
+ProcessInfoPlistFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app/Info.plist /Users/runner/work/tvdev/tvdev/target/platforms/tvos/Info.plist (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-infoPlistUtility /Users/runner/work/tvdev/tvdev/target/platforms/tvos/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app/PkgInfo -expandbuildsettings -format binary -platform appletvsimulator -additionalcontentfile /Users/runner/work/tvdev/tvdev/build-sim/Build/Intermediates.noindex/MetalSlugOriginal.build/Release-appletvsimulator/MetalSlugOriginal.build/assetcatalog_generated_info.plist -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app/Info.plist
+
+GenerateDSYMFile /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app.dSYM /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app/MetalSlugOriginal (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app/MetalSlugOriginal -o /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app.dSYM
+
+RegisterExecutionPolicyException /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-RegisterExecutionPolicyException /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app
+
+Validate /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    builtin-validationUtility /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+    cd /Users/runner/work/tvdev/tvdev/target/platforms/tvos
+    /usr/bin/touch -c /Users/runner/work/tvdev/tvdev/build-sim/Build/Products/Release-appletvsimulator/MetalSlugOriginal.app
+
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'MetalSlugOriginal' from project 'MetalSlugOriginal')
+** BUILD SUCCEEDED **
+

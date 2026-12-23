@@ -1,0 +1,50 @@
+2026-12-23 06:18:43.283 [e17b756a7433a162] info   app    게임 시작 v0.5.0 (3) Apple TV tvOS 16.4 로그 /Users/runner/Library/Developer/CoreSimulator/Devices/B24D9772-ED6E-46D1-A0F9-C773E3BC134A/data/Containers/Data/Application/8EA20D06-6709-4276-B314-72F9F7E63A54/Library/Caches/Diag/metalslug-20261223-061843.log
+2026-12-23 06:18:43.295 [e17b756a7433a162] info   asset  적재 Character/Boss/Boss_Cannon 296x128 frames=1 cell=296x128
+2026-12-23 06:18:43.296 [e17b756a7433a162] info   asset  적재 Character/Boss/Boss_Tank 252x128 frames=1 cell=252x128
+2026-12-23 06:18:43.298 [e17b756a7433a162] info   asset  적재 Character/Enemy/Soldier/Grenadier 534x128 frames=3 cell=178x128
+2026-12-23 06:18:43.300 [e17b756a7433a162] info   asset  적재 Character/Enemy/Soldier/Paratrooper 154x128 frames=2 cell=77x128
+2026-12-23 06:18:43.301 [e17b756a7433a162] info   asset  적재 Character/Enemy/Soldier/Soldier_Attack 309x128 frames=3 cell=103x128
+2026-12-23 06:18:43.303 [e17b756a7433a162] info   asset  적재 Character/Enemy/Soldier/Soldier_Death 576x128 frames=4 cell=144x128
+2026-12-23 06:18:43.304 [e17b756a7433a162] info   asset  적재 Character/Enemy/Soldier/Soldier_Run 408x128 frames=4 cell=102x128
+2026-12-23 06:18:43.305 [e17b756a7433a162] info   asset  적재 Character/Enemy/Vehicle/Heli 514x128 frames=2 cell=257x128
+2026-12-23 06:18:43.306 [e17b756a7433a162] info   asset  적재 Character/Enemy/Vehicle/Tank 232x128 frames=1 cell=232x128
+2026-12-23 06:18:43.307 [e17b756a7433a162] info   asset  적재 Character/Player/Fire 488x128 frames=4 cell=122x128
+2026-12-23 06:18:43.308 [e17b756a7433a162] info   asset  적재 Character/Player/Hit 496x128 frames=4 cell=124x128
+2026-12-23 06:18:43.309 [e17b756a7433a162] info   asset  적재 Character/Player/Jump 348x128 frames=3 cell=116x128
+2026-12-23 06:18:43.309 [e17b756a7433a162] info   asset  적재 Character/Player/Run 624x128 frames=6 cell=104x128
+2026-12-23 06:18:43.311 [e17b756a7433a162] info   asset  적재 Item/Hostage 291x128 frames=3 cell=97x128
+2026-12-23 06:18:43.312 [e17b756a7433a162] info   asset  적재 Item/Items 928x128 frames=8 cell=116x128
+2026-12-23 06:18:43.313 [e17b756a7433a162] info   asset  적재 Map/BG_Far 472x128 frames=1 cell=472x128
+2026-12-23 06:18:43.314 [e17b756a7433a162] info   asset  적재 Map/BG_Mid 540x128 frames=6 cell=90x128
+2026-12-23 06:18:43.316 [e17b756a7433a162] info   asset  적재 Map/Bunker 275x128 frames=1 cell=275x128
+2026-12-23 06:18:43.317 [e17b756a7433a162] info   asset  적재 Map/Ground_Tile 944x128 frames=1 cell=944x128
+2026-12-23 06:18:43.318 [e17b756a7433a162] info   asset  적재 UI/Font_Numbers 840x128 frames=10 cell=84x128
+2026-12-23 06:18:43.320 [e17b756a7433a162] info   asset  적재 UI/HUD_Icons 685x128 frames=5 cell=137x128
+2026-12-23 06:18:43.321 [e17b756a7433a162] info   asset  적재 Vehicle/Player/Slug 216x128 frames=1 cell=216x128
+2026-12-23 06:18:43.323 [e17b756a7433a162] info   asset  적재 WeaponSFX/Bullets 520x128 frames=4 cell=130x128
+2026-12-23 06:18:43.324 [e17b756a7433a162] info   asset  적재 WeaponSFX/Explosion 726x128 frames=6 cell=121x128
+2026-12-23 06:18:43.325 [e17b756a7433a162] info   asset  적재 WeaponSFX/Impact 528x128 frames=4 cell=132x128
+2026-12-23 06:18:43.325 [e17b756a7433a162] info   asset  적재 WeaponSFX/Muzzle 408x128 frames=3 cell=136x128
+2026-12-23 06:18:43.326 [e17b756a7433a162] info   asset  적재 WeaponSFX/Smoke 660x128 frames=5 cell=132x128
+2026-12-23 06:18:43.326 [e17b756a7433a162] info   asset  스프라이트 점검 끝 성공=27 실패=0 번들=/Users/runner/Library/Developer/CoreSimulator/Devices/B24D9772-ED6E-46D1-A0F9-C773E3BC134A/data/Containers/Bundle/Application/89D02760-82DE-4B73-9DB4-D69C594DEB06/MetalSlugOriginal.app
+2026-12-23 06:18:43.772 [e17b756a7433a162] info   audio  효과음 준비 끝 성공=9 실패=0 음악=2 (소리당 4성부)
+2026-12-23 06:18:43.791 [e17b756a7433a162] info   prefs  설정 복원 len=16 ok=1
+2026-12-23 06:18:43.791 [e17b756a7433a162] info   game   스테이지 1 시작 hp=5 수류탄=10 지면=540 세계폭=4800
+2026-12-23 06:18:43.837 [e17b756a7433a162] info   audio  음악 bgm_stage 재생=1
+2026-12-23 06:18:43.910 [e17b756a7433a162] info   input  입력 방식 게임패드
+2026-12-23 06:18:51.425 [e17b756a7433a162] info   game   게임 오버 stage=1 x=785 score=0 best=0 tick=454
+2026-12-23 06:18:51.425 [e17b756a7433a162] info   prefs  설정 저장 len=16 best=0
+2026-12-23 06:18:52.674 [e17b756a7433a162] info   audio  음악 bgm_stage 재생=1
+2026-12-23 06:18:53.848 [e17b756a7433a162] info   render 최근 10초 화면 59.3 fps 게임 59.9 틱/초 x=220
+2026-12-23 06:19:00.080 [e17b756a7433a162] info   game   게임 오버 stage=1 x=220 score=0 best=0 tick=443
+2026-12-23 06:19:00.080 [e17b756a7433a162] info   prefs  설정 저장 len=16 best=0
+2026-12-23 06:19:03.645 [e17b756a7433a162] info   audio  음악 bgm_stage 재생=1
+2026-12-23 06:19:03.853 [e17b756a7433a162] info   render 최근 10초 화면 59.7 fps 게임 60.0 틱/초 x=220
+2026-12-23 06:19:08.874 [e17b756a7433a162] info   audio  음악 bgm_stage 재생=1
+2026-12-23 06:19:10.944 [e17b756a7433a162] info   prefs  설정 저장 len=16 best=0
+2026-12-23 06:19:23.813 [e17b756a7433a162] info   render 최근 20초 화면 21.3 fps 게임 21.9 틱/초 x=220
+2026-12-23 06:19:28.019 [e17b756a7433a162] info   audio  음악 bgm_stage 재생=1
+2026-12-23 06:19:30.601 [e17b756a7433a162] info   audio  음악 bgm_stage 재생=1
+2026-12-23 06:19:33.269 [e17b756a7433a162] info   audio  음악 bgm_stage 재생=1
+2026-12-23 06:19:33.835 [e17b756a7433a162] info   render 최근 10초 화면 59.8 fps 게임 59.9 틱/초 x=224
+2026-12-23 06:19:37.357 [e17b756a7433a162] info   audio  음악 bgm_stage 재생=1
