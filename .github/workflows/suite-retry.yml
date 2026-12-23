@@ -1,0 +1,30 @@
+# retry-run.txt 에 적은 실행이 맥 실행기를 배정받지 못해 취소됐으면 그 작업만 다시 신청한다(최대 12번).
+# 시험이 실제로 돌다가 실패한 작업은 건드리지 않는다. 성공하거나 멈추면 끝난다.
+name: suite-retry
+on:
+  push:
+    branches: [suite/hwp4tvos-sheet]
+    paths: [suites/hwp4tvos/retry-run.txt]
+permissions: {actions: write, contents: read}
+concurrency: {group: suite-retry, cancel-in-progress: true}
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env: {GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          id=$(tr -dc 0-9 < suites/hwp4tvos/retry-run.txt); n=0
+          while [ $n -lt 12 ]; do
+            s=$(gh api "repos/$R/actions/runs/$id" -q '.status+" "+(.conclusion//"")') || { sleep 60; continue; }
+            case "$s" in
+              "completed success") exit 0;;
+              completed*)
+                lost=$(gh api "repos/$R/actions/runs/$id/jobs" -q '[.jobs[]|select(.name=="sim" and .conclusion=="cancelled" and (.runner_name//"")=="")]|length') || { sleep 60; continue; }
+                echo "$s lost=$lost n=$n"
+                [ "$lost" -eq 0 ] && exit 0
+                gh api -X POST "repos/$R/actions/runs/$id/rerun-failed-jobs" && n=$((n+1));;
+            esac
+            sleep 90
+          done
