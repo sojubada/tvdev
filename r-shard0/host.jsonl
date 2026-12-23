@@ -1,0 +1,6 @@
+{"event": "booted", "device": "Apple TV 4K (3rd generation) (at 1080p)", "tvos": "16.4", "app": "1.4.6", "sites": 1, "at": 100.6}
+{"event": "launch", "out": "com.sojubada.orbrisa: 3793", "at": 107.4}
+{"shot": "50-1", "sd": 75.1, "flat": 0.58, "rss": {"Orbrisa": [143], "WebContent": [356], "Networking": [135], "GPU": [94]}, "at": 125.9}
+{"shot": "50-2", "sd": 87.4, "flat": 0.521, "rss": {"Orbrisa": [143], "WebContent": [364], "Networking": [126], "GPU": [100]}, "at": 132.0}
+{"shot": "50-3", "sd": 87.1, "flat": 0.533, "rss": {"Orbrisa": [143], "WebContent": [320], "Networking": [105], "GPU": [104]}, "at": 153.8}
+{"event": "end", "results": 1, "restarts": 0, "crashes": 0, "at": 165.5}

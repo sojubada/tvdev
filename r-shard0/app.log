@@ -1,0 +1,40 @@
+12-23 05:19:34  session  --- launch v1.4.6 (26) tvOS 16.4  mem 53MB used, 0MB left  disk 93022MB free ---
+12-23 05:19:34  INFO Media  [-] media-safety | privacyStance=stubbed avfSwitch=yes media=on adblock=on
+12-23 05:19:34  INFO Storage  [-] storage | siteData=own(9)
+12-23 05:19:34  INFO Media  [-] settings | fullscreenVideo=on fitPageWidth=on pageZoom=150% thickerText=on
+12-23 05:19:34  INFO Storage  [-] adblock | store in Caches/BrowserContentRules
+12-23 05:19:34  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 05:19:34  INFO Media  [-] capture handler | protocol=MISSING conforms=no receives=yes
+12-23 05:19:35  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 05:19:35  INFO Input  [-] keyboard | connected
+12-23 05:19:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 05:19:36  load  mem 160MB used, 0MB left  https://www.google.com/
+12-23 05:19:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.gstatic.com prevFail=0
+12-23 05:19:39  SITE  50 pressian.com
+12-23 05:19:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=pressian.com prevFail=0
+12-23 05:19:39  INFO Storage  [-] adblock | compiled; added to open pages, active from their next load
+12-23 05:19:39  INFO Storage  [-] adblock | rule list added to an open page
+12-23 05:19:40  done  mem 59MB used, 0MB left  https://pressian.com/
+12-23 05:19:40  load  mem 59MB used, 0MB left  https://pressian.com/
+12-23 05:19:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.pressian.com prevFail=0
+12-23 05:19:40  INFO UI  [-] fit page width | www.pressian.com too few blocks (n=1); measuring again in 1.5 s
+12-23 05:19:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.pressian.com prevFail=0
+12-23 05:19:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.pressian.com prevFail=0
+12-23 05:19:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.pressian.com prevFail=0
+12-23 05:19:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.pressian.com prevFail=0
+12-23 05:19:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ads.netinsight.co.kr prevFail=0
+12-23 05:19:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.pressian.com prevFail=0
+12-23 05:19:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:19:42  INFO Media  [-] page | top EVENT error #-1
+12-23 05:19:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.youtube.com prevFail=0
+12-23 05:19:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:19:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i.ytimg.com prevFail=0
+12-23 05:19:43  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:19:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 05:19:44  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=0 rs=0
+12-23 05:19:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.gstatic.com prevFail=0
+12-23 05:19:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=jnn-pa.googleapis.com prevFail=0
+12-23 05:19:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=jnn-pa.googleapis.com prevFail=0
+12-23 05:19:46  done  mem 60MB used, 0MB left  https://www.pressian.com/
+12-23 05:19:47  INFO UI  [-] fit page width | www.pressian.com column=1180 of 1280 (92%, n=61) at 150% -> 150% (fit)
+12-23 05:19:58  load  mem 60MB used, 0MB left  https://www.pressian.com/pages/articles/2026122215492799875
