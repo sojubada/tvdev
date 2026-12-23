@@ -5,7 +5,7 @@ extension TVDevSuite {
     @MainActor static func perf3() {
         // MARK: 편집·글자·문단·스타일
         item(701, "ED-23", "편집", "한자 변환", "'대한' 뒤에서 F9 로 한자, 문서 전체 한자를 한글로", "후보에서 고른 한자가 들어가고, 전체 변환은 한 번에 한글로") { t in
-            try await t.open("lines.hwpx"); try await t.put(7, 1); t.editor?.insert("대한"); await t.settle(); await t.tap(HIDKey.f9); await t.sleep(300); await t.settle(); guard let a = t.alert else { throw TVError("후보 창이 없음") }; t.note("후보: \(t.titles().prefix(5).joined(separator: ", "))")
+            try await t.open("lines.hwpx"); try await t.put(7, 1); t.editor?.insert(" 대한"); await t.settle(); await t.tap(HIDKey.f9); await t.sleep(300); await t.settle(); guard let a = t.alert else { throw TVError("후보 창이 없음") }; t.note("후보: \(t.titles().prefix(5).joined(separator: ", "))")
             if a.title == "한자 낱말" { let w = t.titles()[0]; try await t.pick("한자 낱말", w, "한자 넣기") } else { for _ in 0..<2 { try await t.choose(t.titles()[0], stay: true); await t.sleep(250) }; try await t.pick("넣는 모양", t.titles()[0], "한자 넣기") }; t.check(try await t.para(7).contains("大"), "본문 \(try await t.para(7))")
             t.viewer?.runAction("ED-23.all"); try await t.pick("한자를 한글로", "바꾸기", "문서 전체 변환"); t.check(try await t.para(5).hasPrefix("대한민국"), "여섯째 문단 \(try await t.para(5))")
         }

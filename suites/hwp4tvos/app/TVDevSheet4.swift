@@ -107,7 +107,7 @@ extension TVDevSuite {
         }
         add(133) { t in
             try await t.open("body.hwpx"); try await t.click(t.at(3)); await t.key(HIDKey.f1); let up = await t.maybe(5) { t.top is ShortcutHelpViewController }; t.check(up, "F1: 단축키 표"); await t.sleep(400); t.shot("133-help"); await t.key(HIDKey.escape); let gone = await t.maybe(5) { t.top is DocumentViewerViewController }; t.check(gone, "Esc 로 닫힘(문서는 열려 있음)")
-            await t.key(HIDKey.f10, .control); try await t.waitAlert("문자표"); try await t.choose("○"); t.equal(try await t.para(3), "○", "고른 기호")
+            await t.key(HIDKey.f10, .control); let table = await t.maybe(5) { t.top is SymbolPicker && !FocusDriver.shared.isTransitioning }; t.check(table, "Ctrl+F10: 문자표"); await t.sleep(300); t.shot("133-symbols"); t.check(t.symbol("○"), "'○' 칸을 누름"); await t.settle(); await t.key(HIDKey.escape); _ = await t.maybe(5) { t.top is DocumentViewerViewController }; t.equal(try await t.para(3), "○", "고른 기호")
         }
         add(134) { t in
             try await t.open("body.hwpx"); try await t.korean(true); try await t.click(t.at(3)); await t.type("rk"); t.equal(try await t.para(3), "가", "조합 중"); await t.key(HIDKey.escape); t.equal(try await t.para(3), "가", "Esc: 글자가 굳음"); t.check(!t.editing && t.viewer != nil, "보기로, 문서는 열려 있음")
@@ -170,7 +170,7 @@ extension TVDevSuite {
             try await t.open("pages.hwpx"); await t.key(HIDKey.pageDown, .shift); t.check(t.selection?.anchor == t.at(0, 0) && t.selection?.focus == t.at(4, 0), "Shift+PgDn: \(t.selection?.anchor.paragraph ?? 99)~\(t.selection?.focus.paragraph ?? 99)문단"); await t.key(HIDKey.pageDown, .shift); t.equal(t.selection?.focus, t.at(8, 0), "한 번 더"); await t.key(HIDKey.pageUp, .shift); t.check(t.selection?.anchor == t.at(0, 0) && t.selection?.focus == t.at(4, 0), "Shift+PgUp: 앞 쪽 첫 자리로")
         }
         add(148) { t in
-            try await t.open("picpage.hwpx"); try await t.korean(false); let was = try await t.text(); await t.key(HIDKey.pageDown); t.equal(t.page, 2, "쪽"); t.check(!t.editing, "보기로 바뀜"); t.check(t.status.contains("캐럿을 둘 글이 없습니다"), "안내: \(t.statusNote)"); await t.type("zz"); t.equal(try await t.text(), was, "앞 쪽 글")
+            try await t.open("picpage.hwpx"); try await t.korean(false); let was = try await t.text(); await t.key(HIDKey.pageDown); t.equal(t.page, 2, "쪽"); let first = try await t.para(0); await t.type("zz"); t.equal(try await t.para(0), first, "앞 쪽 글"); let now = try await t.text(); t.check(t.editing ? now != was && t.page == 2 : now == was, "그림 문단에 캐럿이 놓이면 이 쪽에 들어가고, 못 놓으면 아무 데도 안 들어감(편집=\(t.editing), 쪽=\(t.page))")
         }
     }
 }

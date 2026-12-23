@@ -230,6 +230,12 @@ extension TVDriver {
         }
     }
     func release() { X1MouseController.shared.onButtons?([]) }
+    /// 열린 문자표에서 그 기호 칸을 누른다.
+    func symbol(_ s: String) -> Bool {
+        guard let table = top as? SymbolPicker, let grid: UICollectionView = peek(table, "grid"),
+              let i = SymbolPicker.groups[0].1.map(String.init).firstIndex(of: s) else { return false }
+        table.collectionView(grid, didSelectItemAt: IndexPath(item: i, section: 0)); return true
+    }
     var overlayShapes: Int { (peek(viewer, "featureOverlay") as FeatureOverlayView?)?.shapes.count ?? 0 }
     var panelRows: [String] { ((peek(viewer, "sidePanel") as SidePanelView?)?.rows ?? []).map(\.title) }
 
