@@ -1,0 +1,33 @@
+2026-12-23 05:35:09.563 [8499d90ea9a5b703] info   app    게임 시작 — 로그 /Users/runner/Library/Developer/CoreSimulator/Devices/652A4E71-8DC6-47A0-8041-B0F8AE0F96AC/data/Containers/Data/Application/657FDDB2-FBC1-4ECD-95B9-329C40BA3639/Documents/DiagLog/metalslug-20261223-053509.log
+2026-12-23 05:35:09.573 [8499d90ea9a5b703] info   asset  적재 Character/Boss/Boss_Cannon 296x128 frames=1 cell=296x128
+2026-12-23 05:35:09.575 [8499d90ea9a5b703] info   asset  적재 Character/Boss/Boss_Tank 252x128 frames=1 cell=252x128
+2026-12-23 05:35:09.576 [8499d90ea9a5b703] info   asset  적재 Character/Enemy/Soldier/Grenadier 378x128 frames=3 cell=126x128
+2026-12-23 05:35:09.577 [8499d90ea9a5b703] info   asset  적재 Character/Enemy/Soldier/Paratrooper 154x128 frames=2 cell=77x128
+2026-12-23 05:35:09.578 [8499d90ea9a5b703] info   asset  적재 Character/Enemy/Soldier/Soldier_Attack 309x128 frames=3 cell=103x128
+2026-12-23 05:35:09.579 [8499d90ea9a5b703] info   asset  적재 Character/Enemy/Soldier/Soldier_Death 388x128 frames=4 cell=97x128
+2026-12-23 05:35:09.581 [8499d90ea9a5b703] info   asset  적재 Character/Enemy/Soldier/Soldier_Run 352x128 frames=4 cell=88x128
+2026-12-23 05:35:09.583 [8499d90ea9a5b703] info   asset  적재 Character/Enemy/Vehicle/Heli 514x128 frames=2 cell=257x128
+2026-12-23 05:35:09.585 [8499d90ea9a5b703] info   asset  적재 Character/Enemy/Vehicle/Tank 232x128 frames=1 cell=232x128
+2026-12-23 05:35:09.587 [8499d90ea9a5b703] info   asset  적재 Character/Player/Fire 312x128 frames=4 cell=78x128
+2026-12-23 05:35:09.588 [8499d90ea9a5b703] info   asset  적재 Character/Player/Hit 360x128 frames=4 cell=90x128
+2026-12-23 05:35:09.590 [8499d90ea9a5b703] info   asset  적재 Character/Player/Jump 288x128 frames=3 cell=96x128
+2026-12-23 05:35:09.591 [8499d90ea9a5b703] info   asset  적재 Character/Player/Run 498x128 frames=6 cell=83x128
+2026-12-23 05:35:09.592 [8499d90ea9a5b703] info   asset  적재 Item/Hostage 291x128 frames=3 cell=97x128
+2026-12-23 05:35:09.594 [8499d90ea9a5b703] info   asset  적재 Item/Items 928x128 frames=8 cell=116x128
+2026-12-23 05:35:09.596 [8499d90ea9a5b703] info   asset  적재 Map/BG_Far 472x128 frames=1 cell=472x128
+2026-12-23 05:35:09.598 [8499d90ea9a5b703] info   asset  적재 Map/BG_Mid 384x128 frames=6 cell=64x128
+2026-12-23 05:35:09.601 [8499d90ea9a5b703] info   asset  적재 Map/Bunker 275x128 frames=1 cell=275x128
+2026-12-23 05:35:09.603 [8499d90ea9a5b703] info   asset  적재 Map/Ground_Tile 627x128 frames=1 cell=627x128
+2026-12-23 05:35:09.605 [8499d90ea9a5b703] info   asset  적재 UI/Font_Numbers 840x128 frames=10 cell=84x128
+2026-12-23 05:35:09.606 [8499d90ea9a5b703] info   asset  적재 UI/HUD_Icons 685x128 frames=5 cell=137x128
+2026-12-23 05:35:09.607 [8499d90ea9a5b703] info   asset  적재 Vehicle/Player/Slug 182x128 frames=1 cell=182x128
+2026-12-23 05:35:09.608 [8499d90ea9a5b703] info   asset  적재 WeaponSFX/Bullets 520x128 frames=4 cell=130x128
+2026-12-23 05:35:09.609 [8499d90ea9a5b703] info   asset  적재 WeaponSFX/Explosion 654x128 frames=6 cell=109x128
+2026-12-23 05:35:09.610 [8499d90ea9a5b703] info   asset  적재 WeaponSFX/Impact 428x128 frames=4 cell=107x128
+2026-12-23 05:35:09.611 [8499d90ea9a5b703] info   asset  적재 WeaponSFX/Muzzle 309x128 frames=3 cell=103x128
+2026-12-23 05:35:09.613 [8499d90ea9a5b703] info   asset  적재 WeaponSFX/Smoke 515x128 frames=5 cell=103x128
+2026-12-23 05:35:09.613 [8499d90ea9a5b703] info   asset  스프라이트 점검 끝 성공=27 실패=0 번들=/Users/runner/Library/Developer/CoreSimulator/Devices/652A4E71-8DC6-47A0-8041-B0F8AE0F96AC/data/Containers/Bundle/Application/E01AAA26-A113-49F4-B23B-DB72CFAC1A8D/MetalSlugOriginal.app
+2026-12-23 05:35:09.983 [8499d90ea9a5b703] info   audio  효과음 준비 끝 성공=8 실패=0 (소리당 4성부)
+2026-12-23 05:35:09.983 [8499d90ea9a5b703] info   prefs  저장된 설정이 없다 — 기본값으로 시작
+2026-12-23 05:35:09.984 [8499d90ea9a5b703] info   render 렌더 배율 1.50 (2880x1620, tier=2)
+2026-12-23 05:35:09.984 [8499d90ea9a5b703] info   game   스테이지 1 시작 hp=5 수류탄=10 지면=540 세계폭=4800

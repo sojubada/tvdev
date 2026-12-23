@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "bundle_id": "com.tvos166.metalslug.original",
+  "version": "0.4.0",
+  "device": "Apple TV 4K (3rd generation)",
+  "tvos": "16.4"
+ },
+ "summary": {
+  "PASS": 16,
+  "WARN": 1,
+  "FAIL": 0
+ },
+ "rows": [
+  {
+   "verdict": "PASS",
+   "name": "시뮬레이터 부팅",
+   "detail": "Apple TV 4K (3rd generation), tvOS 16.4, 16초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "설치",
+   "detail": "com.tvos166.metalslug.original"
+  },
+  {
+   "verdict": "PASS",
+   "name": "실행 8초 후 생존",
+   "detail": "pid 16904"
+  },
+  {
+   "verdict": "PASS",
+   "name": "첫 화면이 비어 있지 않음",
+   "detail": "3840×2160, 밝기 편차 62.4"
+  },
+  {
+   "verdict": "PASS",
+   "name": "메모리(시작 직후)",
+   "detail": "115.0MB / 기기 상한 2097MB (footprint)"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 01 시작 화면",
+   "detail": "3.2초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 02 리모컨 오른쪽 길게",
+   "detail": "right×1, 3.0초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 03 리모컨 위",
+   "detail": "up×1, 0.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 04 리모컨 선택",
+   "detail": "select×3, 2.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 05 재생/일시정지",
+   "detail": "playPause×1, 1.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 06 다시 재생",
+   "detail": "playPause×1, 1.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 07 배경 전환",
+   "detail": "4초 뒤 복귀, 16.2초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 08 무작위 입력",
+   "detail": "무작위 40회, 17.0초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "메모리(시나리오 후)",
+   "detail": "114.0MB / 기기 상한 2097MB (footprint)"
+  },
+  {
+   "verdict": "PASS",
+   "name": "크래시 리포트",
+   "detail": "0건"
+  },
+  {
+   "verdict": "PASS",
+   "name": "앱 파일 로그",
+   "detail": "67줄"
+  },
+  {
+   "verdict": "WARN",
+   "name": "앱 로그 수집",
+   "detail": "자체 로그 0줄, 그중 오류 0줄"
+  }
+ ]
+}
