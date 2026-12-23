@@ -1,0 +1,206 @@
+{"event": "booted", "device": "Apple TV 4K (3rd generation) (at 1080p)", "tvos": "16.4", "app": "1.4.6", "sites": 75, "at": 92.2}
+{"event": "launch", "out": "com.sojubada.orbrisa: 3022", "at": 95.9}
+{"shot": "304-1", "sd": 73.5, "flat": 0.406, "rss": {"Orbrisa": [294], "WebContent": [344], "Networking": [105], "GPU": [91]}, "at": 108.8}
+{"shot": "304-2", "sd": 76.7, "flat": 0.404, "rss": {"Orbrisa": [191], "WebContent": [369], "Networking": [95], "GPU": [103]}, "at": 114.6}
+{"shot": "308-1", "sd": 94.4, "flat": 0.396, "rss": {"Orbrisa": [158], "WebContent": [730], "Networking": [202], "GPU": [160]}, "at": 126.5}
+{"shot": "308-2", "sd": 82.6, "flat": 0.394, "rss": {"Orbrisa": [159], "WebContent": [894], "Networking": [165], "GPU": [148]}, "at": 132.9}
+{"shot": "312-1", "sd": 18.6, "flat": 0.945, "rss": {"Orbrisa": [160], "Networking": [160], "GPU": [142], "WebContent": [390]}, "at": 144.4}
+{"shot": "312-2", "sd": 19.5, "flat": 0.937, "rss": {"Orbrisa": [159], "Networking": [159], "GPU": [142], "WebContent": [408]}, "at": 149.7}
+{"shot": "316-1", "sd": 19.4, "flat": 0.924, "rss": {"Orbrisa": [160], "Networking": [156], "GPU": [148], "WebContent": [426]}, "at": 159.5}
+{"shot": "316-2", "sd": 19.4, "flat": 0.927, "rss": {"Orbrisa": [160], "Networking": [155], "GPU": [148], "WebContent": [450]}, "at": 165.1}
+{"shot": "320-1", "sd": 46.8, "flat": 0.456, "rss": {"Orbrisa": [124], "Networking": [104], "WebContent": [186, 200], "GPU": [88]}, "at": 184.6}
+{"shot": "320-2", "sd": 77.7, "flat": 0.59, "rss": {"Orbrisa": [119], "Networking": [85], "WebContent": [208], "GPU": [87]}, "at": 190.8}
+{"shot": "320-3", "sd": 38.5, "flat": 0.462, "rss": {"Orbrisa": [122], "Networking": [92], "WebContent": [260], "GPU": [102]}, "at": 195.3}
+{"shot": "324-1", "sd": 25.3, "flat": 0.52, "rss": {"Orbrisa": [146], "Networking": [93], "WebContent": [318], "GPU": [111]}, "at": 202.3}
+{"shot": "324-2", "sd": 21.7, "flat": 0.506, "rss": {"Orbrisa": [141], "Networking": [92], "WebContent": [260], "GPU": [108]}, "at": 207.9}
+{"shot": "328-1", "sd": 84.2, "flat": 0.342, "rss": {"Orbrisa": [138], "Networking": [133], "WebContent": [681], "GPU": [123]}, "at": 225.7}
+{"shot": "328-2", "sd": 46.6, "flat": 0.551, "rss": {"Orbrisa": [130], "Networking": [125], "WebContent": [734, 600], "GPU": [98]}, "at": 242.0}
+{"shot": "328-3", "sd": 58.1, "flat": 0.78, "rss": {"Orbrisa": [122], "Networking": [143], "WebContent": [123, 1146], "GPU": [99]}, "at": 281.9}
+{"shot": "332-1", "sd": 69.3, "flat": 0.569, "rss": {"Orbrisa": [123], "Networking": [146], "WebContent": [142, 1139], "GPU": [4]}, "at": 285.8}
+{"shot": "332-2", "sd": 6.5, "flat": 0.568, "rss": {"Orbrisa": [122], "Networking": [127], "WebContent": [174, 1050], "GPU": [85]}, "at": 293.7}
+{"shot": "332-3", "sd": 48.2, "flat": 0.921, "rss": {"Orbrisa": [119], "Networking": [113], "WebContent": [5]}, "at": 318.0}
+{"shot": "336-1", "sd": 33.8, "flat": 0.809, "rss": {"Orbrisa": [126], "Networking": [196], "GPU": [110], "WebContent": [442]}, "at": 353.3}
+{"shot": "336-p", "sd": 47.3, "flat": 0.578, "rss": {"Orbrisa": [126], "Networking": [197], "GPU": [110], "WebContent": [451]}, "at": 355.0}
+{"shot": "336-2", "sd": 107.0, "flat": 0.389, "rss": {"Orbrisa": [127], "Networking": [203], "GPU": [123], "WebContent": [517]}, "at": 360.6}
+{"shot": "336-3", "sd": 33.8, "flat": 0.797, "rss": {"Orbrisa": [127], "Networking": [192], "GPU": [113], "WebContent": [595]}, "at": 365.9}
+{"shot": "340-1", "sd": 88.8, "flat": 0.341, "rss": {"Orbrisa": [123], "Networking": [187], "GPU": [108], "WebContent": [318]}, "at": 385.2}
+{"shot": "340-2", "sd": 88.2, "flat": 0.33, "rss": {"Orbrisa": [123], "Networking": [174], "GPU": [106], "WebContent": [319]}, "at": 390.7}
+{"shot": "344-1", "sd": 42.0, "flat": 0.473, "rss": {"Orbrisa": [123], "Networking": [179], "GPU": [123], "WebContent": [404]}, "at": 400.3}
+{"shot": "344-2", "sd": 52.4, "flat": 0.456, "rss": {"Orbrisa": [121], "Networking": [167], "GPU": [136], "WebContent": [419]}, "at": 406.6}
+{"shot": "348-1", "sd": 71.8, "flat": 0.349, "rss": {"Orbrisa": [121], "Networking": [189], "GPU": [106], "WebContent": [493]}, "at": 423.6}
+{"shot": "348-p", "sd": 56.5, "flat": 0.801, "rss": {"Orbrisa": [121], "Networking": [185], "GPU": [107], "WebContent": [500]}, "at": 426.7}
+{"shot": "348-2", "sd": 86.1, "flat": 0.405, "rss": {"Orbrisa": [121], "Networking": [171], "GPU": [90], "WebContent": [434]}, "at": 432.4}
+{"shot": "348-3", "sd": 75.4, "flat": 0.349, "rss": {"Orbrisa": [115], "Networking": [179], "GPU": [98], "WebContent": [603]}, "at": 439.9}
+{"shot": "352-1", "sd": 75.9, "flat": 0.345, "rss": {"Orbrisa": [118], "Networking": [156], "GPU": [98], "WebContent": [652]}, "at": 476.6}
+{"shot": "352-2", "sd": 76.1, "flat": 0.372, "rss": {"Orbrisa": [118], "Networking": [153], "GPU": [98], "WebContent": [627]}, "at": 482.2}
+{"shot": "356-1", "sd": 43.7, "flat": 0.402, "rss": {"Orbrisa": [119], "Networking": [144], "GPU": [101], "WebContent": [634]}, "at": 494.6}
+{"shot": "356-2", "sd": 75.7, "flat": 0.531, "rss": {"Orbrisa": [119], "Networking": [144], "GPU": [106], "WebContent": [637]}, "at": 500.5}
+{"shot": "356-3", "sd": 46.0, "flat": 0.437, "rss": {"Orbrisa": [119], "Networking": [142], "GPU": [101], "WebContent": [611]}, "at": 508.5}
+{"shot": "360-1", "sd": 53.5, "flat": 0.462, "rss": {"Orbrisa": [121], "Networking": [142], "GPU": [117], "WebContent": [648]}, "at": 546.3}
+{"shot": "360-2", "sd": 0.0, "flat": 1.0, "rss": {"Orbrisa": [121], "Networking": [142], "GPU": [113], "WebContent": [640]}, "at": 556.7}
+{"shot": "364-1", "sd": 80.1, "flat": 0.609, "rss": {"Orbrisa": [124], "Networking": [144], "WebContent": [607, 407], "GPU": [114]}, "at": 622.5}
+{"shot": "364-2", "sd": 90.0, "flat": 0.345, "rss": {"Orbrisa": [123], "Networking": [132], "WebContent": [495], "GPU": [81]}, "at": 628.9}
+{"shot": "364-3", "sd": 40.0, "flat": 0.905, "rss": {"Orbrisa": [123], "Networking": [134], "WebContent": [566], "GPU": [100]}, "at": 634.0}
+{"shot": "368-1", "sd": 81.3, "flat": 0.321, "rss": {"Orbrisa": [126], "Networking": [143], "WebContent": [825], "GPU": [130]}, "at": 654.8}
+{"shot": "368-2", "sd": 84.3, "flat": 0.613, "rss": {"Orbrisa": [130], "Networking": [139], "WebContent": [858], "GPU": [151]}, "at": 661.0}
+{"shot": "368-3", "sd": 104.5, "flat": 0.566, "rss": {"Orbrisa": [130], "Networking": [139], "WebContent": [842], "GPU": [136]}, "at": 666.6}
+{"shot": "372-1", "sd": 93.8, "flat": 0.473, "rss": {"Orbrisa": [134], "Networking": [139], "WebContent": [878], "GPU": [168]}, "at": 679.1}
+{"shot": "372-2", "sd": 86.5, "flat": 0.472, "rss": {"Orbrisa": [134], "Networking": [139], "WebContent": [920], "GPU": [176]}, "at": 685.5}
+{"shot": "372-3", "sd": 39.3, "flat": 0.395, "rss": {"Orbrisa": [131], "Networking": [141], "WebContent": [981], "GPU": [173]}, "at": 694.3}
+{"shot": "376-1", "sd": 107.9, "flat": 0.326, "rss": {"Orbrisa": [128], "Networking": [140], "GPU": [111], "WebContent": [437]}, "at": 714.3}
+{"shot": "376-2", "sd": 43.1, "flat": 0.402, "rss": {"Orbrisa": [128], "Networking": [140], "GPU": [108], "WebContent": [461]}, "at": 720.6}
+{"shot": "376-3", "sd": 109.4, "flat": 0.67, "rss": {"Orbrisa": [128], "Networking": [145], "GPU": [110], "WebContent": [581]}, "at": 727.0}
+{"shot": "380-1", "sd": 96.4, "flat": 0.387, "rss": {"Orbrisa": [125], "Networking": [189], "WebContent": [584, 424], "GPU": [122]}, "at": 742.8}
+{"shot": "380-2", "sd": 76.8, "flat": 0.543, "rss": {"Orbrisa": [125], "Networking": [165], "WebContent": [476], "GPU": [110]}, "at": 748.9}
+{"shot": "380-3", "sd": 93.5, "flat": 0.557, "rss": {"Orbrisa": [126], "Networking": [159], "WebContent": [772], "GPU": [113]}, "at": 754.8}
+{"shot": "384-1", "sd": 63.8, "flat": 0.682, "rss": {"Orbrisa": [125], "Networking": [165], "WebContent": [1119], "GPU": [118]}, "at": 775.9}
+{"shot": "384-2", "sd": 95.2, "flat": 0.309, "rss": {"Orbrisa": [126], "Networking": [159], "WebContent": [1187], "GPU": [119]}, "at": 784.3}
+{"shot": "384-3", "sd": 19.4, "flat": 0.58, "rss": {"Orbrisa": [134], "Networking": [145]}, "at": 793.2}
+{"shot": "384-alert", "sd": 15.9, "flat": 0.84, "rss": {"Orbrisa": [134], "Networking": [145], "GPU": [80]}, "at": 795.4}
+{"shot": "388-1", "sd": 103.6, "flat": 0.476, "rss": {"Orbrisa": [137], "Networking": [147], "GPU": [106], "WebContent": [374]}, "at": 811.6}
+{"shot": "388-2", "sd": 55.7, "flat": 0.811, "rss": {"Orbrisa": [137], "Networking": [147], "GPU": [118], "WebContent": [412]}, "at": 816.7}
+{"shot": "388-3", "sd": 61.3, "flat": 0.547, "rss": {"Orbrisa": [140], "Networking": [160], "GPU": [113], "WebContent": [611]}, "at": 823.1}
+{"shot": "392-1", "sd": 77.3, "flat": 0.454, "rss": {"Orbrisa": [140], "Networking": [153], "GPU": [112], "WebContent": [208]}, "at": 834.0}
+{"shot": "392-2", "sd": 58.6, "flat": 0.422, "rss": {"Orbrisa": [140], "Networking": [152], "GPU": [112], "WebContent": [211]}, "at": 839.3}
+{"shot": "392-3", "sd": 77.3, "flat": 0.449, "rss": {"Orbrisa": [140], "Networking": [152], "GPU": [112], "WebContent": [185]}, "at": 846.0}
+{"shot": "396-1", "sd": 58.2, "flat": 0.271, "rss": {"Orbrisa": [141], "Networking": [152], "GPU": [113], "WebContent": [208]}, "at": 854.1}
+{"shot": "396-2", "sd": 26.9, "flat": 0.364, "rss": {"Orbrisa": [141], "Networking": [152], "GPU": [113], "WebContent": [211]}, "at": 859.6}
+{"shot": "396-3", "sd": 43.3, "flat": 0.315, "rss": {"Orbrisa": [139], "Networking": [149], "GPU": [118], "WebContent": [239]}, "at": 864.8}
+{"shot": "400-1", "sd": 84.6, "flat": 0.233, "rss": {"Orbrisa": [140], "Networking": [151], "GPU": [103], "WebContent": [262]}, "at": 872.7}
+{"shot": "400-2", "sd": 89.2, "flat": 0.241, "rss": {"Orbrisa": [136], "Networking": [141], "GPU": [104], "WebContent": [285]}, "at": 878.1}
+{"shot": "400-3", "sd": 94.1, "flat": 0.386, "rss": {"Orbrisa": [135], "Networking": [124], "GPU": [108], "WebContent": [229, 215]}, "at": 884.3}
+{"shot": "404-1", "sd": 43.8, "flat": 0.426, "rss": {"Orbrisa": [131], "Networking": [149], "GPU": [114], "WebContent": [252]}, "at": 900.4}
+{"shot": "404-2", "sd": 48.7, "flat": 0.341, "rss": {"Orbrisa": [133], "Networking": [135], "GPU": [123], "WebContent": [314]}, "at": 906.5}
+{"shot": "404-3", "sd": 85.8, "flat": 0.435, "rss": {"Orbrisa": [136], "Networking": [135], "GPU": [116], "WebContent": [329]}, "at": 912.4}
+{"shot": "408-1", "sd": 50.9, "flat": 0.784, "rss": {"Orbrisa": [124], "Networking": [163], "WebContent": [387, 92, 504], "GPU": [128]}, "at": 930.7}
+{"shot": "408-2", "sd": 15.4, "flat": 0.913, "rss": {"Orbrisa": [124], "Networking": [151], "WebContent": [512, 94], "GPU": [80]}, "at": 936.7}
+{"shot": "412-1", "sd": 70.6, "flat": 0.547, "rss": {"Orbrisa": [124], "Networking": [160], "WebContent": [519, 94], "GPU": [82]}, "at": 945.5}
+{"shot": "412-2", "sd": 0.0, "flat": 1.0, "rss": {"Orbrisa": [124], "Networking": [161], "WebContent": [520, 94], "GPU": [82]}, "at": 951.2}
+{"shot": "412-3", "sd": 0.3, "flat": 0.997, "rss": {"Orbrisa": [124], "Networking": [161], "WebContent": [526, 94], "GPU": [82]}, "at": 956.2}
+{"shot": "416-1", "sd": 52.8, "flat": 0.865, "rss": {"Orbrisa": [124], "Networking": [162], "GPU": [98], "WebContent": [217]}, "at": 963.3}
+{"shot": "416-2", "sd": 60.3, "flat": 0.858, "rss": {"Orbrisa": [124], "Networking": [161], "GPU": [99], "WebContent": [218]}, "at": 970.0}
+{"shot": "416-3", "sd": 58.7, "flat": 0.635, "rss": {"Orbrisa": [124], "Networking": [161], "GPU": [107], "WebContent": [259]}, "at": 975.0}
+{"shot": "420-1", "sd": 44.7, "flat": 0.723, "rss": {"Orbrisa": [125], "Networking": [165], "WebContent": [334], "GPU": [137]}, "at": 988.6}
+{"shot": "420-2", "sd": 55.8, "flat": 0.647, "rss": {"Orbrisa": [125], "Networking": [165], "WebContent": [229], "GPU": [151]}, "at": 995.0}
+{"shot": "424-1", "sd": 61.5, "flat": 0.669, "rss": {"Orbrisa": [113], "Networking": [147], "WebContent": [1006]}, "at": 1014.1}
+{"shot": "424-2", "sd": 16.7, "flat": 0.975, "rss": {"Orbrisa": [98], "Networking": [87], "WebContent": [772]}, "at": 1026.2}
+{"shot": "424-3", "sd": 61.5, "flat": 0.669, "rss": {"Orbrisa": [100], "Networking": [164], "WebContent": [1019], "GPU": [44]}, "at": 1048.7}
+{"shot": "428-1", "sd": 18.9, "flat": 0.937, "rss": {"Orbrisa": [110], "Networking": [157], "GPU": [77], "WebContent": [401]}, "at": 1058.6}
+{"shot": "428-2", "sd": 20.0, "flat": 0.927, "rss": {"Orbrisa": [110], "Networking": [157], "GPU": [77], "WebContent": [421]}, "at": 1064.0}
+{"shot": "432-1", "sd": 94.2, "flat": 0.232, "rss": {"Orbrisa": [112], "Networking": [159], "GPU": [81], "WebContent": [347]}, "at": 1074.4}
+{"shot": "432-2", "sd": 54.3, "flat": 0.405, "rss": {"Orbrisa": [112], "Networking": [159], "GPU": [84], "WebContent": [354]}, "at": 1079.9}
+{"shot": "436-1", "sd": 58.5, "flat": 0.432, "rss": {"Orbrisa": [113], "Networking": [166], "GPU": [91], "WebContent": [600]}, "at": 1090.1}
+{"shot": "436-2", "sd": 29.8, "flat": 0.55, "rss": {"Orbrisa": [113], "Networking": [165], "GPU": [90], "WebContent": [609]}, "at": 1095.2}
+{"shot": "436-3", "sd": 26.5, "flat": 0.524, "rss": {"Orbrisa": [113], "Networking": [167], "GPU": [96], "WebContent": [699]}, "at": 1099.7}
+{"shot": "440-1", "sd": 38.3, "flat": 0.716, "rss": {"Orbrisa": [115], "Networking": [168], "WebContent": [475], "GPU": [109]}, "at": 1113.4}
+{"shot": "440-2", "sd": 32.2, "flat": 0.692, "rss": {"Orbrisa": [115], "Networking": [168], "WebContent": [488], "GPU": [110]}, "at": 1119.0}
+{"shot": "444-1", "sd": 59.4, "flat": 0.042, "rss": {"Orbrisa": [115], "Networking": [268], "WebContent": [450], "GPU": [102]}, "at": 1133.5}
+{"shot": "444-2", "sd": 103.8, "flat": 0.382, "rss": {"Orbrisa": [115], "Networking": [253], "WebContent": [546], "GPU": [112]}, "at": 1139.0}
+{"shot": "444-screen", "sd": 42.3, "flat": 0.055, "rss": {"Orbrisa": [315], "Networking": [164], "WebContent": [537], "GPU": [102]}, "at": 1152.8}
+{"shot": "444-3", "sd": 3.5, "flat": 0.997, "rss": {"Orbrisa": [167], "Networking": [165], "GPU": [101], "WebContent": [231]}, "at": 1155.4}
+{"shot": "448-1", "sd": 20.0, "flat": 0.942, "rss": {"Orbrisa": [167], "Networking": [165], "GPU": [106], "WebContent": [407]}, "at": 1159.9}
+{"shot": "448-2", "sd": 20.9, "flat": 0.935, "rss": {"Orbrisa": [167], "Networking": [165], "GPU": [106], "WebContent": [425]}, "at": 1165.5}
+{"shot": "452-1", "sd": 55.3, "flat": 0.601, "rss": {"Orbrisa": [169], "Networking": [167], "GPU": [107], "WebContent": [205]}, "at": 1187.9}
+{"shot": "452-2", "sd": 18.6, "flat": 0.952, "rss": {"Orbrisa": [177], "Networking": [167], "GPU": [116], "WebContent": [231]}, "at": 1193.5}
+{"shot": "452-3", "sd": 30.3, "flat": 0.667, "rss": {"Orbrisa": [177], "Networking": [167], "GPU": [119], "WebContent": [256]}, "at": 1198.2}
+{"shot": "456-1", "sd": 73.0, "flat": 0.682, "rss": {"Orbrisa": [178], "Networking": [177], "WebContent": [504], "GPU": [79]}, "at": 1213.7}
+{"shot": "456-2", "sd": 49.5, "flat": 0.929, "rss": {"Orbrisa": [176], "Networking": [178], "WebContent": [136], "GPU": [80]}, "at": 1220.3}
+{"shot": "460-1", "sd": 62.7, "flat": 0.377, "rss": {"Orbrisa": [176], "Networking": [172], "WebContent": [680], "GPU": [143]}, "at": 1229.5}
+{"shot": "460-2", "sd": 94.7, "flat": 0.393, "rss": {"Orbrisa": [168], "Networking": [152], "WebContent": [672], "GPU": [132]}, "at": 1234.8}
+{"shot": "460-3", "sd": 49.6, "flat": 0.929, "rss": {"Orbrisa": [167], "Networking": [158], "WebContent": [156], "GPU": [89]}, "at": 1242.1}
+{"shot": "464-1", "sd": 44.7, "flat": 0.109, "rss": {"Orbrisa": [168], "Networking": [137], "WebContent": [440, 442, 364], "GPU": [87]}, "at": 1278.0}
+{"shot": "464-2", "sd": 43.1, "flat": 0.122, "rss": {"Orbrisa": [168], "Networking": [142], "WebContent": [440, 424, 353], "GPU": [86]}, "at": 1289.6}
+{"shot": "468-1", "sd": 32.5, "flat": 0.432, "rss": {"Orbrisa": [153], "Networking": [137], "WebContent": [287, 289, 391, 545], "GPU": [126]}, "at": 1311.9}
+{"shot": "468-p", "sd": 53.4, "flat": 0.305, "rss": {"Orbrisa": [153], "Networking": [136], "WebContent": [250, 289, 431, 544], "GPU": [124]}, "at": 1313.8}
+{"shot": "468-2", "sd": 57.9, "flat": 0.262, "rss": {"Orbrisa": [149], "Networking": [119], "WebContent": [201, 253, 407, 947], "GPU": [106]}, "at": 1324.6}
+{"shot": "468-3", "sd": 28.3, "flat": 0.436, "rss": {"Orbrisa": [150], "Networking": [114], "WebContent": [128, 121, 271, 1096], "GPU": [115]}, "at": 1338.3}
+{"shot": "472-1", "sd": 39.5, "flat": 0.807, "rss": {"Orbrisa": [154], "Networking": [107], "WebContent": [125, 122, 314, 395], "GPU": [92]}, "at": 1351.8}
+{"shot": "472-2", "sd": 39.5, "flat": 0.808, "rss": {"Orbrisa": [154], "Networking": [108], "WebContent": [125, 122, 324, 416], "GPU": [92]}, "at": 1357.7}
+{"shot": "476-1", "sd": 20.0, "flat": 0.937, "rss": {"Orbrisa": [154], "Networking": [109], "WebContent": [125, 122, 324, 391], "GPU": [93]}, "at": 1367.6}
+{"shot": "476-2", "sd": 20.9, "flat": 0.929, "rss": {"Orbrisa": [154], "Networking": [109], "WebContent": [126, 122, 324, 410], "GPU": [93]}, "at": 1373.1}
+{"shot": "480-1", "sd": 33.3, "flat": 0.758, "rss": {"Orbrisa": [159], "Networking": [118], "WebContent": [722], "GPU": [122]}, "at": 1396.1}
+{"shot": "480-p", "sd": 80.8, "flat": 0.232, "rss": {"Orbrisa": [159], "Networking": [118], "WebContent": [730], "GPU": [122]}, "at": 1397.8}
+{"shot": "480-2", "sd": 74.1, "flat": 0.356, "rss": {"Orbrisa": [160], "Networking": [118], "WebContent": [754], "GPU": [119]}, "at": 1403.1}
+{"shot": "480-3", "sd": 85.4, "flat": 0.413, "rss": {"Orbrisa": [160], "Networking": [118], "WebContent": [770], "GPU": [121]}, "at": 1407.2}
+{"shot": "484-1", "sd": 22.6, "flat": 0.64, "rss": {"Orbrisa": [159], "Networking": [121], "WebContent": [803], "GPU": [124]}, "at": 1424.9}
+{"shot": "484-2", "sd": 23.4, "flat": 0.577, "rss": {"Orbrisa": [159], "Networking": [120], "WebContent": [802], "GPU": [123]}, "at": 1430.7}
+{"shot": "488-1", "sd": 77.0, "flat": 0.154, "rss": {"Orbrisa": [159], "Networking": [138], "WebContent": [1224], "GPU": [149]}, "at": 1457.2}
+{"shot": "488-2", "sd": 0.0, "flat": 1.0, "rss": {"Orbrisa": [159], "Networking": [129], "WebContent": [1217], "GPU": [135]}, "at": 1463.4}
+{"shot": "488-3", "sd": 31.6, "flat": 0.828, "rss": {"Orbrisa": [160], "Networking": [128], "WebContent": [1269], "GPU": [139]}, "at": 1470.2}
+{"shot": "492-1", "sd": 81.0, "flat": 0.457, "rss": {"Orbrisa": [159], "Networking": [130], "GPU": [126], "WebContent": [365]}, "at": 1489.9}
+{"shot": "492-2", "sd": 102.1, "flat": 0.395, "rss": {"Orbrisa": [159], "Networking": [129], "GPU": [129], "WebContent": [367]}, "at": 1495.5}
+{"shot": "496-1", "sd": 98.2, "flat": 0.259, "rss": {"Orbrisa": [165], "Networking": [137], "GPU": [157], "WebContent": [585]}, "at": 1510.4}
+{"shot": "496-p", "sd": 98.2, "flat": 0.259, "rss": {"Orbrisa": [165], "Networking": [136], "GPU": [154], "WebContent": [584]}, "at": 1512.2}
+{"shot": "496-2", "sd": 57.2, "flat": 0.62, "rss": {"Orbrisa": [165], "Networking": [136], "GPU": [141], "WebContent": [596]}, "at": 1517.6}
+{"shot": "500-1", "sd": 18.6, "flat": 0.944, "rss": {"Orbrisa": [165], "Networking": [134], "GPU": [132], "WebContent": [396]}, "at": 1526.6}
+{"shot": "500-2", "sd": 19.5, "flat": 0.937, "rss": {"Orbrisa": [165], "Networking": [134], "GPU": [132], "WebContent": [423]}, "at": 1532.0}
+{"shot": "504-1", "sd": 14.4, "flat": 0.89, "rss": {"Orbrisa": [164], "Networking": [132], "GPU": [132], "WebContent": [127]}, "at": 1541.6}
+{"shot": "504-2", "sd": 11.9, "flat": 0.905, "rss": {"Orbrisa": [164], "Networking": [131], "GPU": [132], "WebContent": [130]}, "at": 1547.0}
+{"shot": "504-3", "sd": 67.6, "flat": 0.724, "rss": {"Orbrisa": [165], "Networking": [132], "GPU": [136], "WebContent": [235]}, "at": 1559.4}
+{"shot": "508-1", "sd": 1.6, "flat": 0.997, "rss": {"Orbrisa": [165], "Networking": [136], "GPU": [145], "WebContent": [453]}, "at": 1568.3}
+{"shot": "508-2", "sd": 38.4, "flat": 0.908, "rss": {"Orbrisa": [165], "Networking": [136], "GPU": [145], "WebContent": [493]}, "at": 1573.9}
+{"shot": "512-1", "sd": 54.7, "flat": 0.627, "rss": {"Orbrisa": [163], "Networking": [193], "GPU": [112], "WebContent": [648]}, "at": 1599.4}
+{"shot": "512-2", "sd": 64.3, "flat": 0.305, "rss": {"Orbrisa": [163], "Networking": [187], "GPU": [117], "WebContent": [743]}, "at": 1605.2}
+{"shot": "516-1", "sd": 94.6, "flat": 0.356, "rss": {"Orbrisa": [141], "Networking": [146], "GPU": [109], "WebContent": [311]}, "at": 1616.9}
+{"shot": "516-p", "sd": 46.6, "flat": 0.533, "rss": {"Orbrisa": [141], "Networking": [146], "GPU": [109], "WebContent": [311]}, "at": 1618.6}
+{"shot": "516-2", "sd": 46.9, "flat": 0.835, "rss": {"Orbrisa": [141], "Networking": [145], "GPU": [115], "WebContent": [325]}, "at": 1623.9}
+{"shot": "520-1", "sd": 53.1, "flat": 0.162, "rss": {"Orbrisa": [144], "Networking": [147], "GPU": [166], "WebContent": [514]}, "at": 1641.9}
+{"shot": "520-2", "sd": 13.3, "flat": 0.986, "rss": {"Orbrisa": [143], "Networking": [143], "WebContent": [256], "GPU": [90]}, "at": 1655.8}
+{"shot": "524-1", "sd": 101.7, "flat": 0.505, "rss": {"Orbrisa": [145], "Networking": [143], "WebContent": [528], "GPU": [109]}, "at": 1667.2}
+{"shot": "524-2", "sd": 20.1, "flat": 0.499, "rss": {"Orbrisa": [145], "Networking": [143], "WebContent": [555], "GPU": [117]}, "at": 1672.8}
+{"shot": "524-3", "sd": 123.7, "flat": 0.513, "rss": {"Orbrisa": [146], "Networking": [146], "WebContent": [612], "GPU": [115]}, "at": 1679.2}
+{"shot": "528-1", "sd": 41.8, "flat": 0.45, "rss": {"Orbrisa": [146], "Networking": [147], "WebContent": [744], "GPU": [141]}, "at": 1686.5}
+{"shot": "528-p", "sd": 105.7, "flat": 0.68, "rss": {"Orbrisa": [146], "Networking": [146], "WebContent": [744], "GPU": [139]}, "at": 1688.2}
+{"shot": "528-2", "sd": 81.0, "flat": 0.582, "rss": {"Orbrisa": [145], "Networking": [139], "WebContent": [750], "GPU": [141]}, "at": 1694.0}
+{"shot": "528-3", "sd": 30.6, "flat": 0.395, "rss": {"Orbrisa": [145], "Networking": [139], "WebContent": [774], "GPU": [139]}, "at": 1699.1}
+{"shot": "532-1", "sd": 67.7, "flat": 0.406, "rss": {"Orbrisa": [126], "Networking": [110], "WebContent": [1065], "GPU": [99]}, "at": 1736.6}
+{"shot": "532-2", "sd": 36.5, "flat": 0.793, "rss": {"Orbrisa": [130], "Networking": [112], "WebContent": [1301], "GPU": [113]}, "at": 1742.3}
+{"shot": "536-1", "sd": 107.2, "flat": 0.471, "rss": {"Orbrisa": [133], "Networking": [129], "WebContent": [1260], "GPU": [114]}, "at": 1757.9}
+{"shot": "536-2", "sd": 56.9, "flat": 0.565, "rss": {"Orbrisa": [140], "Networking": [129], "WebContent": [1254], "GPU": [113]}, "at": 1763.2}
+{"shot": "536-3", "sd": 106.5, "flat": 0.508, "rss": {"Orbrisa": [140], "Networking": [126], "WebContent": [1254], "GPU": [107]}, "at": 1771.0}
+{"shot": "540-1", "sd": 95.4, "flat": 0.401, "rss": {"Orbrisa": [140], "Networking": [123], "WebContent": [1264], "GPU": [100]}, "at": 1779.8}
+{"shot": "540-2", "sd": 81.5, "flat": 0.446, "rss": {"Orbrisa": [141], "Networking": [125], "WebContent": [1283], "GPU": [90]}, "at": 1785.5}
+{"shot": "540-3", "sd": 16.8, "flat": 0.946, "rss": {"Orbrisa": [134], "Networking": [120], "GPU": [87], "WebContent": [403]}, "at": 1791.9}
+{"shot": "544-1", "sd": 85.1, "flat": 0.143, "rss": {"Orbrisa": [135], "Networking": [125], "GPU": [93], "WebContent": [446]}, "at": 1801.2}
+{"shot": "544-2", "sd": 86.5, "flat": 0.207, "rss": {"Orbrisa": [135], "Networking": [125], "GPU": [96], "WebContent": [481]}, "at": 1806.5}
+{"shot": "544-3", "sd": 58.2, "flat": 0.043, "rss": {"Orbrisa": [135], "Networking": [131], "GPU": [104], "WebContent": [439]}, "at": 1814.9}
+{"shot": "548-1", "sd": 28.6, "flat": 0.655, "rss": {"Orbrisa": [137], "Networking": [135], "GPU": [110], "WebContent": [342]}, "at": 1823.7}
+{"shot": "548-2", "sd": 16.8, "flat": 0.947, "rss": {"Orbrisa": [136], "Networking": [135], "GPU": [126], "WebContent": [350]}, "at": 1829.5}
+{"shot": "548-3", "sd": 32.8, "flat": 0.653, "rss": {"Orbrisa": [136], "Networking": [127], "GPU": [121], "WebContent": [353]}, "at": 1840.9}
+{"shot": "552-1", "sd": 73.8, "flat": 0.428, "rss": {"Orbrisa": [136], "Networking": [127], "GPU": [102], "WebContent": [183]}, "at": 1847.0}
+{"shot": "552-2", "sd": 82.4, "flat": 0.41, "rss": {"Orbrisa": [136], "Networking": [128], "GPU": [105], "WebContent": [202]}, "at": 1852.7}
+{"shot": "552-3", "sd": 95.8, "flat": 0.269, "rss": {"Orbrisa": [136], "Networking": [128], "GPU": [116], "WebContent": [230]}, "at": 1857.0}
+{"shot": "556-1", "sd": 15.7, "flat": 0.975, "rss": {"Orbrisa": [136], "Networking": [128], "GPU": [114], "WebContent": [236]}, "at": 1862.2}
+{"shot": "556-2", "sd": 8.3, "flat": 0.991, "rss": {"Orbrisa": [136], "Networking": [127], "GPU": [114], "WebContent": [236]}, "at": 1867.5}
+{"shot": "560-1", "sd": 47.9, "flat": 0.393, "rss": {"Orbrisa": [137], "Networking": [141], "GPU": [134], "WebContent": [745]}, "at": 1881.2}
+{"shot": "560-p", "sd": 21.3, "flat": 0.354, "rss": {"Orbrisa": [137], "Networking": [141], "GPU": [134], "WebContent": [832]}, "at": 1883.2}
+{"shot": "560-2", "sd": 31.1, "flat": 0.354, "rss": {"Orbrisa": [138], "Networking": [139], "GPU": [128], "WebContent": [946]}, "at": 1896.9}
+{"shot": "564-1", "sd": 84.7, "flat": 0.34, "rss": {"Orbrisa": [139], "Networking": [159], "GPU": [131], "WebContent": [587, 314]}, "at": 1933.5}
+{"shot": "564-2", "sd": 67.5, "flat": 0.522, "rss": {"Orbrisa": [139], "Networking": [145], "GPU": [135], "WebContent": [558, 338]}, "at": 1938.9}
+{"shot": "564-3", "sd": 68.1, "flat": 0.533, "rss": {"Orbrisa": [135], "Networking": [139], "GPU": [137], "WebContent": [487, 395]}, "at": 1943.6}
+{"shot": "568-1", "sd": 18.7, "flat": 0.969, "rss": {"Orbrisa": [135], "Networking": [136], "GPU": [132], "WebContent": [487, 436]}, "at": 1949.6}
+{"shot": "568-2", "sd": 11.7, "flat": 0.986, "rss": {"Orbrisa": [135], "Networking": [134], "GPU": [132], "WebContent": [488, 436]}, "at": 1955.2}
+{"shot": "572-1", "sd": 82.0, "flat": 0.561, "rss": {"Orbrisa": [140], "Networking": [139], "GPU": [124], "WebContent": [385, 489]}, "at": 1965.3}
+{"shot": "572-p", "sd": 66.9, "flat": 0.588, "rss": {"Orbrisa": [140], "Networking": [131], "GPU": [124], "WebContent": [385, 492]}, "at": 1967.3}
+{"shot": "572-2", "sd": 55.0, "flat": 0.411, "rss": {"Orbrisa": [142], "Networking": [131], "GPU": [121], "WebContent": [386, 484]}, "at": 1973.4}
+{"shot": "572-3", "sd": 81.9, "flat": 0.561, "rss": {"Orbrisa": [141], "Networking": [129], "GPU": [123], "WebContent": [387, 480]}, "at": 1979.9}
+{"shot": "576-1", "sd": 60.8, "flat": 0.422, "rss": {"Orbrisa": [142], "Networking": [140], "GPU": [129], "WebContent": [427, 547]}, "at": 1994.3}
+{"shot": "576-p", "sd": 67.0, "flat": 0.506, "rss": {"Orbrisa": [141], "Networking": [138], "GPU": [133], "WebContent": [427, 505]}, "at": 1996.5}
+{"shot": "576-2", "sd": 79.5, "flat": 0.295, "rss": {"Orbrisa": [141], "Networking": [138], "GPU": [125], "WebContent": [428, 502]}, "at": 2002.3}
+{"shot": "576-3", "sd": 49.5, "flat": 0.929, "rss": {"Orbrisa": [131], "Networking": [114], "WebContent": [104], "GPU": [80]}, "at": 2018.2}
+{"shot": "580-1", "sd": 67.4, "flat": 0.091, "rss": {"Orbrisa": [138], "Networking": [129], "WebContent": [362, 314], "GPU": [107]}, "at": 2036.7}
+{"shot": "580-2", "sd": 23.1, "flat": 0.952, "rss": {"Orbrisa": [137], "Networking": [129], "WebContent": [362, 324], "GPU": [117]}, "at": 2042.8}
+{"shot": "580-3", "sd": 49.7, "flat": 0.801, "rss": {"Orbrisa": [138], "Networking": [143], "WebContent": [362, 409], "GPU": [119]}, "at": 2050.4}
+{"shot": "584-1", "sd": 23.7, "flat": 0.194, "rss": {"Orbrisa": [135], "Networking": [133], "WebContent": [326, 476], "GPU": [137]}, "at": 2063.1}
+{"shot": "584-2", "sd": 19.3, "flat": 0.182, "rss": {"Orbrisa": [135], "Networking": [131], "WebContent": [332, 478], "GPU": [136]}, "at": 2069.3}
+{"shot": "588-1", "sd": 19.1, "flat": 0.943, "rss": {"Orbrisa": [136], "Networking": [131], "WebContent": [332, 408], "GPU": [121]}, "at": 2078.7}
+{"shot": "588-2", "sd": 20.0, "flat": 0.936, "rss": {"Orbrisa": [136], "Networking": [131], "WebContent": [332, 431], "GPU": [120]}, "at": 2084.1}
+{"shot": "592-1", "sd": 85.9, "flat": 0.162, "rss": {"Orbrisa": [135], "Networking": [134], "WebContent": [549], "GPU": [124]}, "at": 2104.1}
+{"shot": "592-2", "sd": 97.2, "flat": 0.596, "rss": {"Orbrisa": [134], "Networking": [127], "WebContent": [550], "GPU": [115]}, "at": 2117.8}
+{"shot": "592-3", "sd": 62.0, "flat": 0.553, "rss": {"Orbrisa": [134], "Networking": [131], "WebContent": [642], "GPU": [115]}, "at": 2124.1}
+{"shot": "596-1", "sd": 95.4, "flat": 0.507, "rss": {"Orbrisa": [135], "Networking": [135], "WebContent": [791], "GPU": [129]}, "at": 2133.2}
+{"shot": "596-p", "sd": 95.4, "flat": 0.507, "rss": {"Orbrisa": [135], "Networking": [135], "WebContent": [793], "GPU": [129]}, "at": 2135.0}
+{"shot": "596-2", "sd": 75.1, "flat": 0.235, "rss": {"Orbrisa": [141], "Networking": [135], "WebContent": [846], "GPU": [137]}, "at": 2140.5}
+{"shot": "600-1", "sd": 17.3, "flat": 0.972, "rss": {"Orbrisa": [141], "Networking": [135], "WebContent": [872], "GPU": [129]}, "at": 2148.7}
+{"shot": "600-2", "sd": 10.6, "flat": 0.988, "rss": {"Orbrisa": [141], "Networking": [135], "WebContent": [872], "GPU": [128]}, "at": 2154.0}
+{"event": "end", "results": 75, "restarts": 0, "crashes": 33, "at": 2229.0}
