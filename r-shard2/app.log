@@ -1,0 +1,842 @@
+12-23 05:54:20  session  --- launch v1.4.6 (26) tvOS 16.4  mem 53MB used, 0MB left  disk 93018MB free ---
+12-23 05:54:20  INFO Media  [-] media-safety | privacyStance=stubbed avfSwitch=yes media=on adblock=on
+12-23 05:54:21  INFO Storage  [-] storage | siteData=own(9)
+12-23 05:54:21  INFO Media  [-] settings | fullscreenVideo=on fitPageWidth=on pageZoom=150% thickerText=on
+12-23 05:54:21  INFO Storage  [-] adblock | store in Caches/BrowserContentRules
+12-23 05:54:21  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 05:54:21  INFO Media  [-] capture handler | protocol=MISSING conforms=no receives=yes
+12-23 05:54:21  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 05:54:21  INFO Input  [-] keyboard | connected
+12-23 05:54:23  INFO Storage  [-] adblock | compiled; added to open pages, active from their next load
+12-23 05:54:23  INFO Storage  [-] adblock | rule list added to an open page
+12-23 05:54:25  SITE  7 search.naver.com/search.naver?query=%EC%95%A0%ED%94%8CTV
+12-23 05:54:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 05:54:27  load  mem 59MB used, 0MB left  https://search.naver.com/search.naver
+12-23 05:54:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search.naver.com prevFail=0
+12-23 05:54:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssl.pstatic.net prevFail=0
+12-23 05:54:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ntm.pstatic.net prevFail=0
+12-23 05:54:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad-creative.pstatic.net prevFail=0
+12-23 05:54:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ncp-search.pstatic.net prevFail=0
+12-23 05:54:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=searchad-phinf.pstatic.net prevFail=0
+12-23 05:54:31  INFO Media  [-] page | top VIDEOS #0 a02-g-smp-vod.akamaized.net/clip-home/ d=- t=0 P w=149 m rs=0 | #1 a02-g-smp-vod.akamaized.net/clip-home/ d=- t=0 P w=149 m rs=0 | #2 a02-g-smp-vod.akamaized.net/clip-home/ d=- t=0 P w=149 m rs=0 | #3 a02-g-smp-vod.akamaized.net/clip-home/ d=- t=0 P w=149 m rs=0 | #4 a02-g-smp-vod.akamaized.net/clip-home/ d=- t=0 P w=149 m rs=0 | #5 a02-g-smp-vod.akamaized.net/clip-home/ d=- t=0 P w=
+12-23 05:54:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ader.naver.com prevFail=0
+12-23 05:54:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search.pstatic.net prevFail=0
+12-23 05:54:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static-like.pstatic.net prevFail=0
+12-23 05:54:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=l.search.naver.com prevFail=0
+12-23 05:54:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.nid.naver.com prevFail=0
+12-23 05:54:33  INFO Media  [-] page | top EVENT error #-1
+12-23 05:54:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search.like.naver.com prevFail=0
+12-23 05:54:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search.like.naver.com prevFail=0
+12-23 05:54:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=nam.veta.naver.com prevFail=0
+12-23 05:54:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ns-portal.shopping.naver.com prevFail=0
+12-23 05:54:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=nlog.naver.com prevFail=0
+12-23 05:54:34  done  mem 61MB used, 0MB left  https://search.naver.com/search.naver
+12-23 05:54:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=external-api.impression-neo.naver.com prevFail=0
+12-23 05:54:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ns-portal.shopping.naver.com prevFail=0
+12-23 05:54:35  INFO UI  [-] fit page width | search.naver.com column=670 of 1280 (52%, n=35) at 150% -> 160% (fit)
+12-23 05:54:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=er.search.naver.com prevFail=0
+12-23 05:54:35  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1280 expected=1200 screen=1920 ok
+12-23 05:54:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=s.search.naver.com prevFail=0
+12-23 05:54:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=nam.veta.naver.com prevFail=0
+12-23 05:54:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tivan.naver.com prevFail=0
+12-23 05:54:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=gfd-phinf.pstatic.net prevFail=0
+12-23 05:54:47  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ader.naver.com prevFail=0
+12-23 05:54:48  load  mem 63MB used, 0MB left  https://ader.naver.com/v1/7PCuwGcyDob-qipzuy1zryC2Hon6PHnrmrF0U9Dl0-793sKjZxiecFhwNh5FoxEhGjWljWDLIAqgH2n0V6LbCohA2fd-6y0dJ9n-AHpiFmRb4qDd6McJPBqKNcjhPldkvwzCP-HdXlvi1ryOtjt19Hh505L8tDmEOa3cRqr8BOVY9eTBauJ3JUcOajxMJLBPknXmYmntxgwmaOJ46IkmnLOBXufOWlMOR_PfaogozVZi4nJ_odzveViwH7Ojxo68iFsTICxbliLlcrmgsoKIDzPr_MfsRf9DcI6nB6QT94pYnEXzVvdyaCHE3G1nR6K4PIOUzPegqgvlu_bLVpcLm_Hp6BFBpNgwXtcCHYb7-BBXogVUBhINIK87tlQqM1I2vzCSTnbIx6cM-3dBPS9It5EJIMaagNnjnT4CTq-tLeT7vIVmhA7mtx0TeRN7QCQA0YqzpPNIrKhVxtOk9GMsdTOroVrkU8XL35d6IVv-eBLTAAeDW0swDs_EWxbwNjoTdqhk5Th2f4YqbZsNpnIqMQ==
+12-23 05:54:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=prod.danawa.com prevFail=0
+12-23 05:54:48  done  mem 63MB used, 0MB left  https://prod.danawa.com/list/
+12-23 05:54:49  INFO UI  [-] fit page width | prod.danawa.com too few blocks (n=0); measuring again in 1.5 s
+12-23 05:54:51  INFO UI  [-] fit page width | prod.danawa.com too few blocks (n=0); measuring again in 1.5 s
+12-23 05:54:51  INFO UI  [-] back | no history: closing this tab
+12-23 05:54:52  INFO UI  [-] fit page width | prod.danawa.com too few blocks (n=0); zoom stays 150%
+12-23 05:54:52  SITE  19 sports.naver.com
+12-23 05:54:52  load  mem 63MB used, 0MB left  https://sports.naver.com/
+12-23 05:54:53  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sports.naver.com prevFail=0
+12-23 05:54:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=m.sports.naver.com prevFail=0
+12-23 05:54:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api-gw.sports.naver.com prevFail=0
+12-23 05:54:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api-gw.sports.naver.com prevFail=0
+12-23 05:54:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.nid.naver.com prevFail=0
+12-23 05:54:56  done  mem 62MB used, 0MB left  https://m.sports.naver.com/index
+12-23 05:54:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kr-col-ext.nelo.navercorp.com prevFail=0
+12-23 05:54:57  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sports-phinf.pstatic.net prevFail=0
+12-23 05:54:57  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=dthumb-phinf.pstatic.net prevFail=0
+12-23 05:54:57  INFO UI  [-] fit page width | m.sports.naver.com column=1376 of 1200 (115%, n=32) at 160% -> 150% (page fills the width: zoom kept)
+12-23 05:54:57  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=proxy-gateway.sports.naver.com prevFail=0
+12-23 05:54:58  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1200 expected=1280 screen=1920 ok
+12-23 05:54:58  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=proxy-gateway.sports.naver.com prevFail=0
+12-23 05:54:59  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=naverpa-phinf.pstatic.net prevFail=0
+12-23 05:55:03  INFO Media  [-] page | top VIDEOS #0 b02-kr-smp-vod.pstatic.net/clip-home/c d=- t=0 P w=140 m rs=0 | #1 b02-kr-smp-vod.pstatic.net/clip-home/c d=- t=0 P w=192 m rs=0
+12-23 05:55:03  INFO Media  [-] page | top VIDEOS #0 b02-kr-smp-vod.pstatic.net/clip-home/c d=- t=0 P w=192 m rs=0
+12-23 05:55:04  INFO Media  [-] page | top VIDEOS #0 b02-kr-smp-vod.pstatic.net/clip-home/c d=- t=0 P w=192 m rs=0 | #1 b02-kr-smp-vod.pstatic.net/clip-home/c d=- t=0 P w=192 m rs=0
+12-23 05:55:04  INFO Media  [-] page | top VIDEOS keine
+12-23 05:55:04  INFO Media  [-] page | top VIDEOS #0 b02-kr-smp-vod.pstatic.net/clip-home/c d=- t=0 P w=192 m rs=0
+12-23 05:55:05  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=b02-kr-smp-vod.pstatic.net prevFail=0
+12-23 05:55:07  INFO Media  [-] page | top EVENT abort #0
+12-23 05:55:07  INFO Media  [-] page | top VIDEOS keine
+12-23 05:55:08  CRASH  deaths=1  consecutive=1  mem 62MB used, 0MB left  https://m.sports.naver.com/index
+12-23 05:55:10  load  mem 62MB used, 0MB left  https://m.sports.naver.com/index
+12-23 05:55:11  done  mem 62MB used, 0MB left  https://m.sports.naver.com/index
+12-23 05:55:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.nid.naver.com prevFail=0
+12-23 05:55:12  INFO Media  [-] page | top EVENT error #-1
+12-23 05:55:12  INFO UI  [-] fit page width | m.sports.naver.com column=937 of 1280 (73%, n=14) at 150% -> 180% (fit)
+12-23 05:55:13  INFO UI  [-] page zoom | applied=180% via=viewScale layoutWidth=1065 expected=1065 screen=1920 ok
+12-23 05:55:14  load  mem 62MB used, 0MB left  https://m.sports.naver.com/community/issuetalk/index
+12-23 05:55:14  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kr-col-ext.nelo.navercorp.com prevFail=0
+12-23 05:55:15  done  mem 62MB used, 0MB left  https://m.sports.naver.com/community/issuetalk/index
+12-23 05:55:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.nid.naver.com prevFail=0
+12-23 05:55:16  INFO UI  [-] fit page width | m.sports.naver.com column=2216 of 1065 (208%, n=40) at 180% -> 150% (page fills the width: zoom kept)
+12-23 05:55:18  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 05:55:22  load  mem 62MB used, 0MB left  https://m.sports.naver.com/index
+12-23 05:55:23  done  mem 62MB used, 0MB left  https://m.sports.naver.com/index
+12-23 05:55:23  SITE  31 sports.daum.net
+12-23 05:55:23  load  mem 62MB used, 0MB left  https://sports.daum.net/
+12-23 05:55:24  INFO UI  [-] fit page width | sports.daum.net column=937 of 1280 (73%, n=14) at 150% -> 180% (fit)
+12-23 05:55:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kr-col-ext.nelo.navercorp.com prevFail=0
+12-23 05:55:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sports.daum.net prevFail=0
+12-23 05:55:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 05:55:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.daumcdn.net prevFail=0
+12-23 05:55:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=webid.ad.daum.net prevFail=0
+12-23 05:55:27  done  mem 62MB used, 0MB left  https://sports.daum.net/
+12-23 05:55:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=issue-api.daum.net prevFail=0
+12-23 05:55:28  INFO UI  [-] fit page width | sports.daum.net too few blocks (n=0); measuring again in 1.5 s
+12-23 05:55:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=issue-api.daum.net prevFail=0
+12-23 05:55:29  INFO UI  [-] fit page width | sports.daum.net too few blocks (n=0); measuring again in 1.5 s
+12-23 05:55:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=stat.tiara.daum.net prevFail=0
+12-23 05:55:31  INFO UI  [-] fit page width | sports.daum.net column=1321 of 1065 (124%, n=78) at 180% -> 150% (page fills the width: zoom kept)
+12-23 05:55:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=go.daum.net prevFail=0
+12-23 05:55:31  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 05:55:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=display.ad.daum.net prevFail=0
+12-23 05:55:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tr.ad.daum.net prevFail=0
+12-23 05:55:41  load  mem 62MB used, 0MB left  https://v.daum.net/v/20261223091723222
+12-23 05:55:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=v.daum.net prevFail=0
+12-23 05:55:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img1.daumcdn.net prevFail=0
+12-23 05:55:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img4.daumcdn.net prevFail=0
+12-23 05:55:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search1.daumcdn.net prevFail=0
+12-23 05:55:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img3.daumcdn.net prevFail=0
+12-23 05:55:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=hades-cerberus.v.daum.net prevFail=0
+12-23 05:55:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=hades-proxy.v.daum.net prevFail=0
+12-23 05:55:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=m1.daumcdn.net prevFail=0
+12-23 05:55:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=logins.daum.net prevFail=0
+12-23 05:55:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ads-api.daum.net prevFail=0
+12-23 05:55:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=hades-proxy.v.daum.net prevFail=0
+12-23 05:55:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ads-api.daum.net prevFail=0
+12-23 05:55:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=hades-cerberus.v.kakao.com prevFail=0
+12-23 05:55:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=action.kakao.com prevFail=0
+12-23 05:55:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ai.daum.net prevFail=0
+12-23 05:55:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=comment.daum.net prevFail=0
+12-23 05:55:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img2.daumcdn.net prevFail=0
+12-23 05:55:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=webid.kakao.com prevFail=0
+12-23 05:55:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=alex.daum.net prevFail=0
+12-23 05:55:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=serv.ds.kakao.com prevFail=0
+12-23 05:55:46  done  mem 63MB used, 0MB left  https://v.daum.net/v/20261223091723222
+12-23 05:55:46  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=alex.daum.net prevFail=0
+12-23 05:55:47  INFO UI  [-] fit page width | v.daum.net column=1080 of 1280 (84%, n=48) at 150% -> 150% (keep)
+12-23 05:55:47  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=comment.daum.net prevFail=0
+12-23 05:55:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=action.daum.net prevFail=0
+12-23 05:55:49  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=action.daum.net prevFail=0
+12-23 05:55:49  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=agorax.daum.net prevFail=0
+12-23 05:55:49  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kalive.kakao.com prevFail=0
+12-23 05:55:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kalive.kakao.com prevFail=0
+12-23 05:55:51  load  mem 63MB used, 0MB left  https://sports.daum.net/
+12-23 05:55:51  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://sports.daum.net/
+12-23 05:55:52  SITE  43 segye.com
+12-23 05:55:52  load  mem 64MB used, 0MB left  https://segye.com/
+12-23 05:55:52  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=segye.com prevFail=0
+12-23 05:55:53  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.segye.com prevFail=0
+12-23 05:55:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnjs.cloudflare.com prevFail=0
+12-23 05:55:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=code.jquery.com prevFail=0
+12-23 05:55:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=unpkg.com prevFail=0
+12-23 05:55:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.segye.com prevFail=0
+12-23 05:55:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.segye.com prevFail=0
+12-23 05:55:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.segye.com prevFail=0
+12-23 05:55:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.segye.com prevFail=0
+12-23 05:55:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.segye.com prevFail=0
+12-23 05:55:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.segye.com prevFail=0
+12-23 05:55:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.segye.com prevFail=0
+12-23 05:55:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.segye.com prevFail=0
+12-23 05:55:58  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.dable.io prevFail=0
+12-23 05:55:58  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:55:59  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.dable.io prevFail=0
+12-23 05:55:59  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=collect.segye.com prevFail=0
+12-23 05:55:59  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.temu.com prevFail=0
+12-23 05:56:00  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cm.nhnace.com prevFail=0
+12-23 05:56:00  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssp.mman.kr prevFail=0
+12-23 05:56:00  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=act.ds.kakao.com prevFail=0
+12-23 05:56:01  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=analytics.ad.daum.net prevFail=0
+12-23 05:56:05  done  mem 64MB used, 0MB left  https://www.segye.com/
+12-23 05:56:06  INFO UI  [-] fit page width | www.segye.com column=1140 of 1280 (89%, n=83) at 150% -> 150% (keep)
+12-23 05:56:16  load  mem 63MB used, 0MB left  https://www.segye.com/newsView/20261217515028
+12-23 05:56:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=collect.segye.com prevFail=0
+12-23 05:56:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=developers.kakao.com prevFail=0
+12-23 05:56:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 05:56:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=images.dable.io prevFail=0
+12-23 05:56:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=mhevent.segye.com prevFail=0
+12-23 05:56:18  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:56:22  done  mem 63MB used, 0MB left  https://www.segye.com/newsView/20261217515028
+12-23 05:56:23  INFO UI  [-] fit page width | www.segye.com column=1100 of 1280 (86%, n=34) at 150% -> 150% (keep)
+12-23 05:56:25  load  mem 63MB used, 0MB left  https://www.segye.com/
+12-23 05:56:25  done  mem 63MB used, 0MB left  https://www.segye.com/
+12-23 05:56:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=collect.segye.com prevFail=0
+12-23 05:56:26  SITE  55 kyeonggi.com
+12-23 05:56:26  load  mem 63MB used, 0MB left  https://kyeonggi.com/
+12-23 05:56:26  INFO UI  [-] fit page width | kyeonggi.com column=1803 of 1280 (141%, n=148) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:56:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kyeonggi.com prevFail=0
+12-23 05:56:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=use.fontawesome.com prevFail=0
+12-23 05:56:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=code.jquery.com prevFail=0
+12-23 05:56:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 05:56:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.jsdelivr.net prevFail=0
+12-23 05:56:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:56:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 05:56:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:56:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ypzxxdrj8709.edge.naverncp.com prevFail=0
+12-23 05:56:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=developers.kakao.com prevFail=0
+12-23 05:56:29  INFO Media  [-] page | top EVENT error #-1
+12-23 05:56:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.youtube.com prevFail=0
+12-23 05:56:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kyeonggi.com prevFail=0
+12-23 05:56:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kyeonggi.com prevFail=0
+12-23 05:56:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kyeonggi.com prevFail=0
+12-23 05:56:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kyeonggi.com prevFail=0
+12-23 05:56:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kyeonggi.com prevFail=0
+12-23 05:56:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=srv-kyeonggi.kr.object.ncloudstorage.com prevFail=0
+12-23 05:56:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=example.com prevFail=0
+12-23 05:56:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=srv-kyeonggi.kr.object.ncloudstorage.com prevFail=0
+12-23 05:56:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i.ytimg.com prevFail=0
+12-23 05:56:32  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:56:32  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=0 rs=0
+12-23 05:56:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.gstatic.com prevFail=0
+12-23 05:56:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=jnn-pa.googleapis.com prevFail=0
+12-23 05:56:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=jnn-pa.googleapis.com prevFail=0
+12-23 05:56:35  done  mem 63MB used, 0MB left  https://kyeonggi.com/
+12-23 05:56:36  INFO UI  [-] fit page width | kyeonggi.com column=1815 of 1740 (104%, n=135) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:56:53  load  mem 64MB used, 0MB left  https://kyeonggi.com/article/20261223580122
+12-23 05:56:53  INFO Media  [-] page | top EVENT error #-1
+12-23 05:56:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ai.kyeonggi.com prevFail=0
+12-23 05:56:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ai.kyeonggi.com prevFail=0
+12-23 05:56:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ai.kyeonggi.com prevFail=0
+12-23 05:56:55  done  mem 64MB used, 0MB left  https://kyeonggi.com/article/20261223580122
+12-23 05:56:56  INFO UI  [-] fit page width | kyeonggi.com column=929 of 1740 (53%, n=23) at 150% -> 182% (fit)
+12-23 05:56:57  INFO UI  [-] page zoom | applied=182% via=viewScale layoutWidth=1740 expected=1056 screen=1920 NO EFFECT (page fixes its width: viewport "width=1740px, user-scalable=yes"; not counted)
+12-23 05:56:59  load  mem 64MB used, 0MB left  https://kyeonggi.com/
+12-23 05:57:00  SITE  67 yonhapnewstv.co.kr
+12-23 05:57:00  load  mem 64MB used, 0MB left  https://yonhapnewstv.co.kr/
+12-23 05:57:00  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=yonhapnewstv.co.kr prevFail=0
+12-23 05:57:01  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yonhapnewstv.co.kr prevFail=0
+12-23 05:57:02  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i.ytimg.com prevFail=0
+12-23 05:57:02  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.jsdelivr.net prevFail=0
+12-23 05:57:02  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=developers.kakao.com prevFail=0
+12-23 05:57:02  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=media.yonhapnewstv.co.kr prevFail=0
+12-23 05:57:02  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.yonhapnewstv.co.kr prevFail=0
+12-23 05:57:03  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 05:57:03  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:57:04  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.dable.io prevFail=0
+12-23 05:57:05  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 rs=0
+12-23 05:57:05  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.dable.io prevFail=0
+12-23 05:57:06  INFO Media  [-] page | top EVENT error #-1
+12-23 05:57:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.temu.com prevFail=0
+12-23 05:57:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cm.nhnace.com prevFail=0
+12-23 05:57:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=act.ds.kakao.com prevFail=0
+12-23 05:57:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssp.mman.kr prevFail=0
+12-23 05:57:07  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=analytics.ad.daum.net prevFail=0
+12-23 05:57:07  done  mem 64MB used, 0MB left  https://www.yonhapnewstv.co.kr/
+12-23 05:57:08  INFO UI  [-] fit page width | www.yonhapnewstv.co.kr column=1200 of 1056 (114%, n=84) at 182% -> 150% (page fills the width: zoom kept)
+12-23 05:57:10  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 05:57:19  load  mem 64MB used, 0MB left  https://www.yonhapnewstv.co.kr/news/AKR20261223140335lsh
+12-23 05:57:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.mobon.net prevFail=0
+12-23 05:57:20  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tm.interworksmedia.co.kr prevFail=0
+12-23 05:57:20  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:57:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:57:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:57:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:57:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:57:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ds2.interworksmedia.co.kr prevFail=0
+12-23 05:57:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.mobon.net prevFail=0
+12-23 05:57:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.mobon.net prevFail=0
+12-23 05:57:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=images.dable.io prevFail=0
+12-23 05:57:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.mobon.net prevFail=0
+12-23 05:57:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.mobon.net prevFail=0
+12-23 05:57:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.mobon.net prevFail=0
+12-23 05:57:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ds2.interworksmedia.co.kr prevFail=0
+12-23 05:57:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ds2.interworksmedia.co.kr prevFail=0
+12-23 05:57:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.interworksmedia.co.kr prevFail=0
+12-23 05:57:22  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:22  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:57:22  INFO Media  [-] page | frm:tm.interworksmedia.co.kr EVENT error #-1
+12-23 05:57:22  INFO Media  [-] page | top EVENT error #-1
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ecimg.cafe24img.com prevFail=0
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.interworksmedia.co.kr prevFail=0
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.interworksmedia.co.kr prevFail=0
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.interworksmedia.co.kr prevFail=0
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.interworksmedia.co.kr prevFail=0
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=interface.interworksmedia.co.kr prevFail=0
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ecimg.cafe24img.com prevFail=0
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yonhapnewstv.co.kr prevFail=0
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yonhapnewstv.co.kr prevFail=0
+12-23 05:57:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yonhapnewstv.co.kr prevFail=0
+12-23 05:57:24  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:57:24  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:24  INFO Media  [-] page | top EVENT error #-1
+12-23 05:57:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=interface.interworksmedia.co.kr prevFail=0
+12-23 05:57:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=interface.interworksmedia.co.kr prevFail=0
+12-23 05:57:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=io1.innorame.com prevFail=0
+12-23 05:57:25  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=idm.skplanet.com prevFail=0
+12-23 05:57:25  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:57:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn1.innorame.com prevFail=0
+12-23 05:57:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:57:25  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:25  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:57:25  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn1.innorame.com prevFail=0
+12-23 05:57:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=idm.skplanet.com prevFail=0
+12-23 05:57:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=idm.skplanet.com prevFail=0
+12-23 05:57:26  INFO Media  [-] page | frm:interface.interworksmedia.co.kr EVENT error #-1
+12-23 05:57:26  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:26  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:57:26  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:26  INFO Media  [-] page | frm:interface.interworksmedia.co.kr EVENT error #-1
+12-23 05:57:26  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:27  done  mem 64MB used, 0MB left  https://www.yonhapnewstv.co.kr/news/AKR20261223140335lsh
+12-23 05:57:27  INFO UI  [-] fit page width | www.yonhapnewstv.co.kr column=1200 of 1280 (94%, n=37) at 150% -> 150% (keep)
+12-23 05:57:30  load  mem 64MB used, 0MB left  https://www.yonhapnewstv.co.kr/
+12-23 05:57:30  done  mem 64MB used, 0MB left  https://www.yonhapnewstv.co.kr/
+12-23 05:57:31  SITE  79 fnnews.com
+12-23 05:57:31  load  mem 64MB used, 0MB left  https://fnnews.com/
+12-23 05:57:31  INFO UI  [-] fit page width | fnnews.com column=1805 of 1280 (141%, n=142) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:57:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fnnews.com prevFail=0
+12-23 05:57:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.fnnews.com prevFail=0
+12-23 05:57:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.fnnews.com prevFail=0
+12-23 05:57:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.fnnews.com prevFail=0
+12-23 05:57:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=securepubads.g.doubleclick.net prevFail=0
+12-23 05:57:33  INFO Media  [-] page | top EVENT error #-1
+12-23 05:57:35  done  mem 64MB used, 0MB left  https://www.fnnews.com/
+12-23 05:57:36  INFO UI  [-] fit page width | www.fnnews.com column=11416 of 1280 (892%, n=437) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:57:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.youtube.com prevFail=0
+12-23 05:57:46  load  mem 64MB used, 0MB left  https://www.fnnews.com/news/202612230601191552
+12-23 05:57:47  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=assets.cueknow.co.kr prevFail=0
+12-23 05:57:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.dable.io prevFail=0
+12-23 05:57:49  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.dable.io prevFail=0
+12-23 05:57:49  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.temu.com prevFail=0
+12-23 05:57:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=act.ds.kakao.com prevFail=0
+12-23 05:57:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cm.nhnace.com prevFail=0
+12-23 05:57:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssp.mman.kr prevFail=0
+12-23 05:57:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=images.dable.io prevFail=0
+12-23 05:57:50  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=analytics.ad.daum.net prevFail=0
+12-23 05:57:51  INFO Media  [-] page | top EVENT error #-1
+12-23 05:57:51  done  mem 64MB used, 0MB left  https://www.fnnews.com/news/202612230601191552
+12-23 05:57:51  INFO Media  [-] page | frm:api.dable.io EVENT error #-1
+12-23 05:57:52  INFO UI  [-] fit page width | www.fnnews.com column=929 of 1280 (73%, n=39) at 150% -> 182% (fit)
+12-23 05:57:52  INFO UI  [-] page zoom | applied=182% via=viewScale layoutWidth=1056 expected=1056 screen=1920 ok
+12-23 05:57:54  load  mem 64MB used, 0MB left  https://www.fnnews.com/
+12-23 05:57:54  done  mem 64MB used, 0MB left  https://www.fnnews.com/
+12-23 05:57:55  SITE  91 sports.chosun.com
+12-23 05:57:55  load  mem 64MB used, 0MB left  https://sports.chosun.com/
+12-23 05:57:55  INFO UI  [-] fit page width | sports.chosun.com column=944 of 1056 (89%, n=154) at 182% -> 182% (keep)
+12-23 05:57:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sports.chosun.com prevFail=0
+12-23 05:57:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sports.chosun.com prevFail=0
+12-23 05:57:56  load-fail  -1202 The certificate for this server is invalid. You might be connecting to a server that is pretending to be “sports.chosun.com” which could put your confidential information at risk.  https://www.fnnews.com/
+12-23 05:58:00  SITE  103 fmkorea.com
+12-23 05:58:00  load  mem 64MB used, 0MB left  https://fmkorea.com/
+12-23 05:58:01  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fmkorea.com prevFail=0
+12-23 05:58:01  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.fmkorea.com prevFail=0
+12-23 05:58:01  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=challenges.cloudflare.com prevFail=0
+12-23 05:58:02  done  mem 64MB used, 0MB left  https://www.fmkorea.com/
+12-23 05:58:03  INFO UI  [-] fit page width | www.fmkorea.com too few blocks (n=0); measuring again in 1.5 s
+12-23 05:58:05  INFO UI  [-] fit page width | www.fmkorea.com too few blocks (n=0); measuring again in 1.5 s
+12-23 05:58:07  INFO UI  [-] fit page width | www.fmkorea.com too few blocks (n=0); zoom stays 182%
+12-23 05:58:15  SITE  115 slrclub.com
+12-23 05:58:15  load  mem 64MB used, 0MB left  https://slrclub.com/
+12-23 05:58:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=slrclub.com prevFail=0
+12-23 05:58:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.slrclub.com prevFail=0
+12-23 05:58:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 05:58:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=media.slrclub.com prevFail=0
+12-23 05:58:18  INFO Media  [-] page | top EVENT error #-1
+12-23 05:58:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=lib.wtg-ads.com prevFail=0
+12-23 05:58:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.gstatic.com prevFail=0
+12-23 05:58:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.jsdelivr.net prevFail=0
+12-23 05:58:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.syncad.kr prevFail=0
+12-23 05:58:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad-dev.3dpop.kr prevFail=0
+12-23 05:58:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:58:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.3dpop.kr prevFail=0
+12-23 05:58:20  done  mem 64MB used, 0MB left  https://www.slrclub.com/
+12-23 05:58:21  INFO UI  [-] fit page width | www.slrclub.com column=2836 of 1056 (269%, n=100) at 182% -> 150% (page fills the width: zoom kept)
+12-23 05:58:22  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 05:58:32  load  mem 64MB used, 0MB left  https://www.slrclub.com/bbs/vx2.php
+12-23 05:58:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.slrclub.com prevFail=0
+12-23 05:58:38  done  mem 64MB used, 0MB left  https://www.slrclub.com/bbs/vx2.php
+12-23 05:58:38  INFO UI  [-] fit page width | www.slrclub.com column=1000 of 1280 (78%, n=29) at 150% -> 169% (fit)
+12-23 05:58:39  INFO UI  [-] page zoom | applied=169% via=viewScale layoutWidth=1136 expected=1136 screen=1920 ok
+12-23 05:58:41  load  mem 64MB used, 0MB left  https://www.slrclub.com/
+12-23 05:58:42  SITE  127 ko.wikipedia.org
+12-23 05:58:42  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://ko.wikipedia.org/
+12-23 05:58:42  load  mem 64MB used, 0MB left  https://ko.wikipedia.org/
+12-23 05:58:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ko.wikipedia.org prevFail=0
+12-23 05:58:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=thumb.wikimedia.org prevFail=0
+12-23 05:58:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=upload.wikimedia.org prevFail=0
+12-23 05:58:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=commons.wikimedia.org prevFail=0
+12-23 05:58:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=auth.wikimedia.org prevFail=0
+12-23 05:58:45  done  mem 64MB used, 0MB left  https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8
+12-23 05:58:45  INFO UI  [-] fit page width | ko.wikipedia.org column=795 of 1120 (71%, n=68) at 169% -> 169% (keep)
+12-23 05:58:56  load  mem 64MB used, 0MB left  https://ko.wikipedia.org/wiki/%EA%B0%80%EB%8B%88%EB%A9%94%EB%8D%B0%EC%9D%98_%EC%A7%80%EC%A7%88_%EA%B5%AC%EC%A1%B0_%EB%AA%A9%EB%A1%9D
+12-23 05:58:57  done  mem 64MB used, 0MB left  https://ko.wikipedia.org/wiki/%EA%B0%80%EB%8B%88%EB%A9%94%EB%8D%B0%EC%9D%98_%EC%A7%80%EC%A7%88_%EA%B5%AC%EC%A1%B0_%EB%AA%A9%EB%A1%9D
+12-23 05:58:58  INFO UI  [-] fit page width | ko.wikipedia.org column=808 of 1120 (72%, n=66) at 169% -> 200% (fit)
+12-23 05:58:59  INFO UI  [-] page zoom | applied=200% via=viewScale layoutWidth=1120 expected=960 screen=1920 NO EFFECT (page fixes its width: viewport "width=1120"; not counted)
+12-23 05:59:00  load  mem 64MB used, 0MB left  https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8
+12-23 05:59:00  done  mem 64MB used, 0MB left  https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8
+12-23 05:59:01  SITE  139 lotteon.com
+12-23 05:59:01  INFO UI  [-] fit page width | lotteon.com column=720 of 1120 (64%, n=44) at 200% -> 160% (fit)
+12-23 05:59:01  load  mem 64MB used, 0MB left  https://lotteon.com/
+12-23 05:59:01  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=lotteon.com prevFail=0
+12-23 05:59:01  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.lotteon.com prevFail=0
+12-23 05:59:02  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1120 expected=1200 screen=1920 ok
+12-23 05:59:02  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.lotteon.com prevFail=0
+12-23 05:59:02  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.fyusion.com prevFail=0
+12-23 05:59:02  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:59:03  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=assets.adobedtm.com prevFail=0
+12-23 05:59:03  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.datadoghq-browser-agent.com prevFail=0
+12-23 05:59:03  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sdk.iad-07.braze.com prevFail=0
+12-23 05:59:03  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=pbf.lotteon.com prevFail=0
+12-23 05:59:03  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=pbf.lotteon.com prevFail=0
+12-23 05:59:04  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sdk.iad-07.braze.com prevFail=0
+12-23 05:59:04  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=contents.lotteon.com prevFail=0
+12-23 05:59:04  done  mem 64MB used, 0MB left  https://www.lotteon.com/p/display/main/lotteon
+12-23 05:59:04  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/advertisement/search_bar/ad -> 0 stream(s)
+12-23 05:59:05  INFO UI  [-] fit page width | www.lotteon.com column=1140 of 1440 (79%, n=48) at 160% -> 160% (keep)
+12-23 05:59:05  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-brands -> 0 stream(s)
+12-23 05:59:06  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/order/qmu_n01/first-purchase?collecti -> 0 stream(s)
+12-23 05:59:06  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-brands -> 0 stream(s)
+12-23 05:59:06  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-produc -> 0 stream(s)
+12-23 05:59:06  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/advertisement/pd_n01/moloco-cpc?colle -> 0 stream(s)
+12-23 05:59:06  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/bn_n01/dad/home/billboard-r -> 0 stream(s)
+12-23 05:59:06  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/display/pd_bn_tab_cp_n01/brand-day?co -> 0 stream(s)
+12-23 05:59:06  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/advertisement/pd_bn_n02/dad/banners?c -> 0 stream(s)
+12-23 05:59:06  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.ad-on.nestads.com prevFail=0
+12-23 05:59:06  INFO Media  [-] page | top VIDEOS #0 contents.lotteon.com/display/dshoplnk/ d=- t=0 P w=372 m rs=0 | #1 contents.lotteon.com/display/dshoplnk/ d=- t=0 P w=372 m rs=0
+12-23 05:59:06  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:07  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=displayad.lotteon.com prevFail=0
+12-23 05:59:07  INFO Media  [-] page | top JSON pbf.lotteon.com/mylotte/external/display/v1/wish/brands/summary -> 0 stream(s)
+12-23 05:59:08  INFO Media  [-] page | top EVENT abort #0
+12-23 05:59:08  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:59:08  INFO Media  [-] page | top EVENT abort #1
+12-23 05:59:08  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:59:09  INFO Media  [-] page | top EVENT abort #1
+12-23 05:59:09  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:59:09  INFO Media  [-] page | top EVENT abort #0
+12-23 05:59:09  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:59:09  CRASH  deaths=2  consecutive=1  mem 64MB used, 0MB left  https://www.lotteon.com/p/display/main/lotteon
+12-23 05:59:10  load  mem 64MB used, 0MB left  https://www.lotteon.com/p/display/main/lotteon
+12-23 05:59:11  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/advertisement/search_bar/ad -> 0 stream(s)
+12-23 05:59:11  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:11  done  mem 64MB used, 0MB left  https://www.lotteon.com/p/display/main/lotteon
+12-23 05:59:12  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/order/qmu_n01/first-purchase?collecti -> 0 stream(s)
+12-23 05:59:12  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-brands -> 0 stream(s)
+12-23 05:59:12  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/bn_n01/dad/home/billboard-r -> 0 stream(s)
+12-23 05:59:12  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-brands -> 0 stream(s)
+12-23 05:59:12  INFO UI  [-] fit page width | www.lotteon.com column=16437 of 1440 (1141%, n=248) at 160% -> 150% (page fills the width: zoom kept)
+12-23 05:59:12  INFO Media  [-] page | top VIDEOS #0 contents.lotteon.com/display/dshoplnk/ d=- t=0 P w=372 m rs=0 | #1 contents.lotteon.com/display/dshoplnk/ d=- t=0 P w=372 m rs=0
+12-23 05:59:12  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:13  INFO Media  [-] page | top EVENT abort #0
+12-23 05:59:13  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:59:13  INFO Media  [-] page | top EVENT abort #1
+12-23 05:59:13  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:59:13  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1440 expected=1280 screen=1920 NO EFFECT (page fixes its width: viewport "width=1440"; not counted)
+12-23 05:59:13  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:13  INFO Media  [-] page | top EVENT abort #0
+12-23 05:59:13  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:59:13  INFO Media  [-] page | top EVENT abort #1
+12-23 05:59:13  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:59:14  CRASH  deaths=3  consecutive=1  mem 64MB used, 0MB left  https://www.lotteon.com/p/display/main/lotteon
+12-23 05:59:16  load  mem 64MB used, 0MB left  https://www.lotteon.com/p/display/main/lotteon
+12-23 05:59:17  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:18  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/advertisement/search_bar/ad -> 0 stream(s)
+12-23 05:59:18  done  mem 64MB used, 0MB left  https://www.lotteon.com/p/display/main/lotteon
+12-23 05:59:19  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/order/qmu_n01/first-purchase?collecti -> 0 stream(s)
+12-23 05:59:19  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/bn_n01/dad/home/billboard-r -> 0 stream(s)
+12-23 05:59:19  INFO UI  [-] fit page width | www.lotteon.com column=17045 of 1440 (1184%, n=205) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:59:19  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-brands -> 0 stream(s)
+12-23 05:59:19  INFO Media  [-] page | top VIDEOS #0 contents.lotteon.com/display/dshoplnk/ d=- t=0 P w=372 m rs=0 | #1 contents.lotteon.com/display/dshoplnk/ d=- t=0 P w=372 m rs=0
+12-23 05:59:19  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:19  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-brands -> 0 stream(s)
+12-23 05:59:19  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:19  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-produc -> 0 stream(s)
+12-23 05:59:22  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/advertisement/pd_bn_n02/dad/banners?c -> 0 stream(s)
+12-23 05:59:22  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/display/pd_bn_tab_cp_n01/brand-day?co -> 0 stream(s)
+12-23 05:59:22  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:22  INFO Media  [-] page | top EVENT abort #0
+12-23 05:59:22  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:59:22  INFO Media  [-] page | top EVENT abort #1
+12-23 05:59:22  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:59:22  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:23  INFO Media  [-] page | top JSON pbf.lotteon.com/mylotte/external/display/v1/wish/brands/summary -> 0 stream(s)
+12-23 05:59:23  INFO Media  [-] page | top EVENT abort #0
+12-23 05:59:23  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:59:23  INFO Media  [-] page | top EVENT abort #1
+12-23 05:59:23  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:59:23  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/advertisement/pd_n01/moloco-cpc?colle -> 0 stream(s)
+12-23 05:59:23  load  mem 64MB used, 0MB left  https://www.lotteon.com/display/shop/seltDpShop/60207
+12-23 05:59:23  CRASH  deaths=4  consecutive=1  mem 64MB used, 0MB left  https://www.lotteon.com/display/shop/seltDpShop/60207
+12-23 05:59:24  load  mem 64MB used, 0MB left  https://www.lotteon.com/p/display/main/lotteon
+12-23 05:59:26  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/advertisement/search_bar/ad -> 0 stream(s)
+12-23 05:59:26  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:26  done  mem 64MB used, 0MB left  https://www.lotteon.com/p/display/main/lotteon
+12-23 05:59:27  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/order/qmu_n01/first-purchase?collecti -> 0 stream(s)
+12-23 05:59:27  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-brands -> 0 stream(s)
+12-23 05:59:27  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/bn_n01/dad/home/billboard-r -> 0 stream(s)
+12-23 05:59:27  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-brands -> 0 stream(s)
+12-23 05:59:27  INFO UI  [-] fit page width | www.lotteon.com column=16406 of 1440 (1139%, n=242) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:59:27  INFO Media  [-] page | top VIDEOS #0 contents.lotteon.com/display/dshoplnk/ d=- t=0 P w=372 m rs=0 | #1 contents.lotteon.com/display/dshoplnk/ d=- t=0 P w=372 m rs=0
+12-23 05:59:27  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:28  INFO Media  [-] page | top EVENT abort #1
+12-23 05:59:28  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:59:28  INFO Media  [-] page | top EVENT abort #0
+12-23 05:59:28  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:59:28  INFO Media  [-] page | top JSON pbf.lotteon.com/display/v2/async/recommend/pd_tab_n03/clustered-produc -> 0 stream(s)
+12-23 05:59:28  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:28  load  mem 64MB used, 0MB left  https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8
+12-23 05:59:28  INFO Media  [-] page | top EVENT abort #1
+12-23 05:59:28  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:59:28  INFO Media  [-] page | top EVENT abort #0
+12-23 05:59:28  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:59:29  SITE  151 gsshop.com
+12-23 05:59:29  INFO Media  [-] page | top EVENT error #-1
+12-23 05:59:29  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://gsshop.com/
+12-23 05:59:29  load  mem 64MB used, 0MB left  https://gsshop.com/
+12-23 05:59:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=gsshop.com prevFail=0
+12-23 05:59:30  done  mem 64MB used, 0MB left  https://gsshop.com/
+12-23 05:59:30  load  mem 64MB used, 0MB left  https://www.gsshop.com/
+12-23 05:59:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.gsshop.com prevFail=0
+12-23 05:59:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=public.m-gs.kr prevFail=0
+12-23 05:59:31  done  mem 64MB used, 0MB left  https://www.gsshop.com/
+12-23 05:59:32  INFO UI  [-] fit page width | www.gsshop.com too few blocks (n=2); measuring again in 1.5 s
+12-23 05:59:34  INFO UI  [-] fit page width | www.gsshop.com too few blocks (n=2); measuring again in 1.5 s
+12-23 05:59:35  INFO UI  [-] fit page width | www.gsshop.com too few blocks (n=2); zoom stays 150%
+12-23 05:59:44  SITE  163 shinhan.com
+12-23 05:59:44  load  mem 64MB used, 0MB left  https://shinhan.com/
+12-23 05:59:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=shinhan.com prevFail=0
+12-23 05:59:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=shinhan.com prevFail=0
+12-23 05:59:46  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=apc.shinhan.com prevFail=0
+12-23 05:59:47  load  mem 64MB used, 0MB left  https://shinhan.com/index.jsp
+12-23 05:59:47  done  mem 64MB used, 0MB left  https://shinhan.com/index.jsp
+12-23 05:59:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=shinhan.com prevFail=0
+12-23 05:59:49  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.shinhan.com prevFail=0
+12-23 05:59:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.shinhan.com prevFail=0
+12-23 05:59:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.shinhan.com prevFail=0
+12-23 05:59:52  done  mem 64MB used, 0MB left  https://shinhan.com/error/error404.htm
+12-23 05:59:52  INFO UI  [-] fit page width | shinhan.com too few blocks (n=3); measuring again in 1.5 s
+12-23 05:59:54  INFO UI  [-] fit page width | shinhan.com too few blocks (n=3); measuring again in 1.5 s
+12-23 05:59:56  INFO UI  [-] fit page width | shinhan.com too few blocks (n=3); zoom stays 150%
+12-23 06:00:06  SITE  175 bithumb.com
+12-23 06:00:06  load  mem 64MB used, 0MB left  https://bithumb.com/
+12-23 06:00:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bithumb.com prevFail=0
+12-23 06:00:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.bithumb.com prevFail=0
+12-23 06:00:11  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.daumcdn.net prevFail=0
+12-23 06:00:11  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=content.bithumb.com prevFail=0
+12-23 06:00:11  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 06:00:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bc.ds.kakao.com prevFail=0
+12-23 06:00:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=queue.bithumb.com prevFail=0
+12-23 06:00:12  done  mem 70MB used, 0MB left  https://www.bithumb.com/react/
+12-23 06:00:13  INFO UI  [-] fit page width | www.bithumb.com too few blocks (n=1); measuring again in 1.5 s
+12-23 06:00:13  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=gw.bithumb.com prevFail=0
+12-23 06:00:14  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=gw.bithumb.com prevFail=0
+12-23 06:00:15  INFO UI  [-] fit page width | www.bithumb.com too few blocks (n=1); measuring again in 1.5 s
+12-23 06:00:16  INFO UI  [-] fit page width | www.bithumb.com too few blocks (n=1); zoom stays 150%
+12-23 06:00:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sdk.iad-07.braze.com prevFail=0
+12-23 06:00:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sdk.iad-07.braze.com prevFail=0
+12-23 06:00:41  SITE  187 epeople.go.kr
+12-23 06:00:41  load  mem 69MB used, 0MB left  https://epeople.go.kr/
+12-23 06:00:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=epeople.go.kr prevFail=0
+12-23 06:00:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:00:43  done  mem 69MB used, 0MB left  https://www.epeople.go.kr/
+12-23 06:00:43  load  mem 69MB used, 0MB left  https://www.epeople.go.kr/index.jsp
+12-23 06:00:44  INFO UI  [-] fit page width | www.epeople.go.kr too few blocks (n=0); measuring again in 1.5 s
+12-23 06:00:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:00:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:00:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:00:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:00:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:00:56  done  mem 69MB used, 0MB left  https://www.epeople.go.kr/index.jsp
+12-23 06:00:57  INFO UI  [-] fit page width | www.epeople.go.kr column=1200 of 1280 (94%, n=55) at 150% -> 150% (keep)
+12-23 06:01:09  load  mem 69MB used, 0MB left  https://www.epeople.go.kr/nep/gdnc/notice/NoticeView.npaid
+12-23 06:01:10  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:01:10  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:01:10  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:01:10  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:01:10  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.epeople.go.kr prevFail=0
+12-23 06:01:12  done  mem 69MB used, 0MB left  https://www.epeople.go.kr/nep/gdnc/notice/NoticeView.npaid
+12-23 06:01:12  INFO UI  [-] fit page width | www.epeople.go.kr column=1200 of 1280 (94%, n=27) at 150% -> 150% (fit)
+12-23 06:01:15  INFO UI  [-] back | no history: closing this tab
+12-23 06:01:16  SITE  199 srail.kr
+12-23 06:01:16  load  mem 69MB used, 0MB left  https://srail.kr/
+12-23 06:01:16  load-fail  -1003 A server with the specified hostname could not be found.  https://www.epeople.go.kr/index.jsp
+12-23 06:01:21  SITE  211 trip.com
+12-23 06:01:21  load  mem 69MB used, 0MB left  https://trip.com/
+12-23 06:01:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=trip.com prevFail=0
+12-23 06:01:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.trip.com prevFail=0
+12-23 06:01:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=us.trip.com prevFail=0
+12-23 06:01:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ak-s-cw.tripcdn.com prevFail=0
+12-23 06:01:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ak-d.tripcdn.com prevFail=0
+12-23 06:01:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google-analytics.com prevFail=0
+12-23 06:01:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=dimg04.tripcdn.com prevFail=0
+12-23 06:01:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.trip.com prevFail=0
+12-23 06:01:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.tripcdn.com prevFail=0
+12-23 06:01:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=m.trip.com prevFail=0
+12-23 06:01:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.trip.com prevFail=0
+12-23 06:01:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=webresource.tripcdn.com prevFail=0
+12-23 06:01:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ubt-sin.tripcdn.com prevFail=0
+12-23 06:01:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ak-s.tripcdn.com prevFail=0
+12-23 06:01:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ubt-sin.tripcdn.com prevFail=0
+12-23 06:01:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=riskpoc.trip.com prevFail=0
+12-23 06:01:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=widget.trustpilot.com prevFail=0
+12-23 06:01:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.ads-twitter.com prevFail=0
+12-23 06:01:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wcs.naver.net prevFail=0
+12-23 06:01:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 06:01:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t.co prevFail=0
+12-23 06:01:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=pic.tripcdn.com prevFail=0
+12-23 06:01:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=file.tripcdn.com prevFail=0
+12-23 06:01:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=analytics.google.com prevFail=0
+12-23 06:01:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssl.pstatic.net prevFail=0
+12-23 06:01:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=images3.c-ctrip.com prevFail=0
+12-23 06:01:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 06:01:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wcs.naver.com prevFail=0
+12-23 06:01:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=nam.veta.naver.com prevFail=0
+12-23 06:01:27  done  mem 70MB used, 0MB left  https://us.trip.com/
+12-23 06:01:28  INFO UI  [-] fit page width | us.trip.com column=1524 of 1280 (119%, n=33) at 150% -> 150% (page fills the width: zoom kept)
+12-23 06:01:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=us.trip.com prevFail=0
+12-23 06:01:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t.co prevFail=0
+12-23 06:01:41  load  mem 71MB used, 0MB left  https://us.trip.com/carhire/
+12-23 06:01:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ubt-sin.tripcdn.com prevFail=0
+12-23 06:01:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=webresource.tripcdn.com prevFail=0
+12-23 06:01:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=dimg04.tripcdn.com prevFail=0
+12-23 06:01:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ak-s-cw.tripcdn.com prevFail=0
+12-23 06:01:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.tripcdn.com prevFail=0
+12-23 06:01:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ak-d.tripcdn.com prevFail=0
+12-23 06:01:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=m.trip.com prevFail=0
+12-23 06:01:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.trip.com prevFail=0
+12-23 06:01:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.ads-twitter.com prevFail=0
+12-23 06:01:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 06:01:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=riskpoc.trip.com prevFail=0
+12-23 06:01:46  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wcs.naver.com prevFail=0
+12-23 06:01:47  done  mem 70MB used, 0MB left  https://us.trip.com/carhire/
+12-23 06:01:48  INFO UI  [-] fit page width | us.trip.com column=1160 of 1280 (91%, n=20) at 150% -> 150% (keep)
+12-23 06:01:50  load  mem 70MB used, 0MB left  https://us.trip.com/
+12-23 06:01:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google-analytics.com prevFail=0
+12-23 06:01:51  SITE  223 sooplive.co.kr
+12-23 06:01:52  load  mem 70MB used, 0MB left  https://sooplive.co.kr/
+12-23 06:01:52  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sooplive.co.kr prevFail=0
+12-23 06:01:53  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.sooplive.com prevFail=0
+12-23 06:01:53  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.sooplive.com prevFail=0
+12-23 06:01:54  done  mem 70MB used, 0MB left  https://www.sooplive.com/
+12-23 06:01:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=res.sooplive.com prevFail=0
+12-23 06:01:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.file.sooplive.com prevFail=0
+12-23 06:01:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api-live.sooplive.com prevFail=0
+12-23 06:01:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=analysis.sooplive.com prevFail=0
+12-23 06:01:55  INFO UI  [-] fit page width | www.sooplive.com too few blocks (n=1); measuring again in 1.5 s
+12-23 06:01:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=live.sooplive.com prevFail=0
+12-23 06:01:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=liveimg.sooplive.com prevFail=0
+12-23 06:01:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=admin.img.sooplive.com prevFail=0
+12-23 06:01:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=iflv14.sooplive.com prevFail=0
+12-23 06:01:55  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=642 rs=0
+12-23 06:01:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=stimg.sooplive.com prevFail=0
+12-23 06:01:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=videoimg.sooplive.com prevFail=0
+12-23 06:01:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=afevent2.sooplive.com prevFail=0
+12-23 06:01:56  INFO UI  [-] fit page width | www.sooplive.com column=5923 of 1280 (463%, n=105) at 150% -> 150% (page fills the width: zoom kept)
+12-23 06:01:56  INFO Media  [-] page | top EVENT error #-1
+12-23 06:01:57  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=deapi.sooplive.com prevFail=0
+12-23 06:01:58  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=collector1.sooplive.com prevFail=0
+12-23 06:02:04  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=play.sooplive.com prevFail=0
+12-23 06:02:05  load  mem 70MB used, 0MB left  https://play.sooplive.com/dnwnwjdqhr53/299503711
+12-23 06:02:07  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=stbbs.sooplive.com prevFail=0
+12-23 06:02:07  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=st.sooplive.com prevFail=0
+12-23 06:02:08  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=eventapi.sooplive.com prevFail=0
+12-23 06:02:08  done  mem 70MB used, 0MB left  https://play.sooplive.com/dnwnwjdqhr53/299503711
+12-23 06:02:09  INFO UI  [-] fit page width | play.sooplive.com column=1432 of 1280 (112%, n=80) at 150% -> 150% (page fills the width: zoom kept)
+12-23 06:02:22  SITE  235 lottecinema.co.kr
+12-23 06:02:22  load  mem 70MB used, 0MB left  https://lottecinema.co.kr/
+12-23 06:02:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=lottecinema.co.kr prevFail=0
+12-23 06:02:22  done  mem 70MB used, 0MB left  https://lottecinema.co.kr/
+12-23 06:02:22  load  mem 70MB used, 0MB left  https://lottecinema.co.kr/NLCHS
+12-23 06:02:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 06:02:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=members.lpoint.com prevFail=0
+12-23 06:02:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cf.lottecinema.co.kr prevFail=0
+12-23 06:02:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cf2.lottecinema.co.kr prevFail=0
+12-23 06:02:26  INFO Media  [-] page | top VIDEOS #0 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 m rs=0 | #1 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 m rs=0 | #2 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 m rs=0 | #3 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 m rs=0
+12-23 06:02:27  INFO Media  [-] page | top EVENT abort #1
+12-23 06:02:27  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:27  INFO Media  [-] page | top EVENT abort #2
+12-23 06:02:27  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:27  INFO Media  [-] page | top EVENT abort #3
+12-23 06:02:27  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:27  INFO Media  [-] page | top EVENT abort #0
+12-23 06:02:27  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:27  INFO Media  [-] page | top VIDEOS #0 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0 | #1 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0 | #2 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0 | #3 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0
+12-23 06:02:27  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:27  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:27  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:27  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:28  INFO Media  [-] page | top EVENT abort #1
+12-23 06:02:28  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:28  INFO Media  [-] page | top EVENT abort #2
+12-23 06:02:28  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:28  INFO Media  [-] page | top EVENT abort #3
+12-23 06:02:28  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:28  INFO Media  [-] page | top EVENT abort #0
+12-23 06:02:28  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:28  INFO Media  [-] page | top VIDEOS #0 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 > w=193 rs=0 | #1 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0 | #2 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0 | #3 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0
+12-23 06:02:28  CRASH  deaths=5  consecutive=1  mem 70MB used, 0MB left  https://lottecinema.co.kr/NLCHS
+12-23 06:02:29  load  mem 70MB used, 0MB left  https://lottecinema.co.kr/NLCHS
+12-23 06:02:30  INFO Media  [-] page | top EVENT error #-1
+12-23 06:02:33  INFO Media  [-] page | top VIDEOS #0 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 m rs=0 | #1 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 m rs=0 | #2 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 m rs=0 | #3 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 m rs=0
+12-23 06:02:33  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:33  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:33  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:33  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:33  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:33  INFO Media  [-] page | top VIDEOS #0 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 > w=193 rs=0 | #1 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0 | #2 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0 | #3 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=193 rs=0
+12-23 06:02:35  INFO Media  [-] page | top EVENT abort #3
+12-23 06:02:35  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:35  INFO Media  [-] page | top EVENT abort #1
+12-23 06:02:35  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:35  INFO Media  [-] page | top EVENT abort #2
+12-23 06:02:35  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:35  INFO Media  [-] page | top EVENT abort #0
+12-23 06:02:35  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:35  CRASH  deaths=6  consecutive=2  mem 70MB used, 0MB left  https://lottecinema.co.kr/NLCHS
+12-23 06:02:35  mobile-fallback  lottecinema.co.kr crashed twice; its phone page from now on
+12-23 06:02:37  load  mem 70MB used, 0MB left  https://lottecinema.co.kr/NLCHS
+12-23 06:02:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.lottecinema.co.kr prevFail=0
+12-23 06:02:41  INFO Media  [-] page | top EVENT error #-1
+12-23 06:02:49  INFO Media  [-] page | top VIDEOS #0 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 rs=0 | #1 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 rs=0 | #2 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 rs=0 | #3 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 rs=0
+12-23 06:02:49  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:49  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:49  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:49  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:49  INFO Media  [-] page | top EVENT abort #1
+12-23 06:02:49  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:49  INFO Media  [-] page | top EVENT abort #2
+12-23 06:02:49  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:49  INFO Media  [-] page | top EVENT abort #0
+12-23 06:02:49  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:49  INFO Media  [-] page | top EVENT abort #3
+12-23 06:02:49  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:50  CRASH  deaths=1  consecutive=1  mem 70MB used, 0MB left  https://www.lottecinema.co.kr/NLCMW/
+12-23 06:02:51  load  mem 70MB used, 0MB left  https://www.lottecinema.co.kr/NLCMW/
+12-23 06:02:53  INFO Media  [-] page | top EVENT error #-1
+12-23 06:02:55  INFO Media  [-] page | top VIDEOS #0 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 m rs=0 | #1 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 m rs=0 | #2 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 m rs=0 | #3 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 m rs=0
+12-23 06:02:55  INFO Media  [-] page | top EVENT abort #2
+12-23 06:02:55  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:55  INFO Media  [-] page | top EVENT abort #1
+12-23 06:02:55  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:55  INFO Media  [-] page | top EVENT abort #3
+12-23 06:02:55  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:55  INFO Media  [-] page | top EVENT abort #0
+12-23 06:02:55  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:57  INFO Media  [-] page | top VIDEOS #0 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 rs=0 | #1 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 rs=0 | #2 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 rs=0 | #3 cf2.lottecinema.co.kr/lotte_image/2026 d=- t=0 P w=244 rs=0
+12-23 06:02:57  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:57  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:57  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:57  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:58  INFO Media  [-] page | top EVENT abort #0
+12-23 06:02:58  INFO Media  [-] page | top EVENT emptied #0
+12-23 06:02:58  INFO Media  [-] page | top EVENT abort #1
+12-23 06:02:58  INFO Media  [-] page | top EVENT emptied #1
+12-23 06:02:58  INFO Media  [-] page | top EVENT abort #2
+12-23 06:02:58  INFO Media  [-] page | top EVENT emptied #2
+12-23 06:02:58  INFO Media  [-] page | top EVENT abort #3
+12-23 06:02:58  INFO Media  [-] page | top EVENT emptied #3
+12-23 06:02:59  CRASH  deaths=2  consecutive=2  mem 70MB used, 0MB left  https://www.lottecinema.co.kr/NLCMW/
+12-23 06:02:59  WARN UI  [-] alert shown | title="페이지가 계속 멈춥니다" message="www.lottecinema.co.kr 페이지의 처리 프로세스가 연속으로 종료되었습니다 (누적 2회)." actions=[다시 불러오기, 그대로 두기]
+12-23 06:03:13  SITE  247 megastudy.net
+12-23 06:03:14  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=megastudy.net prevFail=0
+12-23 06:03:14  load  mem 71MB used, 0MB left  https://megastudy.net/
+12-23 06:03:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.megastudy.net prevFail=0
+12-23 06:03:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.megastudy.net prevFail=0
+12-23 06:03:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.megastudy.net prevFail=0
+12-23 06:03:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.megastudy.net prevFail=0
+12-23 06:03:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.megastudy.net prevFail=0
+12-23 06:03:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.megastudy.net prevFail=0
+12-23 06:03:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.jsdelivr.net prevFail=0
+12-23 06:03:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.onetag.co.kr prevFail=0
+12-23 06:03:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wcs.naver.net prevFail=0
+12-23 06:03:17  INFO Media  [-] page | top EVENT error #-1
+12-23 06:03:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.megastudy.net prevFail=0
+12-23 06:03:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.daumcdn.net prevFail=0
+12-23 06:03:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.tagmanager.toast.com prevFail=0
+12-23 06:03:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sas.techhub.co.kr prevFail=0
+12-23 06:03:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssl.pstatic.net prevFail=0
+12-23 06:03:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 06:03:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wcs.naver.com prevFail=0
+12-23 06:03:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bb8-server-prod.okc1.opsnow.com prevFail=0
+12-23 06:03:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=nam.veta.naver.com prevFail=0
+12-23 06:03:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bc.ds.kakao.com prevFail=0
+12-23 06:03:20  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.datamanager.co.kr prevFail=0
+12-23 06:03:21  done  mem 71MB used, 0MB left  https://www.megastudy.net/
+12-23 06:03:21  INFO UI  [-] fit page width | www.megastudy.net column=1215 of 1480 (82%, n=130) at 150% -> 150% (fit)
+12-23 06:03:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=gw.tune720.com prevFail=0
+12-23 06:03:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=gw.tune720.com prevFail=0
+12-23 06:03:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.megastudy.net prevFail=0
+12-23 06:03:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=file.megastudy.net prevFail=0
+12-23 06:03:32  load  mem 71MB used, 0MB left  https://www.megastudy.net/teacher_v2/ChrReview/teacher_review_view.asp
+12-23 06:03:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.tagmanager.toast.com prevFail=0
+12-23 06:03:34  done  mem 71MB used, 0MB left  https://www.megastudy.net/teacher_v2/ChrReview/teacher_review_view.asp
+12-23 06:03:35  INFO UI  [-] fit page width | www.megastudy.net column=1055 of 1480 (71%, n=53) at 150% -> 160% (fit)
+12-23 06:03:35  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1480 expected=1199 screen=1920 NO EFFECT (page fixes its width: viewport "width=1480"; not counted)
+12-23 06:03:37  load  mem 71MB used, 0MB left  https://www.megastudy.net/
+12-23 06:03:37  done  mem 71MB used, 0MB left  https://www.megastudy.net/
+12-23 06:03:38  INFO UI  [-] fit page width | www.megastudy.net column=4958 of 1480 (335%, n=109) at 160% -> 150% (page fills the width: zoom kept)
+12-23 06:03:38  SITE  259 kcar.com
+12-23 06:03:38  load  mem 71MB used, 0MB left  https://kcar.com/
+12-23 06:03:38  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1480 expected=1280 screen=1920 NO EFFECT (page fixes its width: viewport "width=1480"; not counted)
+12-23 06:03:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kcar.com prevFail=0
+12-23 06:03:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.kcar.com prevFail=0
+12-23 06:03:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 06:03:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.onetag.co.kr prevFail=0
+12-23 06:03:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.kcar.com prevFail=0
+12-23 06:03:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.kcar.com prevFail=0
+12-23 06:03:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.kcar.com prevFail=0
+12-23 06:03:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tsn.dmcmedia.co.kr prevFail=0
+12-23 06:03:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.kcar.com prevFail=0
+12-23 06:03:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=dsp.dmcmedia.co.kr prevFail=0
+12-23 06:03:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.kcar.com prevFail=0
+12-23 06:04:08  slow  not finished in 30s, stopped loading  https://kcar.com
+12-23 06:04:21  SITE  271 bbc.com/korean
+12-23 06:04:21  load  mem 71MB used, 0MB left  https://bbc.com/korean
+12-23 06:04:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bbc.com prevFail=0
+12-23 06:04:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.bbc.com prevFail=0
+12-23 06:04:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=mybbc-analytics.files.bbci.co.uk prevFail=0
+12-23 06:04:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ichef.bbci.co.uk prevFail=0
+12-23 06:04:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.files.bbci.co.uk prevFail=0
+12-23 06:04:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.optimizely.com prevFail=0
+12-23 06:04:22  done  mem 71MB used, 0MB left  https://www.bbc.com/korean
+12-23 06:04:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.bbc.co.uk prevFail=0
+12-23 06:04:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=a1.api.bbc.co.uk prevFail=0
+12-23 06:04:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bag.api.bbc.co.uk prevFail=0
+12-23 06:04:23  INFO UI  [-] fit page width | www.bbc.com column=1008 of 1280 (79%, n=55) at 150% -> 150% (keep)
+12-23 06:04:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bag.api.bbc.co.uk prevFail=0
+12-23 06:04:32  load  mem 71MB used, 0MB left  https://www.bbc.com/korean/articles/cr20v801033wo
+12-23 06:04:33  done  mem 71MB used, 0MB left  https://www.bbc.com/korean/articles/cr20v801033wo
+12-23 06:04:34  INFO UI  [-] fit page width | www.bbc.com column=960 of 1280 (75%, n=42) at 150% -> 176% (fit)
+12-23 06:04:35  INFO UI  [-] page zoom | applied=176% via=viewScale layoutWidth=1091 expected=1091 screen=1920 ok
+12-23 06:04:36  load  mem 71MB used, 0MB left  https://www.bbc.com/korean
+12-23 06:04:36  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.bbc.com/korean
+12-23 06:04:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ws.bbc-reporting-api.app prevFail=0
+12-23 06:04:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ws.bbc-reporting-api.app prevFail=0
+12-23 06:04:37  SITE  283 quora.com
+12-23 06:04:37  load  mem 71MB used, 0MB left  https://quora.com/
+12-23 06:04:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=quora.com prevFail=0
+12-23 06:04:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=challenges.cloudflare.com prevFail=0
+12-23 06:04:38  done  mem 71MB used, 0MB left  https://quora.com/
+12-23 06:04:39  INFO UI  [-] fit page width | quora.com too few blocks (n=3); measuring again in 1.5 s
+12-23 06:04:41  INFO UI  [-] fit page width | quora.com too few blocks (n=3); measuring again in 1.5 s
+12-23 06:04:42  INFO UI  [-] fit page width | quora.com too few blocks (n=3); zoom stays 176%
+12-23 06:04:52  SITE  295 developer.mozilla.org/ko
+12-23 06:04:52  load  mem 71MB used, 0MB left  https://developer.mozilla.org/ko
+12-23 06:04:52  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=developer.mozilla.org prevFail=0
+12-23 06:04:53  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=incoming.telemetry.mozilla.org prevFail=0
+12-23 06:04:53  done  mem 71MB used, 0MB left  https://developer.mozilla.org/ko/
+12-23 06:04:54  INFO UI  [-] fit page width | developer.mozilla.org column=768 of 1091 (70%, n=29) at 176% -> 176% (keep)
+12-23 06:05:04  load  mem 71MB used, 0MB left  https://developer.mozilla.org/en-US/blog/image-formats-codecs-compression-tools/
+12-23 06:05:04  done  mem 71MB used, 0MB left  https://developer.mozilla.org/en-US/blog/image-formats-codecs-compression-tools/
+12-23 06:05:05  INFO UI  [-] fit page width | developer.mozilla.org column=1038 of 1091 (95%, n=21) at 176% -> 150% (page fills the width: zoom kept)
+12-23 06:05:05  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 06:05:07  load  mem 71MB used, 0MB left  https://developer.mozilla.org/ko/
+12-23 06:05:07  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://developer.mozilla.org/ko/
