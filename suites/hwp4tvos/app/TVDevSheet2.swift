@@ -15,6 +15,7 @@ extension TVDriver {
         UserDefaults.standard.removeObject(forKey: "view.memory.pages")
         for name in try await nasList() where name != file { try await nas { $0.delete(path: "/dav/" + name, completion: $1) } }
         try await nas { $0.upload(localPath: self.fixture(file).path, toRemotePath: "/dav/" + file, completion: $1) }
+        await goHome()
         try await menu("문서 열기 (NAS)")
         try await wait("NAS 목록") { ((self.top as? UITableViewController)?.tableView.numberOfRows(inSection: 0) ?? 0) > 0 }
         try await row(file)
