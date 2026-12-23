@@ -4,8 +4,8 @@ import UIKit
 extension TVDevSuite {
     @MainActor static func perf3() {
         // MARK: 편집·글자·문단·스타일
-        item(701, "ED-23", "편집", "한자 변환", "'대한' 뒤에서 Ctrl+Enter 로 한자, 문서 전체 한자를 한글로", "후보에서 고른 한자가 들어가고, 전체 변환은 한 번에 한글로") { t in
-            try await t.open("lines.hwpx"); try await t.put(7, 1); t.editor?.insert("대한"); await t.settle(); await t.tap(HIDKey.returnKey, .control); await t.sleep(300); await t.settle(); guard let a = t.alert else { throw TVError("후보 창이 없음") }; t.note("후보: \(t.titles().prefix(5).joined(separator: ", "))")
+        item(701, "ED-23", "편집", "한자 변환", "'대한' 뒤에서 F9 로 한자, 문서 전체 한자를 한글로", "후보에서 고른 한자가 들어가고, 전체 변환은 한 번에 한글로") { t in
+            try await t.open("lines.hwpx"); try await t.put(7, 1); t.editor?.insert("대한"); await t.settle(); await t.tap(HIDKey.f9); await t.sleep(300); await t.settle(); guard let a = t.alert else { throw TVError("후보 창이 없음") }; t.note("후보: \(t.titles().prefix(5).joined(separator: ", "))")
             if a.title == "한자 낱말" { let w = t.titles()[0]; try await t.pick("한자 낱말", w, "한자 넣기") } else { for _ in 0..<2 { try await t.choose(t.titles()[0], stay: true); await t.sleep(250) }; try await t.pick("넣는 모양", t.titles()[0], "한자 넣기") }; t.check(try await t.para(7).contains("大"), "본문 \(try await t.para(7))")
             t.viewer?.runAction("ED-23.all"); try await t.pick("한자를 한글로", "바꾸기", "문서 전체 변환"); t.check(try await t.para(5).hasPrefix("대한민국"), "여섯째 문단 \(try await t.para(5))")
         }
@@ -25,7 +25,7 @@ extension TVDevSuite {
             try await t.open("body.hwpx"); try t.put("test.png"); try await t.put(1); let was = t.picture(); t.viewer?.runAction("PA-28"); try await t.pickFile("글머리표 그림", "test.png"); t.check(t.picture() != was, "글머리표: 화면이 바뀜"); t.shot("706"); try await t.act("PA-29", "자동 들여쓰기 켜기", Limit.view); try await t.put(7, 6); await t.key(HIDKey.returnKey); await t.sleep(150); await t.settle(); t.check((try await t.paraLook(t.at(8))["indent"].number ?? 0) > 5, "들여쓰기 \(try await t.paraLook(t.at(8))["indent"].number ?? 0)")
         }
         item(707, "PA-30", "문단", "눈금자 자리 보기", "눈금자를 켜고 문단 여백 바꾸기", "눈금자의 여백 표시가 따라 움직임(값은 문단 모양 창에서 고침)") { t in
-            try await t.open("body.hwpx"); try await t.put(1); t.viewer?.fx.showRuler = true; t.viewer?.reloadOverlayData(); await t.sleep(250); await t.settle(); let x = t.viewer?.fx.paraInfo?["marginLeft"].number ?? 0; let f = try await t.open(form: "PA-30", "문단 모양"); f.set("marginLeft", 4000); try await t.apply(f, "여백 적용"); await t.sleep(300); await t.settle(); t.check((t.viewer?.fx.paraInfo?["marginLeft"].number ?? 0) > x + 10, "여백 표시 \(x)→\(t.viewer?.fx.paraInfo?["marginLeft"].number ?? 0)"); t.shot("707")
+            try await t.open("body.hwpx"); try await t.put(1); t.viewer?.fx.showRuler = true; t.viewer?.reloadOverlayData(); await t.sleep(250); await t.settle(); let x = t.viewer?.fx.paraInfo?["marginLeft"].number ?? 0; let f = try await t.open(form: "PA-30", "문단 모양"); f.set("marginLeft", 4000); try await t.apply(f, "여백 적용"); await t.sleep(700); await t.settle(); t.check((t.viewer?.fx.paraInfo?["marginLeft"].number ?? 0) > x + 10, "여백 표시 \(x)→\(t.viewer?.fx.paraInfo?["marginLeft"].number ?? 0)"); t.shot("707")
         }
         item(708, "ST-10", "스타일", "스타일 단축키", "스타일에 Alt+1 을 정하고 다른 문단에서 누르기", "그 문단에 스타일이 들어감") { t in
             try await t.open("body.hwpx"); try await t.put(1); var f = try await t.open(form: "ST-10", "스타일 관리"); let name = f.sections[0].rows[1].title; try await t.press(f, name); f = try await t.waitSheet(name); try await t.press(f, "단축키 지정"); try await t.pick("단축키", "Alt+1"); await t.timed("Alt+1") { await t.key("1", .alternate) }; await t.sleep(200); await t.settle(); let a = try await t.q("styles", at: t.at(1)); t.equal(a["styles"].array.first { $0["id"].int == a["current"].int }?["name"].text, name, "스타일")

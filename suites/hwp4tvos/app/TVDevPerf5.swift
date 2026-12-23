@@ -90,7 +90,7 @@ extension TVDevSuite {
             try await t.redrawn("밑줄") { try await t.apply(f, "밑줄·취소선 적용") }; let c = try await t.look(t.at(1, 2)); t.equal(c["underlineType"].text, "Top", "밑줄 위치"); t.equal(c["underlineShape"].int, 2, "밑줄 모양"); t.equal(c["strikethrough"].bool, true, "취소선"); t.equal(c["strikeShape"].int, 7, "취소선 모양"); t.shot("515")
         }
         item(516, "CH-24", "글자", "빈칸 포함 적용", "'빈칸에도 적용'을 끄고 굵게 적용", "글자만 굵고 사이 빈칸은 보통 굵기 그대로") { t in
-            try await t.open("body.hwpx"); try await t.select(1, 0, 6); let f = try await t.open(form: "CH-24", "글자 모양"); f.set("spaces", false); f.set("bold", true); try await t.apply(f, "굵게 적용"); t.equal(try await t.look(t.at(1, 1))["bold"].bool, true, "글자"); t.equal(try await t.look(t.at(1, 3))["bold"].bool, false, "빈칸")
+            try await t.open("body.hwpx"); try await t.select(1, 0, 6); let f = try await t.open(form: "CH-24", "글자 모양"); f.set("spaces", false); f.set("bold", true); try await t.apply(f, "굵게 적용"); t.equal(try await t.look(t.at(1, 1))["bold"].bool, true, "글자"); t.equal(try await t.look(t.at(1, 2))["bold"].bool, false, "빈칸"); t.equal(try await t.look(t.at(1, 3))["bold"].bool, true, "빈칸 뒤 글자")
         }
         item(517, "CH-28", "글자", "글자 모양 창 — 기본", "크기 20pt·굵게·빨강·음영을 한 번에 적용", "네 가지가 함께 들어가고 되돌리기 한 번에 돌아옴") { t in
             try await t.open("body.hwpx"); try await t.select(1, 0, 6); let f = try await t.open(form: "CH-28", "글자 모양"); f.set("fontSize", 2000); f.set("bold", true); f.set("textColor", "#C00000"); f.set("shadeColor", "#FFFF00"); try await t.redrawn("글자 모양") { try await t.apply(f, "글자 모양 적용") }
@@ -168,7 +168,7 @@ extension TVDevSuite {
         }
         item(535, "OB-25", "개체", "OLE 개체 보존", "OLE 가 든 문서를 열고 글을 고쳐 저장", "미리보기 그림이 보이고 저장본에도 개체 수가 같음") { t in
             try await t.open("ole.hwpx"); let was = try await t.stats(); let n = try await t.objects("ole").count; t.check(n > 0, "OLE \(n)개"); try await t.act("OB-25", "안내 보기", Limit.view); t.check(t.status.contains("OLE"), "안내: \(t.statusNote)")
-            await t.key(HIDKey.returnKey); await t.type("x"); let from = Date(); let url = try await t.save(); t.measured("저장·검증", Int(Date().timeIntervalSince(from) * 1000), Limit.file); let back = try await t.read(url); t.equal(back.stats.paragraphs, was.paragraphs, "저장본 문단"); t.equal(back.pages, t.totalPages, "저장본 쪽")
+            await t.key(HIDKey.returnKey); await t.type("x"); let from = Date(); let url = try await t.save(); t.measured("저장·검증", Int(Date().timeIntervalSince(from) * 1000), Limit.file); let back = try await t.read(url); let now = try await t.stats(); t.check(now.paragraphs == was.paragraphs + 1, "Enter 로 문단 하나 늘어남"); t.equal(back.stats.paragraphs, now.paragraphs, "저장본 문단"); t.equal(back.pages, t.totalPages, "저장본 쪽")
         }
         item(536, "OB-26", "개체", "개체 잠금", "도형을 잠그고 방향키로 옮겨 보기, 풀고 다시", "잠그면 안 움직이고 풀면 움직임") { t in
             try await t.shaped(); try await t.act("OB-26", "잠그기"); t.equal(try await t.objects("rectangle")[0]["locked"].bool, true, "잠김"); let a = try await t.object("rectangle")["horzOffset"].int ?? 0; try await t.grab("rectangle"); await t.key(HIDKey.right); t.equal(try await t.object("rectangle")["horzOffset"].int, a, "잠근 뒤 자리")

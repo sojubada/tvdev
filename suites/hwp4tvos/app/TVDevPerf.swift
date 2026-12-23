@@ -126,7 +126,7 @@ extension TVDriver {
         await sleep(150)
         try await row(file)
         try await wait("파일 목록 닫힘") { !(self.top is LocalDocsViewController) && !FocusDriver.shared.isTransitioning }
-        await sleep(100); await settle()
+        await sleep(500); await settle()       // 고른 뒤 파일을 읽어 넣는 일은 뒤에서 돈다
     }
     func put(_ files: String...) throws {
         for f in files {
@@ -162,7 +162,7 @@ extension TVDriver {
     func picture() -> Int {
         guard let data = canvas?.currentPage?.image.cgImage?.dataProvider?.data as Data? else { return 0 }
         var h = Hasher()
-        h.combine(data)
+        data.withUnsafeBytes { h.combine(bytes: $0) }   // Data 를 그대로 넣으면 앞 80바이트만 본다
         return h.finalize()
     }
     /// 하고 나서 쪽 그림이 달라졌는지.
