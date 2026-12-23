@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "오려두기 켜짐"
+    },
+    {
+      "ok" : true,
+      "text" : "복사 켜짐"
+    },
+    {
+      "ok" : true,
+      "text" : "복사됨"
+    },
+    {
+      "ok" : true,
+      "text" : "오려둔 뒤= ABC abc 123"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3760,
+  "n" : 55,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 159MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

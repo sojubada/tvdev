@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "음영 색=#FFFF00"
+    },
+    {
+      "ok" : true,
+      "text" : "노란 점 0→1769"
+    },
+    {
+      "ok" : true,
+      "text" : "없앤 뒤 노란 점=0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6764,
+  "n" : 104,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 527MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

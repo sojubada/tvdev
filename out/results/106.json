@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "문단이 5.0pt 내려감"
+    },
+    {
+      "ok" : true,
+      "text" : "· spacingBefore=13.3"
+    }
+  ],
+  "hold" : "",
+  "ms" : 9735,
+  "n" : 106,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 531MB · ⚠︎ 문단 모양 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

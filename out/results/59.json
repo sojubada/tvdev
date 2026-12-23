@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "본문이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "남은 '사과' 없음"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄: 모두 바꿈 4곳 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿은 문단 처음=0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2827,
+  "n" : 59,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: tablefirst.hwpx · 쪽 1\/1 · HWPX · 163MB · ⚠︎ 모두 바꿈 4곳 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

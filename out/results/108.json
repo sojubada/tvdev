@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "마우스로 칸을 누르면 상태줄 '칸 A1' (table.hwpx · 쪽 1\/1 · HWPX · 534MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키)"
+    },
+    {
+      "ok" : true,
+      "text" : "Tab=1"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '칸 B1'"
+    },
+    {
+      "ok" : true,
+      "text" : "Tab 세 번 더 → '칸 B2'"
+    },
+    {
+      "ok" : true,
+      "text" : "Shift+Tab → '칸 A2'"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3381,
+  "n" : 108,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 533MB · 칸 A2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

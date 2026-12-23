@@ -1,0 +1,34 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+Shift+L=left"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Shift+C=center"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Shift+R=right"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Shift+J=justify"
+    },
+    {
+      "ok" : true,
+      "text" : "줄 처음 자리 왼쪽<가운데<오른쪽"
+    },
+    {
+      "ok" : true,
+      "text" : "리본 가운데=center"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2656,
+  "n" : 35,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 149MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

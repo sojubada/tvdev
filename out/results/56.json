@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "첫 번째 것부터: 배 바나나 사과 포도 사과"
+    },
+    {
+      "ok" : true,
+      "text" : "두 번째: 배 바나나 배 포도 사과"
+    },
+    {
+      "ok" : true,
+      "text" : "세 번째: 배 바나나 배 포도 배"
+    },
+    {
+      "ok" : true,
+      "text" : "· 처음 한 번은 찾기만 함(39번 규칙)이라 단추는 4번 누름"
+    }
+  ],
+  "hold" : "",
+  "ms" : 8047,
+  "n" : 56,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 169MB · ⚠︎ 바꿈 · 더 없음 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

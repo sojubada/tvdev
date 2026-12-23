@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "합친 뒤 칸 수=8"
+    },
+    {
+      "ok" : true,
+      "text" : "나눈 뒤 칸 수=9"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4104,
+  "n" : 77,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 172MB · 칸 A1 · ⚠︎ 칸 나눔 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

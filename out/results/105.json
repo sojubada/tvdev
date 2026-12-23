@@ -1,0 +1,42 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Alt+Shift+W 뒤 자간=1"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '자간 1%'"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+Shift+W 뒤 자간=2"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '자간 2%'"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+Shift+N 뒤 자간=1"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '자간 1%'"
+    },
+    {
+      "ok" : true,
+      "text" : "글 끝 자리: 185.50 → 186.20 → 187.00 → 186.20"
+    },
+    {
+      "ok" : true,
+      "text" : "리본 자간 +10%=11"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4572,
+  "n" : 105,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 544MB · ⚠︎ 자간 11% · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

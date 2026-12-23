@@ -1,0 +1,11 @@
+{
+  "checks" : [
+
+  ],
+  "hold" : "",
+  "ms" : 2851,
+  "n" : 110,
+  "ok" : false,
+  "stopped" : "리본 '찾아가기' 까지 포커스가 가지 않음",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1\/8 · HWPX · 535MB · [리본] Esc·Tab=문서로"
+}

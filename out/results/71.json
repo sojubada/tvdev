@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "상태줄 '표 3×3 만듦'"
+    },
+    {
+      "ok" : true,
+      "text" : "표 수=1"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 칸=0"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 수=9"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3567,
+  "n" : 71,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 166MB · 칸 A1 · ⚠︎ 표 3×3 만듦 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

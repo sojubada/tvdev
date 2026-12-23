@@ -1,0 +1,38 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "메뉴에 '되돌리기'"
+    },
+    {
+      "ok" : true,
+      "text" : "메뉴에 '복사'"
+    },
+    {
+      "ok" : true,
+      "text" : "메뉴에 '굵게'"
+    },
+    {
+      "ok" : true,
+      "text" : "메뉴에 '찾기·바꾸기'"
+    },
+    {
+      "ok" : true,
+      "text" : "메뉴에 '저장 (사본'"
+    },
+    {
+      "ok" : true,
+      "text" : "메뉴 굵게 실행=true"
+    },
+    {
+      "ok" : true,
+      "text" : "메뉴 모두 선택 실행"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4879,
+  "n" : 23,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 32MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "창에 지금 값=홍길동"
+    },
+    {
+      "ok" : true,
+      "text" : "누름틀 값=김철수"
+    },
+    {
+      "ok" : true,
+      "text" : "본문 글이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Z 뒤 값=홍길동"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5235,
+  "n" : 99,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1\/1 · HWPX · 395MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

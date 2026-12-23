@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "리본 '굵게' 를 오른쪽 클릭: 굵게: 기대 true, 실제 false"
+    },
+    {
+      "ok" : true,
+      "text" : "· 뜬 창: 편집"
+    },
+    {
+      "ok" : false,
+      "text" : "리본 '굵게' 를 왼쪽 클릭: 굵게: 기대 true, 실제 false"
+    },
+    {
+      "ok" : false,
+      "text" : "고른 글이 그대로 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "키보드(F10·화살표·Return)로 리본 굵게=true"
+    }
+  ],
+  "hold" : "",
+  "ms" : 7228,
+  "n" : 24,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 42MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

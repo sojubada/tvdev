@@ -1,0 +1,42 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Shift+→ 두 번=둘 "
+    },
+    {
+      "ok" : true,
+      "text" : "Shift+← 한 번(줄어듦)=둘"
+    },
+    {
+      "ok" : true,
+      "text" : "Shift+End=둘 셋"
+    },
+    {
+      "ok" : true,
+      "text" : "끝을 넘어도 같은 칸=0"
+    },
+    {
+      "ok" : true,
+      "text" : "Shift+Home=하나 "
+    },
+    {
+      "ok" : true,
+      "text" : "Shift+↓: 같은 칸에서 늘어남('안의 긴 글이 여러 줄로 나뉘')"
+    },
+    {
+      "ok" : true,
+      "text" : "Shift+↑: 줄어듦"
+    },
+    {
+      "ok" : false,
+      "text" : "Shift+↓ 를 계속 눌러도 같은 칸: 기대 3, 실제 6"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2204,
+  "n" : 82,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 191MB · 칸 A3 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}
