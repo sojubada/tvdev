@@ -9,7 +9,10 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--app", required=True); ap.add_argument("--out", default="out"); ap.add_argument("--runtime", default="16.4")
 ap.add_argument("--ids", required=True); ap.add_argument("--shard", type=int, default=0); ap.add_argument("--shards", type=int, default=1)
 ap.add_argument("--ab", action="store_true")
+ap.add_argument("--prefs", default="")  # 조각마다 다른 설정으로 같은 사이트를 돈다: "A=NO,B=YES+C=NO" (빈 칸은 그대로)
 a = ap.parse_args()
+PREFS = a.prefs.split(",")[a.shard % len(a.prefs.split(","))]
+SAME = a.ab or bool(a.prefs)
 OUT = os.path.abspath(a.out); os.makedirs(f"{OUT}/shots", exist_ok=True)
 
 def ids(spec):
@@ -17,7 +20,7 @@ def ids(spec):
     for p in spec.split(","):
         lo, _, hi = p.partition("-"); r |= set(range(int(lo), int(hi or lo) + 1))
     return r
-sites = [s for s in json.load(open("suites/tvsafari/sites.json")) if s["id"] in ids(a.ids)][0 if a.ab else a.shard::1 if a.ab else a.shards]
+sites = [s for s in json.load(open("suites/tvsafari/sites.json")) if s["id"] in ids(a.ids)][0 if SAME else a.shard::1 if SAME else a.shards]
 info = plistlib.load(open(f"{a.app}/Info.plist", "rb")); bid, exe = info["CFBundleIdentifier"], info["CFBundleExecutable"]
 START = time.time()
 host = open(f"{OUT}/host.jsonl", "a")
@@ -44,6 +47,9 @@ simctl("spawn", udid, "defaults", "write", bid, "BrowserWhatsNewShownVersion", "
 simctl("spawn", udid, "defaults", "write", bid, "BrowserX1MouseEnabled", "-bool", "NO", check=False)
 # 두 조건 비교: ab 이면 홀수 조각은 영상을 끄고 돈다(조각마다 같은 사이트).
 if a.ab and a.shard % 2: simctl("spawn", udid, "defaults", "write", bid, "MediaPlaybackEnabled", "-bool", "NO")
+for kv in filter(None, PREFS.split("+")):
+    k, v = kv.split("="); simctl("spawn", udid, "defaults", "write", bid, k, "-bool", v)
+note(event="prefs", prefs=PREFS)
 
 rd = lambda p: open(p, errors="replace").read() if os.path.exists(p) else ""
 applog = open(f"{OUT}/app.log", "a"); logpos = 0

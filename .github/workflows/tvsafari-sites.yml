@@ -9,7 +9,7 @@ concurrency: {group: "tvsafari-sites-${{ github.run_id }}", cancel-in-progress: 
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}", os: "${{ steps.p.outputs.os }}", ab: "${{ steps.p.outputs.ab }}", app: "${{ steps.p.outputs.app }}", reuse: "${{ steps.p.outputs.reuse }}"}
+    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}", os: "${{ steps.p.outputs.os }}", ab: "${{ steps.p.outputs.ab }}", app: "${{ steps.p.outputs.app }}", reuse: "${{ steps.p.outputs.reuse }}", cos: "${{ steps.p.outputs.cos }}"}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -19,7 +19,9 @@ jobs:
           c = json.load(open("suites/tvsafari/run.json"))
           assert re.fullmatch(r"[\d,-]+", c["ids"]) and re.fullmatch(r"[\w./-]+", c.get("ref", "main"))
           print("ids=" + c["ids"]); print("shards=%d" % c["shards"]); print("list=" + json.dumps(list(range(c["shards"]))))
-          print("control=" + str(bool(c.get("control"))).lower()); print("ref=" + c.get("ref", "main")); print("ab=" + ("--ab" if c.get("ab") else ""))
+          print("control=" + str(bool(c.get("control"))).lower()); print("ref=" + c.get("ref", "main")); print("ab=" + ("--ab" if c.get("ab") else "") + (" --prefs " + ",".join(c["prefs"]) if c.get("prefs") else ""))
+          assert all(re.fullmatch(r"(\w+=\w+)?(\+\w+=\w+)*", x) for x in c.get("prefs", []))
+          print("cos=" + (c["os"] if c.get("control") == "mac" else "ubuntu-latest"))  # mac: 앱과 같은 서버 주소대에서 대조
           print("app=" + str(bool(c.get("app", True))).lower())
           print("reuse=%s" % (int(c["reuse"]) if c.get("reuse") else ""))
           assert c["os"] in ("macos-15", "macos-26"); print("os=" + c["os"])
@@ -76,15 +78,16 @@ jobs:
   control:
     needs: plan
     if: needs.plan.outputs.control == 'true'
-    runs-on: ubuntu-latest
+    runs-on: "${{ needs.plan.outputs.cos }}"
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - run: |
-          pip install -q playwright && playwright install --with-deps webkit > /dev/null
-          sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+          python3 -m venv .venv && . .venv/bin/activate && pip install -q playwright
+          if [ "$(uname)" = Darwin ]; then playwright install webkit > /dev/null
+          else playwright install --with-deps webkit > /dev/null; sudo apt-get install -y -qq fonts-noto-cjk > /dev/null; fi
       - env: {IDS: "${{ needs.plan.outputs.ids }}"}
-        run: python3 -u suites/tvsafari/control.py "$IDS"
+        run: .venv/bin/python -u suites/tvsafari/control.py "$IDS"
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: r-control, path: control}
