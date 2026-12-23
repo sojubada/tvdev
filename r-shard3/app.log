@@ -1,0 +1,1177 @@
+12-23 05:27:19  session  --- launch v1.4.6 (26) tvOS 16.4  mem 53MB used, 0MB left  disk 93017MB free ---
+12-23 05:27:19  INFO Media  [-] media-safety | privacyStance=stubbed avfSwitch=yes media=on adblock=on
+12-23 05:27:19  INFO Storage  [-] storage | siteData=own(9)
+12-23 05:27:19  INFO Media  [-] settings | fullscreenVideo=on fitPageWidth=on pageZoom=150% thickerText=on
+12-23 05:27:19  INFO Storage  [-] adblock | store in Caches/BrowserContentRules
+12-23 05:27:19  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 05:27:19  INFO Media  [-] capture handler | protocol=MISSING conforms=no receives=yes
+12-23 05:27:20  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 05:27:20  INFO Input  [-] keyboard | connected
+12-23 05:27:20  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 05:27:21  load  mem 58MB used, 0MB left  https://www.google.com/
+12-23 05:27:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.gstatic.com prevFail=0
+12-23 05:27:22  done  mem 68MB used, 0MB left  https://www.google.com/
+12-23 05:27:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ogads-pa.clients6.google.com prevFail=0
+12-23 05:27:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ogads-pa.clients6.google.com prevFail=0
+12-23 05:27:23  INFO UI  [-] fit page width | www.google.com too few blocks (n=1); measuring again in 1.5 s
+12-23 05:27:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=play.google.com prevFail=0
+12-23 05:27:24  SITE  9 search.daum.net/search?q=%EC%95%A0%ED%94%8CTV
+12-23 05:27:24  load  mem 180MB used, 0MB left  https://search.daum.net/search
+12-23 05:27:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search.daum.net prevFail=0
+12-23 05:27:24  INFO Storage  [-] adblock | compiled; added to open pages, active from their next load
+12-23 05:27:24  INFO Storage  [-] adblock | rule list added to an open page
+12-23 05:27:24  INFO UI  [-] fit page width | search.daum.net too few blocks (n=1); measuring again in 1.5 s
+12-23 05:27:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search1.daumcdn.net prevFail=0
+12-23 05:27:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 05:27:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.daumcdn.net prevFail=0
+12-23 05:27:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssl.daumcdn.net prevFail=0
+12-23 05:27:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=webid.ad.daum.net prevFail=0
+12-23 05:27:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search2.daumcdn.net prevFail=0
+12-23 05:27:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=dkwadv.nate.com prevFail=0
+12-23 05:27:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sl.search.daum.net prevFail=0
+12-23 05:27:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wat.ad.daum.net prevFail=0
+12-23 05:27:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=track.tiara.daum.net prevFail=0
+12-23 05:27:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=webid.kakao.com prevFail=0
+12-23 05:27:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=dkwadv.nate.com prevFail=0
+12-23 05:27:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=go.daum.net prevFail=0
+12-23 05:27:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sl.search.daum.net prevFail=0
+12-23 05:27:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ka.ds.kakao.com prevFail=0
+12-23 05:27:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tr.ds.kakao.com prevFail=0
+12-23 05:27:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=stat.tiara.daum.net prevFail=0
+12-23 05:27:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sl.search.daum.net prevFail=0
+12-23 05:27:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sl.search.daum.net prevFail=0
+12-23 05:27:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sl.search.daum.net prevFail=0
+12-23 05:27:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sl.search.daum.net prevFail=0
+12-23 05:27:28  INFO Media  [-] page | top EVENT error #-1
+12-23 05:27:30  done  mem 60MB used, 0MB left  https://search.daum.net/search
+12-23 05:27:31  INFO UI  [-] fit page width | search.daum.net column=1818 of 1280 (142%, n=152) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:27:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search4.daumcdn.net prevFail=0
+12-23 05:27:42  load  mem 60MB used, 0MB left  https://search.daum.net/sl/sm/rck/p
+12-23 05:27:46  done  mem 60MB used, 0MB left  https://search.daum.net/search
+12-23 05:27:47  INFO UI  [-] fit page width | search.daum.net column=1184 of 1280 (92%, n=99) at 150% -> 150% (keep)
+12-23 05:27:49  load  mem 60MB used, 0MB left  https://search.daum.net/search
+12-23 05:27:49  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://search.daum.net/search
+12-23 05:27:50  SITE  21 kin.naver.com
+12-23 05:27:50  load  mem 60MB used, 0MB left  https://kin.naver.com/
+12-23 05:27:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kin.naver.com prevFail=0
+12-23 05:27:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssl.pstatic.net prevFail=0
+12-23 05:27:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kin-phinf.pstatic.net prevFail=0
+12-23 05:27:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ntm.pstatic.net prevFail=0
+12-23 05:27:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=scv-kin.io.naver.com prevFail=0
+12-23 05:27:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=nlog.naver.com prevFail=0
+12-23 05:27:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.nid.naver.com prevFail=0
+12-23 05:27:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=scv-kin.io.naver.com prevFail=0
+12-23 05:27:52  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=dthumb-phinf.pstatic.net prevFail=0
+12-23 05:27:52  done  mem 60MB used, 0MB left  https://kin.naver.com/
+12-23 05:27:53  INFO UI  [-] fit page width | kin.naver.com column=934 of 1024 (91%, n=58) at 150% -> 181% (fit)
+12-23 05:27:53  INFO UI  [-] page zoom | applied=181% via=viewScale layoutWidth=1024 expected=1061 screen=1920 ok
+12-23 05:28:04  load  mem 60MB used, 0MB left  https://kin.naver.com/qna/detail.naver
+12-23 05:28:05  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=editor-static.pstatic.net prevFail=0
+12-23 05:28:05  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=openapi.map.naver.com prevFail=0
+12-23 05:28:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=nam.veta.naver.com prevFail=0
+12-23 05:28:07  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.nid.naver.com prevFail=0
+12-23 05:28:07  done  mem 60MB used, 0MB left  https://kin.naver.com/qna/detail.naver
+12-23 05:28:08  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tivan.naver.com prevFail=0
+12-23 05:28:08  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=searchad-phinf.pstatic.net prevFail=0
+12-23 05:28:08  INFO UI  [-] fit page width | kin.naver.com column=1083 of 1024 (106%, n=30) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:28:10  INFO UI  [-] back | no history: closing this tab
+12-23 05:28:11  SITE  33 translate.google.com
+12-23 05:28:11  load  mem 61MB used, 0MB left  https://translate.google.com/
+12-23 05:28:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=translate.google.com prevFail=0
+12-23 05:28:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:28:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssl.gstatic.com prevFail=0
+12-23 05:28:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:28:13  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=play.google.com prevFail=0
+12-23 05:28:13  done  mem 61MB used, 0MB left  https://translate.google.com/
+12-23 05:28:14  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ogs.google.com prevFail=0
+12-23 05:28:14  INFO UI  [-] fit page width | translate.google.com too few blocks (n=0); measuring again in 1.5 s
+12-23 05:28:16  INFO UI  [-] fit page width | translate.google.com too few blocks (n=0); measuring again in 1.5 s
+12-23 05:28:17  INFO UI  [-] fit page width | translate.google.com too few blocks (n=0); zoom stays 181%
+12-23 05:28:36  SITE  45 yna.co.kr
+12-23 05:28:36  load  mem 61MB used, 0MB left  https://yna.co.kr/
+12-23 05:28:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=yna.co.kr prevFail=0
+12-23 05:28:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=news.google.com prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.gstatic.com prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.pfrt.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdp.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:28:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img6.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img0.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img3.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img2.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img1.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img8.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.pfrt.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:28:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cf-api.pfrt.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img7.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img5.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img4.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img6.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img0.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img3.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:28:41  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img7.yna.co.kr prevFail=0
+12-23 05:28:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i.ytimg.com prevFail=0
+12-23 05:28:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:28:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=feed.yna.co.kr prevFail=0
+12-23 05:28:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:28:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:28:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:28:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:28:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:28:43  done  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:28:44  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.youtube.com prevFail=0
+12-23 05:28:44  INFO UI  [-] fit page width | www.yna.co.kr column=1052 of 1061 (99%, n=79) at 181% -> 150% (page fills the width: zoom kept)
+12-23 05:28:45  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:28:46  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:28:46  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:28:46  INFO Media  [-] page | frm:www.youtube.com EVENT emptied #0
+12-23 05:28:46  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=270 m rs=0
+12-23 05:28:46  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 05:29:16  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 05:29:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:29:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:29:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img1.yna.co.kr prevFail=0
+12-23 05:29:17  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:29:17  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:29:17  load  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223109500002
+12-23 05:29:18  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:29:18  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:29:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:29:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:29:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.livere.org prevFail=0
+12-23 05:29:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:29:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:29:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.mobon.net prevFail=0
+12-23 05:29:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:29:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:29:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:29:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:29:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:29:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=eas.yna.co.kr prevFail=0
+12-23 05:29:34  INFO Media  [-] page | top EVENT error #-1
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=lib.wtg-ads.com prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.livere.org prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.dable.io prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:29:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=connect.livere.org prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=developers.kakao.com prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img5.yna.co.kr prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.jsdelivr.net prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img8.yna.co.kr prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img2.yna.co.kr prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img3.yna.co.kr prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img5.yna.co.kr prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=shb.richaudience.com prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ap.lijit.com prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=connect.livere.org prevFail=0
+12-23 05:29:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=onetag-sys.com prevFail=0
+12-23 05:29:37  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:29:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 05:29:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.dable.io prevFail=0
+12-23 05:29:37  INFO Media  [-] page | top EVENT error #-1
+12-23 05:29:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.temu.com prevFail=0
+12-23 05:29:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cm.nhnace.com prevFail=0
+12-23 05:29:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssp.mman.kr prevFail=0
+12-23 05:29:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=act.ds.kakao.com prevFail=0
+12-23 05:29:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fastly.jsdelivr.net prevFail=0
+12-23 05:29:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=use.typekit.net prevFail=0
+12-23 05:29:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=analytics.ad.daum.net prevFail=0
+12-23 05:29:38  done  mem 60MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223109500002
+12-23 05:29:39  INFO UI  [-] fit page width | www.yna.co.kr column=1416 of 1280 (111%, n=54) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:29:41  load  mem 60MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:29:41  INFO Media  [-] page | top EVENT abort #-1 err=1
+12-23 05:29:41  INFO Media  [-] page | top EVENT emptied #-1 err=1
+12-23 05:29:41  INFO Media  [-] page | top EVENT stalled #-1 err=1
+12-23 05:29:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:29:42  SITE  57 insight.co.kr
+12-23 05:29:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=insight.co.kr prevFail=0
+12-23 05:29:47  load  mem 61MB used, 0MB left  https://insight.co.kr/
+12-23 05:29:47  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:29:47  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:29:47  CRASH  deaths=1  consecutive=1  mem 61MB used, 0MB left  https://insight.co.kr/
+12-23 05:29:48  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:29:49  INFO Media  [-] page | top EVENT error #-1
+12-23 05:29:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img7.yna.co.kr prevFail=0
+12-23 05:29:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img1.yna.co.kr prevFail=0
+12-23 05:29:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:29:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:29:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:29:51  done  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:29:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=feed.yna.co.kr prevFail=0
+12-23 05:29:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:29:52  INFO UI  [-] fit page width | www.yna.co.kr column=1200 of 1280 (94%, n=101) at 150% -> 150% (keep)
+12-23 05:29:53  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:29:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:29:54  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:30:28  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=270 m rs=0
+12-23 05:30:28  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:30:28  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:30:28  INFO Media  [-] page | top EVENT stalled #-1
+12-23 05:30:28  load  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223109500002
+12-23 05:30:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:30:29  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:30:29  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:30:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:30:29  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:30:29  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:30:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:30:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:30:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:30:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:30:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:30:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:30:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:30:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:30:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=eas.yna.co.kr prevFail=0
+12-23 05:30:30  INFO Media  [-] page | top EVENT error #-1
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img5.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img5.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img3.yna.co.kr prevFail=0
+12-23 05:30:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img8.yna.co.kr prevFail=0
+12-23 05:30:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=onetag-sys.com prevFail=0
+12-23 05:30:32  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:30:32  done  mem 60MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223109500002
+12-23 05:30:33  INFO UI  [-] fit page width | www.yna.co.kr column=1416 of 1280 (111%, n=54) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:30:36  load  mem 60MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:30:37  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.yna.co.kr/
+12-23 05:30:37  INFO Media  [-] page | top EVENT abort #-1 err=1
+12-23 05:30:37  INFO Media  [-] page | top EVENT emptied #-1 err=1
+12-23 05:30:38  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:30:38  SITE  69 tvchosun.com
+12-23 05:30:38  CRASH  deaths=2  consecutive=1  mem 61MB used, 0MB left  https://tvchosun.com/
+12-23 05:30:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tvchosun.com prevFail=0
+12-23 05:30:41  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:30:41  INFO Media  [-] page | top EVENT error #-1
+12-23 05:30:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:30:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:30:42  done  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:30:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=feed.yna.co.kr prevFail=0
+12-23 05:30:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:30:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:30:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:30:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:30:43  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:30:44  INFO UI  [-] fit page width | www.yna.co.kr column=1200 of 1280 (94%, n=101) at 150% -> 150% (keep)
+12-23 05:30:44  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:30:45  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:30:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:30:45  INFO Media  [-] page | frm:www.youtube.com EVENT emptied #0
+12-23 05:30:45  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=270 m rs=0
+12-23 05:31:16  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:31:16  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:31:16  load  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223061451003
+12-23 05:31:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:31:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:31:17  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:31:17  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:31:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:31:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:31:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:31:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:31:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:31:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:31:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:31:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:31:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=eas.yna.co.kr prevFail=0
+12-23 05:31:19  INFO Media  [-] page | top EVENT error #-1
+12-23 05:31:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:31:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:31:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:31:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:31:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:31:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:31:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:31:20  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:31:20  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:31:20  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.pfrt.yna.co.kr prevFail=0
+12-23 05:31:20  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:31:20  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=onetag-sys.com prevFail=0
+12-23 05:31:20  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:31:20  done  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223061451003
+12-23 05:31:21  INFO UI  [-] fit page width | www.yna.co.kr column=1416 of 1280 (111%, n=55) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:31:27  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:31:27  INFO Media  [-] page | top EVENT abort #-1 err=1
+12-23 05:31:27  INFO Media  [-] page | top EVENT emptied #-1 err=1
+12-23 05:31:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:31:28  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:31:28  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:31:28  SITE  81 biz.chosun.com
+12-23 05:31:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=biz.chosun.com prevFail=0
+12-23 05:31:31  load  mem 61MB used, 0MB left  https://biz.chosun.com/
+12-23 05:31:31  CRASH  deaths=3  consecutive=1  mem 61MB used, 0MB left  https://biz.chosun.com/
+12-23 05:31:31  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:31:31  INFO Media  [-] page | top EVENT error #-1
+12-23 05:31:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:31:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:31:33  done  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:31:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:31:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:31:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:31:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:31:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:31:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:31:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=feed.yna.co.kr prevFail=0
+12-23 05:31:34  INFO UI  [-] fit page width | www.yna.co.kr column=1200 of 1280 (94%, n=91) at 150% -> 150% (keep)
+12-23 05:31:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img1.yna.co.kr prevFail=0
+12-23 05:31:35  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:31:35  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:31:35  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:31:38  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:32:13  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:32:13  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:32:13  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=270 m rs=0
+12-23 05:32:13  load  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223109500002
+12-23 05:32:13  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:32:13  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:32:13  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:32:13  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:32:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:32:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=eas.yna.co.kr prevFail=0
+12-23 05:32:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:32:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:32:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:32:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:32:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:32:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:32:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:32:20  INFO Media  [-] page | top EVENT error #-1
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:32:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:32:21  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:32:21  INFO Media  [-] page | top EVENT error #-1
+12-23 05:32:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img8.yna.co.kr prevFail=0
+12-23 05:32:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img5.yna.co.kr prevFail=0
+12-23 05:32:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img5.yna.co.kr prevFail=0
+12-23 05:32:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img3.yna.co.kr prevFail=0
+12-23 05:32:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ap.lijit.com prevFail=0
+12-23 05:32:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=onetag-sys.com prevFail=0
+12-23 05:32:22  done  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223109500002
+12-23 05:32:23  INFO UI  [-] fit page width | www.yna.co.kr column=1416 of 1280 (111%, n=54) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:32:26  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:32:27  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.yna.co.kr/
+12-23 05:32:27  INFO Media  [-] page | top EVENT abort #-1 err=1
+12-23 05:32:27  INFO Media  [-] page | top EVENT emptied #-1 err=1
+12-23 05:32:27  INFO Media  [-] page | top EVENT stalled #-1 err=1
+12-23 05:32:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:32:27  SITE  93 isplus.com
+12-23 05:32:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=isplus.com prevFail=0
+12-23 05:32:31  load  mem 61MB used, 0MB left  https://isplus.com/
+12-23 05:32:31  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:32:31  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:32:31  CRASH  deaths=4  consecutive=1  mem 61MB used, 0MB left  https://isplus.com/
+12-23 05:32:34  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:32:35  INFO Media  [-] page | top EVENT error #-1
+12-23 05:32:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:32:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:32:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=feed.yna.co.kr prevFail=0
+12-23 05:32:37  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:32:37  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:33:11  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=270 m rs=0
+12-23 05:33:11  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:33:11  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:33:11  INFO Media  [-] page | top EVENT stalled #-1
+12-23 05:33:12  load  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223050651001
+12-23 05:33:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img7.yna.co.kr prevFail=0
+12-23 05:33:12  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:33:12  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:33:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:33:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:33:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:33:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:33:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:33:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:33:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:33:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:33:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:33:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:33:16  INFO Media  [-] page | top EVENT error #-1
+12-23 05:33:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:33:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:33:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:33:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:33:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:33:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:33:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:33:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:33:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:33:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:33:17  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:33:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=onetag-sys.com prevFail=0
+12-23 05:33:18  done  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223050651001
+12-23 05:33:19  INFO UI  [-] fit page width | www.yna.co.kr column=1416 of 1280 (111%, n=56) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:33:23  INFO Media  [-] page | top EVENT error #-1
+12-23 05:33:23  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:33:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=eas.yna.co.kr prevFail=0
+12-23 05:33:23  INFO Media  [-] page | top EVENT abort #-1 err=1
+12-23 05:33:23  INFO Media  [-] page | top EVENT emptied #-1 err=1
+12-23 05:33:23  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:33:24  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:33:24  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:33:24  SITE  105 ruliweb.com
+12-23 05:33:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ruliweb.com prevFail=0
+12-23 05:33:27  load  mem 61MB used, 0MB left  https://ruliweb.com/
+12-23 05:33:27  CRASH  deaths=5  consecutive=1  mem 61MB used, 0MB left  https://ruliweb.com/
+12-23 05:33:30  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:33:30  INFO Media  [-] page | top EVENT error #-1
+12-23 05:33:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:33:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:33:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img7.yna.co.kr prevFail=0
+12-23 05:33:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img9.yna.co.kr prevFail=0
+12-23 05:33:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=feed.yna.co.kr prevFail=0
+12-23 05:33:32  done  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:33:33  INFO UI  [-] fit page width | www.yna.co.kr column=1200 of 1280 (94%, n=119) at 150% -> 150% (keep)
+12-23 05:33:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img1.yna.co.kr prevFail=0
+12-23 05:33:34  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:33:39  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:33:39  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:33:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i.ytimg.com prevFail=0
+12-23 05:33:40  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:33:40  INFO Media  [-] page | frm:www.youtube.com EVENT emptied #0
+12-23 05:34:15  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=270 m rs=0
+12-23 05:34:15  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:34:15  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:34:15  load  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223050651001
+12-23 05:34:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:34:15  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.yna.co.kr prevFail=0
+12-23 05:34:16  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:34:16  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:34:16  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:34:16  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:34:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:34:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:34:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:34:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:34:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:34:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:34:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rd.yna.co.kr prevFail=0
+12-23 05:34:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=r.yna.co.kr prevFail=0
+12-23 05:34:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=eas.yna.co.kr prevFail=0
+12-23 05:34:17  INFO Media  [-] page | top EVENT error #-1
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ad.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.mediacategory.com prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img8.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img5.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img2.yna.co.kr prevFail=0
+12-23 05:34:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img3.yna.co.kr prevFail=0
+12-23 05:34:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ap.lijit.com prevFail=0
+12-23 05:34:19  INFO Media  [-] page | frm:www.mediacategory.com EVENT error #-1
+12-23 05:34:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=onetag-sys.com prevFail=0
+12-23 05:34:19  done  mem 61MB used, 0MB left  https://www.yna.co.kr/view/AKR20261223050651001
+12-23 05:34:20  INFO UI  [-] fit page width | www.yna.co.kr column=1416 of 1280 (111%, n=56) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:34:25  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:34:26  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.yna.co.kr/
+12-23 05:34:26  INFO Media  [-] page | top EVENT abort #-1 err=1
+12-23 05:34:26  INFO Media  [-] page | top EVENT emptied #-1 err=1
+12-23 05:34:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:34:26  SITE  117 coolenjoy.net
+12-23 05:34:26  CRASH  deaths=6  consecutive=1  mem 61MB used, 0MB left  https://coolenjoy.net/
+12-23 05:34:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=coolenjoy.net prevFail=0
+12-23 05:34:29  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:34:30  INFO Media  [-] page | top EVENT error #-1
+12-23 05:34:31  done  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:34:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:34:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ars.yna.co.kr prevFail=0
+12-23 05:34:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=feed.yna.co.kr prevFail=0
+12-23 05:34:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:34:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:34:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:34:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:34:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:34:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img.yna.co.kr prevFail=0
+12-23 05:34:32  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:34:32  INFO UI  [-] fit page width | www.yna.co.kr column=1200 of 1280 (94%, n=119) at 150% -> 150% (keep)
+12-23 05:34:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnvod.yonhapnews.co.kr prevFail=0
+12-23 05:34:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img1.yna.co.kr prevFail=0
+12-23 05:34:33  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:34:35  INFO Media  [-] page | frm:www.youtube.com EVENT emptied #0
+12-23 05:34:35  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=270 m rs=0
+12-23 05:34:35  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:34:35  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:34:35  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:34:35  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:34:36  CRASH  deaths=7  consecutive=1  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:34:37  load  mem 61MB used, 0MB left  https://www.yna.co.kr/
+12-23 05:34:37  INFO Media  [-] page | top EVENT error #-1
+12-23 05:34:40  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:34:40  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:35:11  SITE  129 tistory.com
+12-23 05:35:11  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tistory.com prevFail=0
+12-23 05:35:14  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=270 m rs=0
+12-23 05:35:14  load  mem 61MB used, 0MB left  https://tistory.com/
+12-23 05:35:14  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:35:14  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:35:14  INFO Media  [-] page | top EVENT stalled #-1
+12-23 05:35:14  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:35:14  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.tistory.com prevFail=0
+12-23 05:35:14  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:35:14  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:35:15  INFO Media  [-] page | top EVENT abort #-1
+12-23 05:35:15  INFO Media  [-] page | top EVENT emptied #-1
+12-23 05:35:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=img1.daumcdn.net prevFail=0
+12-23 05:35:17  INFO Media  [-] page | top EVENT error #-1
+12-23 05:35:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.daumcdn.net prevFail=0
+12-23 05:35:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 05:35:17  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=eas.yna.co.kr prevFail=0
+12-23 05:35:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=aem-kakao-collector.onkakao.net prevFail=0
+12-23 05:35:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=stat.tiara.tistory.com prevFail=0
+12-23 05:35:18  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=webid.ad.daum.net prevFail=0
+12-23 05:35:19  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tistory1.daumcdn.net prevFail=0
+12-23 05:35:21  done  mem 61MB used, 0MB left  https://www.tistory.com/
+12-23 05:35:22  INFO UI  [-] fit page width | www.tistory.com column=1160 of 1280 (91%, n=34) at 150% -> 150% (keep)
+12-23 05:35:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wghun5416.tistory.com prevFail=0
+12-23 05:35:34  load  mem 61MB used, 0MB left  https://wghun5416.tistory.com/entry/CU-SweetPotatoFreshChocoPie-Review
+12-23 05:35:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=edge.daumcdn.net prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=gtranslate.net prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=translate.google.com prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdnjs.cloudflare.com prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=developers.kakao.com prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tistory1.daumcdn.net prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wcs.naver.net prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=search1.daumcdn.net prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tistory2.daumcdn.net prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i1.daumcdn.net prevFail=0
+12-23 05:35:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:35:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.gstatic.com prevFail=0
+12-23 05:35:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=translate.googleapis.com prevFail=0
+12-23 05:35:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:35:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=blog.kakaocdn.net prevFail=0
+12-23 05:35:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssl.pstatic.net prevFail=0
+12-23 05:35:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wcs.naver.com prevFail=0
+12-23 05:35:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=translate-pa.googleapis.com prevFail=0
+12-23 05:35:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=nam.veta.naver.com prevFail=0
+12-23 05:35:39  done  mem 61MB used, 0MB left  https://wghun5416.tistory.com/entry/CU-SweetPotatoFreshChocoPie-Review
+12-23 05:35:40  INFO UI  [-] fit page width | wghun5416.tistory.com column=1080 of 1280 (84%, n=50) at 150% -> 156% (fit)
+12-23 05:35:41  INFO UI  [-] page zoom | applied=156% via=viewScale layoutWidth=1280 expected=1227 screen=1920 ok
+12-23 05:35:47  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=translate.googleapis.com prevFail=0
+12-23 05:35:52  SITE  141 musinsa.com
+12-23 05:35:52  load  mem 61MB used, 0MB left  https://musinsa.com/
+12-23 05:35:53  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=musinsa.com prevFail=0
+12-23 05:35:53  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.musinsa.com prevFail=0
+12-23 05:35:53  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=global.musinsa.com prevFail=0
+12-23 05:35:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.msscdn.net prevFail=0
+12-23 05:35:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.musinsa.com prevFail=0
+12-23 05:35:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:35:54  done  mem 61MB used, 0MB left  https://global.musinsa.com/choose-location
+12-23 05:35:55  INFO UI  [-] fit page width | global.musinsa.com column=967 of 1280 (76%, n=18) at 150% -> 175% (fit)
+12-23 05:35:56  INFO UI  [-] page zoom | applied=175% via=viewScale layoutWidth=1099 expected=1099 screen=1920 ok
+12-23 05:36:08  SITE  153 hmall.com
+12-23 05:36:08  load  mem 61MB used, 0MB left  https://hmall.com/
+12-23 05:36:08  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=hmall.com prevFail=0
+12-23 05:36:09  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.hmall.com prevFail=0
+12-23 05:36:10  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.hmall.com prevFail=0
+12-23 05:36:11  INFO Media  [-] page | top Stream in Seite gefunden: hlive.hmall.com/live/video/ls-20250512114451-gX99n/vfrag320p-9-16_play
+12-23 05:36:11  INFO Media  [-] page | top Stream in Seite gefunden: cdnlive.hmall.com/live/ngrp:hmall.stream_mobile/playlist.m3u8
+12-23 05:36:11  INFO Media  [-] page | top Stream in Seite gefunden: dtvstreaming.hyundaihmall.com/newcjp3/cjpstream_500K/playlist.m3u8
+12-23 05:36:11  done  mem 61MB used, 0MB left  https://www.hmall.com/md/dpl/index
+12-23 05:36:11  INFO Media  [-] page | top EVENT error #-1
+12-23 05:36:11  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.toss.im prevFail=0
+12-23 05:36:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sso.h-point.co.kr prevFail=0
+12-23 05:36:12  INFO UI  [-] fit page width | www.hmall.com column=6157 of 1099 (560%, n=45) at 175% -> 150% (page fills the width: zoom kept)
+12-23 05:36:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.flarelane.com prevFail=0
+12-23 05:36:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wcs.naver.net prevFail=0
+12-23 05:36:13  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ssl.pstatic.net prevFail=0
+12-23 05:36:13  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 05:36:13  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=service-api.flarelane.com prevFail=0
+12-23 05:36:13  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wcs.naver.com prevFail=0
+12-23 05:36:13  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=nam.veta.naver.com prevFail=0
+12-23 05:36:13  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=service-api.flarelane.com prevFail=0
+12-23 05:36:22  load  mem 61MB used, 0MB left  https://www.hmall.com/md/dpa/searchSpexSectItem
+12-23 05:36:23  done  mem 61MB used, 0MB left  https://www.hmall.com/md/dpa/searchSpexSectItem
+12-23 05:36:24  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tagging-api.hmall.com prevFail=0
+12-23 05:36:24  INFO UI  [-] fit page width | www.hmall.com column=615 of 1280 (48%, n=31) at 150% -> 150% (keep)
+12-23 05:36:25  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=tagging-api.hmall.com prevFail=0
+12-23 05:36:27  load  mem 61MB used, 0MB left  https://www.hmall.com/md/dpl/index
+12-23 05:36:27  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.hmall.com/md/dpl/index
+12-23 05:36:28  SITE  165 kebhana.com
+12-23 05:36:28  load  mem 61MB used, 0MB left  https://kebhana.com/
+12-23 05:36:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:39  done  mem 61MB used, 0MB left  https://kebhana.com/
+12-23 05:36:40  INFO UI  [-] fit page width | kebhana.com column=879 of 1280 (69%, n=7) at 150% -> 192% (fit)
+12-23 05:36:40  INFO UI  [-] page zoom | applied=192% via=viewScale layoutWidth=999 expected=999 screen=1920 ok
+12-23 05:36:50  load  mem 61MB used, 0MB left  https://kebhana.com/cont/news/news02/1529665_115431.jsp
+12-23 05:36:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=image.kebhana.com prevFail=0
+12-23 05:36:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:52  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=logcol.kebhana.com prevFail=0
+12-23 05:36:52  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=logcol.kebhana.com prevFail=0
+12-23 05:36:53  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebhana.com prevFail=0
+12-23 05:36:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=logcol.kebhana.com prevFail=0
+12-23 05:36:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=logcol.kebhana.com prevFail=0
+12-23 05:36:57  done  mem 61MB used, 0MB left  https://kebhana.com/cont/news/news02/1529665_115431.jsp
+12-23 05:36:58  INFO UI  [-] fit page width | kebhana.com column=879 of 999 (88%, n=7) at 192% -> 192% (keep)
+12-23 05:37:05  load  mem 61MB used, 0MB left  https://kebhana.com/
+12-23 05:37:05  done  mem 61MB used, 0MB left  https://kebhana.com/
+12-23 05:37:06  SITE  177 investing.com
+12-23 05:37:06  INFO UI  [-] fit page width | investing.com column=879 of 999 (88%, n=7) at 192% -> 192% (keep)
+12-23 05:37:06  load  mem 61MB used, 0MB left  https://investing.com/
+12-23 05:37:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=investing.com prevFail=0
+12-23 05:37:07  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=challenges.cloudflare.com prevFail=0
+12-23 05:37:08  done  mem 62MB used, 0MB left  https://investing.com/
+12-23 05:37:08  INFO UI  [-] fit page width | investing.com too few blocks (n=3); measuring again in 1.5 s
+12-23 05:37:13  INFO UI  [-] fit page width | investing.com too few blocks (n=3); measuring again in 1.5 s
+12-23 05:37:15  INFO UI  [-] fit page width | investing.com too few blocks (n=3); zoom stays 192%
+12-23 05:37:25  SITE  189 safekorea.go.kr
+12-23 05:37:25  load  mem 62MB used, 0MB left  https://safekorea.go.kr/
+12-23 05:37:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=safekorea.go.kr prevFail=0
+12-23 05:37:27  done  mem 62MB used, 0MB left  https://safekorea.go.kr/
+12-23 05:37:27  load  mem 62MB used, 0MB left  http://www.safekorea.go.kr/safekorea-kor/
+12-23 05:37:27  load  mem 62MB used, 0MB left  http://www.safekorea.go.kr/safekorea-kor/main/main.do
+12-23 05:37:27  done  mem 62MB used, 0MB left  http://www.safekorea.go.kr/safekorea-kor/main/main.do
+12-23 05:37:28  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  http://www.safekorea.go.kr/safekorea-kor/main/main.do
+12-23 05:37:28  load  mem 62MB used, 0MB left  https://www.safekorea.go.kr/safekorea-kor/main/main.do
+12-23 05:37:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=apis.data.go.kr prevFail=0
+12-23 05:37:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=apis.data.go.kr prevFail=0
+12-23 05:37:34  done  mem 62MB used, 0MB left  https://www.safekorea.go.kr/safekorea-kor/main/main.do
+12-23 05:37:35  INFO UI  [-] fit page width | www.safekorea.go.kr column=1412 of 999 (141%, n=43) at 192% -> 150% (page fills the width: zoom kept)
+12-23 05:37:36  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 05:37:47  load  mem 62MB used, 0MB left  https://www.safekorea.go.kr/safekorea-kor/ctim/csim/trafficInfo.do
+12-23 05:37:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=dapi.kakao.com prevFail=0
+12-23 05:37:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 05:37:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:49  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=mts.kakaocdn.net prevFail=0
+12-23 05:37:49  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:50  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.safekorea.go.kr prevFail=0
+12-23 05:37:51  done  mem 62MB used, 0MB left  https://www.safekorea.go.kr/safekorea-kor/ctim/csim/trafficInfo.do
+12-23 05:37:52  INFO UI  [-] fit page width | www.safekorea.go.kr column=2490 of 1280 (195%, n=138) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:37:54  load  mem 62MB used, 0MB left  https://www.safekorea.go.kr/safekorea-kor/main/main.do
+12-23 05:37:54  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.safekorea.go.kr/safekorea-kor/main/main.do
+12-23 05:37:55  SITE  201 flyasiana.com
+12-23 05:37:55  load  mem 62MB used, 0MB left  https://flyasiana.com/
+12-23 05:37:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=flyasiana.com prevFail=0
+12-23 05:37:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.koreanair.com prevFail=0
+12-23 05:37:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=js.appboycdn.com prevFail=0
+12-23 05:37:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.quantummetric.com prevFail=0
+12-23 05:37:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.queue-it.net prevFail=0
+12-23 05:37:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=js-cdn.dynatrace.com prevFail=0
+12-23 05:37:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=wwwimage.koreanair.com prevFail=0
+12-23 05:37:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=kebot.koreanair.com prevFail=0
+12-23 05:37:57  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=assets.queue-it.net prevFail=0
+12-23 05:37:58  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=s.go-mpulse.net prevFail=0
+12-23 05:38:00  done  mem 68MB used, 0MB left  https://www.koreanair.com/
+12-23 05:38:00  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=c.go-mpulse.net prevFail=0
+12-23 05:38:01  INFO UI  [-] fit page width | www.koreanair.com too few blocks (n=0); measuring again in 1.5 s
+12-23 05:38:01  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bf35579blk.bf.dynatrace.com prevFail=0
+12-23 05:38:03  INFO UI  [-] fit page width | www.koreanair.com too few blocks (n=1); measuring again in 1.5 s
+12-23 05:38:04  INFO UI  [-] fit page width | www.koreanair.com too few blocks (n=0); zoom stays 150%
+12-23 05:38:20  SITE  213 kobus.co.kr
+12-23 05:38:20  load  mem 68MB used, 0MB left  https://kobus.co.kr/
+12-23 05:38:50  stuck  no answer in 30s, replacing the web view  https://kobus.co.kr
+12-23 05:38:51  load  mem 67MB used, 0MB left  https://kobus.co.kr/
+12-23 05:38:52  WARN UI  [-] page zoom | applied=150% via=viewScale layoutWidth=653 expected=1280 screen=1920 NO EFFECT
+12-23 05:39:04  SITE  225 vimeo.com
+12-23 05:39:04  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://vimeo.com/
+12-23 05:39:04  load  mem 67MB used, 0MB left  https://vimeo.com/
+12-23 05:39:04  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=vimeo.com prevFail=0
+12-23 05:39:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=f.vimeocdn.com prevFail=0
+12-23 05:39:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=transcend-cdn.com prevFail=0
+12-23 05:39:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.elfsight.com prevFail=0
+12-23 05:39:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=player.vimeo.com prevFail=0
+12-23 05:39:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:39:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i.vimeocdn.com prevFail=0
+12-23 05:39:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:39:06  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=vimeo.bynder.com prevFail=0
+12-23 05:39:07  INFO Media  [-] page | top VIDEOS #0 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #1 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #2 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0
+12-23 05:39:07  INFO Media  [-] page | top EVENT error #-1
+12-23 05:39:09  INFO Media  [-] page | top EVENT abort #1
+12-23 05:39:09  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:39:09  INFO Media  [-] page | top EVENT abort #0
+12-23 05:39:09  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:39:09  INFO Media  [-] page | top EVENT abort #2
+12-23 05:39:09  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:39:09  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=core.service.elfsight.com prevFail=0
+12-23 05:39:20  INFO Media  [-] page | top EVENT abort #1
+12-23 05:39:20  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:39:20  INFO Media  [-] page | top EVENT abort #2
+12-23 05:39:20  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:39:20  INFO Media  [-] page | top EVENT abort #0
+12-23 05:39:20  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:39:20  INFO Media  [-] page | top VIDEOS #0 player.vimeo.com/progressive_redirect/ d=- t=0 > w=268 m rs=0 | #1 player.vimeo.com/progressive_redirect/ d=- t=0 > w=268 m rs=0 | #2 player.vimeo.com/progressive_redirect/ d=- t=0 > w=268 m rs=0
+12-23 05:39:20  INFO Media  [-] page | top EVENT error #-1
+12-23 05:39:21  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=browser-intake-datadoghq.com prevFail=0
+12-23 05:39:21  CRASH  deaths=1  consecutive=1  mem 68MB used, 0MB left  https://vimeo.com/ko/watch-home
+12-23 05:39:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=browser-intake-datadoghq.com prevFail=0
+12-23 05:39:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=browser-intake-datadoghq.com prevFail=0
+12-23 05:39:22  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=browser-intake-datadoghq.com prevFail=0
+12-23 05:39:22  load  mem 68MB used, 0MB left  https://vimeo.com/ko/watch-home
+12-23 05:39:23  INFO Media  [-] page | top VIDEOS #0 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #1 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #2 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0
+12-23 05:39:23  INFO Media  [-] page | top EVENT error #-1
+12-23 05:39:26  INFO Media  [-] page | top EVENT abort #1
+12-23 05:39:26  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:39:26  INFO Media  [-] page | top EVENT abort #2
+12-23 05:39:26  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:39:26  INFO Media  [-] page | top EVENT abort #0
+12-23 05:39:26  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:39:27  INFO Media  [-] page | top EVENT abort #1
+12-23 05:39:27  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:39:27  INFO Media  [-] page | top EVENT abort #2
+12-23 05:39:27  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:39:27  INFO Media  [-] page | top EVENT abort #0
+12-23 05:39:27  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:39:28  CRASH  deaths=2  consecutive=2  mem 68MB used, 0MB left  https://vimeo.com/ko/watch-home
+12-23 05:39:28  mobile-fallback  vimeo.com crashed twice; its phone page from now on
+12-23 05:39:29  load  mem 68MB used, 0MB left  https://vimeo.com/ko/watch-home
+12-23 05:39:30  INFO Media  [-] page | top EVENT error #-1
+12-23 05:39:30  INFO Media  [-] page | top VIDEOS #0 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #1 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #2 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0
+12-23 05:39:30  INFO Media  [-] page | top EVENT error #-1
+12-23 05:39:31  INFO Media  [-] page | top EVENT abort #2
+12-23 05:39:31  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:39:31  INFO Media  [-] page | top EVENT abort #0
+12-23 05:39:31  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:39:31  INFO Media  [-] page | top EVENT abort #1
+12-23 05:39:31  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:39:34  INFO Media  [-] page | top EVENT abort #0
+12-23 05:39:34  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:39:34  INFO Media  [-] page | top EVENT abort #1
+12-23 05:39:34  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:39:34  INFO Media  [-] page | top EVENT abort #2
+12-23 05:39:34  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:39:37  INFO Media  [-] page | top VIDEOS #0 player.vimeo.com/progressive_redirect/ d=- t=0 > w=268 m rs=0 | #1 player.vimeo.com/progressive_redirect/ d=- t=0 > w=268 m rs=0 | #2 player.vimeo.com/progressive_redirect/ d=- t=0 > w=268 m rs=0
+12-23 05:39:38  CRASH  deaths=1  consecutive=1  mem 68MB used, 0MB left  https://vimeo.com/ko/watch-home
+12-23 05:39:38  load  mem 68MB used, 0MB left  https://vimeo.com/ko/watch-home
+12-23 05:39:39  INFO Media  [-] page | top EVENT error #-1
+12-23 05:39:39  INFO Media  [-] page | top VIDEOS #0 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #1 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #2 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0
+12-23 05:39:39  INFO Media  [-] page | top EVENT error #-1
+12-23 05:39:42  INFO Media  [-] page | top EVENT abort #1
+12-23 05:39:42  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:39:42  INFO Media  [-] page | top EVENT abort #0
+12-23 05:39:42  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:39:42  INFO Media  [-] page | top EVENT abort #2
+12-23 05:39:42  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:39:42  INFO Media  [play-1272] play-path | page-video url=https://player.vimeo.com/progressive_redirect/playback/1085116418/rendition/540p/file.mp4 page=https://vimeo.com/ko/watch-home
+12-23 05:39:44  INFO Media  [play-1272] avplayer | created player url=https://player.vimeo.com/progressive_redirect/playback/1085116418/rendition/540p/file.mp4
+12-23 05:39:44  INFO Media  [play-1272] avplayer | item status=unknown error=(null)
+12-23 05:39:44  INFO Media  [play-1272] avplayer | timeControlStatus=paused reason=
+12-23 05:39:45  UNCAUGHT  NSInternalInconsistencyException: Invalid parameter not satisfying: tag != nil  ::  0   CoreFoundation                      0x0000000104472f00 __exceptionPreprocess + 172 | 1   libobjc.A.dylib                     0x0000000102724350 objc_exception_throw + 56 | 2   Foundation                          0x0000000105e0b80c _userInfoForFileAndLine + 0 | 3   UniformTypeIdentifiers              0x000000010730c220 +[UTType(UTTagSpecification) typeWithTag:tagClass:conformingToType:] + 272 | 4   AVFCore                             0x0000000118dd49f4 __71-[AVAssetCustomURLBridgeForNSURLProtocol _didReceiveResponse:response:]_block_invoke + 408 | 5   libdispatch.dylib                   0x0000000102c83670 _dispatch_call_block_and_release + 24 | 6   libdispatch.dylib                   0x0000000102c84e90 _dispatch_client_callout + 16 | 7   libdispatch.dylib                   0x0000000102c8cd84 _dispatch_lane_serial_drain + 752 | 8   libdispatch.dylib                   0x0000000102c8d9dc _dispatch_lane_invoke + 392 | 9   libdispatch.dylib                   0x0000000102c99968 _dispatch_workloop_worker_thread + 760 | 10  libsystem_pthread.dylib             0x0000000104f06c28 _pthread_wqthread + 288 | 11  libsystem_pthread.dylib             0x0000000104f05a28 start_wqthread + 8
+SIGNAL  SIGABRT
+0   Orbrisa                             0x00000001020cbabc BrowserHandleFatalSignal + 80
+1   libsystem_platform.dylib            0x0000000104cfb540 _sigtramp + 52
+2   libsystem_pthread.dylib             0x0000000104f0a338 pthread_kill + 264
+3   libsystem_c.dylib                   0x000000010429f700 abort + 120
+4   libc++abi.dylib                     0x00000001026ce134 _ZN10__cxxabiv130__aligned_malloc_with_fallbackEm + 0
+5   libc++abi.dylib                     0x00000001026bed70 _ZL28demangling_terminate_handlerv + 300
+6   libobjc.A.dylib                     0x0000000102706260 _ZL15_objc_terminatev + 124
+7   libc++abi.dylib                     0x00000001026cd71c _ZSt11__terminatePFvvE + 12
+8   libc++abi.dylib                     0x00000001026cd6cc _ZSt9terminatev + 52
+9   libdispatch.dylib                   0x0000000102c84ea4 _dispatch_client_callout + 36
+10  libdispatch.dylib                   0x0000000102c8cd84 _dispatch_lane_serial_drain + 752
+11  libdispatch.dylib                   0x0000000102c8d9dc _dispatch_lane_invoke + 392
+12  libdispatch.dylib                   0x0000000102c99968 _dispatch_workloop_worker_thread + 760
+13  libsystem_pthread.dylib             0x0000000104f06c28 _pthread_wqthread + 288
+14  libsystem_pthread.dylib             0x0000000104f05a28 start_wqthread + 8
+12-23 05:39:51  prev-stderr  noise skipped: Could not load the " x7
+12-23 05:39:51  prev-stderr  2026-12-23 05:39:45.144 Orbrisa[3104:70115] *** Assertion failure in +[UTType typeWithTag:tagClass:conformingToType:], UTType.mm:695
+12-23 05:39:51  prev-stderr  2026-12-23 05:39:45.150 Orbrisa[3104:70115] *** Terminating app due to uncaught exception 'NSInternalInconsistencyException', reason: 'Invalid parameter not satisfying: tag != nil'
+12-23 05:39:51  prev-stderr  *** First throw call stack:
+12-23 05:39:51  prev-stderr  (
+12-23 05:39:51  prev-stderr  	0   CoreFoundation                      0x0000000104472f00 __exceptionPreprocess + 172
+12-23 05:39:51  prev-stderr  	1   libobjc.A.dylib                     0x0000000102724350 objc_exception_throw + 56
+12-23 05:39:51  prev-stderr  	2   Foundation                          0x0000000105e0b80c _userInfoForFileAndLine + 0
+12-23 05:39:51  prev-stderr  	3   UniformTypeIdentifiers              0x000000010730c220 +[UTType(UTTagSpecification) typeWithTag:tagClass:conformingToType:] + 272
+12-23 05:39:51  prev-stderr  	4   AVFCore                             0x0000000118dd49f4 __71-[AVAssetCustomURLBridgeForNSURLProtocol _didReceiveResponse:response:]_block_invoke + 408
+12-23 05:39:51  prev-stderr  	5   libdispatch.dylib                   0x0000000102c83670 _dispatch_call_block_and_release + 24
+12-23 05:39:51  prev-stderr  	6   libdispatch.dylib                   0x0000000102c84e90 _dispatch_client_callout + 16
+12-23 05:39:51  prev-stderr  	7   libdispatch.dylib                   0x0000000102c8cd84 _dispatch_lane_serial_drain + 752
+12-23 05:39:51  prev-stderr  	8   libdispatch.dylib                   0x0000000102c8d9dc _dispatch_lane_invoke + 392
+12-23 05:39:51  prev-stderr  	9   libdispatch.dylib                   0x0000000102c99968 _dispatch_workloop_worker_thread + 760
+12-23 05:39:51  prev-stderr  	10  libsystem_pthread.dylib             0x0000000104f06c28 _pthread_wqthread + 288
+12-23 05:39:51  prev-stderr  	11  libsystem_pthread.dylib             0x0000000104f05a28 start_wqthread + 8
+12-23 05:39:51  prev-stderr  )
+12-23 05:39:51  prev-stderr  libc++abi: terminating due to uncaught exception of type NSException
+12-23 05:39:52  INFO Storage  [-] cleanup | emptied com.sojubada.orbrisa
+12-23 05:39:52  session  --- launch v1.4.6 (26) tvOS 16.4  mem 65MB used, 0MB left  disk 92706MB free ---
+12-23 05:39:53  INFO Media  [-] media-safety | privacyStance=stubbed avfSwitch=yes media=on adblock=on
+12-23 05:39:53  INFO Storage  [-] storage | siteData=own(9)
+12-23 05:39:53  INFO Media  [-] settings | fullscreenVideo=on fitPageWidth=on pageZoom=150% thickerText=on
+12-23 05:39:53  INFO Storage  [-] adblock | store in Caches/BrowserContentRules
+12-23 05:39:53  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 05:39:53  INFO Media  [-] capture handler | protocol=MISSING conforms=no receives=yes
+12-23 05:39:53  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-23 05:39:53  INFO Storage  [-] adblock | rule list loaded from store
+12-23 05:39:53  INFO Storage  [-] adblock | rule list added to an open page
+12-23 05:39:53  INFO Input  [-] keyboard | connected
+12-23 05:39:54  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=vimeo.com prevFail=0
+12-23 05:39:54  load  mem 69MB used, 0MB left  https://vimeo.com/ko/watch-home
+12-23 05:39:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=f.vimeocdn.com prevFail=0
+12-23 05:39:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.elfsight.com prevFail=0
+12-23 05:39:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=transcend-cdn.com prevFail=0
+12-23 05:39:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i.vimeocdn.com prevFail=0
+12-23 05:39:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:39:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=player.vimeo.com prevFail=0
+12-23 05:39:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.googleapis.com prevFail=0
+12-23 05:39:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=vimeo.bynder.com prevFail=0
+12-23 05:39:55  INFO Media  [-] page | top VIDEOS #0 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #1 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0 | #2 player.vimeo.com/progressive_redirect/ d=- t=0 P w=268 m rs=0
+12-23 05:39:55  INFO Media  [-] page | top EVENT error #-1
+12-23 05:39:56  INFO Media  [-] page | top EVENT abort #0
+12-23 05:39:56  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:39:56  INFO Media  [-] page | top EVENT abort #2
+12-23 05:39:56  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:39:56  INFO Media  [-] page | top EVENT abort #1
+12-23 05:39:56  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:39:56  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=core.service.elfsight.com prevFail=0
+12-23 05:39:57  SITE  237 store.steampowered.com
+12-23 05:39:57  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=store.steampowered.com prevFail=0
+12-23 05:39:59  load  mem 69MB used, 0MB left  https://store.steampowered.com/
+12-23 05:39:59  INFO Media  [-] page | top EVENT abort #0
+12-23 05:39:59  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:39:59  INFO Media  [-] page | top EVENT abort #2
+12-23 05:39:59  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:39:59  INFO Media  [-] page | top EVENT abort #1
+12-23 05:39:59  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:39:59  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=store.fastly.steamstatic.com prevFail=0
+12-23 05:39:59  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=shared.fastly.steamstatic.com prevFail=0
+12-23 05:39:59  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.fastly.steamstatic.com prevFail=0
+12-23 05:39:59  INFO Media  [-] page | top EVENT error #-1
+12-23 05:40:00  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=store.steampowered.com prevFail=0
+12-23 05:40:00  done  mem 69MB used, 0MB left  https://store.steampowered.com/
+12-23 05:40:00  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=383 m rs=0 | #1  d=- t=0 P w=383 m rs=0 | #2  d=- t=0 P w=383 m rs=0 | #3  d=- t=0 P w=383 m rs=0 | #4  d=- t=0 P w=383 m rs=0 | #5  d=- t=0 P w=383 m rs=0 | #6  d=- t=0 P w=383 m rs=0 | #7  d=- t=0 P w=383 m rs=0 | #8  d=- t=0 P w=383 m rs=0 | #9  d=- t=0 P w=383 m rs=0 | #10  d=- t=0 P w=383 m rs=0 | #11  d=- t=0 P w=383 m rs=0 | #12  d=- t=0 P w=383 m rs=0 | #13  d=- 
+12-23 05:40:00  INFO Media  [-] page | top EVENT error #-1
+12-23 05:40:01  INFO UI  [-] fit page width | store.steampowered.com column=1180 of 1280 (92%, n=115) at 150% -> 150% (fit)
+12-23 05:40:12  load  mem 69MB used, 0MB left  https://store.steampowered.com/app/1643320/STALKER_2_Heart_of_Chornobyl/
+12-23 05:40:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=community.fastly.steamstatic.com prevFail=0
+12-23 05:40:13  INFO Media  [-] page | top Stream in Seite gefunden: video.fastly.steamstatic.com/store_trailers/1643320/660577322/19dcb9b3
+12-23 05:40:13  INFO Media  [-] page | top Stream in Seite gefunden: video.fastly.steamstatic.com/store_trailers/1643320/876341929/d62a5b73
+12-23 05:40:13  INFO Media  [-] page | top Stream in Seite gefunden: video.fastly.steamstatic.com/store_trailers/1643320/1843777476/cb6ee98
+12-23 05:40:13  INFO Media  [-] page | top Stream in Seite gefunden: video.fastly.steamstatic.com/store_trailers/1643320/1990241586/faaf493
+12-23 05:40:13  INFO Media  [-] page | top VIDEOS #0 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #1 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #2 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #3 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #4 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #5 shared.fastly.steamstatic.com/store_it d=- t=0 P w=
+12-23 05:40:13  INFO Media  [-] page | top EVENT error #-1
+12-23 05:40:13  CRASH  deaths=1  consecutive=1  mem 69MB used, 0MB left  https://store.steampowered.com/app/1643320/STALKER_2_Heart_of_Chornobyl/
+12-23 05:40:16  load  mem 69MB used, 0MB left  https://store.steampowered.com/app/1643320/STALKER_2_Heart_of_Chornobyl/
+12-23 05:40:16  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=shared.akamai.steamstatic.com prevFail=0
+12-23 05:40:23  INFO Media  [-] page | top VIDEOS #0 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #1 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #2 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #3 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #4 shared.fastly.steamstatic.com/store_it d=- t=0 P w=780 m rs=0 | #5 shared.fastly.steamstatic.com/store_it d=- t=0 P w=
+12-23 05:40:25  load  mem 69MB used, 0MB left  https://store.steampowered.com/
+12-23 05:40:25  INFO Media  [-] page | top EVENT abort #4
+12-23 05:40:25  INFO Media  [-] page | top EVENT emptied #4
+12-23 05:40:25  INFO Media  [-] page | top EVENT abort #1
+12-23 05:40:25  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:40:25  INFO Media  [-] page | top EVENT abort #0
+12-23 05:40:25  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:40:25  INFO Media  [-] page | top EVENT abort #3
+12-23 05:40:25  INFO Media  [-] page | top EVENT emptied #3
+12-23 05:40:25  INFO Media  [-] page | top EVENT abort #5
+12-23 05:40:25  INFO Media  [-] page | top EVENT emptied #5
+12-23 05:40:25  INFO Media  [-] page | top EVENT abort #2
+12-23 05:40:25  INFO Media  [-] page | top EVENT emptied #2
+12-23 05:40:25  INFO Media  [-] page | top Stream in Seite gefunden: video.fastly.steamstatic.com/store_trailers/1643320/660577322/19dcb9b3
+12-23 05:40:25  INFO Media  [-] page | top Stream in Seite gefunden: video.fastly.steamstatic.com/store_trailers/1643320/876341929/d62a5b73
+12-23 05:40:25  INFO Media  [-] page | top Stream in Seite gefunden: video.fastly.steamstatic.com/store_trailers/1643320/1843777476/cb6ee98
+12-23 05:40:25  INFO Media  [-] page | top Stream in Seite gefunden: video.fastly.steamstatic.com/store_trailers/1643320/1990241586/faaf493
+12-23 05:40:25  INFO Media  [-] page | top EVENT error #-1
+12-23 05:40:26  SITE  249 class101.net
+12-23 05:40:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=class101.net prevFail=0
+12-23 05:40:26  load  mem 70MB used, 0MB left  https://class101.net/
+12-23 05:40:26  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=383 m rs=0 | #1  d=- t=0 P w=383 m rs=0 | #2  d=- t=0 P w=383 m rs=0 | #3  d=- t=0 P w=383 m rs=0 | #4  d=- t=0 P w=383 m rs=0 | #5  d=- t=0 P w=383 m rs=0 | #6  d=- t=0 P w=383 m rs=0 | #7  d=- t=0 P w=383 m rs=0 | #8  d=- t=0 P w=383 m rs=0 | #9  d=- t=0 P w=383 m rs=0 | #10  d=- t=0 P w=383 m rs=0 | #11  d=- t=0 P w=383 m rs=0 | #12  d=- t=0 P w=383 m rs=0 | #13  d=- 
+12-23 05:40:27  INFO Media  [-] page | top EVENT error #-1
+12-23 05:40:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.jsdelivr.net prevFail=0
+12-23 05:40:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=polyfill-fastly.io prevFail=0
+12-23 05:40:27  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.class101.net prevFail=0
+12-23 05:40:28  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.class101.net prevFail=0
+12-23 05:40:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.class101.net prevFail=0
+12-23 05:40:29  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=featureassets.org prevFail=0
+12-23 05:40:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=otel-collector.class101.net prevFail=0
+12-23 05:40:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=b84bd20e98c4.edge.sdk.awswaf.com prevFail=0
+12-23 05:40:30  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn-production-gateway.class101.net prevFail=0
+12-23 05:40:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=otel-collector.class101.net prevFail=0
+12-23 05:40:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn-production-gateway.class101.net prevFail=0
+12-23 05:40:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn-segment.class101.net prevFail=0
+12-23 05:40:31  done  mem 70MB used, 0MB left  https://class101.net/ko
+12-23 05:40:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=prodregistryv2.org prevFail=0
+12-23 05:40:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.channel.io prevFail=0
+12-23 05:40:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bc.ad.daum.net prevFail=0
+12-23 05:40:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.notifly.tech prevFail=0
+12-23 05:40:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t1.kakaocdn.net prevFail=0
+12-23 05:40:32  INFO UI  [-] fit page width | class101.net column=5500 of 1280 (430%, n=164) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:40:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.notifly.tech prevFail=0
+12-23 05:40:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.channel.io prevFail=0
+12-23 05:40:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.channel.io prevFail=0
+12-23 05:40:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api-segment.class101.net prevFail=0
+12-23 05:40:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cf.channel.io prevFail=0
+12-23 05:40:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.ads-twitter.com prevFail=0
+12-23 05:40:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api-segment.class101.net prevFail=0
+12-23 05:40:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=s.pinimg.com prevFail=0
+12-23 05:40:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t.co prevFail=0
+12-23 05:40:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=e.notifly.tech prevFail=0
+12-23 05:40:37  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=e.notifly.tech prevFail=0
+12-23 05:40:54  SITE  261 lge.co.kr
+12-23 05:40:54  load  mem 71MB used, 0MB left  https://lge.co.kr/
+12-23 05:40:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=otel-collector.class101.net prevFail=0
+12-23 05:40:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=otel-collector.class101.net prevFail=0
+12-23 05:40:55  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=otel-collector.class101.net prevFail=0
+12-23 05:41:24  stuck  no answer in 30s, replacing the web view  https://lge.co.kr
+12-23 05:41:25  load  mem 70MB used, 0MB left  https://lge.co.kr/
+12-23 05:41:27  WARN UI  [-] page zoom | applied=150% via=viewScale layoutWidth=653 expected=1280 screen=1920 NO EFFECT
+12-23 05:41:27  INFO UI  [-] page zoom | first miss for this method; changing only after a second page also misses
+12-23 05:41:38  SITE  273 theguardian.com
+12-23 05:41:38  load-fail  -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://theguardian.com/
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=theguardian.com prevFail=0
+12-23 05:41:39  load  mem 70MB used, 0MB left  https://theguardian.com/
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.theguardian.com prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=assets.guim.co.uk prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i.guim.co.uk prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=j.ophan.co.uk prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.nextgen.guardianapps.co.uk prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=interactive.guim.co.uk prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=hits-secure.theguardian.com prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=static.theguardian.com prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=support.theguardian.com prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sourcepoint.theguardian.com prevFail=0
+12-23 05:41:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ophan.theguardian.com prevFail=0
+12-23 05:41:40  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=460 m rs=0 | #1 interactive.guim.co.uk/atoms/2026/11/2 d=- t=0 P w=1140 m rs=0 | #2  d=- t=0 P w=620 m rs=0
+12-23 05:41:40  INFO Media  [-] page | top EVENT error #-1
+12-23 05:41:42  INFO Media  [-] page | top EVENT abort #1
+12-23 05:41:42  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:41:45  INFO Media  [-] page | top EVENT abort #1
+12-23 05:41:45  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:41:45  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=sourcepoint.theguardian.com prevFail=0
+12-23 05:41:46  CRASH  deaths=1  consecutive=1  mem 70MB used, 0MB left  https://www.theguardian.com/us
+12-23 05:41:47  load  mem 70MB used, 0MB left  https://www.theguardian.com/us
+12-23 05:41:47  INFO Media  [-] page | top EVENT error #-1
+12-23 05:41:48  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=460 m rs=0 | #1  d=- t=0 P w=1140 m rs=0 | #2  d=- t=0 P w=620 m rs=0
+12-23 05:41:48  INFO Media  [-] page | top EVENT error #-1
+12-23 05:41:48  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=460 m rs=0 | #1 interactive.guim.co.uk/atoms/2026/11/2 d=- t=0 > w=1140 m rs=0 | #2  d=- t=0 P w=620 m rs=0
+12-23 05:41:51  INFO Media  [-] page | top EVENT abort #1
+12-23 05:41:51  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:41:51  INFO Media  [-] page | top EVENT abort #1
+12-23 05:41:51  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:41:51  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.privacy-mgmt.com prevFail=0
+12-23 05:41:51  CRASH  deaths=2  consecutive=2  mem 70MB used, 0MB left  https://www.theguardian.com/us
+12-23 05:41:51  mobile-fallback  www.theguardian.com crashed twice; its phone page from now on
+12-23 05:41:52  load  mem 70MB used, 0MB left  https://www.theguardian.com/us
+12-23 05:41:52  INFO Media  [-] page | top EVENT error #-1
+12-23 05:41:53  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=460 m rs=0 | #1 interactive.guim.co.uk/atoms/2026/11/2 d=- t=0 P w=1140 m rs=0 | #2  d=- t=0 P w=620 m rs=0
+12-23 05:41:53  INFO Media  [-] page | top EVENT error #-1
+12-23 05:41:53  INFO Media  [-] page | top EVENT abort #1
+12-23 05:41:53  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:41:53  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=460 m rs=0 | #1 interactive.guim.co.uk/atoms/2026/11/2 d=- t=0 > w=1140 m rs=0 | #2  d=- t=0 P w=620 m rs=0
+12-23 05:41:56  INFO Media  [-] page | top EVENT abort #1
+12-23 05:41:56  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:41:56  CRASH  deaths=1  consecutive=1  mem 70MB used, 0MB left  https://www.theguardian.com/us
+12-23 05:41:58  load  mem 70MB used, 0MB left  https://www.theguardian.com/us
+12-23 05:41:59  INFO Media  [-] page | top EVENT error #-1
+12-23 05:41:59  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=460 m rs=0 | #1 interactive.guim.co.uk/atoms/2026/11/2 d=- t=0 P w=1140 m rs=0 | #2  d=- t=0 P w=620 m rs=0
+12-23 05:41:59  INFO Media  [-] page | top EVENT error #-1
+12-23 05:42:00  INFO Media  [-] page | top EVENT abort #1
+12-23 05:42:00  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:42:00  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=460 m rs=0 | #1 interactive.guim.co.uk/atoms/2026/11/2 d=- t=0 > w=1140 m rs=0 | #2  d=- t=0 P w=620 m rs=0
+12-23 05:42:01  INFO Media  [-] page | top EVENT abort #1
+12-23 05:42:01  INFO Media  [-] page | top EVENT emptied #1
+12-23 05:42:01  CRASH  deaths=2  consecutive=2  mem 70MB used, 0MB left  https://www.theguardian.com/us
+12-23 05:42:01  WARN UI  [-] alert shown | title="페이지가 계속 멈춥니다" message="www.theguardian.com 페이지의 처리 프로세스가 연속으로 종료되었습니다 (누적 2회)." actions=[다시 불러오기, 그대로 두기]
+12-23 05:42:11  SITE  285 apple.com/kr
+12-23 05:42:11  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=apple.com prevFail=0
+12-23 05:42:11  load  mem 71MB used, 0MB left  https://apple.com/kr
+12-23 05:42:11  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.apple.com prevFail=0
+12-23 05:42:12  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=1160 m rs=0
+12-23 05:42:12  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=securemetrics.apple.com prevFail=0
+12-23 05:42:13  done  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:14  INFO UI  [-] fit page width | www.apple.com column=635 of 1280 (50%, n=223) at 150% -> 160% (fit)
+12-23 05:42:14  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:14  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:14  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:14  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:14  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-23 05:42:14  INFO Media  [-] page | top VIDEOS #0 www.apple.com/105/media/us/homepage/20 d=- t=0 P w=1160 m rs=0
+12-23 05:42:14  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:14  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:15  CRASH  deaths=3  consecutive=1  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:15  load  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:16  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=1160 m rs=0
+12-23 05:42:16  done  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:17  INFO UI  [-] fit page width | www.apple.com column=635 of 1200 (53%, n=227) at 160% -> 160% (keep)
+12-23 05:42:18  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:18  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:18  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:18  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:18  INFO Media  [-] page | top VIDEOS #0 www.apple.com/105/media/us/homepage/20 d=- t=0 P w=1160 m rs=0
+12-23 05:42:19  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:19  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:20  CRASH  deaths=4  consecutive=1  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:20  load  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:21  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=1160 m rs=0
+12-23 05:42:21  done  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:22  INFO UI  [-] fit page width | www.apple.com column=635 of 1200 (53%, n=227) at 160% -> 160% (keep)
+12-23 05:42:22  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:22  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:22  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:22  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:22  INFO Media  [-] page | top VIDEOS #0 www.apple.com/105/media/us/homepage/20 d=- t=0 P w=1160 m rs=0
+12-23 05:42:23  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:23  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:23  CRASH  deaths=5  consecutive=1  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:23  load  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:24  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=1160 m rs=0
+12-23 05:42:24  done  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:25  INFO UI  [-] fit page width | www.apple.com column=635 of 1200 (53%, n=223) at 160% -> 160% (keep)
+12-23 05:42:25  load  mem 71MB used, 0MB left  https://www.apple.com/kr/shop/goto/store
+12-23 05:42:26  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=store.storeimages.cdn-apple.com prevFail=0
+12-23 05:42:27  INFO Media  [-] page | top EVENT error #-1
+12-23 05:42:27  done  mem 71MB used, 0MB left  https://www.apple.com/kr/store
+12-23 05:42:28  INFO UI  [-] fit page width | www.apple.com column=718 of 1200 (60%, n=238) at 160% -> 160% (keep)
+12-23 05:42:30  load  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:30  done  mem 71MB used, 0MB left  https://www.apple.com/kr/
+12-23 05:42:31  SITE  297 macrumors.com
+12-23 05:42:31  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:31  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:31  load  mem 71MB used, 0MB left  https://macrumors.com/
+12-23 05:42:31  INFO UI  [-] fit page width | macrumors.com column=624 of 1200 (52%, n=224) at 160% -> 160% (keep)
+12-23 05:42:31  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=macrumors.com prevFail=0
+12-23 05:42:32  INFO Media  [-] page | top EVENT abort #0
+12-23 05:42:32  INFO Media  [-] page | top EVENT emptied #0
+12-23 05:42:32  INFO Media  [-] page | top VIDEOS #0 www.apple.com/105/media/us/homepage/20 d=- t=0 P w=1160 m rs=0
+12-23 05:42:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.macrumors.com prevFail=0
+12-23 05:42:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=images.macrumors.com prevFail=0
+12-23 05:42:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.onesignal.com prevFail=0
+12-23 05:42:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.googletagmanager.com prevFail=0
+12-23 05:42:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=forums.macrumors.com prevFail=0
+12-23 05:42:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=s.skimresources.com prevFail=0
+12-23 05:42:32  INFO Media  [-] page | top EVENT error #-1
+12-23 05:42:32  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=i.ytimg.com prevFail=0
+12-23 05:42:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ads.adthrive.com prevFail=0
+12-23 05:42:33  INFO Media  [-] page | frm: EVENT error #-1
+12-23 05:42:33  INFO Media  [-] page | top EVENT error #-1
+12-23 05:42:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=bd.raptivecdn.com prevFail=0
+12-23 05:42:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=match.adsrvr.org prevFail=0
+12-23 05:42:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ads.rapt-i-rnf-1.net prevFail=0
+12-23 05:42:33  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ads.rapt-i-i-1.net prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.jwplayer.com prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=logger.adthrive.com prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.raptive.wppresolve.com prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=raptive.solutions.cdn.optable.co prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=s.cdn.gcprivacy.net prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=5cefe139bf12e211182dda30.macrumors.com prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.jsdelivr.net prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=c.ltmsphrcl.net prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=idx.liadm.com prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=api.intentiq.com prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=na.edge.optable.co prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=cdn.delivrfy.cloud prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ads.adthrive.com prevFail=0
+12-23 05:42:34  done  mem 71MB used, 0MB left  https://www.macrumors.com/
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=rp.liadm.com prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=us.edge.optable.co prevFail=0
+12-23 05:42:34  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=na.edge.optable.co prevFail=0
+12-23 05:42:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=prebid.id5-tech.io prevFail=0
+12-23 05:42:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=t9hzeqd2vl.execute-api.us-west-1.amazonaws.com prevFail=0
+12-23 05:42:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=us.edge.optable.co prevFail=0
+12-23 05:42:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=ids.api.gcprivacy.id prevFail=0
+12-23 05:42:35  INFO UI  [-] fit page width | www.macrumors.com column=4322 of 1200 (360%, n=127) at 160% -> 150% (page fills the width: zoom kept)
+12-23 05:42:35  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=analytics.id5-tech.io prevFail=0
+12-23 05:42:36  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-23 05:42:36  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fetch.fleskoran.xyz prevFail=0
+12-23 05:42:39  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.youtube.com prevFail=0
+12-23 05:42:39  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-23 05:42:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.google.com prevFail=0
+12-23 05:42:40  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=306 rs=0
+12-23 05:42:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fonts.gstatic.com prevFail=0
+12-23 05:42:40  INFO Media  [-] page | top EVENT error #-1
+12-23 05:42:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=yt3.ggpht.com prevFail=0
+12-23 05:42:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=www.gstatic.com prevFail=0
+12-23 05:42:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=jnn-pa.googleapis.com prevFail=0
+12-23 05:42:40  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=jnn-pa.googleapis.com prevFail=0
+12-23 05:42:42  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=gravatar.com prevFail=0
+12-23 05:42:45  load  mem 72MB used, 0MB left  https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/
+12-23 05:42:46  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=news.google.com prevFail=0
+12-23 05:42:46  INFO Media  [-] page | frm: EVENT error #-1
+12-23 05:42:46  INFO Media  [-] page | top EVENT error #-1
+12-23 05:42:46  done  mem 72MB used, 0MB left  https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/
+12-23 05:42:47  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=prebid.id5-tech.io prevFail=0
+12-23 05:42:47  INFO UI  [-] fit page width | www.macrumors.com column=3999 of 1280 (312%, n=80) at 150% -> 150% (page fills the width: zoom kept)
+12-23 05:42:48  INFO Network  [-] auth-challenge | method=NSURLAuthenticationMethodServerTrust host=fetch.mivarquen.xyz prevFail=0
+12-23 05:42:49  load  mem 72MB used, 0MB left  https://www.macrumors.com/
+12-23 05:42:49  done  mem 72MB used, 0MB left  https://www.macrumors.com/
+12-23 05:42:50  INFO UI  [-] fit page width | www.macrumors.com column=1070 of 1280 (84%, n=61) at 150% -> 150% (keep)
