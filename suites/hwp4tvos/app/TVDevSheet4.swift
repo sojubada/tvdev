@@ -57,7 +57,7 @@ extension TVDevSuite {
         }
         add(126) { t in
             try await t.open("body.hwpx"); let whole = try await t.text()
-            func back(_ s: String) async throws { await t.key("z", .control); t.check(try await t.text() == whole, "\(s) 뒤 Ctrl+Z 한 번에 되돌아옴") }
+            @MainActor func back(_ s: String) async throws { await t.key("z", .control); t.check(try await t.text() == whole, "\(s) 뒤 Ctrl+Z 한 번에 되돌아옴") }
             try await t.click(t.at(1, 7)); await t.key(HIDKey.backspace, .control); t.equal(try await t.para(1), "사과 사과 포도 사과", "Ctrl+Backspace"); try await back("Ctrl+Backspace")
             try await t.click(t.at(1, 3)); await t.key("t", .control); t.equal(try await t.para(1), "사과 사과 포도 사과", "Ctrl+T"); try await back("Ctrl+T")
             try await t.click(t.at(1, 3)); await t.key("y", .control); t.check(try await !t.text().contains("사과"), "Ctrl+Y: 그 줄이 지워짐"); try await back("Ctrl+Y")
@@ -123,8 +123,8 @@ extension TVDevSuite {
         }
         add(140) { t in
             try await t.open("float.hwpx"); let whole = try await t.text(), s0 = try await t.stats()
-            func same() async throws -> Bool { let s = try await t.stats(); return try await t.text() == whole && s.tables == s0.tables && s.pictures == s0.pictures }
-            func ask(_ p: UInt32, _ how: String, _ gone: (RhwpDocStats) -> Bool, _ act: () async throws -> Void) async throws {
+            @MainActor func same() async throws -> Bool { let s = try await t.stats(); return try await t.text() == whole && s.tables == s0.tables && s.pictures == s0.pictures }
+            @MainActor func ask(_ p: UInt32, _ how: String, _ gone: (RhwpDocStats) -> Bool, _ act: @MainActor () async throws -> Void) async throws {
                 try await t.click(t.at(p, 1)); try await act(); try await t.waitAlert("함께 지울까요?"); t.check(true, "\(how): '함께 지울까요?'"); try await t.choose("취소"); t.check(try await same(), "\(how) 취소: 그대로")
                 try await t.click(t.at(p, 1)); try await act(); try await t.waitAlert("함께 지울까요?"); try await t.choose("함께 지우기"); t.check(gone(try await t.stats()), "\(how) 함께 지우기: 지워짐"); await t.key("z", .control); t.check(try await same(), "\(how): Ctrl+Z 로 돌아옴")
             }
@@ -134,11 +134,11 @@ extension TVDevSuite {
             }
         }
         add(141) { t in
-            func run(_ base: Pos, _ name: String) async throws { let (p, e) = try await t.middleLine(base); try await t.click(p); await t.key(HIDKey.home); t.equal(t.caret?.scalarOffset, e.start, "\(name) Home(줄 \(e.line + 1)/\(e.lineCount) 처음)"); try await t.click(p); await t.key(HIDKey.end); let c = t.caret?.scalarOffset ?? 9999; t.check(c == e.end || c + 1 == e.end, "\(name) End: 줄 끝 \(e.end), 캐럿 \(c)") }
+            @MainActor func run(_ base: Pos, _ name: String) async throws { let (p, e) = try await t.middleLine(base); try await t.click(p); await t.key(HIDKey.home); t.equal(t.caret?.scalarOffset, e.start, "\(name) Home(줄 \(e.line + 1)/\(e.lineCount) 처음)"); try await t.click(p); await t.key(HIDKey.end); let c = t.caret?.scalarOffset ?? 9999; t.check(c == e.end || c + 1 == e.end, "\(name) End: 줄 끝 \(e.end), 캐럿 \(c)") }
             try await t.open("body.hwpx"); try await run(t.at(4), "본문"); try await t.openTable(); try await run(t.at(1, cell: 3), "칸")
         }
         add(142) { t in
-            func run(_ base: Pos, _ name: String) async throws { let was = try await t.text(at: base); let (p, e) = try await t.middleLine(base); try await t.click(p); await t.key("y", .control); t.equal(try await t.text(at: base), t.cut(was, e.start, e.end), "\(name): 둘째 줄(\(e.start)~\(e.end))만 빠진 글") }
+            @MainActor func run(_ base: Pos, _ name: String) async throws { let was = try await t.text(at: base); let (p, e) = try await t.middleLine(base); try await t.click(p); await t.key("y", .control); t.equal(try await t.text(at: base), t.cut(was, e.start, e.end), "\(name): 둘째 줄(\(e.start)~\(e.end))만 빠진 글") }
             try await t.open("body.hwpx"); let n = try await t.paragraphs(); try await run(t.at(4), "본문"); t.equal(try await t.paragraphs(), n, "문단 수"); try await t.openTable(); try await run(t.at(1, cell: 3), "칸")
         }
         add(143) { t in try await t.open("body.hwpx"); let was = try await t.para(1); try await t.drag(t.at(1, 0), t.at(1, 2)); await t.key(HIDKey.tab); t.equal(try await t.para(1), "\t 바나나 사과 포도 사과", "Tab 뒤"); await t.key("z", .control); t.equal(try await t.para(1), was, "Ctrl+Z 한 번 뒤") }

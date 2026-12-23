@@ -98,15 +98,15 @@ extension TVDevSuite {
         }
         add(46) { t in
             try await t.menu("키보드 설정")
-            func log() -> String { (t.peek(t.top, "logLabel") as UILabel?)?.text ?? "" }
-            func prompt() -> String { (t.peek(t.top, "promptLabel") as UILabel?)?.text ?? "" }
+            @MainActor func log() -> String { (t.peek(t.top, "logLabel") as UILabel?)?.text ?? "" }
+            @MainActor func prompt() -> String { (t.peek(t.top, "promptLabel") as UILabel?)?.text ?? "" }
             t.check(prompt().contains("①"), "① 안내"); await t.tap(HIDKey.a, .control); await t.sleep(50); t.check(prompt().contains("②"), "키를 누르자 바로 ②로")
             await t.tap(K.c("q")); await t.sleep(50); t.check(prompt().contains("③") && log().contains("오른쪽 Ctrl 자리"), "다른 키도 바로 기록됨: \(log().components(separatedBy: "\n").last ?? "")")
         }
         add(47) { t in
             try await t.menu("키보드 설정")
-            func log() -> String { (t.peek(t.top, "logLabel") as UILabel?)?.text ?? "" }
-            func prompt() -> String { (t.peek(t.top, "promptLabel") as UILabel?)?.text ?? "" }
+            @MainActor func log() -> String { (t.peek(t.top, "logLabel") as UILabel?)?.text ?? "" }
+            @MainActor func prompt() -> String { (t.peek(t.top, "promptLabel") as UILabel?)?.text ?? "" }
             await t.tap(HIDKey.a, .control); t.down(228, .control); t.down(HIDKey.a, .control); t.up(HIDKey.a, .control); t.up(228)
             await t.tap(HIDKey.escape); await t.tap(HIDKey.lang1); await t.tap(145); await t.sleep(80)
             t.check(log().contains("단축키 ⌘·Ctrl"), "건너뛴 단축키 = 둘 다"); t.check(log().contains("한자 한자(LANG2)"), "한자 기록")
@@ -271,11 +271,11 @@ extension TVDevSuite {
         }
         add(72) { t in
             try await t.open("body.hwpx"); try await t.click(t.at(3))
-            func make(_ r: String, _ c: String) async throws { try await t.press("표", "표 만들기"); try await t.waitAlert("표 만들기"); try await t.choose("직접 입력", stay: true); try await t.waitAlert("표 크기"); try t.fill(r, c); try await t.choose("만들기") }
+            @MainActor func make(_ r: String, _ c: String) async throws { try await t.press("표", "표 만들기"); try await t.waitAlert("표 만들기"); try await t.choose("직접 입력", stay: true); try await t.waitAlert("표 크기"); try t.fill(r, c); try await t.choose("만들기") }
             try await make("0", "2"); t.check(t.status.contains("줄 1~64, 칸 1~32"), "줄 0 안내"); try await make("3", "40"); t.check(t.status.contains("줄 1~64, 칸 1~32"), "칸 40 안내"); t.equal(try await t.stats().tables, 0, "표 안 생김")
             try await make("7", "2"); t.equal(try await t.stats().tables, 1, "표 수"); if let c = t.caret { t.equal(try await t.cell(c).cellCount, 14, "칸 수(7×2)") }
         }
-        func addLine(_ n: Int, rows: Bool) {
+        @MainActor func addLine(_ n: Int, rows: Bool) {
             add(n) { t in
                 try await t.open("table.hwpx"); try await t.findTable(in: 1); try await t.click(t.at(1, cell: 4, 1))
                 let item = rows ? "줄 추가" : "칸 추가"

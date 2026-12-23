@@ -122,7 +122,7 @@ final class TVDriver {
 
     var top: UIViewController? { FocusDriver.shared.topController }
     var alert: UIAlertController? { top as? UIAlertController }
-    var whereAmI: String { alert.map { "창 '\($0.title ?? "-")'" } ?? "\(top.map { "\(type(of: $0))" } ?? "-")" + (viewer == nil ? "" : " 상태줄: \(status)") }
+    var whereAmI: String { alert.map { "창 '\($0.title ?? "-")'" } ?? "\(top.map { "\(Swift.type(of: $0))" } ?? "-")" + (viewer == nil ? "" : " 상태줄: \(status)") }
 
     var viewer: DocumentViewerViewController? {
         var vc = FocusDriver.shared.keyWindow?.rootViewController
@@ -222,7 +222,7 @@ final class TVDriver {
     func key(_ code: Int, _ mods: UIKeyModifierFlags = [], times: Int = 1) async {
         for _ in 0..<times { await tap(code, mods); await settle() }
     }
-    func key(_ ch: Character, _ mods: UIKeyModifierFlags) async { await key(K.plain[ch]!, mods) }
+    func key(_ ch: Character, _ mods: UIKeyModifierFlags, times: Int = 1) async { await key(K.plain[ch]!, mods, times: times) }
 
     /// 글자를 이어 친다(사람이 빠르게 치는 간격 40ms).
     func type(_ s: String, gapMs: Int = 40) async {

@@ -7,7 +7,7 @@ extension TVDevSuite {
             KeyboardProfileStore.shared.reset()
             try await t.menu("키보드 설정")
             try await t.wait("키보드 설정 화면") { t.top is KeyboardSetupViewController }
-            func log() -> String { (t.peek(t.top, "logLabel") as UILabel?)?.text ?? "" }
+            @MainActor func log() -> String { (t.peek(t.top, "logLabel") as UILabel?)?.text ?? "" }
             await t.tap(HIDKey.a, .control); await t.sleep(60)
             t.check(log().contains("왼쪽 Ctrl = 왼Ctrl"), "① 왼쪽 Ctrl 기록")
             t.down(228, .control); t.down(HIDKey.a, .control); t.up(HIDKey.a, .control); t.up(228); await t.sleep(60)
@@ -238,11 +238,11 @@ extension TVDevSuite {
             t.check(try await t.text().contains("한글"), "입력된 글 확인")
             t.hold = "속도는 실기기에서 판단"
         }
-        func toggleTest(_ n: Int, _ name: String, _ key: Character?, _ get: @escaping (RhwpCharProperties) -> Bool?) {
+        @MainActor func toggleTest(_ n: Int, _ name: String, _ key: Character?, _ get: @escaping (RhwpCharProperties) -> Bool?) {
             add(n) { t in
                 try await t.open("body.hwpx"); try await t.drag(t.at(0, 0), t.at(0, 3))
                 let ink = t.ink()
-                func hit() async throws { if let key { await t.key(key, .control) } else { try await t.press("글자", name) } }
+                @MainActor func hit() async throws { if let key { await t.key(key, .control) } else { try await t.press("글자", name) } }
                 try await hit()
                 t.equal(get(try await t.char(t.at(0, 1))), true, "\(name) 켬"); t.check(get(try await t.char(t.at(0, 5))) != true, "안 고른 글은 그대로")
                 let on = t.ink(); t.check(on != ink, "그림이 바뀜(어두운 점 \(ink)→\(on))"); t.shot("\(n)-on")
@@ -297,7 +297,7 @@ extension TVDevSuite {
         }
         add(39) { t in
             try await t.open("body.hwpx")
-            func again() async throws { await t.key("h", .control); try await t.waitAlert("찾아 바꾸기"); try t.fill("사과", "배"); try await t.choose("바꾸기") }
+            @MainActor func again() async throws { await t.key("h", .control); try await t.waitAlert("찾아 바꾸기"); try t.fill("사과", "배"); try await t.choose("바꾸기") }
             try await again(); t.equal(try await t.para(1), "사과 바나나 사과 포도 사과", "첫 번째: 아직 그대로"); t.equal(try await t.selected(), "사과", "첫 번째: 찾음")
             t.check(t.status.contains("찾음"), "상태줄 '찾음'")
             try await again(); t.equal(try await t.para(1), "배 바나나 사과 포도 사과", "두 번째: 바꿈"); t.equal(try await t.selected(), "사과", "두 번째: 다음 것을 찾음")

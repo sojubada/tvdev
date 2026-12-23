@@ -30,7 +30,7 @@ extension TVDevSuite {
         add(87) { t in
             try await t.openTable(); let p = t.at(1, cell: 0, 1); try await t.drag(t.at(1, cell: 0, 0), t.at(1, cell: 0, 4))
             for (k, name) in [("b", "굵게"), ("i", "기울임"), ("u", "밑줄")] {
-                func get(_ c: RhwpCharProperties) -> Bool { (k == "b" ? c.bold : k == "i" ? c.italic : c.underline) ?? false }
+                @MainActor func get(_ c: RhwpCharProperties) -> Bool { (k == "b" ? c.bold : k == "i" ? c.italic : c.underline) ?? false }
                 await t.key(Character(k), .control); t.equal(get(try await t.char(p)), true, "\(name) 켬"); await t.key(Character(k), .control); t.equal(get(try await t.char(p)), false, "\(name) 풀림")
             }
         }
@@ -57,8 +57,8 @@ extension TVDevSuite {
         }
         add(92) { t in
             try await t.open("body.hwpx"); try await t.click(t.at(4, 3))
-            func xs() async throws -> (Double, Double) { let line = try await t.ask(.hwp4LineEdge(position: t.at(4, 0)), as: RhwpLineEdge.self); return (try await t.rect(t.at(4)).x, try await t.rect(t.at(4, line.end + 1)).x) }
-            func go(_ s: String) async throws { try await t.press("문단", "첫줄"); try await t.waitAlert("첫 줄"); try await t.choose(s) }
+            @MainActor func xs() async throws -> (Double, Double) { let line = try await t.ask(.hwp4LineEdge(position: t.at(4, 0)), as: RhwpLineEdge.self); return (try await t.rect(t.at(4)).x, try await t.rect(t.at(4, line.end + 1)).x) }
+            @MainActor func go(_ s: String) async throws { try await t.press("문단", "첫줄"); try await t.waitAlert("첫 줄"); try await t.choose(s) }
             let a = try await xs(); try await go("들여쓰기"); let b = try await xs(); t.check(b.0 > a.0 + 5 && abs(b.1 - a.1) < 3, "들여쓰기: 첫 줄 \(Int(a.0))→\(Int(b.0)), 둘째 줄 \(Int(a.1))→\(Int(b.1))"); try await go("없애기"); let c = try await xs(); t.check(abs(c.0 - a.0) < 1, "없애기: 첫 줄 \(Int(c.0))")
             try await go("내어쓰기"); let d = try await xs(); t.check(d.1 - d.0 > 5, "내어쓰기: 첫 줄 \(Int(d.0)), 둘째 줄 \(Int(d.1))"); try await go("없애기"); let e = try await xs(); t.check(abs(e.0 - a.0) < 1 && abs(e.1 - a.1) < 3, "없애면 원래대로")
         }
@@ -69,7 +69,7 @@ extension TVDevSuite {
         }
         add(94) { t in
             try await t.open("body.hwpx"); let ink = t.ink(); try await t.click(t.at(1, 2)); try await t.press("문단", "번호"); t.equal(try await t.paraProps(t.at(1))["headType"] as? String, "Number", "리본 번호"); t.check(t.ink() > ink, "번호가 그려짐"); t.shot("94-on"); try await t.press("문단", "번호")
-            func pick(_ s: String, stay: Bool = false) async throws { try await t.menuAt(t.at(1, 2), "문단 모양…"); try await t.waitAlert("문단 모양"); try await t.choose(s, stay: stay) }
+            @MainActor func pick(_ s: String, stay: Bool = false) async throws { try await t.menuAt(t.at(1, 2), "문단 모양…"); try await t.waitAlert("문단 모양"); try await t.choose(s, stay: stay) }
             for (s, w) in [("왼쪽 정렬", "left"), ("가운데 정렬", "center"), ("오른쪽 정렬", "right"), ("양쪽 정렬", "justify")] { try await pick(s); t.equal(try await t.paraProps(t.at(1))["alignment"] as? String, w, s) }
             try await pick("줄 간격…", stay: true); try await t.waitAlert("줄 간격"); try await t.choose("200%"); t.equal(Int(try await t.num(t.at(1), "lineSpacing")), 200, "줄 간격…")
             for (up, down, key) in [("왼쪽 여백 늘리기", "왼쪽 여백 줄이기", "marginLeft"), ("첫 줄 들여쓰기", "첫 줄 내어쓰기", "indent"), ("문단 위 간격 +5pt", "문단 위 간격 −5pt", "spacingBefore"), ("문단 아래 간격 +5pt", "문단 아래 간격 −5pt", "spacingAfter")] {
@@ -98,13 +98,13 @@ extension TVDevSuite {
         }
         add(102) { t in
             try await t.open("field.hwpx"); let red = t.red(); try await t.click(t.at(3, 7))
-            func insert(_ g: String, _ n: String) async throws { try await t.press("입력", "누름틀 추가"); try await t.waitAlert("누름틀 넣기"); try t.fill(g, n); try await t.choose("넣기"); t.check(t.status.contains("누름틀 넣음"), "상태줄 '\(t.statusNote)'") }
+            @MainActor func insert(_ g: String, _ n: String) async throws { try await t.press("입력", "누름틀 추가"); try await t.waitAlert("누름틀 넣기"); try t.fill(g, n); try await t.choose("넣기"); t.check(t.status.contains("누름틀 넣음"), "상태줄 '\(t.statusNote)'") }
             try await insert("전화번호를 넣으십시오", "전화"); t.check(t.red() > red, "안내문이 빨간 글로 보임"); try await t.findTable(in: 4); try await t.click(t.at(4, cell: 1)); try await insert("칸 안내문", "칸틀"); let names = try await t.fields().map(\.name); t.equal(names.sorted(), ["부서", "성명", "전화", "칸틀"], "누름틀 이름"); t.shot("102-fields")
             let f = try await t.save(); try t.hwpxCheck(f); await t.goHome(); try await t.menu("문서 열기 (기기 안)"); await t.sleep(300); try await t.row("field (편집).hwpx", detail: "저장한 사본"); try await t.waitDoc(); t.equal(try await t.fields().map(\.name).sorted(), ["부서", "성명", "전화", "칸틀"], "저장본의 누름틀"); t.note("PC 한글 확인은 못 함")
         }
         add(103) { t in
             try await t.open("body.hwpx"); try await t.drag(t.at(0, 4), t.at(0, 7)); let p = t.at(0, 5), ink = t.ink()
-            func pick(_ s: String) async throws { try await t.menuAt(p, "글자 모양 더…"); try await t.waitAlert("글자 모양"); try await t.choose(s) }
+            @MainActor func pick(_ s: String) async throws { try await t.menuAt(p, "글자 모양 더…"); try await t.waitAlert("글자 모양"); try await t.choose(s) }
             try await pick("위 첨자"); var c = try await t.char(p); t.check(c.superscript == true && c.subscript != true, "위 첨자"); t.check(t.ink() != ink, "그림이 바뀜"); t.shot("103-super"); try await pick("아래 첨자"); c = try await t.char(p); t.check(c.subscript == true && c.superscript != true, "아래 첨자로 바뀜(하나만)"); try await pick("아래 첨자"); c = try await t.char(p); t.check(c.subscript != true && c.superscript != true, "다시 누르면 풀림"); t.equal(t.ink(), ink, "그림도 원래대로")
         }
         add(104) { t in
