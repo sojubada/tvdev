@@ -36,7 +36,7 @@ static uint32_t think(ms_game_state_t *g) {
     float px = p->x + p->w / 2, best = 1e9; ms_enemy_t *near_ = NULL;
     for (int i = 0; i < MS_MAX_ENEMIES; i++) {
         ms_enemy_t *e = &g->enemies[i];
-        if (!e->active || e->death_timer > 0) continue;
+        if (!e->active || e->death_timer > 0 || e->x > g->camera_x + g->view_width) continue;
         float d = fabsf(e->x + 24 - px);
         if (d < best) { best = d; near_ = e; }
     }
@@ -46,7 +46,7 @@ static uint32_t think(ms_game_state_t *g) {
             if (fabsf(dx) < 26) { m = MS_INPUT_UP | MS_INPUT_FIRE; }
             else m = dx > 0 ? MS_INPUT_RIGHT : MS_INPUT_LEFT;
         } else {
-            m = best < 220 ? 0 : MS_INPUT_RIGHT;
+            m = best < 320 ? 0 : MS_INPUT_RIGHT;
             if (dx < 0) m = p->facing > 0 ? MS_INPUT_LEFT : 0;
             m |= MS_INPUT_FIRE;
             if (best < 420 && t % 90 == 0) m |= MS_INPUT_GRENADE;
@@ -74,15 +74,22 @@ static uint32_t poll(TVOSGameView *v, SEL _cmd) {
         if (gFrames == 340) key(v, UIKeyboardHIDUsageKeyboardE, @"e", YES);
         if (gFrames == 350) key(v, UIKeyboardHIDUsageKeyboardE, @"e", NO);
         if (gFrames < 380) fprintf(gOut, "P f=%d paused=%d slug=%d sfx=%u\n", gFrames, g->paused, g->player.in_slug, g->sfx_events);
-    } else m |= think(g);
+    } else {
+        if ([gMode isEqualToString:@"slug"]) {
+            if (gFrames == 160) key(v, UIKeyboardHIDUsageKeyboardE, @"ㄷ", YES);
+            if (gFrames == 175) key(v, UIKeyboardHIDUsageKeyboardE, @"ㄷ", NO);
+        }
+        if (g->game_over) { if (gFrames % 200 == 0) m |= MS_INPUT_FIRE; }
+        else if (g->tick_count > 60) m |= think(g);
+    }
     if (gFrames % 30 == 0) {
         float vis = v.bounds.size.width / (v.bounds.size.height * 0.78 / MS_GROUND_Y);
         int off = 0, alive = 0;
         for (int i = 0; i < MS_MAX_BULLETS; i++) if (g->bullets[i].active && !g->bullets[i].from_player) off += g->bullets[i].x - g->camera_x > vis;
         for (int i = 0; i < MS_MAX_ENEMIES; i++) alive += g->enemies[i].active;
-        fprintf(gOut, "S t=%.2f f=%d tick=%u x=%.0f cam=%.0f view=%.0f onscreen=%d hp=%d slug=%d gren=%d score=%d over=%d paused=%d sfx=%u alive=%d offbullets=%d worst=%.0fms scale=%.2f\n",
+        fprintf(gOut, "S t=%.2f f=%d tick=%u x=%.0f cam=%.0f view=%.0f onscreen=%d hp=%d slug=%d gren=%d score=%d over=%d paused=%d sfx=%u alive=%d stage=%d clear=%d boss=%d weapon=%d ammo=%d rescued=%d offbullets=%d worst=%.0fms scale=%.2f\n",
             now - gT0, gFrames, g->tick_count, g->player.x, g->camera_x, vis, g->player.x - g->camera_x < vis, g->player.hp, g->player.in_slug,
-            g->player.grenade_count, g->score, g->game_over, g->paused, g->sfx_events, alive, off, gWorst * 1000, v.contentScaleFactor);
+            g->player.grenade_count, g->score, g->game_over, g->paused, g->sfx_events, alive, g->stage_index, g->stage_clear, g->boss_fight, g->player.weapon, g->player.ammo, g->rescued_count, off, gWorst * 1000, v.contentScaleFactor);
         gWorst = 0; fflush(gOut);
     }
     return m;

@@ -1,6 +1,47 @@
-{"ref": "main", "sessions": [
- {"name": "play", "args": ["-bot", "play"], "seconds": 60},
- {"name": "god", "args": ["-bot", "play", "-god", "YES"], "seconds": 110},
- {"name": "walk", "args": ["-bot", "walk", "-god", "YES"], "seconds": 40},
- {"name": "pause", "args": ["-bot", "pause"], "seconds": 12}
-]}
+{
+ "ref": "fix/playtest-0.5.0",
+ "sessions": [
+  {
+   "name": "play",
+   "args": [
+    "-bot",
+    "play"
+   ],
+   "seconds": 70
+  },
+  {
+   "name": "god",
+   "args": [
+    "-bot",
+    "play",
+    "-god",
+    "YES"
+   ],
+   "seconds": 150
+  },
+  {
+   "name": "slug",
+   "args": [
+    "-bot",
+    "slug"
+   ],
+   "seconds": 30
+  },
+  {
+   "name": "walk",
+   "args": [
+    "-bot",
+    "walk"
+   ],
+   "seconds": 45
+  },
+  {
+   "name": "pause",
+   "args": [
+    "-bot",
+    "pause"
+   ],
+   "seconds": 12
+  }
+ ]
+}

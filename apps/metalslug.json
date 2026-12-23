@@ -1,2 +1,31 @@
-{"repo": "sojubada/metalslug4tvOS", "ref": "main", "path": "platforms/tvos", "scheme": "MetalSlugOriginal", "scenario": "scenarios/metalslug.json",
- "collect": "Documents/DiagLog/*"}
+{
+ "repo": "sojubada/metalslug4tvOS",
+ "ref": "main",
+ "path": "platforms/tvos",
+ "scheme": "MetalSlugOriginal",
+ "scenario": "scenarios/metalslug.json",
+ "collect": "Library/Caches/Diag/*",
+ "log_expect": [
+  [
+   "그림 전부 적재",
+   "스프라이트 점검 끝 성공=27 실패=0",
+   1
+  ],
+  [
+   "소리 전부 적재",
+   "실패=0 음악=2",
+   1
+  ],
+  [
+   "음악 재생",
+   "음악 bgm_stage 재생=1",
+   1
+  ]
+ ],
+ "log_forbid": [
+  [
+   "오류",
+   "\\] error "
+  ]
+ ]
+}

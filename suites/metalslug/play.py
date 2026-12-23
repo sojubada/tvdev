@@ -23,7 +23,7 @@ for s in run["sessions"]:
     alive = launchd_pid(udid, bid)
     simctl("terminate", udid, bid, check=False)
     c = simctl("get_app_container", udid, bid, "data").stdout.strip()
-    for f in glob.glob(f"{c}/Library/Caches/*.log") + glob.glob(f"{c}/**/DiagLog/*.log", recursive=True): shutil.move(f, d)
+    for f in glob.glob(f"{c}/Library/Caches/*.log") + glob.glob(f"{c}/Library/Caches/Diag/*.log", recursive=True): shutil.move(f, d)
     print(s["name"], "생존" if alive else "종료됨", "MB", mem, flush=True)
 simctl("shutdown", udid, check=False)
 for f in glob.glob(os.path.expanduser("~/Library/Logs/DiagnosticReports/**/MetalSlug*.ips"), recursive=True): shutil.copy(f, out)
