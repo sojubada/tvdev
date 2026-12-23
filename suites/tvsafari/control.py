@@ -15,7 +15,7 @@ async def one(b, s, out):
     c = await b.new_context(user_agent=UA, viewport=dict(width=1280, height=720), locale="ko-KR", timezone_id="Asia/Seoul", ignore_https_errors=False)
     try:
         await c.add_init_script(INIT); p = await c.new_page()
-        for scheme in ("https://", "http://"):
+        for scheme in ("https://", "https://", "http://"):
             try:
                 resp = await p.goto(scheme + s["url"], wait_until="domcontentloaded", timeout=30000)
                 r["status"] = resp.status if resp else None; r.pop("error", None); break
