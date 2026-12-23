@@ -48,7 +48,11 @@ extension TVDriver {
     func cells(_ p: UInt32) async throws -> [String] {
         let n = try await cell(at(p, cell: 0)).cellCount ?? 0
         var out: [String] = []
-        for c in 0..<n { out.append(try await text(at: at(p, cell: c))) }
+        for c in 0..<n {
+            var parts: [String] = []
+            for q in 0..<(try await cell(at(p, cell: c)).paragraphCount) { parts.append(try await text(at: at(p, cell: c, 0, para: q))) }
+            out.append(parts.joined(separator: "\n"))
+        }
         return out
     }
     func leaveCellFocus(_ c: UInt32) -> Bool { caret?.cellPath.first?.cell == c }
@@ -239,7 +243,7 @@ extension TVDevSuite {
             try await t.open("table.hwpx"); try await t.findTable(in: 1); try await t.click(t.at(1, cell: 0, 2))
             await t.key(HIDKey.left); t.equal(t.caret?.scalarOffset, 1, "←"); await t.key(HIDKey.right); t.equal(t.caret?.scalarOffset, 2, "→")
             await t.key(HIDKey.home); t.equal(t.caret?.scalarOffset, 0, "Home"); await t.key(HIDKey.end); t.equal(t.caret?.scalarOffset, 6, "End")
-            await t.key(HIDKey.up); t.check(t.caret?.cellPath.isEmpty == true, "첫 줄에서 ↑ → 본문(문단 \(t.caret?.paragraph ?? 99))"); try await t.korean(false); await t.type("z")
+            await t.key(HIDKey.up); t.check(t.caret?.cellPath.isEmpty == true, "첫 줄에서 ↑ → 본문 편집으로(지금 \(t.caretCell.map { "칸 \($0) 의 \(t.caret?.scalarOffset ?? 99)번째" } ?? "본문"))"); await t.key(HIDKey.home); await t.key(HIDKey.left); t.note("칸 처음에서 ← 를 누르면 \(t.caretCell == nil ? "본문으로 나감" : "칸에 머묾")"); if t.caretCell != nil { return }; try await t.korean(false); await t.type("z")
             t.check(try await t.para(0).contains("z"), "본문에서 이어 입력됨")
         }
         add(67) { t in

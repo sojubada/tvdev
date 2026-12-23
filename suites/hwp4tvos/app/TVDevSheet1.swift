@@ -192,8 +192,11 @@ extension TVDevSuite {
         }
         add(24) { t in
             try await t.open("body.hwpx"); try await t.drag(t.at(0, 0), t.at(0, 3))
-            try await t.press("글자", "굵게", right: true)
-            t.equal(try await t.char(t.at(0, 0)).bold, true, "오른쪽 클릭으로 굵게")
+            try await t.mousePress("글자", "굵게", right: true)
+            t.equal(try await t.char(t.at(0, 0)).bold, true, "리본 '굵게' 를 오른쪽 클릭: 굵게"); t.note("뜬 창: \(t.alert?.title ?? "없음")"); await t.dismissAlert()
+            try await t.open("body.hwpx"); try await t.drag(t.at(0, 0), t.at(0, 3)); try await t.mousePress("글자", "굵게")
+            t.equal(try await t.char(t.at(0, 0)).bold, true, "리본 '굵게' 를 왼쪽 클릭: 굵게"); t.check(t.hasSelection, "고른 글이 그대로 있음")
+            try await t.drag(t.at(0, 0), t.at(0, 3)); try await t.press("글자", "굵게"); t.equal(try await t.char(t.at(0, 0)).bold, true, "키보드(F10·화살표·Return)로 리본 굵게")
         }
         add(25) { t in
             try await t.open("body.hwpx"); try await t.click(t.at(0, 2))

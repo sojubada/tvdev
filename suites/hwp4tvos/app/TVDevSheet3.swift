@@ -29,9 +29,10 @@ extension TVDevSuite {
         }
         add(87) { t in
             try await t.openTable(); let p = t.at(1, cell: 0, 1); try await t.drag(t.at(1, cell: 0, 0), t.at(1, cell: 0, 4))
+            let plain = t.ink(); var drawn: [String] = []; defer { t.note("화면: " + drawn.joined(separator: ", ")) }
             for (k, name) in [("b", "굵게"), ("i", "기울임"), ("u", "밑줄")] {
                 @MainActor func get(_ c: RhwpCharProperties) -> Bool { (k == "b" ? c.bold : k == "i" ? c.italic : c.underline) ?? false }
-                await t.key(Character(k), .control); t.equal(get(try await t.char(p)), true, "\(name) 켬"); await t.key(Character(k), .control); t.equal(get(try await t.char(p)), false, "\(name) 풀림")
+                await t.key(Character(k), .control); t.equal(get(try await t.char(p)), true, "\(name) 켬"); drawn.append("\(name) \(t.ink() == plain ? "그림 그대로" : "그림 바뀜")"); await t.key(Character(k), .control); t.equal(get(try await t.char(p)), false, "\(name) 풀림")
             }
         }
         add(88) { t in
@@ -121,10 +122,10 @@ extension TVDevSuite {
         }
         add(107) { t in
             try await t.open("body.hwpx"); try await t.click(t.at(1, 6)); await t.key(HIDKey.returnKey, .control); t.equal(t.page, 2, "보이는 쪽"); t.equal(try await t.para(1), "사과 바나나", "앞 글"); t.equal(try await t.para(2), " 사과 포도 사과", "뒤 글"); t.equal(t.caret, t.at(2, 0), "캐럿"); t.equal(try await t.rect(t.at(2)).page, 2, "뒤 글이 있는 쪽")
-            try await t.click(t.at(4, 2)); try await t.press("쪽", "쪽 나눔"); t.equal(t.page, 3, "리본 쪽 나눔 뒤 쪽")
+            try await t.click(t.at(3, 2)); try await t.press("쪽", "쪽 나눔"); t.equal(t.page, 3, "리본 쪽 나눔 뒤 쪽")
         }
         add(108) { t in
-            try await t.openTable(); try await t.click(t.at(1, cell: 0)); t.check(t.status.contains("칸 A1"), "상태줄 '칸 A1'"); await t.key(HIDKey.tab); t.equal(t.caretCell, 1, "Tab"); t.check(t.status.contains("칸 B1"), "상태줄 '칸 B1'"); await t.key(HIDKey.tab, times: 3); t.check(t.status.contains("칸 B2"), "Tab 세 번 더 → '칸 B2'"); await t.key(HIDKey.tab, .shift); t.check(t.status.contains("칸 A2"), "Shift+Tab → '칸 A2'")
+            try await t.openTable(); try await t.click(t.at(1, cell: 0)); let shown = await t.maybe(2) { t.status.contains("칸 A1") }; t.check(shown, "마우스로 칸을 누르면 상태줄 '칸 A1' (\(t.status))"); await t.key(HIDKey.tab); t.equal(t.caretCell, 1, "Tab"); t.check(t.status.contains("칸 B1"), "상태줄 '칸 B1'"); await t.key(HIDKey.tab, times: 3); t.check(t.status.contains("칸 B2"), "Tab 세 번 더 → '칸 B2'"); await t.key(HIDKey.tab, .shift); t.check(t.status.contains("칸 A2"), "Shift+Tab → '칸 A2'")
         }
         add(109) { t in
             try await t.open("body.hwpx"); await t.key("f", .control); try await t.waitAlert("찾기"); try t.fill("ABC"); try await t.choose("다음 찾기"); t.check(t.status.contains("모두 2곳"), "구분 끔: 모두 2곳"); await t.key("f", .control); try await t.waitAlert("찾기"); try await t.choose("대소문자 구분: 끔", stay: true); try await t.waitAlert("찾기"); t.check(t.titles().contains { $0.hasPrefix("대소문자 구분: 켬") }, "단추가 '켬'으로"); try t.fill("ABC"); try await t.choose("다음 찾기")

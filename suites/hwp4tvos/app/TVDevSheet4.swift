@@ -3,6 +3,7 @@ import UIKit
 // 시험표 120~148: 키보드 편집, 단축키, Esc, 화면, 지우기, 되돌리기.
 extension TVDriver {
     func edge(_ p: Pos) async throws -> RhwpLineEdge { try await ask(.hwp4LineEdge(position: p), as: RhwpLineEdge.self) }
+    func flat(_ p: UInt32) async throws -> String { try await para(p).replacingOccurrences(of: "\t", with: " ").replacingOccurrences(of: "\n", with: " ") }
     /// 글자 번호 [a, b) 를 뺀 글.
     func cut(_ s: String, _ a: UInt32, _ b: UInt32) -> String {
         let u = Array(s.unicodeScalars)
@@ -26,7 +27,7 @@ extension TVDriver {
 extension TVDevSuite {
     @MainActor static func sheet4() {
         add(120) { t in
-            try await t.open("body.hwpx"); t.check(t.editing, "열자마자 캐럿 있음"); t.equal(t.caret, t.at(0, 0), "캐럿 자리"); t.check(t.status.contains("[편집"), "상태줄 '[편집…'"); t.check(t.status.contains("[편집 한"), "상태줄 '[편집 한]'")
+            try await t.open("body.hwpx"); try await t.korean(true); try await t.open("body.hwpx"); t.check(t.editing, "열자마자 캐럿 있음"); t.equal(t.caret, t.at(0, 0), "캐럿 자리"); t.check(t.status.contains("[편집"), "상태줄 '[편집…'"); t.check(t.status.contains("[편집 한"), "상태줄 '[편집 한]'")
             t.shot("120-open"); try await t.korean(true); await t.type("rk"); t.equal(try await t.para(0), "가가나다 ABC abc 123", "넣은 글")
         }
         add(121) { t in
@@ -43,6 +44,11 @@ extension TVDevSuite {
                 let s = t.caretCell.map { "칸\($0)" } ?? "문단\(t.caret?.paragraph ?? 99)"
                 if path.last != s { path.append(s) }
                 if s == "문단2" { break }
+            }
+            if let c = t.caret, !c.cellPath.isEmpty {
+                let m = try await t.ask(.moveVertical(position: c, direction: .down, preferredX: nil), as: RhwpVerticalMove.self)
+                t.note("칸 \(t.caretCell!) 의 \(c.scalarOffset)번째에서 엔진의 '아래' 답: 칸 \(m.position.cellPath.first?.cell ?? 99) 의 \(m.position.scalarOffset)번째")
+                t.shot("123-stuck"); await t.key(HIDKey.end); await t.key(HIDKey.right); t.note("칸 끝에서 → 를 누르면 \(t.caretCell.map { "칸 \($0)" } ?? "본문 문단 \(t.caret?.paragraph ?? 99)")")
             }
             t.check(path == ["칸0", "칸3", "칸6", "문단2"], "↓ 로 지나간 자리: " + path.joined(separator: " → ")); await t.key(HIDKey.up); t.check(t.caretCell != nil, "↑ 로 다시 표 안으로")
         }
@@ -89,8 +95,8 @@ extension TVDevSuite {
             await t.key(HIDKey.returnKey, .control); t.equal(try await t.cells(1).count, 12, "Ctrl+Enter 뒤 칸 수"); await t.key(HIDKey.backspace, .control); t.equal(try await t.cells(1).count, 9, "Ctrl+Backspace 뒤 칸 수"); try await t.click(t.at(1, cell: 0)); await t.key(HIDKey.insert, .alternate); try await t.waitAlert("줄·칸 추가하기"); t.check(true, "Alt+Insert 메뉴: \(t.titles().joined(separator: ", "))")
         }
         add(132) { t in
-            try await t.open("body.hwpx"); try await t.korean(false); try await t.click(t.at(3)); let n = try await t.paragraphs(), x = try await t.rect(t.at(3)).x; await t.key(HIDKey.tab); t.equal(try await t.para(3), "\t", "Tab 뒤 문단"); let x2 = try await t.rect(t.at(3, 1)).x; t.check(x2 > x + 5, "탭 간격 \(Int(x))→\(Int(x2))")
-            await t.type("ab"); await t.key(HIDKey.returnKey, .shift); await t.type("cd"); t.equal(try await t.para(3), "\tab\ncd", "Shift+Enter 뒤 문단"); t.equal(try await t.paragraphs(), n, "문단 수 그대로"); let a = try await t.rect(t.at(3, 2)).y, b = try await t.rect(t.at(3, 5)).y; t.check(b > a + 5, "뒤 글이 다음 줄에 있음 y \(Int(a))→\(Int(b))")
+            try await t.open("body.hwpx"); try await t.korean(false); try await t.click(t.at(3)); let n = try await t.paragraphs(), x = try await t.rect(t.at(3)).x; await t.key(HIDKey.tab); t.equal(try await t.para(3).unicodeScalars.count, 1, "Tab 뒤 문단의 글자 수"); let x2 = try await t.rect(t.at(3, 1)).x; t.check(x2 > x + 5, "탭 간격 \(Int(x))→\(Int(x2))")
+            await t.type("ab"); await t.key(HIDKey.returnKey, .shift); await t.type("cd"); t.equal(try await t.flat(3), " ab cd", "Shift+Enter 뒤 문단(탭·줄 나눔은 빈칸으로 읽음)"); t.equal(try await t.paragraphs(), n, "문단 수 그대로"); let a = try await t.rect(t.at(3, 2)).y, b = try await t.rect(t.at(3, 5)).y; t.check(b > a + 5, "뒤 글이 다음 줄에 있음 y \(Int(a))→\(Int(b))")
         }
         add(133) { t in
             try await t.open("body.hwpx"); try await t.click(t.at(3)); await t.key(HIDKey.f1); let up = await t.maybe(5) { t.top is ShortcutHelpViewController }; t.check(up, "F1: 단축키 표"); await t.sleep(400); t.shot("133-help"); await t.key(HIDKey.escape); let gone = await t.maybe(5) { t.top is DocumentViewerViewController }; t.check(gone, "Esc 로 닫힘(문서는 열려 있음)")
@@ -141,8 +147,8 @@ extension TVDevSuite {
             @MainActor func run(_ base: Pos, _ name: String) async throws { let was = try await t.text(at: base); let (p, e) = try await t.middleLine(base); try await t.click(p); await t.key("y", .control); t.equal(try await t.text(at: base), t.cut(was, e.start, e.end), "\(name): 둘째 줄(\(e.start)~\(e.end))만 빠진 글") }
             try await t.open("body.hwpx"); let n = try await t.paragraphs(); try await run(t.at(4), "본문"); t.equal(try await t.paragraphs(), n, "문단 수"); try await t.openTable(); try await run(t.at(1, cell: 3), "칸")
         }
-        add(143) { t in try await t.open("body.hwpx"); let was = try await t.para(1); try await t.drag(t.at(1, 0), t.at(1, 2)); await t.key(HIDKey.tab); t.equal(try await t.para(1), "\t 바나나 사과 포도 사과", "Tab 뒤"); await t.key("z", .control); t.equal(try await t.para(1), was, "Ctrl+Z 한 번 뒤") }
-        add(144) { t in try await t.openTable(); try await t.korean(false); try await t.click(t.at(1, cell: 1, 2)); await t.type("abc"); await t.key("z", .control); t.equal(try await t.text(at: t.at(1, cell: 1)), "사과", "Ctrl+Z 뒤"); t.equal(t.caretCell, 1, "캐럿 칸"); await t.type("xy"); t.equal(try await t.text(at: t.at(1, cell: 1)), "사과xy", "이어서 입력") }
+        add(143) { t in try await t.open("body.hwpx"); let was = try await t.para(1); try await t.drag(t.at(1, 0), t.at(1, 2)); await t.key(HIDKey.tab); t.equal(try await t.flat(1), "  바나나 사과 포도 사과", "Tab 뒤"); await t.key("z", .control); t.equal(try await t.para(1), was, "Ctrl+Z 한 번 뒤") }
+        add(144) { t in try await t.openTable(); try await t.korean(false); try await t.click(t.at(1, cell: 1, 2)); await t.type("abc"); await t.key("z", .control); t.equal(try await t.text(at: t.at(1, cell: 1)), "사과ab", "Ctrl+Z 뒤(영문은 한 글자씩)"); t.equal(t.caretCell, 1, "캐럿 칸"); await t.type("xy"); t.equal(try await t.text(at: t.at(1, cell: 1)), "사과abxy", "이어서 입력") }
         add(145) { t in try await t.openTable(); try await t.click(t.at(1, cell: 0)); await t.key(HIDKey.f5); await t.key(HIDKey.pageUp, .control); t.equal(t.caret, t.at(0, 0), "Ctrl+PgUp 뒤 캐럿"); await t.key(HIDKey.right, times: 2); t.equal(t.caret, t.at(0, 2), "→ 두 번 뒤"); await t.key(HIDKey.left); t.equal(t.caret, t.at(0, 1), "← 뒤") }
         add(146) { t in
             try await t.openTable(); try await t.korean(false); try await t.click(t.at(1, cell: 1, 2)); let was = try await t.cells(1); await t.key(HIDKey.f5); await t.key(HIDKey.backspace); t.equal(try await t.cells(1), was, "F5 → Backspace 뒤 칸 글"); await t.key(HIDKey.f5); await t.key(K.c("a")); t.equal(try await t.cells(1), was, "F5 → a 뒤 칸 글"); await t.type("z"); t.check(try await t.cells(1) != was, "블록이 풀려 다음 글자는 들어감")

@@ -328,8 +328,7 @@ final class TVDriver {
         }
         guard reached else { throw TVError("'\(title)' 까지 포커스가 가지 않음") }
         await tap(HIDKey.returnKey)
-        try await wait("창 닫힘") { self.top !== a }
-        await sleep(120)
+        try await gone(a)
         await settle()
         if !stay { await leaveRibbon() }
     }
@@ -340,30 +339,69 @@ final class TVDriver {
         for (i, v) in values.enumerated() { f[i].text = v }
     }
 
-    func dismissAlert() async { if alert != nil { await key(HIDKey.escape); await sleep(150); await settle() } }
+    func dismissAlert() async {
+        guard let a = alert else { return }
+        await key(HIDKey.escape); try? await gone(a); await settle()
+    }
+
+    /// 창이 닫히는 움직임까지 끝나기를 기다린다. 앱은 그 뒤에야 고른 일을 한다.
+    private func gone(_ a: UIAlertController) async throws {
+        try await wait("창 닫힘") { a.presentingViewController == nil && a.viewIfLoaded?.window == nil && !FocusDriver.shared.isTransitioning }
+        await sleep(80)
+    }
 
     // MARK: 리본
 
     func leaveRibbon() async { if alert == nil, ribbonMode { await key(HIDKey.escape) } }
 
+    private var focused: UIView? { FocusDriver.shared.focusedView }
+
+    /// F10 → 화살표로 탭까지 → Return. 그 탭의 기능키를 돌려준다.
     func ribbonButton(_ tab: String, _ item: String) async throws -> RibbonActionButton {
         guard let bar = ribbon else { throw TVError("리본이 없음") }
         let tabs: [RibbonTab: RibbonTabButton] = peek(bar, "tabButtons") ?? [:]
         guard let t = tabs.values.first(where: { $0.tab.title == tab }) else { throw TVError("리본 탭 '\(tab)' 없음") }
-        await clickWindow(t.convert(CGPoint(x: t.bounds.midX, y: t.bounds.midY), to: nil))
-        await settle()
+        if !ribbonMode { await key(HIDKey.f10); await sleep(120) }
+        for _ in 0..<30 where focused !== t {
+            if let f = focused as? RibbonTabButton {
+                await tap(f.convert(f.bounds, to: nil).midX < t.convert(t.bounds, to: nil).midX ? HIDKey.right : HIDKey.left)
+            } else { await tap(HIDKey.up) }
+            await sleep(60)
+        }
+        guard focused === t else { throw TVError("리본 탭 '\(tab)' 까지 포커스가 가지 않음(지금 \(focused.map { "\(Swift.type(of: $0))" } ?? "-"))") }
+        await tap(HIDKey.returnKey); await sleep(60); await settle()
         guard bar.selectedTab == t.tab, bar.isExpanded else { throw TVError("리본 '\(tab)' 탭이 펼쳐지지 않음") }
         let items: [RibbonActionButton] = peek(bar, "actionButtons") ?? []
         guard let b = items.first(where: { $0.item.title == item }) else { throw TVError("리본 '\(tab)' 에 '\(item)' 없음") }
         return b
     }
 
-    /// 리본 탭을 누르고 기능키를 마우스로 누른다. 창이 뜨지 않으면 문서로 돌아온다.
-    func press(_ tab: String, _ item: String, right: Bool = false) async throws {
+    /// 키보드로 리본 기능키를 누른다. 창이 뜨지 않으면 문서로 돌아온다.
+    func press(_ tab: String, _ item: String) async throws {
         let b = try await ribbonButton(tab, item)
         guard b.isEnabled else { await leaveRibbon(); throw TVError("리본 '\(item)' 단추가 꺼져 있음") }
+        for _ in 0..<24 where focused !== b {
+            if let f = focused as? RibbonActionButton {
+                await tap(f.convert(f.bounds, to: nil).midX < b.convert(b.bounds, to: nil).midX ? HIDKey.right : HIDKey.left)
+            } else { await tap(HIDKey.down) }
+            await sleep(60)
+        }
+        guard focused === b else { throw TVError("리본 '\(item)' 까지 포커스가 가지 않음") }
+        await tap(HIDKey.returnKey)
+        await sleep(200); await settle()
+        await leaveRibbon()
+    }
+
+    /// 마우스로 탭을 누르고 기능키를 누른다.
+    func mousePress(_ tab: String, _ item: String, right: Bool = false) async throws {
+        let tabs: [RibbonTab: RibbonTabButton] = peek(ribbon, "tabButtons") ?? [:]
+        guard let t = tabs.values.first(where: { $0.tab.title == tab }) else { throw TVError("리본 탭 '\(tab)' 없음") }
+        await clickWindow(t.convert(CGPoint(x: t.bounds.midX, y: t.bounds.midY), to: nil))
+        await sleep(400); await settle()
+        let items: [RibbonActionButton] = peek(ribbon, "actionButtons") ?? []
+        guard let b = items.first(where: { $0.item.title == item }), ribbon.isExpanded else { throw TVError("마우스로 리본 '\(tab)' 탭이 펼쳐지지 않음") }
         await clickWindow(b.convert(CGPoint(x: b.bounds.midX, y: b.bounds.midY), to: nil), right: right)
-        await sleep(150); await settle()
+        await sleep(300); await settle()
         await leaveRibbon()
     }
 
