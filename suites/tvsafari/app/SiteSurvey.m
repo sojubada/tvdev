@@ -262,11 +262,12 @@ static SiteSurvey *gSurvey;
     __block BOOL finished = NO;
     SVBlock next = ^{ if (!finished) { finished = YES; [self scrollStep:0]; } };
     [self after:15.0 run:next];
-    [self.web evaluateJavaScript:BrowserClosePopupScript() completion:^(NSString *result, NSError *error) {
+    [self.web evaluateJavaScript:BrowserClosePopupScript(YES) completion:^(NSString *result, NSError *error) {
         self.row[@"popup"] = result ?: (error.localizedDescription ?: @"?");
         if (result.length == 0 || [result isEqualToString:@"none"]) { next(); return; }
         [self after:1.2 run:^{
             [self js:[self source:@"survey_probe.js"] then:^(NSDictionary *p) {
+                [self.web evaluateJavaScript:@"window.__tvPopupResult||''" completion:^(NSString *how, __unused NSError *e) { self.row[@"popupHow"] = how ?: @""; }];
                 self.row[@"popupAfter"] = @{@"fixed": p[@"fixed"] ?: @(-1), @"fixedBy": p[@"fixedBy"] ?: @""};
                 [self shot:@"p" then:next];
             }];
