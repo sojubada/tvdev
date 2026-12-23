@@ -380,11 +380,27 @@ final class TVDriver {
     func press(_ tab: String, _ item: String) async throws {
         let b = try await ribbonButton(tab, item)
         guard b.isEnabled else { await leaveRibbon(); throw TVError("리본 '\(item)' 단추가 꺼져 있음") }
+        func x(_ v: UIView) -> CGFloat { v.convert(v.bounds, to: nil).midX }
+        await tap(HIDKey.down); await sleep(60)
         for _ in 0..<24 where focused !== b {
-            if let f = focused as? RibbonActionButton {
-                await tap(f.convert(f.bounds, to: nil).midX < b.convert(b.bounds, to: nil).midX ? HIDKey.right : HIDKey.left)
-            } else { await tap(HIDKey.down) }
-            await sleep(60)
+            guard let f = focused as? RibbonActionButton else { break }
+            await tap(x(f) < x(b) ? HIDKey.right : HIDKey.left); await sleep(60)
+        }
+        if focused !== b {
+            // 꺼진 단추가 사이에 있으면 → 가 탭 줄로 튄다. 그 단추 바로 위 탭까지 가서 내려온다.
+            note("리본: → 를 눌러 가다가 '\((focused as? RibbonTabButton)?.tab.title ?? "?")' 탭으로 튀어, '\(item)' 은 탭 줄로 돌아서 감")
+            let tabs = Array((peek(ribbon, "tabButtons") as [RibbonTab: RibbonTabButton]? ?? [:]).values)
+            for t in tabs.sorted(by: { abs(x($0) - x(b)) < abs(x($1) - x(b)) }).prefix(4) where focused !== b {
+                for _ in 0..<30 where focused !== t {
+                    if let f = focused as? RibbonTabButton { await tap(x(f) < x(t) ? HIDKey.right : HIDKey.left) } else { await tap(HIDKey.up) }
+                    await sleep(50)
+                }
+                await tap(HIDKey.down); await sleep(60)
+                for _ in 0..<3 where focused !== b {
+                    guard let f = focused as? RibbonActionButton else { break }
+                    await tap(x(f) < x(b) ? HIDKey.right : HIDKey.left); await sleep(60)
+                }
+            }
         }
         guard focused === b else { throw TVError("리본 '\(item)' 까지 포커스가 가지 않음") }
         await tap(HIDKey.returnKey)

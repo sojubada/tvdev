@@ -52,6 +52,12 @@ extension TVDevSuite {
             }
             t.check(path == ["칸0", "칸3", "칸6", "문단2"], "↓ 로 지나간 자리: " + path.joined(separator: " → ")); await t.key(HIDKey.up); t.check(t.caretCell != nil, "↑ 로 다시 표 안으로")
         }
+        add(1230) { t in      // 앱에서 만든 표에서도 같은지
+            try await t.open("body.hwpx"); try await t.click(t.at(3)); try await t.press("표", "표 만들기"); try await t.waitAlert("표 만들기"); try await t.choose("3 × 3")
+            await t.key(HIDKey.down, times: 5); t.check(t.caretCell == nil, "앱에서 만든 표: ↓ 다섯 번 뒤 \(t.caretCell.map { "칸 \($0)" } ?? "본문")")
+            await t.key(HIDKey.up, times: 5); t.note("이어서 ↑ 다섯 번 뒤 \(t.caretCell.map { "칸 \($0)" } ?? "본문")")
+            await t.key(HIDKey.pageDown, .control); t.check(t.caretCell == nil, "Ctrl+PgDn 으로는 나감")
+        }
         add(124) { t in
             try await t.open("tableonly.hwpx"); try await t.findTable(in: 0); try await t.korean(false); t.check(t.caretCell != nil, "열자마자 캐럿이 칸 안"); await t.key(HIDKey.tab); await t.type("name1"); let c = t.caretCell; t.check(try await t.text().contains("name1"), "칸 \(c ?? 99)에 글이 들어감"); let f = try await t.save(); t.check(try await t.read(f).text.contains("name1"), "저장본에 있음")
             try await t.open("form.hwp"); try await t.korean(false); await t.type("hwpx1"); t.check(try await t.text().contains("hwpx1"), "실제 서식(.hwp)에도 들어감"); let g = try await t.save(); t.check(try await t.read(g).text.contains("hwpx1"), "그 저장본에 있음")
@@ -128,15 +134,21 @@ extension TVDevSuite {
             t.equal(t.caret?.paragraph, 70, "↓ 70번 뒤 문단"); t.check(lost.isEmpty, lost.isEmpty ? "70번 내내 캐럿이 화면 안(지금 \(t.page)쪽)" : "캐럿이 안 보인 때: \(lost)")
         }
         add(140) { t in
-            try await t.open("float.hwpx"); let whole = try await t.text(), s0 = try await t.stats()
-            @MainActor func same() async throws -> Bool { let s = try await t.stats(); return try await t.text() == whole && s.tables == s0.tables && s.pictures == s0.pictures }
-            @MainActor func ask(_ p: UInt32, _ how: String, _ gone: (RhwpDocStats) -> Bool, _ act: @MainActor () async throws -> Void) async throws {
-                try await t.click(t.at(p, 1)); try await act(); try await t.waitAlert("함께 지울까요?"); t.check(true, "\(how): '함께 지울까요?'"); try await t.choose("취소"); t.check(try await same(), "\(how) 취소: 그대로")
-                try await t.click(t.at(p, 1)); try await act(); try await t.waitAlert("함께 지울까요?"); try await t.choose("함께 지우기"); t.check(gone(try await t.stats()), "\(how) 함께 지우기: 지워짐"); await t.key("z", .control); t.check(try await same(), "\(how): Ctrl+Z 로 돌아옴")
-            }
             for (p, name, table) in [(UInt32(1), "떠 있는 표", true), (3, "그림", false)] {
-                let gone: (RhwpDocStats) -> Bool = { table ? $0.tables == s0.tables - 1 : $0.pictures == s0.pictures - 1 }
-                try await ask(p, "\(name) 블록+Delete", gone) { await t.key(HIDKey.f3, times: 3); await t.key(HIDKey.deleteForward) }; try await ask(p, "\(name) Ctrl+Y", gone) { await t.key("y", .control) }
+                for (how, line) in [("블록+Delete", false), ("Ctrl+Y", true)] {
+                    try await t.open("float.hwpx"); t.shot("140-before"); let whole = try await t.text(), s0 = try await t.stats(), ink = t.ink()
+                    // 떠 있는 개체와 글이 겹칠 수 있어 캐럿은 키보드로 옮긴다.
+                    @MainActor func act() async throws {
+                        await t.key(HIDKey.pageUp, .control); await t.key(HIDKey.down, .control, times: Int(p)); t.equal(t.caret, t.at(p, 0), "캐럿 문단")
+                        if line { await t.key("y", .control) } else { await t.key(HIDKey.f3, times: 3); await t.key(HIDKey.deleteForward) }
+                        try await t.waitAlert("함께 지울까요?")
+                    }
+                    try await act(); try await t.choose("취소"); var s = try await t.stats()
+                    t.check(try await t.text() == whole && s.tables == s0.tables && s.pictures == s0.pictures, "\(name) \(how): 물어봄, 취소하면 그대로")
+                    try await act(); try await t.choose("함께 지우기"); s = try await t.stats()
+                    t.check(table ? s.tables == s0.tables - 1 : s.pictures == s0.pictures - 1, "\(name) \(how): 함께 지우기로 지워짐"); await t.key("z", .control); s = try await t.stats()
+                    t.check(try await t.text() == whole && s.tables == s0.tables && s.pictures == s0.pictures, "\(name) \(how): Ctrl+Z 로 돌아옴"); t.check(t.ink() == ink, "화면도 그대로(어두운 점 \(ink)→\(t.ink()))"); t.shot("140-\(p)-\(line ? 1 : 0)")
+                }
             }
         }
         add(141) { t in
