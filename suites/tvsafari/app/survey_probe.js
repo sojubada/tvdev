@@ -36,6 +36,8 @@
   var nv = performance.getEntriesByType('navigation')[0];
   if (nv) { r.nav = {ttfb: Math.round(nv.responseStart), dcl: Math.round(nv.domContentLoadedEventEnd), load: Math.round(nv.loadEventEnd), bytes: nv.transferSize || 0}; }
   r.resN = performance.getEntriesByType('resource').length; r.dom = d.getElementsByTagName('*').length;
+  // 앱이 풀어 준 그림(data: 주소로 바뀐다)
+  r.dataN = im.filter(function(i){ return i.naturalWidth > 8 && /^data:image\/(png|jpeg)/.test(i.src) && i.src.length > 2000; }).length;
   // 그림 형식: 깨진 그림의 주소와, webp 가 그려진 수·깨진 수
   var src = function(i){ return i.currentSrc || i.src || ''; }, bad = im.filter(function(i){ return i.complete && i.naturalWidth === 0 && src(i); });
   r.badN = bad.length; r.bad = bad.slice(0, 15).map(function(i){ return src(i).slice(0, 160); });
