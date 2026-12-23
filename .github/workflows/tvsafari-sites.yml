@@ -6,11 +6,10 @@ on:
     paths: [suites/tvsafari/run.json]
 permissions: {contents: read}
 concurrency: {group: tvsafari-sites, cancel-in-progress: true}
-env: {XCODE: /Applications/Xcode_26.3.app}
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}"}
+    outputs: {ids: "${{ steps.p.outputs.ids }}", shards: "${{ steps.p.outputs.shards }}", list: "${{ steps.p.outputs.list }}", control: "${{ steps.p.outputs.control }}", ref: "${{ steps.p.outputs.ref }}", os: "${{ steps.p.outputs.os }}"}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -21,10 +20,11 @@ jobs:
           assert re.fullmatch(r"[\d,-]+", c["ids"]) and re.fullmatch(r"[\w./-]+", c.get("ref", "main"))
           print("ids=" + c["ids"]); print("shards=%d" % c["shards"]); print("list=" + json.dumps(list(range(c["shards"]))))
           print("control=" + str(bool(c.get("control"))).lower()); print("ref=" + c.get("ref", "main"))
+          assert c["os"] in ("macos-15", "macos-26"); print("os=" + c["os"])
           P
   build:
     needs: plan
-    runs-on: macos-15
+    runs-on: "${{ needs.plan.outputs.os }}"
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -35,7 +35,8 @@ jobs:
           git -C target log -1 --format='%H %s' | tee app-commit.txt
           cp suites/tvsafari/app/SiteSurvey.m target/Orbrisa/
           echo '#import "SiteSurvey.m"' >> target/Orbrisa/main.m
-      - run: sudo xcode-select -s "$XCODE" && xcodebuild -version
+      - run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version
       - env: {DIR: target, SCHEME: Orbrisa}
         run: bash tools/build.sh sim
       - run: tar czf app.tgz -C "$(dirname "$(cat app-path.txt)")" "$(basename "$(cat app-path.txt)")"
@@ -46,7 +47,7 @@ jobs:
         with: {name: r-build, path: build.log}
   survey:
     needs: [plan, build]
-    runs-on: macos-15
+    runs-on: "${{ needs.plan.outputs.os }}"
     timeout-minutes: 120
     strategy:
       fail-fast: false
@@ -58,7 +59,7 @@ jobs:
         with: {name: app}
       - run: |
           tar xzf app.tgz
-          sudo xcode-select -s "$XCODE"
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
           python3 -m venv .venv && .venv/bin/pip install -q pillow
           xcrun simctl list runtimes | grep -q "tvOS 16.4" || xcodebuild -downloadPlatform tvOS -buildVersion 16.4
       - env: {IDS: "${{ needs.plan.outputs.ids }}", N: "${{ needs.plan.outputs.shards }}", I: "${{ matrix.shard }}"}
