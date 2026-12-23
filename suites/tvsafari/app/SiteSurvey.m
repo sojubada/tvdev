@@ -9,6 +9,7 @@
 #import "BrowserRemoteInputController.h"
 #import "BrowserTabCoordinator.h"
 #import "BrowserViewModel.h"
+#import "BrowserPagePopups.h"
 
 @interface ViewController (Survey) <BrowserRemoteInputControllerHost>
 - (void)openAddressOrSearch:(NSString *)text;
@@ -236,7 +237,7 @@ static SiteSurvey *gSurvey;
             self.row[@"zoomWidth"] = @(self.web.cachedLayoutWidth);
             BOOL opened = self.committed > 0;
             self.row[@"opened"] = @(opened);
-            [self shot:@"1" then:^{ if (opened) { [self scrollStep:0]; } else { self.row[@"click"] = @"not-opened"; [self finish]; } }];
+            [self shot:@"1" then:^{ if (opened) { [self closePopup:a]; } else { self.row[@"click"] = @"not-opened"; [self finish]; } }];
         }];
     };
     if (self.index == 0) {
@@ -253,6 +254,24 @@ static SiteSurvey *gSurvey;
     if (self.index % 25 == 0) {
         [self js:[self source:@"survey_features.js"] then:^(NSDictionary *f) { self.row[@"features"] = f ?: @{}; go(); }];
     } else { go(); }
+}
+
+// 화면을 많이 가린 팝업이 있으면 뒤로 버튼이 쓰는 스크립트로 닫아 보고, 닫은 뒤 화면을 남긴다.
+- (void)closePopup:(NSDictionary *)a {
+    if ([a[@"fixed"] doubleValue] < 0.2) { [self scrollStep:0]; return; }
+    __block BOOL finished = NO;
+    SVBlock next = ^{ if (!finished) { finished = YES; [self scrollStep:0]; } };
+    [self after:15.0 run:next];
+    [self.web evaluateJavaScript:BrowserClosePopupScript() completion:^(NSString *result, NSError *error) {
+        self.row[@"popup"] = result ?: (error.localizedDescription ?: @"?");
+        if (result.length == 0 || [result isEqualToString:@"none"]) { next(); return; }
+        [self after:1.2 run:^{
+            [self js:[self source:@"survey_probe.js"] then:^(NSDictionary *p) {
+                self.row[@"popupAfter"] = @{@"fixed": p[@"fixed"] ?: @(-1), @"fixedBy": p[@"fixedBy"] ?: @""};
+                [self shot:@"p" then:next];
+            }];
+        }];
+    }];
 }
 
 - (CGFloat)offset { return self.web.scrollView.contentOffset.y; }
@@ -362,7 +381,10 @@ static SiteSurvey *gSurvey;
     NSString *(^clean)(NSString *) = ^NSString *(NSString *u) { return [[u componentsSeparatedByCharactersInSet:[NSCharacterSet characterSetWithCharactersInString:@"?#"]].firstObject stringByTrimmingCharactersInSet:[NSCharacterSet characterSetWithCharactersInString:@"/"]]; };
     [self.vc browserRemoteInputControllerGoBack];
     CFTimeInterval b0 = CACurrentMediaTime();
-    [self poll:0.25 limit:9 until:^BOOL{
+    __block BOOL again = NO;
+    [self poll:0.25 limit:12 until:^BOOL{
+        // 첫 번째 뒤로가 팝업을 닫는 데 쓰였으면 한 번 더 누른다.
+        if (!again && CACurrentMediaTime() - b0 > 3.5) { again = YES; self.row[@"backTwice"] = @YES; [self.vc browserRemoteInputControllerGoBack]; }
         if (self.model.tabs.count > tabs) { return NO; }
         if (!asking) { asking = YES; [self js:@"JSON.stringify({u:location.href})" then:^(NSDictionary *n) { asking = NO; now = n[@"u"] ?: @""; }]; }
         return now.length > 0 && [clean(now) isEqualToString:clean(href0)];
