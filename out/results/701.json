@@ -1,0 +1,14 @@
+{
+  "checks" : [
+
+  ],
+  "hold" : "",
+  "ms" : 1378,
+  "n" : 701,
+  "ok" : false,
+  "perf" : [
+
+  ],
+  "stopped" : "후보 창이 없음",
+  "where" : "DocumentViewerViewController 상태줄: lines.hwpx · 쪽 2\/2 · HWPX · 502MB · ⚠︎ 쪽 나눔 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

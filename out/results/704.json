@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'글자 모양' 창 열기 530ms (기준 1000ms)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6643,
+  "n" : 704,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 513,
+      "ms" : 530,
+      "name" : "'글자 모양' 창 열기"
+    }
+  ],
+  "stopped" : "5초 안에 안 됨: 미리보기 — FormSheet 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 513MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "FormSheet 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 513MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

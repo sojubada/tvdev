@@ -1,0 +1,46 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'눈금자·격자' 창 열기 549ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "켜기 606ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "겹 그림 0→263"
+    },
+    {
+      "ok" : true,
+      "text" : "눈금자 켠 채 글자 넘기기 112ms (기준 500ms)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2781,
+  "n" : 653,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 502,
+      "ms" : 549,
+      "name" : "'눈금자·격자' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 531,
+      "ms" : 606,
+      "name" : "켜기"
+    },
+    {
+      "limit" : 500,
+      "mb" : 560,
+      "ms" : 112,
+      "name" : "눈금자 켠 채 글자 넘기기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 530MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

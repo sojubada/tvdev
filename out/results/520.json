@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'스타일 관리' 창 열기 531ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "모양 설명: 함초롬바탕 10pt"
+    },
+    {
+      "ok" : true,
+      "text" : "바탕글로 160ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "스타일 번호=0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2597,
+  "n" : 520,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 63,
+      "ms" : 531,
+      "name" : "'스타일 관리' 창 열기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 64,
+      "ms" : 160,
+      "name" : "바탕글로"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 64MB · ⚠︎ 바탕글로 바꿨습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

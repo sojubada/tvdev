@@ -1,0 +1,68 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'수식 넣기' 창 열기 561ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "수식 넣기 694ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "빨간 점 1029→1855"
+    },
+    {
+      "ok" : true,
+      "text" : "'수식 고치기' 창 열기 581ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "스크립트 bmatrix{a & b # c & d}"
+    },
+    {
+      "ok" : true,
+      "text" : "크기=2000"
+    },
+    {
+      "ok" : true,
+      "text" : "수식 고치기 672ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "고친 크기=1000"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4912,
+  "n" : 727,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 533,
+      "ms" : 561,
+      "name" : "'수식 넣기' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 548,
+      "ms" : 694,
+      "name" : "수식 넣기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 591,
+      "ms" : 581,
+      "name" : "'수식 고치기' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 621,
+      "ms" : 672,
+      "name" : "수식 고치기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 591MB · ⚠︎ 수식 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

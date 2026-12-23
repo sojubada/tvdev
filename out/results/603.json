@@ -1,0 +1,34 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "암호 저장·검증(창 닫힘 포함) 1020ms (기준 5000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "암호 없이 열리지 않음"
+    },
+    {
+      "ok" : true,
+      "text" : "암호로 연 글"
+    },
+    {
+      "ok" : true,
+      "text" : "암호를 푼 저장본"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6430,
+  "n" : 603,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 5000,
+      "mb" : 251,
+      "ms" : 1020,
+      "name" : "암호 저장·검증(창 닫힘 포함)"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 251MB · ⚠︎ 저장됨 body (편집).hwpx · 8KB · 문단 8 · 글자 502 확인 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'빠른 교정' 창 열기 532ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "치환표에 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "세 글쇠 340ms (기준 1200ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "바뀐 글=끝 "
+    },
+    {
+      "ok" : true,
+      "text" : "'빠른 교정' 창 열기 536ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "지움"
+    }
+  ],
+  "hold" : "",
+  "ms" : 9334,
+  "n" : 742,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 611,
+      "ms" : 532,
+      "name" : "'빠른 교정' 창 열기"
+    },
+    {
+      "limit" : 1200,
+      "mb" : 613,
+      "ms" : 340,
+      "name" : "세 글쇠"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 613,
+      "ms" : 536,
+      "name" : "'빠른 교정' 창 열기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "FormSheet 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 612MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

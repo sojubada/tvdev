@@ -1,0 +1,25 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "그림: 기대 1, 실제 0"
+    },
+    {
+      "ok" : false,
+      "text" : "빨간 점 1029→1029"
+    },
+    {
+      "ok" : true,
+      "text" : "· EMF·WMF 는 엔진의 변환 시험으로 본다(시험 파일 없음)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3403,
+  "n" : 534,
+  "ok" : false,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 175MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

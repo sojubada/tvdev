@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "칸 복사 106ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 붙이기 105ms (기준 1000ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "첫 칸: 기대 나나, 실제 20"
+    },
+    {
+      "ok" : false,
+      "text" : "옆 칸: 기대 30, 실제 3000"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리기 54ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 뒤 칸=20"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2281,
+  "n" : 528,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 127,
+      "ms" : 106,
+      "name" : "칸 복사"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 127,
+      "ms" : 105,
+      "name" : "칸 붙이기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 127,
+      "ms" : 54,
+      "name" : "되돌리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 127MB · 칸 B4 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

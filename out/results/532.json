@@ -1,0 +1,48 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 고른 뒤 화면까지 2349ms(목록에서 줄 찾는 시간 포함)"
+    },
+    {
+      "ok" : false,
+      "text" : "그림: 기대 1, 실제 0"
+    },
+    {
+      "ok" : true,
+      "text" : "'그림 속성' 창 열기 537ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "크기 적용 667ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "너비 12000"
+    },
+    {
+      "ok" : true,
+      "text" : "비율 1.33"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5739,
+  "n" : 532,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 202,
+      "ms" : 537,
+      "name" : "'그림 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 232,
+      "ms" : 667,
+      "name" : "크기 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 202MB · ⚠︎ 그림 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

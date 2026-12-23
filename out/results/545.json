@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'다단' 창 열기 551ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "다단 적용 759ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "단 수=3"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 수 3→1"
+    },
+    {
+      "ok" : true,
+      "text" : "구분선 빨간 점 12179"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2664,
+  "n" : 545,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 224,
+      "ms" : 551,
+      "name" : "'다단' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 226,
+      "ms" : 759,
+      "name" : "다단 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: flow.hwpx · 쪽 1\/1 · HWPX · 225MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

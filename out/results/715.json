@@ -1,0 +1,52 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "오름차순 58ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 오름차순 칸: [\"10\", \"20\", \"30\"]"
+    },
+    {
+      "ok" : true,
+      "text" : "오름차순"
+    },
+    {
+      "ok" : true,
+      "text" : "제목 줄=이름"
+    },
+    {
+      "ok" : true,
+      "text" : "내림차순 56ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 값=30"
+    },
+    {
+      "ok" : true,
+      "text" : "이름도 함께 옮김=나나"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1882,
+  "n" : 715,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 519,
+      "ms" : 58,
+      "name" : "오름차순"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 520,
+      "ms" : 56,
+      "name" : "내림차순"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 519MB · 칸 B2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

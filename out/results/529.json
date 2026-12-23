@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "표 전체 고르기 54ms (기준 700ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "고른 칸 0"
+    },
+    {
+      "ok" : true,
+      "text" : "테두리 지우기 60ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "검은 점 5112→4142"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 뒤 5112"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1642,
+  "n" : 529,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 128,
+      "ms" : 54,
+      "name" : "표 전체 고르기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 141,
+      "ms" : 60,
+      "name" : "테두리 지우기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 154MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

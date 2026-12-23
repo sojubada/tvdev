@@ -1,0 +1,14 @@
+{
+  "checks" : [
+
+  ],
+  "hold" : "",
+  "ms" : 11500,
+  "n" : 731,
+  "ok" : false,
+  "perf" : [
+
+  ],
+  "stopped" : "10초 안에 안 됨: 쪽의 차트 1개 — DocumentViewerViewController 상태줄: chart.hwpx · 쪽 1\/1 · HWPX · 569MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "DocumentViewerViewController 상태줄: chart.hwpx · 쪽 1\/1 · HWPX · 569MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,60 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'도형' 창 열기 546ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "연결선 넣기 620ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "개체=1"
+    },
+    {
+      "ok" : true,
+      "text" : "'선 속성' 창 열기 559ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "화살촉 적용 619ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "화살촉: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4649,
+  "n" : 722,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 530,
+      "ms" : 546,
+      "name" : "'도형' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 530,
+      "ms" : 620,
+      "name" : "연결선 넣기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 560,
+      "ms" : 559,
+      "name" : "'선 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 589,
+      "ms" : 619,
+      "name" : "화살촉 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 559MB · ⚠︎ 선 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

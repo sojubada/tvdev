@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "음영 켜기 60ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "음영 2곳"
+    },
+    {
+      "ok" : true,
+      "text" : "음영 끄기 52ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "끈 뒤=0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1986,
+  "n" : 506,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 53,
+      "ms" : 60,
+      "name" : "음영 켜기"
+    },
+    {
+      "limit" : 700,
+      "mb" : 45,
+      "ms" : 52,
+      "name" : "음영 끄기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 55MB · ⚠︎ 개체·누름틀 음영: 끔 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

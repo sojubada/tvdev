@@ -1,0 +1,48 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "줄 지우기 64ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "줄=4"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 지우기 60ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "칸=2"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 줄=5"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 칸=3"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1706,
+  "n" : 522,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 67,
+      "ms" : 64,
+      "name" : "줄 지우기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 66,
+      "ms" : 60,
+      "name" : "칸 지우기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 66MB · 칸 A2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

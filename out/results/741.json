@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 파일 고르기부터 목록까지 3460ms"
+    },
+    {
+      "ok" : true,
+      "text" : "고침 7, 지움 1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4421,
+  "n" : 741,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "FormSheet 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 610MB · ⚠︎ lines.hwpx과 견줌: 다른 곳 8 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

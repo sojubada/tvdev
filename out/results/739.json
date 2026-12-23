@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'책갈피' 창 열기 536ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "이름 순서=[\"가장\", \"나중\"]"
+    },
+    {
+      "ok" : true,
+      "text" : "이름 바꾸기 745ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "바뀐 이름"
+    }
+  ],
+  "hold" : "",
+  "ms" : 7502,
+  "n" : 739,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 607,
+      "ms" : 536,
+      "name" : "'책갈피' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 608,
+      "ms" : 745,
+      "name" : "이름 바꾸기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 607MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

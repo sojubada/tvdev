@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "책갈피 탭 열기 66ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 줄=+ 지금 자리에 넣기"
+    },
+    {
+      "ok" : true,
+      "text" : "책갈피 넣기 678ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "책갈피=[\"표시A\"]"
+    },
+    {
+      "ok" : true,
+      "text" : "책갈피로 가기 105ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "간 문단=6"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3920,
+  "n" : 503,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 28,
+      "ms" : 66,
+      "name" : "책갈피 탭 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 28,
+      "ms" : 678,
+      "name" : "책갈피 넣기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 28,
+      "ms" : 105,
+      "name" : "책갈피로 가기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2\/8 · HWPX · 28MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

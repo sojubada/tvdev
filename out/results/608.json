@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'글자 겹치기' 창 열기 531ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "글자 겹침 적용 591ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "글자 겹침: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2373,
+  "n" : 608,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 255,
+      "ms" : 531,
+      "name" : "'글자 겹치기' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 255,
+      "ms" : 591,
+      "name" : "글자 겹침 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 255MB · ⚠︎ 렌더링 오류: 글자 겹치기 모양이나 크기가 범위를 벗어났습니다. · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

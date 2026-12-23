@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'칸 속성' 창 열기 546ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "칸 크기 적용 602ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "칸 크기: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "너비 17008"
+    },
+    {
+      "ok" : true,
+      "text" : "높이 4252"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2509,
+  "n" : 523,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 67,
+      "ms" : 546,
+      "name" : "'칸 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 67,
+      "ms" : 602,
+      "name" : "칸 크기 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 67MB · 칸 B2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

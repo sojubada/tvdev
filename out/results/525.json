@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "단색 적용 602ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "노란 점 0→22952"
+    },
+    {
+      "ok" : true,
+      "text" : "그러데이션 적용 593ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "그러데이션: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "그림 배경 적용 655ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "그림 배경: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 13502,
+  "n" : 525,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 110,
+      "ms" : 602,
+      "name" : "단색 적용"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 125,
+      "ms" : 593,
+      "name" : "그러데이션 적용"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 125,
+      "ms" : 655,
+      "name" : "그림 배경 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 125MB · 칸 B2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

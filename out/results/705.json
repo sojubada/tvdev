@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "첫 글자 장식 751ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "장식 상자=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2811,
+  "n" : 705,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 507,
+      "ms" : 751,
+      "name" : "첫 글자 장식"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 507MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

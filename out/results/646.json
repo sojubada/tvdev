@@ -1,0 +1,64 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "각주 넣기 704ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "미주 넣기 717ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "주석=[\"각주 글\", \"미주 글\"]"
+    },
+    {
+      "ok" : true,
+      "text" : "'각주 모양' 창 열기 528ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "각주 모양 664ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "번호 모양: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "번호 모양=hangulSyllable"
+    }
+  ],
+  "hold" : "",
+  "ms" : 9448,
+  "n" : 646,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 457,
+      "ms" : 704,
+      "name" : "각주 넣기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 458,
+      "ms" : 717,
+      "name" : "미주 넣기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 458,
+      "ms" : 528,
+      "name" : "'각주 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 459,
+      "ms" : 664,
+      "name" : "각주 모양"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/2 · HWPX · 458MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

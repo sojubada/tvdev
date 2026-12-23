@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "끔=hello "
+    },
+    {
+      "ok" : true,
+      "text" : "켜고 6자 치기 717ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "켬=World "
+    }
+  ],
+  "hold" : "",
+  "ms" : 2564,
+  "n" : 511,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 50,
+      "ms" : 717,
+      "name" : "켜고 6자 치기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 50MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

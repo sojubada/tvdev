@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'스타일' 창 열기 541ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "묶음: 문단 스타일, 글자 스타일, 관리"
+    },
+    {
+      "ok" : true,
+      "text" : "스타일 적용 691ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "지금 스타일=본문"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2457,
+  "n" : 519,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 62,
+      "ms" : 541,
+      "name" : "'스타일' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 63,
+      "ms" : 691,
+      "name" : "스타일 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 62MB · ⚠︎ 스타일 본문 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,14 @@
+{
+  "checks" : [
+
+  ],
+  "hold" : "",
+  "ms" : 10956,
+  "n" : 730,
+  "ok" : false,
+  "perf" : [
+
+  ],
+  "stopped" : "10초 안에 안 됨: 창 '차트 데이터' — DocumentViewerViewController 상태줄: chart.hwpx · 쪽 1\/1 · HWPX · 569MB · ⚠︎ 이 문서에는 차트가 없습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "DocumentViewerViewController 상태줄: chart.hwpx · 쪽 1\/1 · HWPX · 569MB · ⚠︎ 이 문서에는 차트가 없습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

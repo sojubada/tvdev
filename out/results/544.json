@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'쪽 번호' 창 열기 548ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 번호 적용 623ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "쪽 번호: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "위치=3"
+    },
+    {
+      "ok" : true,
+      "text" : "모양=2"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2488,
+  "n" : 544,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 209,
+      "ms" : 548,
+      "name" : "'쪽 번호' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 209,
+      "ms" : 623,
+      "name" : "쪽 번호 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1\/8 · HWPX · 209MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

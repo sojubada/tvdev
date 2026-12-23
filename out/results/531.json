@@ -1,0 +1,50 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'칸 속성' 창 열기 548ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "제목 칸 적용 593ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "제목 칸=true"
+    },
+    {
+      "ok" : true,
+      "text" : "표 크기 맞춤 66ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "표 폭 42000→42000, 본문 42520"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3077,
+  "n" : 531,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 170,
+      "ms" : 548,
+      "name" : "'칸 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 170,
+      "ms" : 593,
+      "name" : "제목 칸 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 170,
+      "ms" : 66,
+      "name" : "표 크기 맞춤"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 170MB · 칸 B2 · ⚠︎ 표를 쪽 너비에 맞췄습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,64 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'각주 모양' 창 열기 545ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "각주 번호 적용 598ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "번호 매기기=restartPage"
+    },
+    {
+      "ok" : false,
+      "text" : "둘째 쪽 번호가 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "'미주 모양' 창 열기 545ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "미주 자리 적용 589ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "미주 자리=sectionEnd"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3965,
+  "n" : 734,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 599,
+      "ms" : 545,
+      "name" : "'각주 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 599,
+      "ms" : 598,
+      "name" : "각주 번호 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 599,
+      "ms" : 545,
+      "name" : "'미주 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 600,
+      "ms" : 589,
+      "name" : "미주 자리 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2\/8 · HWPX · 600MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

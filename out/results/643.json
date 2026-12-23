@@ -1,0 +1,60 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'쪽 테두리·배경' 창 열기 529ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 테두리 668ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "빨간 점 1029→34423"
+    },
+    {
+      "ok" : true,
+      "text" : "'쪽 테두리·배경' 창 열기 546ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 배경 660ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "노란 점 0→3470309"
+    }
+  ],
+  "hold" : "",
+  "ms" : 7025,
+  "n" : 643,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 425,
+      "ms" : 529,
+      "name" : "'쪽 테두리·배경' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 426,
+      "ms" : 668,
+      "name" : "쪽 테두리"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 439,
+      "ms" : 546,
+      "name" : "'쪽 테두리·배경' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 440,
+      "ms" : 660,
+      "name" : "쪽 배경"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 439MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,48 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'그림 속성' 창 열기 543ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "자르기·효과 적용 621ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "그림: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "밝기=30"
+    },
+    {
+      "ok" : true,
+      "text" : "효과=GrayScale"
+    },
+    {
+      "ok" : true,
+      "text" : "자르기 1417"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2980,
+  "n" : 632,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 404,
+      "ms" : 543,
+      "name" : "'그림 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 434,
+      "ms" : 621,
+      "name" : "자르기·효과 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 404MB · ⚠︎ 그림 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

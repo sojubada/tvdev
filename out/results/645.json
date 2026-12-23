@@ -1,0 +1,68 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'구역' 창 열기 534ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "구역 나누기 590ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "구역=2"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 구역=1"
+    },
+    {
+      "ok" : true,
+      "text" : "'구역' 창 열기 539ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "구역 합치기 637ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "구역=1"
+    },
+    {
+      "ok" : true,
+      "text" : "글 그대로"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3787,
+  "n" : 645,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 455,
+      "ms" : 534,
+      "name" : "'구역' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 455,
+      "ms" : 590,
+      "name" : "구역 나누기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 455,
+      "ms" : 539,
+      "name" : "'구역' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 456,
+      "ms" : 637,
+      "name" : "구역 합치기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 455MB · ⚠︎ 앞 구역과 합쳤습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

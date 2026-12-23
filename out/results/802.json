@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "개요 탭 75ms (기준 3000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 개요 229줄"
+    },
+    {
+      "ok" : true,
+      "text" : "'개체 목록' 창 열기 576ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 개체 400줄(400까지)"
+    },
+    {
+      "ok" : true,
+      "text" : "정규식 찾기 869ms (기준 3000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 찾은 곳 5399"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4481,
+  "n" : 802,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 3000,
+      "mb" : 677,
+      "ms" : 75,
+      "name" : "개요 탭"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 679,
+      "ms" : 576,
+      "name" : "'개체 목록' 창 열기"
+    },
+    {
+      "limit" : 3000,
+      "mb" : 746,
+      "ms" : 869,
+      "name" : "정규식 찾기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: big.hwp · 쪽 1\/178 · HWP5 · 738MB · 칸 A1 · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

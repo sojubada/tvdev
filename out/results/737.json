@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'각주 참조' 창 열기 528ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "참조 넣기 651ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "넣은 글=각주 1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2589,
+  "n" : 737,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 602,
+      "ms" : 528,
+      "name" : "'각주 참조' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 603,
+      "ms" : 651,
+      "name" : "참조 넣기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 602MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

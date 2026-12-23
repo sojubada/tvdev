@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "HML 저장 56ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "안내: HML 저장은 HML 로 연 문서만 됩니다 — hwpx 나 hwp 로 저장하십시오"
+    },
+    {
+      "ok" : true,
+      "text" : "빈 파일을 남기지 않음"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1144,
+  "n" : 602,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 700,
+      "mb" : 251,
+      "ms" : 56,
+      "name" : "HML 저장"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 251MB · ⚠︎ HML 저장은 HML 로 연 문서만 됩니다 — hwpx 나 hwp 로 저장하십시오 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

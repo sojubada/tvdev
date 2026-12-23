@@ -1,0 +1,50 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'다단' 창 열기 554ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "너비 다른 단 664ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "너비 같게=false"
+    },
+    {
+      "ok" : true,
+      "text" : "단 나누기 177ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤 글 자리 113→322"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2988,
+  "n" : 546,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 240,
+      "ms" : 554,
+      "name" : "'다단' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 240,
+      "ms" : 664,
+      "name" : "너비 다른 단"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 241,
+      "ms" : 177,
+      "name" : "단 나누기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 240MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

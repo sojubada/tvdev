@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "부호 찾기 661ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "찾은 곳=7"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 곳=4"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2920,
+  "n" : 607,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 255,
+      "ms" : 661,
+      "name" : "부호 찾기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2\/8 · HWPX · 255MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

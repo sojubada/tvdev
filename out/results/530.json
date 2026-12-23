@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "표 지우기 664ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "남은 표=0"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌리기 66ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "되돌린 뒤 표=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3326,
+  "n" : 530,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 169,
+      "ms" : 664,
+      "name" : "표 지우기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 169,
+      "ms" : 66,
+      "name" : "되돌리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 169MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

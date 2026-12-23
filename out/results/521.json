@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "시작 번호 적용 669ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "화면의 번호가 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "이어 가기 667ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "다시 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "번호 문단=Number"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6579,
+  "n" : 521,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 66,
+      "ms" : 669,
+      "name" : "시작 번호 적용"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 66,
+      "ms" : 667,
+      "name" : "이어 가기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: lines.hwpx · 쪽 1\/1 · HWPX · 66MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

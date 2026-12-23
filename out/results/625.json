@@ -1,0 +1,60 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'칸 대각선' 창 열기 535ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "대각선 적용 593ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "검은 점 5112→5472"
+    },
+    {
+      "ok" : true,
+      "text" : "'칸 속성' 창 열기 532ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "셀 여백 적용 603ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "글 자리 308→339"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4114,
+  "n" : 625,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 342,
+      "ms" : 535,
+      "name" : "'칸 대각선' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 356,
+      "ms" : 593,
+      "name" : "대각선 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 370,
+      "ms" : 532,
+      "name" : "'칸 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 370,
+      "ms" : 603,
+      "name" : "셀 여백 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 370MB · 칸 B2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

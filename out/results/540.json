@@ -1,0 +1,64 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'용지·여백' 창 열기 547ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "A5 적용 704ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "너비 41952"
+    },
+    {
+      "ok" : true,
+      "text" : "'용지·여백' 창 열기 541ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "가로 적용 717ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "가로=true"
+    },
+    {
+      "ok" : true,
+      "text" : "그린 쪽 793×559"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4094,
+  "n" : 540,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 205,
+      "ms" : 547,
+      "name" : "'용지·여백' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 206,
+      "ms" : 704,
+      "name" : "A5 적용"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 206,
+      "ms" : 541,
+      "name" : "'용지·여백' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 207,
+      "ms" : 717,
+      "name" : "가로 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/2 · HWPX · 206MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "표 번호 넣기 75ms (기준 1000ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "표 번호: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1258,
+  "n" : 714,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 520,
+      "ms" : 75,
+      "name" : "표 번호 넣기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 519MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

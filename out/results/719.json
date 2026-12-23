@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "→ 이동 146ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "옮긴 값 283, 56"
+    },
+    {
+      "ok" : true,
+      "text" : "끌어 옮기기 87ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "자리 4,0→55,34"
+    },
+    {
+      "ok" : true,
+      "text" : "손잡이로 크기 85ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "크기 186×113→232×141"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4877,
+  "n" : 719,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 583,
+      "ms" : 146,
+      "name" : "→ 이동"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 584,
+      "ms" : 87,
+      "name" : "끌어 옮기기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 614,
+      "ms" : 85,
+      "name" : "손잡이로 크기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 584MB · ⚠︎ 사각형 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

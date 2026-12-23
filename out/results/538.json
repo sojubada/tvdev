@@ -1,0 +1,21 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "너비=24000"
+    },
+    {
+      "ok" : false,
+      "text" : "빨간 점 0→0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3953,
+  "n" : 538,
+  "ok" : false,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 189MB · ⚠︎ 그림 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

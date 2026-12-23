@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'머리말' 창 열기 539ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "줄 긋기 653ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "검은 점 39797→42064"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2628,
+  "n" : 647,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 473,
+      "ms" : 539,
+      "name" : "'머리말' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 474,
+      "ms" : 653,
+      "name" : "줄 긋기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 474MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

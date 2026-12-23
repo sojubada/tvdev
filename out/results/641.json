@@ -1,0 +1,54 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'수식 넣기' 창 열기 566ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "미리보기 그림 495×150"
+    },
+    {
+      "ok" : true,
+      "text" : "미리보기 93ms (기준 700ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "수식 넣기 698ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "수식: 화면이 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "수식=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2688,
+  "n" : 641,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 410,
+      "ms" : 566,
+      "name" : "'수식 넣기' 창 열기"
+    },
+    {
+      "limit" : 700,
+      "mb" : 410,
+      "ms" : 93,
+      "name" : "미리보기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 410,
+      "ms" : 698,
+      "name" : "수식 넣기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 410MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

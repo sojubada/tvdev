@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "글을 표로 662ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "표=3줄 3칸"
+    },
+    {
+      "ok" : true,
+      "text" : "표를 글로 668ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "남은 표=0"
+    },
+    {
+      "ok" : true,
+      "text" : "글"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4770,
+  "n" : 710,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 516,
+      "ms" : 662,
+      "name" : "글을 표로"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 517,
+      "ms" : 668,
+      "name" : "표를 글로"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: lines.hwpx · 쪽 1\/1 · HWPX · 516MB · ⚠︎ 표를 글로 바꿨습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

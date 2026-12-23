@@ -1,0 +1,60 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "누름틀=1"
+    },
+    {
+      "ok" : true,
+      "text" : "'책갈피' 창 열기 534ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "책갈피 넣기 746ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "'책갈피' 창 열기 533ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "책갈피로 가기 677ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "간 문단=7"
+    }
+  ],
+  "hold" : "",
+  "ms" : 7470,
+  "n" : 648,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 489,
+      "ms" : 534,
+      "name" : "'책갈피' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 490,
+      "ms" : 746,
+      "name" : "책갈피 넣기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 490,
+      "ms" : 533,
+      "name" : "'책갈피' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 490,
+      "ms" : 677,
+      "name" : "책갈피로 가기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 490MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "캐럿 자리에 넣기 657ms (기준 1500ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "CP949 글"
+    },
+    {
+      "ok" : true,
+      "text" : "새 문서로 열기 2460ms (기준 5000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "둘째 문단=둘째 줄 Hello"
+    },
+    {
+      "ok" : true,
+      "text" : "열린 문서=2"
+    }
+  ],
+  "hold" : "",
+  "ms" : 10275,
+  "n" : 604,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 252,
+      "ms" : 657,
+      "name" : "캐럿 자리에 넣기"
+    },
+    {
+      "limit" : 5000,
+      "mb" : 252,
+      "ms" : 2460,
+      "name" : "새 문서로 열기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: import.hwpx (문서 2개) · 쪽 1\/1 · HWPX · 254MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

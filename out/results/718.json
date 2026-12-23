@@ -1,0 +1,48 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'글상자 속성' 창 열기 555ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "묶음 크기, 배치, 선, 그림자·투명도, 글상자, 바깥 여백, 설명·캡션"
+    },
+    {
+      "ok" : true,
+      "text" : "속성 적용 658ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "선 종류=8"
+    },
+    {
+      "ok" : true,
+      "text" : "안 여백=1417"
+    },
+    {
+      "ok" : true,
+      "text" : "대체 글=설명 글"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3204,
+  "n" : 718,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 552,
+      "ms" : 555,
+      "name" : "'글상자 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 583,
+      "ms" : 658,
+      "name" : "속성 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 553MB · 칸 A1 · ⚠︎ 글상자 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

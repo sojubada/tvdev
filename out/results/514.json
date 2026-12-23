@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "모양 지우기 185ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "굵게=false"
+    },
+    {
+      "ok" : true,
+      "text" : "글자 색=#000000"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1336,
+  "n" : 514,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 70,
+      "ms" : 185,
+      "name" : "모양 지우기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 61MB · ⚠︎ 글자 모양을 바탕으로 되돌렸습니다 · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

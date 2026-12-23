@@ -1,0 +1,50 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'메모' 창 열기 548ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "가람 — 1개 \/ 나래 — 1개 \/ 설정"
+    },
+    {
+      "ok" : true,
+      "text" : "'메모 모양' 창 열기 566ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "메모 모양 667ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "선 색=#C00000"
+    }
+  ],
+  "hold" : "",
+  "ms" : 7249,
+  "n" : 649,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 529,
+      "ms" : 548,
+      "name" : "'메모' 창 열기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 529,
+      "ms" : 566,
+      "name" : "'메모 모양' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 596,
+      "ms" : 667,
+      "name" : "메모 모양"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 529MB · ⚠︎ 메모를 넣었습니다 · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

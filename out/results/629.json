@@ -1,0 +1,84 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'표 계산' 창 열기 552ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "SUM(ABOVE) 580ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "점수 합=60"
+    },
+    {
+      "ok" : true,
+      "text" : "'표 계산' 창 열기 557ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "직접 쓴 식 667ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "곱=30000"
+    },
+    {
+      "ok" : true,
+      "text" : "'표 계산' 창 열기 527ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "블록 평균 591ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄: 평균 20 (숫자 3개)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 7415,
+  "n" : 629,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 372,
+      "ms" : 552,
+      "name" : "'표 계산' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 372,
+      "ms" : 580,
+      "name" : "SUM(ABOVE)"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 372,
+      "ms" : 557,
+      "name" : "'표 계산' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 373,
+      "ms" : 667,
+      "name" : "직접 쓴 식"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 373,
+      "ms" : 527,
+      "name" : "'표 계산' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 373,
+      "ms" : 591,
+      "name" : "블록 평균"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 373MB · 칸 B4 · ⚠︎ 평균 20 (숫자 3개) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

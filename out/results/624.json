@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "칸 너비 같게 56ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "줄 높이 같게 59ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "너비 가짓수=1"
+    },
+    {
+      "ok" : true,
+      "text" : "높이 가짓수=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2112,
+  "n" : 624,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 342,
+      "ms" : 56,
+      "name" : "칸 너비 같게"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 342,
+      "ms" : 59,
+      "name" : "줄 높이 같게"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: calc.hwpx · 쪽 1\/1 · HWPX · 342MB · 칸 C5 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,34 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "hwp 저장·검증 88ms (기준 5000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 저장됨 body (편집).hwp · 12KB · 문단 8 · 글자 505 확인"
+    },
+    {
+      "ok" : true,
+      "text" : "저장본 글"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 수=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1392,
+  "n" : 601,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 5000,
+      "mb" : 250,
+      "ms" : 88,
+      "name" : "hwp 저장·검증"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 250MB · ⚠︎ 저장됨 body (편집).hwp · 12KB · 문단 8 · 글자 505 확인 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "마지막 편집 자리로 50ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "간 문단=5"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2687,
+  "n" : 512,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 51,
+      "ms" : 50,
+      "name" : "마지막 편집 자리로"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2\/8 · HWPX · 51MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

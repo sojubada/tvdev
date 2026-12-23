@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'서식 찾아 바꾸기' 창 열기 546ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "서식 바꾸기 670ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "굵은 글=true"
+    },
+    {
+      "ok" : true,
+      "text" : "다른 글=false"
+    },
+    {
+      "ok" : true,
+      "text" : "· 서식 1곳을 바꿨습니다"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2474,
+  "n" : 606,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 254,
+      "ms" : 546,
+      "name" : "'서식 찾아 바꾸기' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 255,
+      "ms" : 670,
+      "name" : "서식 바꾸기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 254MB · ⚠︎ 서식 1곳을 바꿨습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

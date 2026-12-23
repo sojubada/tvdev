@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "그림=0"
+    },
+    {
+      "ok" : true,
+      "text" : "표가 나옴"
+    },
+    {
+      "ok" : true,
+      "text" : "'수식 목록' 창 열기 537ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "수식으로 가기 607ms (기준 2000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "고른 개체=equation"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5718,
+  "n" : 726,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 532,
+      "ms" : 537,
+      "name" : "'수식 목록' 창 열기"
+    },
+    {
+      "limit" : 2000,
+      "mb" : 532,
+      "ms" : 607,
+      "name" : "수식으로 가기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 532MB · ⚠︎ 수식 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}
