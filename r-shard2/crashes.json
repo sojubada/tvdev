@@ -1,0 +1,2362 @@
+[
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:56:04.1410 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 37438
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:05:01.6976 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 55966
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:43:44.4961 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 13972
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:56:05.2013 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 37457
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:39:03.9380 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 4475
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:54:27.2413 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 33147
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:54:50.4798 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 35089
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:46:34.8351 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 18446
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 15:01:43.8200 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 46391
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __semwait_signal_nocancel",
+   "libsystem_c.dylib: nanosleep$NOCANCEL",
+   "libsystem_c.dylib: usleep$NOCANCEL",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:54:52.4149 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 35119
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:47:21.8980 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 20999
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:03:11.8540 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 52923
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::computeStops(WTF::Vector<WebCore::CSSGradientColorStop, 2ul, WTF::CrashOnOverflow, 16ul, WTF::FastMalloc> const&, WebCore::Style::BuilderState&)",
+   "WebCore: WebCore::CSSRadialGradientValue::createStyleImage(WebCore::Style::BuilderState&) const",
+   "WebCore: WebCore::CSSToStyleMap::mapFillImage(WebCore::CSSPropertyID, WebCore::FillLayer&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::BuilderFunctions::applyValueBackgroundImage(WebCore::CSSPropertyID, WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyNonHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForPseudoElement(WebCore::Element const&, WebCore::Style::PseudoElementRequest const&, WebCore::Style::ResolutionContext const&)",
+   "WebCore: WebCore::Style::TreeResolver::resolvePseudoElement(WebCore::Element&, WebCore::PseudoId, WebCore::Style::ElementUpdate const&)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:38:24.3828 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 3655
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:55:53.5348 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 37031
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:53:26.3797 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 21013
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:03:11.2311 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 52904
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::computeStops(WTF::Vector<WebCore::CSSGradientColorStop, 2ul, WTF::CrashOnOverflow, 16ul, WTF::FastMalloc> const&, WebCore::Style::BuilderState&)",
+   "WebCore: WebCore::CSSRadialGradientValue::createStyleImage(WebCore::Style::BuilderState&) const",
+   "WebCore: WebCore::CSSToStyleMap::mapFillImage(WebCore::CSSPropertyID, WebCore::FillLayer&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::BuilderFunctions::applyValueBackgroundImage(WebCore::CSSPropertyID, WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyNonHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForPseudoElement(WebCore::Element const&, WebCore::Style::PseudoElementRequest const&, WebCore::Style::ResolutionContext const&)",
+   "WebCore: WebCore::Style::TreeResolver::resolvePseudoElement(WebCore::Element&, WebCore::PseudoId, WebCore::Style::ElementUpdate const&)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:55:02.8026 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 35652
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:54:48.2598 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 35086
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:47:19.3021 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 20610
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:45:46.9756 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 18442
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:43:36.8494 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 13734
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:56:45.8653 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 39201
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 15:05:22.1404 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 56538
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:04:54.9320 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 55503
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:55:00.2717 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 35496
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:05:08.8523 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 55990
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:56:42.9191 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 34857
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:45:44.9865 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 14134
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:05:00.8028 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 55959
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:59:18.8753 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 39216
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:45:46.5016 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 18437
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:54:46.4054 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 34862
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:04:57.9671 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 55926
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:47:11.0210 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 19772
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:03:09.8174 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 52899
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::computeStops(WTF::Vector<WebCore::CSSGradientColorStop, 2ul, WTF::CrashOnOverflow, 16ul, WTF::FastMalloc> const&, WebCore::Style::BuilderState&)",
+   "WebCore: WebCore::CSSRadialGradientValue::createStyleImage(WebCore::Style::BuilderState&) const",
+   "WebCore: WebCore::CSSToStyleMap::mapFillImage(WebCore::CSSPropertyID, WebCore::FillLayer&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::BuilderFunctions::applyValueBackgroundImage(WebCore::CSSPropertyID, WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyNonHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForPseudoElement(WebCore::Element const&, WebCore::Style::PseudoElementRequest const&, WebCore::Style::ResolutionContext const&)",
+   "WebCore: WebCore::Style::TreeResolver::resolvePseudoElement(WebCore::Element&, WebCore::PseudoId, WebCore::Style::ElementUpdate const&)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:55:54.7970 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 37040
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:43:30.1542 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 6102
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:03:10.5272 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 52902
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::computeStops(WTF::Vector<WebCore::CSSGradientColorStop, 2ul, WTF::CrashOnOverflow, 16ul, WTF::FastMalloc> const&, WebCore::Style::BuilderState&)",
+   "WebCore: WebCore::CSSRadialGradientValue::createStyleImage(WebCore::Style::BuilderState&) const",
+   "WebCore: WebCore::CSSToStyleMap::mapFillImage(WebCore::CSSPropertyID, WebCore::FillLayer&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::BuilderFunctions::applyValueBackgroundImage(WebCore::CSSPropertyID, WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyNonHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForPseudoElement(WebCore::Element const&, WebCore::Style::PseudoElementRequest const&, WebCore::Style::ResolutionContext const&)",
+   "WebCore: WebCore::Style::TreeResolver::resolvePseudoElement(WebCore::Element&, WebCore::PseudoId, WebCore::Style::ElementUpdate const&)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WebCore::FrameView::updateLayoutAndStyleIfNeededRecursive()",
+   "WebCore: WebCore::Page::updateRendering()",
+   "WebKit: WebKit::RemoteLayerTreeDrawingArea::updateRendering()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 15:05:03.2987 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 55972
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:53:29.3070 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 33041
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:53:32.0512 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 33094
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:55:51.5926 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 35767
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.WebContent",
+  "time": "2026-12-23 14:55:55.6482 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.WebContent",
+   "byPid": 37043
+  },
+  "asi": null,
+  "last": [],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "WebCore: std::__1::__throw_bad_variant_access[abi:v15006]()",
+   "WebCore: WebCore::Style::BuilderCustom::applyValueColor(WebCore::Style::BuilderState&, WebCore::CSSValue&)",
+   "WebCore: WebCore::Style::Builder::applyProperty(WebCore::CSSPropertyID, WebCore::CSSValue&, WebCore::SelectorChecker::LinkMatchMask)",
+   "WebCore: WebCore::Style::Builder::applyHighPriorityProperties()",
+   "WebCore: WebCore::Style::Resolver::applyMatchedProperties(WebCore::Style::Resolver::State&, WebCore::Style::MatchResult const&)",
+   "WebCore: WebCore::Style::Resolver::styleForElement(WebCore::Element const&, WebCore::Style::ResolutionContext const&, WebCore::RuleMatchingBehavior)",
+   "WebCore: WebCore::TextControlPlaceholderElement::resolveCustomStyle(WebCore::Style::ResolutionContext const&, WebCore::RenderStyle const*)",
+   "WebCore: WebCore::Style::TreeResolver::resolveComposedTree()",
+   "WebCore: WebCore::Style::TreeResolver::resolve()",
+   "WebCore: WebCore::Document::resolveStyle(WebCore::Document::ResolveStyleType)",
+   "WebCore: WebCore::Document::updateStyleIfNeeded()",
+   "WebCore: WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call()",
+   "WebCore: WebCore::timerFired(__CFRunLoopTimer*, void*)",
+   "CoreFoundation: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__",
+   "CoreFoundation: __CFRunLoopDoTimer",
+   "CoreFoundation: __CFRunLoopDoTimers",
+   "CoreFoundation: __CFRunLoopRun",
+   "CoreFoundation: CFRunLoopRunSpecific",
+   "Foundation: -[NSRunLoop(NSRunLoop) runMode:beforeDate:]"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:59:19.7080 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 44779
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:54:31.4750 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 34837
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:39:09.2437 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 5667
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ },
+ {
+  "proc": "com.apple.WebKit.GPU",
+  "time": "2026-12-23 14:56:46.8958 +0000",
+  "exc": {
+   "codes": "0x0000000000000000, 0x0000000000000000",
+   "rawCodes": [
+    0,
+    0
+   ],
+   "type": "EXC_CRASH",
+   "signal": "SIGABRT"
+  },
+  "term": {
+   "flags": 0,
+   "code": 6,
+   "namespace": "SIGNAL",
+   "indicator": "Abort trap: 6",
+   "byProc": "com.apple.WebKit.GPU",
+   "byPid": 39213
+  },
+  "asi": null,
+  "last": [
+   "__exceptionPreprocess",
+   "objc_exception_throw",
+   "+[NSObject(NSObject) instanceMethodSignatureForSelector:]",
+   "___forwarding___",
+   "_CF_forwarding_prep_0",
+   "__78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke",
+   "_dispatch_call_block_and_release",
+   "_dispatch_client_callout",
+   "_dispatch_lane_serial_drain",
+   "_dispatch_lane_invoke",
+   "_dispatch_workloop_worker_thread",
+   "_pthread_wqthread",
+   "start_wqthread"
+  ],
+  "frames": [
+   "libsystem_kernel.dylib: __pthread_kill",
+   "libsystem_pthread.dylib: pthread_kill",
+   "libsystem_c.dylib: abort",
+   "libc++abi.dylib: abort_message",
+   "libc++abi.dylib: demangling_terminate_handler()",
+   "libobjc.A.dylib: _objc_terminate()",
+   "libc++abi.dylib: std::__terminate(void (*)())",
+   "libc++abi.dylib: std::terminate()",
+   "libdispatch.dylib: _dispatch_client_callout",
+   "libdispatch.dylib: _dispatch_lane_serial_drain",
+   "libdispatch.dylib: _dispatch_lane_invoke",
+   "libdispatch.dylib: _dispatch_workloop_worker_thread",
+   "libsystem_pthread.dylib: _pthread_wqthread",
+   "libsystem_pthread.dylib: start_wqthread"
+  ]
+ }
+]
