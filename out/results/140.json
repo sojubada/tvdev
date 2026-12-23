@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "떠 있는 표 블록+Delete: '함께 지울까요?'"
+    },
+    {
+      "ok" : true,
+      "text" : "떠 있는 표 블록+Delete 취소: 그대로"
+    }
+  ],
+  "hold" : "",
+  "ms" : 12736,
+  "n" : 140,
+  "ok" : false,
+  "stopped" : "10초 안에 안 됨: 창 '함께 지울까요?' — DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 547MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 547MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

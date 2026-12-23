@@ -1,0 +1,14 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "입력 결과=abc 123 !?"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1834,
+  "n" : 10,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 45MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

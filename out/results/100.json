@@ -1,0 +1,14 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 누름틀 자리 x=139"
+    }
+  ],
+  "hold" : "",
+  "ms" : 11564,
+  "n" : 100,
+  "ok" : false,
+  "stopped" : "10초 안에 안 됨: 창 '성명' — DocumentViewerViewController 상태줄: field.hwpx · 쪽 1\/1 · HWPX · 422MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1\/1 · HWPX · 422MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

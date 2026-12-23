@@ -1,0 +1,38 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "조합 중=가"
+    },
+    {
+      "ok" : true,
+      "text" : "Esc: 조합 취소="
+    },
+    {
+      "ok" : true,
+      "text" : "편집은 그대로"
+    },
+    {
+      "ok" : true,
+      "text" : "블록 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "Esc: 블록만 풀림"
+    },
+    {
+      "ok" : true,
+      "text" : "Esc: 보기로, 문서는 열려 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '[보기]'"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2479,
+  "n" : 134,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 549MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+}

@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "바꾼 글: 기대 배 바나나 배 포도 배, 실제 사과 바나나 사과 포도 사과"
+    },
+    {
+      "ok" : false,
+      "text" : "상태줄 '모두 바꿈 3곳'"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Z 한 번 뒤=사과 바나나 사과 포도 사과"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2691,
+  "n" : 40,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 272MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

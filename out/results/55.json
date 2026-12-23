@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "오려두기 켜짐"
+    },
+    {
+      "ok" : true,
+      "text" : "복사 켜짐"
+    },
+    {
+      "ok" : false,
+      "text" : "복사됨"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2570,
+  "n" : 55,
+  "ok" : false,
+  "stopped" : "리본 '오려두기' 단추가 꺼져 있음",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 290MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "고른 글: 기대 사과, 실제 "
+    },
+    {
+      "ok" : false,
+      "text" : "찾은 자리: 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: []), 실제 RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : false,
+      "text" : "상태줄 '찾음 · 모두 3곳'"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2113,
+  "n" : 37,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 271MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,38 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Alt+←=3"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+→=4"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+↑=1"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+↓=4"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Enter 뒤 칸 수=12"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Backspace 뒤 칸 수=9"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+Insert 메뉴: 위에 줄 추가, 아래에 줄 추가, 왼쪽에 칸 추가, 오른쪽에 칸 추가, 취소"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2459,
+  "n" : 131,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "창 '줄·칸 추가하기'"
+}

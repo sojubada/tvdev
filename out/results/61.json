@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "보고 창에 'NAS 실패'"
+    },
+    {
+      "ok" : true,
+      "text" : "NAS 끊김: 상태줄 'NAS 올리기 실패'"
+    },
+    {
+      "ok" : true,
+      "text" : "다시 저장하면 정상"
+    },
+    {
+      "ok" : true,
+      "text" : "앱 안 폴더에 못 쓰면 상태줄 '저장 실패'"
+    },
+    {
+      "ok" : true,
+      "text" : "쓸 수 있게 되면 정상 저장"
+    }
+  ],
+  "hold" : "",
+  "ms" : 8521,
+  "n" : 61,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 302MB · ⚠︎ 저장됨 body (편집).hwpx · 8KB · 21ms · NAS 올림 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

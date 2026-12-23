@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "↓ 로 지나간 자리: 칸0 → 칸3 → 칸6"
+    },
+    {
+      "ok" : true,
+      "text" : "↑ 로 다시 표 안으로"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2182,
+  "n" : 123,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 507MB · 칸 A2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

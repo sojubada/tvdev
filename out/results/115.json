@@ -1,0 +1,11 @@
+{
+  "checks" : [
+
+  ],
+  "hold" : "",
+  "ms" : 13663,
+  "n" : 115,
+  "ok" : false,
+  "stopped" : "10초 안에 안 됨: 창 '내보내기' — DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1\/8 · HWPX · 493MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1\/8 · HWPX · 493MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

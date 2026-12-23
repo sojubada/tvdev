@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+] 뒤=1100"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 '글자 크기 11pt'"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+[ 뒤=1000"
+    }
+  ],
+  "hold" : "",
+  "ms" : 12411,
+  "n" : 33,
+  "ok" : false,
+  "stopped" : "10초 안에 안 됨: 창 '글자 크기' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 259MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 259MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

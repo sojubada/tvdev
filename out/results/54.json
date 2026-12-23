@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "누르고 있으면 이동(6칸)"
+    },
+    {
+      "ok" : true,
+      "text" : "Shift 를 누르면 선택이 늘어남(10자)"
+    },
+    {
+      "ok" : true,
+      "text" : "Shift 를 떼면 선택이 풀리고 이동만"
+    },
+    {
+      "ok" : true,
+      "text" : "계속 이동 중"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3132,
+  "n" : 54,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 289MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

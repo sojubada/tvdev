@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "취소선 켬: 기대 true, 실제 false"
+    },
+    {
+      "ok" : true,
+      "text" : "안 고른 글은 그대로"
+    },
+    {
+      "ok" : false,
+      "text" : "그림이 바뀜(어두운 점 39574→39574)"
+    },
+    {
+      "ok" : true,
+      "text" : "한 번 더 누르면 풀림=false"
+    },
+    {
+      "ok" : true,
+      "text" : "그림도 원래대로=39574"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2603,
+  "n" : 32,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 250MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

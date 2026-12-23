@@ -1,0 +1,38 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "① 왼쪽 Ctrl 기록"
+    },
+    {
+      "ok" : true,
+      "text" : "② 오른쪽 Ctrl 기록"
+    },
+    {
+      "ok" : true,
+      "text" : "③ 복사 단축키 기록"
+    },
+    {
+      "ok" : true,
+      "text" : "④ 한\/영 기록"
+    },
+    {
+      "ok" : true,
+      "text" : "끝 요약"
+    },
+    {
+      "ok" : true,
+      "text" : "Return 뒤 첫 화면"
+    },
+    {
+      "ok" : true,
+      "text" : "설정 저장됨"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1943,
+  "n" : 1,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "RootViewController"
+}

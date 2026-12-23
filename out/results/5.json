@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "조합 중 글=한"
+    },
+    {
+      "ok" : true,
+      "text" : "조합 중"
+    },
+    {
+      "ok" : true,
+      "text" : "입력 결과=한글"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1691,
+  "n" : 5,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 31MB · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+}

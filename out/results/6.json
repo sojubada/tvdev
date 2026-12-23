@@ -1,0 +1,14 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "입력 결과=가나"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1504,
+  "n" : 6,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 35MB · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "상태줄 안내: 편집 불가(표 안의 표는 아직 안 됨) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+      "ok" : true,
+      "text" : "글이 안 바뀜=겉 문단\n\n바깥 칸\t안쪽 표 앞 \n아래\t끝\n뒤 문단\n"
+    },
+    {
+      "ok" : true,
+      "text" : "· 일반 표 칸은 이제 편집됨(62번)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1191,
+  "n" : 27,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: nested.hwpx · 쪽 1\/1 · HWPX · 77MB · ⚠︎ 편집 불가(표 안의 표는 아직 안 됨) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

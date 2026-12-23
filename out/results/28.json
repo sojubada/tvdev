@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 시뮬레이터, 178쪽 문서"
+    },
+    {
+      "ok" : true,
+      "text" : "키 18번: 누름→화면 갱신 중앙값 449ms, 최대 808ms"
+    },
+    {
+      "ok" : true,
+      "text" : "입력된 글 확인"
+    }
+  ],
+  "hold" : "속도는 실기기에서 판단",
+  "ms" : 10280,
+  "n" : 28,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: big.hwp · 쪽 1\/182 · HWP5 · 314MB · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+}

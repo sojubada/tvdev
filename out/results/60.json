@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "긴 문단 선택"
+    },
+    {
+      "ok" : true,
+      "text" : "글자 크기=1500"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 수 2→3"
+    },
+    {
+      "ok" : true,
+      "text" : "줄 73개, 겹친 줄 0개"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2375,
+  "n" : 60,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: longp.hwpx · 쪽 3\/3 · HWPX · 314MB · ⚠︎ 글자 크기 15pt · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

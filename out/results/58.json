@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "캐럿 없음"
+    },
+    {
+      "ok" : false,
+      "text" : "고른 글: 기대 사과, 실제 "
+    },
+    {
+      "ok" : false,
+      "text" : "첫 번째 자리: 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: []), 실제 없음"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2224,
+  "n" : 58,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 294MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+}

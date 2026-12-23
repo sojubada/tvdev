@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Backspace 뒤=가다 ABC abc 123"
+    },
+    {
+      "ok" : true,
+      "text" : "Delete 뒤=가 ABC abc 123"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1342,
+  "n" : 12,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 50MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

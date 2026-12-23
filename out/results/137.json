@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "상태줄이 화면 맨 아래(1052~1074 \/ 1080)"
+    },
+    {
+      "ok" : true,
+      "text" : "상태줄 줄 수=1"
+    },
+    {
+      "ok" : true,
+      "text" : "· 본문 10pt 글의 줄 높이 23px(1080 기준)"
+    }
+  ],
+  "hold" : "3m 거리에서 읽히는지는 실제 TV 에서 봐야 함",
+  "ms" : 1228,
+  "n" : 137,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 538MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

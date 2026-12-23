@@ -1,0 +1,14 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "차례: 2:0 → 2:0 → 2:0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2566,
+  "n" : 57,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 293MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,66 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "리본 번호: 기대 Number, 실제 None"
+    },
+    {
+      "ok" : false,
+      "text" : "번호가 그려짐"
+    },
+    {
+      "ok" : false,
+      "text" : "왼쪽 정렬: 기대 left, 실제 justify"
+    },
+    {
+      "ok" : false,
+      "text" : "가운데 정렬: 기대 center, 실제 justify"
+    },
+    {
+      "ok" : false,
+      "text" : "오른쪽 정렬: 기대 right, 실제 justify"
+    },
+    {
+      "ok" : true,
+      "text" : "양쪽 정렬=justify"
+    },
+    {
+      "ok" : false,
+      "text" : "줄 간격…: 기대 200, 실제 160"
+    },
+    {
+      "ok" : false,
+      "text" : "왼쪽 여백 늘리기\/왼쪽 여백 줄이기: 0.0→0.0→0.0"
+    },
+    {
+      "ok" : false,
+      "text" : "첫 줄 들여쓰기\/첫 줄 내어쓰기: 0.0→0.0→0.0"
+    },
+    {
+      "ok" : false,
+      "text" : "문단 위 간격 +5pt\/문단 위 간격 −5pt: 0.0→0.0→0.0"
+    },
+    {
+      "ok" : false,
+      "text" : "문단 아래 간격 +5pt\/문단 아래 간격 −5pt: 0.0→0.0→0.0"
+    },
+    {
+      "ok" : true,
+      "text" : "첫 줄 모양 없애기=0.0"
+    },
+    {
+      "ok" : false,
+      "text" : "글머리표: 기대 Bullet, 실제 None"
+    },
+    {
+      "ok" : false,
+      "text" : "문단 번호: 기대 Number, 실제 None"
+    }
+  ],
+  "hold" : "",
+  "ms" : 74982,
+  "n" : 94,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 407MB · ⚠︎ 문단 번호 켜기\/끄기 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

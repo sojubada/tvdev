@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "Ctrl+Z 뒤: 기대 사과, 실제 사과ab"
+    },
+    {
+      "ok" : true,
+      "text" : "캐럿 칸=1"
+    },
+    {
+      "ok" : false,
+      "text" : "이어서 입력: 기대 사과xy, 실제 사과abxy"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1490,
+  "n" : 144,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 546MB · 칸 B1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

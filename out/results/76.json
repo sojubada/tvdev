@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "끌지 않으면 안내"
+    },
+    {
+      "ok" : false,
+      "text" : "칸 수: 기대 8, 실제 9"
+    },
+    {
+      "ok" : false,
+      "text" : "상태줄 '칸 합침'"
+    },
+    {
+      "ok" : true,
+      "text" : "합친 칸 글: 하나 둘 셋"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2587,
+  "n" : 76,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 325MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

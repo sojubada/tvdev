@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 조합 중 Esc 뒤 글: '', 캐럿 있음"
+    },
+    {
+      "ok" : true,
+      "text" : "· Esc 한 번 더 누르면 편집이 끝남"
+    },
+    {
+      "ok" : true,
+      "text" : "편집이 끝난 뒤 캐럿이 다시 생기지 않음"
+    },
+    {
+      "ok" : true,
+      "text" : "글이 더 바뀌지 않음="
+    }
+  ],
+  "hold" : "",
+  "ms" : 2354,
+  "n" : 51,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 284MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+}

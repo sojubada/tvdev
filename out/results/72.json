@@ -1,0 +1,11 @@
+{
+  "checks" : [
+
+  ],
+  "hold" : "",
+  "ms" : 11554,
+  "n" : 72,
+  "ok" : false,
+  "stopped" : "10초 안에 안 됨: 창 '표 만들기' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 317MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 317MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

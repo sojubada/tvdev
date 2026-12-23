@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+] 뒤 크기=1100"
+    },
+    {
+      "ok" : false,
+      "text" : "글자 색: 기대 #C00000, 실제 #000000"
+    },
+    {
+      "ok" : false,
+      "text" : "빨간 점 0→0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4511,
+  "n" : 88,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 362MB · 칸 A1 · ⚠︎ 글자 크기 11pt · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

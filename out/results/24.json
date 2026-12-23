@@ -1,0 +1,14 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "오른쪽 클릭으로 굵게: 기대 true, 실제 false"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2816,
+  "n" : 24,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "창 '편집'"
+}

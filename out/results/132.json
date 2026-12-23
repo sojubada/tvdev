@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "Tab 뒤 문단: 기대 \t, 실제  "
+    },
+    {
+      "ok" : true,
+      "text" : "탭 간격 113→166"
+    },
+    {
+      "ok" : false,
+      "text" : "Shift+Enter 뒤 문단: 기대 \tab\ncd, 실제  ab cd"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 수 그대로=8"
+    },
+    {
+      "ok" : true,
+      "text" : "뒤 글이 다음 줄에 있음 y 196→218"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1903,
+  "n" : 132,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 530MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

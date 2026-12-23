@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "다른 칸에 붙임=하나"
+    },
+    {
+      "ok" : true,
+      "text" : "본문에 붙임=하나본문 끝"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1962,
+  "n" : 84,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 327MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

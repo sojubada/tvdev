@@ -1,0 +1,11 @@
+{
+  "checks" : [
+
+  ],
+  "hold" : "",
+  "ms" : 11983,
+  "n" : 97,
+  "ok" : false,
+  "stopped" : "10초 안에 안 됨: 창 '글꼴' — DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 428MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 428MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "리본 왼쪽: 기대 left, 실제 justify"
+    },
+    {
+      "ok" : false,
+      "text" : "리본 가운데: 기대 center, 실제 justify"
+    },
+    {
+      "ok" : false,
+      "text" : "리본 오른쪽: 기대 right, 실제 justify"
+    },
+    {
+      "ok" : false,
+      "text" : "글 자리도 왼쪽<가운데<오른쪽"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2648,
+  "n" : 89,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 362MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

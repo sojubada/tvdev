@@ -1,0 +1,42 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+Backspace=사과 사과 포도 사과"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Backspace 뒤 Ctrl+Z 한 번에 되돌아옴"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+T=사과 사과 포도 사과"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+T 뒤 Ctrl+Z 한 번에 되돌아옴"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Y: 그 줄이 지워짐"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+Y 뒤 Ctrl+Z 한 번에 되돌아옴"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+Y=사과 바나나 "
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+Y 뒤 Ctrl+Z 한 번에 되돌아옴"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2662,
+  "n" : 126,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 516MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,42 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "문단 0 머리: 기대 Bullet, 실제 None"
+    },
+    {
+      "ok" : false,
+      "text" : "문단 1 머리: 기대 Bullet, 실제 None"
+    },
+    {
+      "ok" : false,
+      "text" : "문단 2 머리: 기대 Bullet, 실제 None"
+    },
+    {
+      "ok" : false,
+      "text" : "글머리표가 그려짐(39574→39574)"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 0 머리 없앰=None"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 1 머리 없앰=None"
+    },
+    {
+      "ok" : true,
+      "text" : "문단 2 머리 없앰=None"
+    },
+    {
+      "ok" : true,
+      "text" : "그림도 원래대로=39574"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2568,
+  "n" : 93,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 379MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

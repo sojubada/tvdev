@@ -1,0 +1,46 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "Ctrl+→(다음 낱말)=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 3, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+→ 한 번 더=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 7, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+←=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 3, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+↓(다음 문단)=RhwpTextPosition(section: 0, paragraph: 2, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+↑(앞 문단)=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+End=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 15, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Alt+Home=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+PgDn(문서 끝)=RhwpTextPosition(section: 0, paragraph: 7, scalarOffset: 6, cellPath: [])"
+    },
+    {
+      "ok" : true,
+      "text" : "Ctrl+PgUp(문서 처음)=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1530,
+  "n" : 125,
+  "ok" : true,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 510MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

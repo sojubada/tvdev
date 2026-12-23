@@ -1,0 +1,3417 @@
+{
+ "device": "Apple TV 4K (3rd generation)",
+ "tvos": "16.4",
+ "note": [
+  "끝까지 돌았음"
+ ],
+ "minutes": 15.0,
+ "rows": [
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "① 왼쪽 Ctrl 기록"
+    },
+    {
+     "ok": true,
+     "text": "② 오른쪽 Ctrl 기록"
+    },
+    {
+     "ok": true,
+     "text": "③ 복사 단축키 기록"
+    },
+    {
+     "ok": true,
+     "text": "④ 한/영 기록"
+    },
+    {
+     "ok": true,
+     "text": "끝 요약"
+    },
+    {
+     "ok": true,
+     "text": "Return 뒤 첫 화면"
+    },
+    {
+     "ok": true,
+     "text": "설정 저장됨"
+    }
+   ],
+   "hold": "",
+   "ms": 1943,
+   "n": 1,
+   "ok": true,
+   "stopped": "",
+   "where": "RootViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "처음 클릭에 안내 창이 뜸"
+    },
+    {
+     "ok": true,
+     "text": "두 번째 클릭에는 안 뜸"
+    },
+    {
+     "ok": true,
+     "text": "다시 열어 클릭해도 안 뜸"
+    }
+   ],
+   "hold": "",
+   "ms": 4503,
+   "n": 2,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 25MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "control 설정, 다른 수식키+Z 뒤 글=x"
+    },
+    {
+     "ok": true,
+     "text": "control+Z 뒤 글="
+    },
+    {
+     "ok": true,
+     "text": "command 설정, 다른 수식키+Z 뒤 글=x"
+    },
+    {
+     "ok": true,
+     "text": "command+Z 뒤 글="
+    }
+   ],
+   "hold": "",
+   "ms": 2032,
+   "n": 3,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 29MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "클릭 전 캐럿 없음"
+    },
+    {
+     "ok": true,
+     "text": "클릭으로 캐럿 생김"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 자리=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 4, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 [편집 한/영]"
+    },
+    {
+     "ok": true,
+     "text": "캐럿이 깜박임"
+    }
+   ],
+   "hold": "",
+   "ms": 2762,
+   "n": 4,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 30MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "조합 중 글=한"
+    },
+    {
+     "ok": true,
+     "text": "조합 중"
+    },
+    {
+     "ok": true,
+     "text": "입력 결과=한글"
+    }
+   ],
+   "hold": "",
+   "ms": 1691,
+   "n": 5,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 31MB · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "입력 결과=가나"
+    }
+   ],
+   "hold": "",
+   "ms": 1504,
+   "n": 6,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 35MB · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "입력 결과=닭"
+    }
+   ],
+   "hold": "",
+   "ms": 1458,
+   "n": 7,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 36MB · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "조합 글=각"
+    },
+    {
+     "ok": true,
+     "text": "Backspace 뒤=가"
+    },
+    {
+     "ok": true,
+     "text": "Backspace 뒤=ㄱ"
+    },
+    {
+     "ok": true,
+     "text": "Backspace 뒤="
+    }
+   ],
+   "hold": "",
+   "ms": 1878,
+   "n": 8,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 41MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "처음 [편집 한]"
+    },
+    {
+     "ok": true,
+     "text": "한/영 키(LANG1) → 영"
+    },
+    {
+     "ok": true,
+     "text": "오른쪽 Alt 홀로 → 한"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Space → 영"
+    },
+    {
+     "ok": true,
+     "text": "Caps Lock(설정 전 기본값) → 한"
+    }
+   ],
+   "hold": "",
+   "ms": 1371,
+   "n": 9,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 42MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "입력 결과=abc 123 !?"
+    }
+   ],
+   "hold": "",
+   "ms": 1834,
+   "n": 10,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 45MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "조합 중"
+    },
+    {
+     "ok": true,
+     "text": "입력 결과=가 "
+    },
+    {
+     "ok": true,
+     "text": "조합이 굳음"
+    }
+   ],
+   "hold": "",
+   "ms": 1641,
+   "n": 11,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 47MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Backspace 뒤=가다 ABC abc 123"
+    },
+    {
+     "ok": true,
+     "text": "Delete 뒤=가 ABC abc 123"
+    }
+   ],
+   "hold": "",
+   "ms": 1342,
+   "n": 12,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 50MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "문단 수=9"
+    },
+    {
+     "ok": true,
+     "text": "앞 문단=가나다"
+    },
+    {
+     "ok": true,
+     "text": "뒤 문단= ABC abc 123"
+    },
+    {
+     "ok": true,
+     "text": "캐럿=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    }
+   ],
+   "hold": "",
+   "ms": 1221,
+   "n": 13,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 52MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "0.3초에 지운 글자=1"
+    },
+    {
+     "ok": true,
+     "text": "1.3초에 지운 글자 19"
+    },
+    {
+     "ok": true,
+     "text": "뗀 뒤 글자 수=421"
+    },
+    {
+     "ok": true,
+     "text": "→ 1.3초에 19칸 이동"
+    }
+   ],
+   "hold": "",
+   "ms": 4402,
+   "n": 14,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 61MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "←=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 4, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "→ 두 번=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 6, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Home=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "End=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 15, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "↑ 문단=0"
+    },
+    {
+     "ok": true,
+     "text": "↓ 두 번 문단=2"
+    }
+   ],
+   "hold": "",
+   "ms": 1526,
+   "n": 15,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 61MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Shift+→ 세 번 고른 글=가나다"
+    },
+    {
+     "ok": true,
+     "text": "선택 표시 있음"
+    },
+    {
+     "ok": true,
+     "text": "Shift+↓ 뒤 끝 문단=1"
+    },
+    {
+     "ok": true,
+     "text": "두 줄에 선택 표시"
+    }
+   ],
+   "hold": "",
+   "ms": 1364,
+   "n": 16,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 76MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "끌어서 고른 글=사과 바나나"
+    },
+    {
+     "ok": true,
+     "text": "선택 표시 있음"
+    }
+   ],
+   "hold": "",
+   "ms": 1518,
+   "n": 17,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 82MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "처음부터 끝까지 선택(509자)"
+    }
+   ],
+   "hold": "",
+   "ms": 1143,
+   "n": 18,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 62MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+Z 한 번=한"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Z 두 번="
+    }
+   ],
+   "hold": "",
+   "ms": 1842,
+   "n": 19,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 64MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+Z 로 취소됨('a')"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Shift+Z 뒤=ab"
+    }
+   ],
+   "hold": "",
+   "ms": 1695,
+   "n": 20,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 67MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "붙인 문단=가나다다음 문단입니다 검사용"
+    }
+   ],
+   "hold": "",
+   "ms": 1840,
+   "n": 21,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 68MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "오려둔 뒤= ABC abc 123"
+    },
+    {
+     "ok": true,
+     "text": "붙인 뒤=가나다 ABC abc 123"
+    }
+   ],
+   "hold": "",
+   "ms": 1811,
+   "n": 22,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 77MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "메뉴에 '되돌리기'"
+    },
+    {
+     "ok": true,
+     "text": "메뉴에 '복사'"
+    },
+    {
+     "ok": true,
+     "text": "메뉴에 '굵게'"
+    },
+    {
+     "ok": true,
+     "text": "메뉴에 '찾기·바꾸기'"
+    },
+    {
+     "ok": true,
+     "text": "메뉴에 '저장 (사본'"
+    },
+    {
+     "ok": false,
+     "text": "메뉴 굵게 실행: 기대 true, 실제 false"
+    },
+    {
+     "ok": false,
+     "text": "메뉴 모두 선택 실행"
+    }
+   ],
+   "hold": "",
+   "ms": 4170,
+   "n": 23,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 80MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "오른쪽 클릭으로 굵게: 기대 true, 실제 false"
+    }
+   ],
+   "hold": "",
+   "ms": 2816,
+   "n": 24,
+   "ok": false,
+   "stopped": "",
+   "where": "창 '편집'"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "첫 Esc: 캐럿만 사라지고 문서는 열려 있음"
+    },
+    {
+     "ok": true,
+     "text": "두 번째 Esc: 문서 닫힘"
+    }
+   ],
+   "hold": "",
+   "ms": 2381,
+   "n": 25,
+   "ok": true,
+   "stopped": "",
+   "where": "RootViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "처음 쪽 수=1"
+    },
+    {
+     "ok": true,
+     "text": "쪽 수 2"
+    },
+    {
+     "ok": true,
+     "text": "보이는 쪽=2"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 쪽=2"
+    },
+    {
+     "ok": true,
+     "text": "다음 쪽에서 이어 입력"
+    }
+   ],
+   "hold": "",
+   "ms": 1376,
+   "n": 26,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 2/2 · HWPX · 76MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "상태줄 안내: 편집 불가(표 안의 표는 아직 안 됨) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+     "ok": true,
+     "text": "글이 안 바뀜=겉 문단\n\n바깥 칸\t안쪽 표 앞 \n아래\t끝\n뒤 문단\n"
+    },
+    {
+     "ok": true,
+     "text": "· 일반 표 칸은 이제 편집됨(62번)"
+    }
+   ],
+   "hold": "",
+   "ms": 1191,
+   "n": 27,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: nested.hwpx · 쪽 1/1 · HWPX · 77MB · ⚠︎ 편집 불가(표 안의 표는 아직 안 됨) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 시뮬레이터, 178쪽 문서"
+    },
+    {
+     "ok": true,
+     "text": "키 18번: 누름→화면 갱신 중앙값 449ms, 최대 808ms"
+    },
+    {
+     "ok": true,
+     "text": "입력된 글 확인"
+    }
+   ],
+   "hold": "속도는 실기기에서 판단",
+   "ms": 10280,
+   "n": 28,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: big.hwp · 쪽 1/182 · HWP5 · 314MB · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "굵게 켬=true"
+    },
+    {
+     "ok": true,
+     "text": "안 고른 글은 그대로"
+    },
+    {
+     "ok": true,
+     "text": "그림이 바뀜(어두운 점 39574→39709)"
+    },
+    {
+     "ok": true,
+     "text": "한 번 더 누르면 풀림=false"
+    },
+    {
+     "ok": true,
+     "text": "그림도 원래대로=39574"
+    }
+   ],
+   "hold": "",
+   "ms": 1967,
+   "n": 29,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 152MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "기울임 켬=true"
+    },
+    {
+     "ok": true,
+     "text": "안 고른 글은 그대로"
+    },
+    {
+     "ok": false,
+     "text": "그림이 바뀜(어두운 점 39574→39574)"
+    },
+    {
+     "ok": true,
+     "text": "한 번 더 누르면 풀림=false"
+    },
+    {
+     "ok": true,
+     "text": "그림도 원래대로=39574"
+    }
+   ],
+   "hold": "",
+   "ms": 1864,
+   "n": 30,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 194MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "밑줄 켬=true"
+    },
+    {
+     "ok": true,
+     "text": "안 고른 글은 그대로"
+    },
+    {
+     "ok": true,
+     "text": "그림이 바뀜(어두운 점 39574→39729)"
+    },
+    {
+     "ok": true,
+     "text": "한 번 더 누르면 풀림=false"
+    },
+    {
+     "ok": true,
+     "text": "그림도 원래대로=39574"
+    }
+   ],
+   "hold": "",
+   "ms": 1909,
+   "n": 31,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 236MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "취소선 켬: 기대 true, 실제 false"
+    },
+    {
+     "ok": true,
+     "text": "안 고른 글은 그대로"
+    },
+    {
+     "ok": false,
+     "text": "그림이 바뀜(어두운 점 39574→39574)"
+    },
+    {
+     "ok": true,
+     "text": "한 번 더 누르면 풀림=false"
+    },
+    {
+     "ok": true,
+     "text": "그림도 원래대로=39574"
+    }
+   ],
+   "hold": "",
+   "ms": 2603,
+   "n": 32,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 250MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+] 뒤=1100"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 '글자 크기 11pt'"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+[ 뒤=1000"
+    }
+   ],
+   "hold": "",
+   "ms": 12411,
+   "n": 33,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '글자 크기' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 259MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 259MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 12056,
+   "n": 34,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '글자 색' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 273MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 273MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+Shift+L=left"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Shift+C=center"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Shift+R=right"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Shift+J=justify"
+    },
+    {
+     "ok": true,
+     "text": "줄 처음 자리 왼쪽<가운데<오른쪽"
+    },
+    {
+     "ok": false,
+     "text": "리본 가운데: 기대 center, 실제 justify"
+    }
+   ],
+   "hold": "",
+   "ms": 2246,
+   "n": 35,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 268MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "굵게=true"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Z 뒤 굵게=false"
+    }
+   ],
+   "hold": "",
+   "ms": 1779,
+   "n": 36,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 283MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "고른 글: 기대 사과, 실제 "
+    },
+    {
+     "ok": false,
+     "text": "찾은 자리: 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: []), 실제 RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": false,
+     "text": "상태줄 '찾음 · 모두 3곳'"
+    }
+   ],
+   "hold": "",
+   "ms": 2113,
+   "n": 37,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 271MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "Ctrl+L: 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 7, cellPath: []), 실제 RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": false,
+     "text": "Ctrl+L 한 번 더: 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 13, cellPath: []), 실제 RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": false,
+     "text": "Ctrl+Q, L(거꾸로): 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 7, cellPath: []), 실제 RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    }
+   ],
+   "hold": "",
+   "ms": 2629,
+   "n": 38,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 271MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "첫 번째: 아직 그대로=사과 바나나 사과 포도 사과"
+    },
+    {
+     "ok": false,
+     "text": "첫 번째: 찾음: 기대 사과, 실제 "
+    },
+    {
+     "ok": false,
+     "text": "상태줄 '찾음'"
+    },
+    {
+     "ok": false,
+     "text": "두 번째: 바꿈: 기대 배 바나나 사과 포도 사과, 실제 사과 바나나 사과 포도 사과"
+    },
+    {
+     "ok": true,
+     "text": "두 번째: 다음 것을 찾음=사과"
+    }
+   ],
+   "hold": "",
+   "ms": 3828,
+   "n": 39,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 271MB · ⚠︎ 찾음 · 다시 누르면 바꿈 · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "바꾼 글: 기대 배 바나나 배 포도 배, 실제 사과 바나나 사과 포도 사과"
+    },
+    {
+     "ok": false,
+     "text": "상태줄 '모두 바꿈 3곳'"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Z 한 번 뒤=사과 바나나 사과 포도 사과"
+    }
+   ],
+   "hold": "",
+   "ms": 2691,
+   "n": 40,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 272MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "상태줄 '저장됨 body (편집).hwpx · KB · ms'"
+    },
+    {
+     "ok": true,
+     "text": "저장본에 고친 글이 있음"
+    },
+    {
+     "ok": true,
+     "text": "원본 바이트=8915 bytes"
+    }
+   ],
+   "hold": "",
+   "ms": 33748,
+   "n": 41,
+   "ok": false,
+   "stopped": "30초 안에 안 됨: 창 '저장 검증 보고' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 273MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 273MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "상태줄 'NAS 올림'"
+    },
+    {
+     "ok": true,
+     "text": "NAS 폴더: body (편집).hwpx, body.hwpx"
+    },
+    {
+     "ok": true,
+     "text": "NAS 에 올라간 파일에 고친 글이 있음"
+    },
+    {
+     "ok": true,
+     "text": "· 시험용 WebDAV 서버 사용"
+    }
+   ],
+   "hold": "",
+   "ms": 5217,
+   "n": 42,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 275MB · ⚠︎ 저장됨 body (편집).hwpx · 8KB · 7ms · NAS 올림 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "다시 연 문서의 고친 글=reopen"
+    }
+   ],
+   "hold": "",
+   "ms": 4114,
+   "n": 43,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body (편집).hwpx · 쪽 1/1 · HWPX · 278MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "저장본 구조 정상(항목 12개, mimetype 첫 항목·무압축)"
+    },
+    {
+     "ok": true,
+     "text": "· 앱에서 다시 열림"
+    }
+   ],
+   "hold": "PC 한글에서 열어 봐야 함",
+   "ms": 2295,
+   "n": 44,
+   "ok": true,
+   "stopped": "",
+   "where": "창 '저장 검증 보고'"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "고친 글이 들어감"
+    },
+    {
+     "ok": true,
+     "text": "저장본에는 고친 글이 있음"
+    },
+    {
+     "ok": true,
+     "text": "원본 .hwp 바이트=18432 bytes"
+    },
+    {
+     "ok": true,
+     "text": "다시 연 원본의 글=\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    }
+   ],
+   "hold": "",
+   "ms": 2874,
+   "n": 45,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: form.hwp · 쪽 1/1 · HWP5 · 280MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "① 안내"
+    },
+    {
+     "ok": true,
+     "text": "키를 누르자 바로 ②로"
+    },
+    {
+     "ok": true,
+     "text": "다른 키도 바로 기록됨: 오른쪽 Ctrl 자리 = 키20 (Ctrl 아님)"
+    }
+   ],
+   "hold": "",
+   "ms": 954,
+   "n": 46,
+   "ok": true,
+   "stopped": "",
+   "where": "KeyboardSetupViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "건너뛴 단축키 = 둘 다"
+    },
+    {
+     "ok": true,
+     "text": "한자 기록"
+    },
+    {
+     "ok": true,
+     "text": "끝에서 Esc: 처음부터, 앞 기록 지워짐"
+    },
+    {
+     "ok": true,
+     "text": "앞에서 넣은 한자·오른쪽 Ctrl 이 남지 않음"
+    },
+    {
+     "ok": true,
+     "text": "저장된 단축키=either"
+    }
+   ],
+   "hold": "",
+   "ms": 1454,
+   "n": 47,
+   "ok": true,
+   "stopped": "",
+   "where": "RootViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+Space 로 한/영 바뀜"
+    },
+    {
+     "ok": true,
+     "text": "글은 안 들어감="
+    }
+   ],
+   "hold": "",
+   "ms": 995,
+   "n": 48,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 280MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "⌘A·⌘C 뒤 글=가나다 ABC abc 123\n사과 바나나 사과 포도 사과\n가가가\n\n동해 물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려 강산 대한 사람 대한으로 길이 보전하세 남산 위에 저 소나무 철갑을 두른 듯 바람 서리 불변함은 우리 기상일세 동해 물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려 강산 대한 사람 대한으로 길이 보전하세 남산 위에 저 소나무 철갑을 두른 듯 바람 서리 불변함은 우리 기상일세 동해 물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려 강산 대한 사람 대한으로 길이 보전하세 남산 위에 저 소나무 철갑을 두른 듯 바람 서리 불변함은 우리 기상일세 동해 물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려 강산 대한 사람 대한으로 길이 보전하세 남산 위에 저 소나무 철갑을 두른 듯 바람 서리 불변함은 우리 기상일세 \n다음 문단입니다 검사용\n굵고 빨간 가운데 글\n마지막 문단\n"
+    }
+   ],
+   "hold": "",
+   "ms": 1224,
+   "n": 49,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 280MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "한 글자 덮어씀=ㄱ 바나나 사과 포도 사과"
+    },
+    {
+     "ok": true,
+     "text": "자모를 다 지운 뒤= 바나나 사과 포도 사과"
+    }
+   ],
+   "hold": "",
+   "ms": 1971,
+   "n": 50,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 288MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 조합 중 Esc 뒤 글: '', 캐럿 있음"
+    },
+    {
+     "ok": true,
+     "text": "· Esc 한 번 더 누르면 편집이 끝남"
+    },
+    {
+     "ok": true,
+     "text": "편집이 끝난 뒤 캐럿이 다시 생기지 않음"
+    },
+    {
+     "ok": true,
+     "text": "글이 더 바뀌지 않음="
+    }
+   ],
+   "hold": "",
+   "ms": 2354,
+   "n": 51,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 284MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "조합 중이던 글이 굳음=가"
+    },
+    {
+     "ok": true,
+     "text": "문서가 닫힘"
+    },
+    {
+     "ok": true,
+     "text": "Esc 로도 닫힘"
+    },
+    {
+     "ok": true,
+     "text": "로그에 닫힌 세션 오류 없음"
+    }
+   ],
+   "hold": "",
+   "ms": 7572,
+   "n": 52,
+   "ok": true,
+   "stopped": "",
+   "where": "RootViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "새로 누른 문단=가다음 문단입니다 검사용"
+    },
+    {
+     "ok": true,
+     "text": "앞 자리 문단=사과 바나나 사과 포도 사과"
+    }
+   ],
+   "hold": "",
+   "ms": 1325,
+   "n": 53,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 289MB · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "누르고 있으면 이동(6칸)"
+    },
+    {
+     "ok": true,
+     "text": "Shift 를 누르면 선택이 늘어남(10자)"
+    },
+    {
+     "ok": true,
+     "text": "Shift 를 떼면 선택이 풀리고 이동만"
+    },
+    {
+     "ok": true,
+     "text": "계속 이동 중"
+    }
+   ],
+   "hold": "",
+   "ms": 3132,
+   "n": 54,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 289MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "오려두기 켜짐"
+    },
+    {
+     "ok": true,
+     "text": "복사 켜짐"
+    },
+    {
+     "ok": false,
+     "text": "복사됨"
+    }
+   ],
+   "hold": "",
+   "ms": 2570,
+   "n": 55,
+   "ok": false,
+   "stopped": "리본 '오려두기' 단추가 꺼져 있음",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 290MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "첫 번째 것부터: 사과 바나나 사과 포도 사과"
+    },
+    {
+     "ok": false,
+     "text": "두 번째: 배 바나나 사과 포도 사과"
+    },
+    {
+     "ok": false,
+     "text": "세 번째: 배 바나나 배 포도 사과"
+    },
+    {
+     "ok": true,
+     "text": "· 처음 한 번은 찾기만 함(39번 규칙)이라 단추는 4번 누름"
+    }
+   ],
+   "hold": "",
+   "ms": 6948,
+   "n": 56,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 299MB · ⚠︎ 바꿈 · 다음 찾음 · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "차례: 2:0 → 2:0 → 2:0"
+    }
+   ],
+   "hold": "",
+   "ms": 2566,
+   "n": 57,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 293MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "캐럿 없음"
+    },
+    {
+     "ok": false,
+     "text": "고른 글: 기대 사과, 실제 "
+    },
+    {
+     "ok": false,
+     "text": "첫 번째 자리: 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: []), 실제 없음"
+    }
+   ],
+   "hold": "",
+   "ms": 2224,
+   "n": 58,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 294MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "본문이 바뀜"
+    },
+    {
+     "ok": false,
+     "text": "남은 '사과' 없음"
+    },
+    {
+     "ok": false,
+     "text": "상태줄: tablefirst.hwpx · 쪽 1/1 · HWPX · 294MB · 칸 A1 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+     "ok": true,
+     "text": "캐럿은 문단 처음=0"
+    }
+   ],
+   "hold": "",
+   "ms": 2496,
+   "n": 59,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: tablefirst.hwpx · 쪽 1/1 · HWPX · 294MB · 칸 A1 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "긴 문단 선택"
+    },
+    {
+     "ok": true,
+     "text": "글자 크기=1500"
+    },
+    {
+     "ok": true,
+     "text": "쪽 수 2→3"
+    },
+    {
+     "ok": true,
+     "text": "줄 73개, 겹친 줄 0개"
+    }
+   ],
+   "hold": "",
+   "ms": 2375,
+   "n": 60,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: longp.hwpx · 쪽 3/3 · HWPX · 314MB · ⚠︎ 글자 크기 15pt · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "보고 창에 'NAS 실패'"
+    },
+    {
+     "ok": true,
+     "text": "NAS 끊김: 상태줄 'NAS 올리기 실패'"
+    },
+    {
+     "ok": true,
+     "text": "다시 저장하면 정상"
+    },
+    {
+     "ok": true,
+     "text": "앱 안 폴더에 못 쓰면 상태줄 '저장 실패'"
+    },
+    {
+     "ok": true,
+     "text": "쓸 수 있게 되면 정상 저장"
+    }
+   ],
+   "hold": "",
+   "ms": 8521,
+   "n": 61,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 302MB · ⚠︎ 저장됨 body (편집).hwpx · 8KB · 21ms · NAS 올림 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "칸 글=사과abc12"
+    },
+    {
+     "ok": true,
+     "text": "캐럿이 있는 칸=1"
+    }
+   ],
+   "hold": "",
+   "ms": 1549,
+   "n": 62,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 303MB · 칸 B1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "조합 중 칸 글=한"
+    },
+    {
+     "ok": true,
+     "text": "칸 글=한글"
+    }
+   ],
+   "hold": "",
+   "ms": 1537,
+   "n": 63,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 304MB · 칸 C1 · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Delete 뒤=하 둘 셋"
+    },
+    {
+     "ok": true,
+     "text": "Backspace 뒤= 둘 셋"
+    },
+    {
+     "ok": true,
+     "text": "칸 맨 앞 Backspace 뒤= 둘 셋"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 칸=0"
+    }
+   ],
+   "hold": "",
+   "ms": 1248,
+   "n": 64,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 306MB · 칸 A1 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "칸 안 문단 수=4"
+    },
+    {
+     "ok": true,
+     "text": "첫 문단=하나 "
+    },
+    {
+     "ok": true,
+     "text": "표 아래 글이 내려감 289→338"
+    }
+   ],
+   "hold": "",
+   "ms": 1250,
+   "n": 65,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 307MB · 칸 A1 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "←=1"
+    },
+    {
+     "ok": true,
+     "text": "→=2"
+    },
+    {
+     "ok": true,
+     "text": "Home=0"
+    },
+    {
+     "ok": true,
+     "text": "End=6"
+    },
+    {
+     "ok": false,
+     "text": "첫 줄에서 ↑ → 본문(문단 1)"
+    },
+    {
+     "ok": false,
+     "text": "본문에서 이어 입력됨"
+    }
+   ],
+   "hold": "",
+   "ms": 1470,
+   "n": 66,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 306MB · 칸 A1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "넣은 단어=한글"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Z 한 번 뒤="
+    },
+    {
+     "ok": true,
+     "text": "· 캐럿은 칸 2 에 있음(144번에서 '칸에 남음'으로 바뀐 규칙)"
+    }
+   ],
+   "hold": "",
+   "ms": 1620,
+   "n": 67,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 310MB · 칸 C1 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "칸 글=kim"
+    },
+    {
+     "ok": true,
+     "text": "'본문 문단이 없습니다' 안 나옴"
+    }
+   ],
+   "hold": "",
+   "ms": 1296,
+   "n": 68,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: tableonly.hwpx · 쪽 1/1 · HWPX · 311MB · 칸 B1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "칸에서 고른 글 없이 Ctrl+B 안내: 칸 안 글자를 먼저 고르십시오(끌기 또는 Shift+화살표)"
+    },
+    {
+     "ok": true,
+     "text": "· 칸 안 Ctrl+A 는 이제 됨(83번): '하나 둘 셋' 선택"
+    },
+    {
+     "ok": true,
+     "text": "표 안의 표 안내: 편집 불가(표 안의 표는 아직 안 됨)"
+    }
+   ],
+   "hold": "",
+   "ms": 2230,
+   "n": 69,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: nested.hwpx · 쪽 1/1 · HWPX · 313MB · ⚠︎ 편집 불가(표 안의 표는 아직 안 됨) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "저장본 구조 정상(항목 12개, mimetype 첫 항목·무압축)"
+    },
+    {
+     "ok": true,
+     "text": "저장본에 고친 칸 글"
+    },
+    {
+     "ok": true,
+     "text": "표 수=1"
+    }
+   ],
+   "hold": "",
+   "ms": 2275,
+   "n": 70,
+   "ok": true,
+   "stopped": "",
+   "where": "창 '저장 검증 보고'"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11626,
+   "n": 71,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '표 만들기' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 316MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 316MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11554,
+   "n": 72,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '표 만들기' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 317MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 317MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11562,
+   "n": 73,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '줄 추가' — DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 317MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 317MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11570,
+   "n": 74,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '칸 추가' — DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 317MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 317MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "줄 삭제 뒤 칸 수: 기대 6, 실제 9"
+    },
+    {
+     "ok": false,
+     "text": "가운데 줄이 지워짐: 하나 둘 셋/사과//칸 안의 긴 글이 여러 줄로 나뉘도록 넉넉하게 적어 둔 시험용 문장입니다 끝/abc ABC/둘째 줄/셋째 줄/가운데/마지막 칸"
+    },
+    {
+     "ok": false,
+     "text": "칸 삭제 뒤 칸 수: 기대 4, 실제 9"
+    },
+    {
+     "ok": false,
+     "text": "가운데 열이 지워짐: 하나 둘 셋/사과//칸 안의 긴 글이 여러 줄로 나뉘도록 넉넉하게 적어 둔 시험용 문장입니다 끝/abc ABC/둘째 줄/셋째 줄/가운데/마지막 칸"
+    },
+    {
+     "ok": false,
+     "text": "마지막 줄 거부: table.hwpx · 쪽 1/1 · HWPX · 318MB"
+    },
+    {
+     "ok": false,
+     "text": "칸 수 그대로: 기대 2, 실제 9"
+    }
+   ],
+   "hold": "",
+   "ms": 3611,
+   "n": 75,
+   "ok": false,
+   "stopped": "리본 '칸 삭제' 단추가 꺼져 있음",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 318MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "끌지 않으면 안내"
+    },
+    {
+     "ok": false,
+     "text": "칸 수: 기대 8, 실제 9"
+    },
+    {
+     "ok": false,
+     "text": "상태줄 '칸 합침'"
+    },
+    {
+     "ok": true,
+     "text": "합친 칸 글: 하나 둘 셋"
+    }
+   ],
+   "hold": "",
+   "ms": 2587,
+   "n": 76,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 325MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "합친 뒤 칸 수: 기대 8, 실제 9"
+    },
+    {
+     "ok": true,
+     "text": "나눈 뒤 칸 수=9"
+    }
+   ],
+   "hold": "",
+   "ms": 2511,
+   "n": 77,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 318MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11582,
+   "n": 78,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '줄 추가' — DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 319MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 319MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "칸 메뉴 '위에 줄 추가'"
+    },
+    {
+     "ok": true,
+     "text": "칸 메뉴 '아래에 줄 추가'"
+    },
+    {
+     "ok": true,
+     "text": "칸 메뉴 '왼쪽에 칸 추가'"
+    },
+    {
+     "ok": true,
+     "text": "칸 메뉴 '오른쪽에 칸 추가'"
+    },
+    {
+     "ok": true,
+     "text": "칸 메뉴 '줄 지우기'"
+    },
+    {
+     "ok": true,
+     "text": "칸 메뉴 '칸 지우기'"
+    },
+    {
+     "ok": true,
+     "text": "칸 메뉴 '칸 합치기'"
+    },
+    {
+     "ok": true,
+     "text": "칸 메뉴 '칸 나누기'"
+    },
+    {
+     "ok": false,
+     "text": "메뉴로 줄 추가: 기대 12, 실제 9"
+    },
+    {
+     "ok": true,
+     "text": "본문 메뉴 '표 만들기…'"
+    }
+   ],
+   "hold": "",
+   "ms": 3715,
+   "n": 79,
+   "ok": false,
+   "stopped": "",
+   "where": "창 '편집'"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "합친 뒤 칸 수=8"
+    },
+    {
+     "ok": true,
+     "text": "저장본 구조 정상(항목 12개, mimetype 첫 항목·무압축)"
+    },
+    {
+     "ok": true,
+     "text": "앱에서 다시 연 표의 칸=[\"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"]"
+    },
+    {
+     "ok": true,
+     "text": "· PC 한글 확인은 못 함"
+    }
+   ],
+   "hold": "",
+   "ms": 5859,
+   "n": 80,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body (편집).hwpx · 쪽 1/1 · HWPX · 326MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "고른 글=하나 둘"
+    },
+    {
+     "ok": true,
+     "text": "선택 색 칠해짐"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 숨음"
+    }
+   ],
+   "hold": "",
+   "ms": 1518,
+   "n": 81,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 348MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Shift+→ 두 번=둘 "
+    },
+    {
+     "ok": true,
+     "text": "Shift+← 한 번(줄어듦)=둘"
+    },
+    {
+     "ok": true,
+     "text": "Shift+End=둘 셋"
+    },
+    {
+     "ok": true,
+     "text": "끝을 넘어도 같은 칸=0"
+    },
+    {
+     "ok": true,
+     "text": "Shift+Home=하나 "
+    },
+    {
+     "ok": true,
+     "text": "Shift+↓: 같은 칸에서 늘어남('안의 긴 글이 여러 줄로 나뉘')"
+    },
+    {
+     "ok": true,
+     "text": "Shift+↑: 줄어듦"
+    },
+    {
+     "ok": false,
+     "text": "Shift+↓ 를 계속 눌러도 같은 칸: 기대 3, 실제 6"
+    }
+   ],
+   "hold": "",
+   "ms": 2137,
+   "n": 82,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 334MB · 칸 A3 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "고른 글=abc ABC"
+    },
+    {
+     "ok": true,
+     "text": "선택 표시"
+    }
+   ],
+   "hold": "",
+   "ms": 1130,
+   "n": 83,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 327MB · 칸 B2 · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "다른 칸에 붙임=하나"
+    },
+    {
+     "ok": true,
+     "text": "본문에 붙임=하나본문 끝"
+    }
+   ],
+   "hold": "",
+   "ms": 1962,
+   "n": 84,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 327MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "오려둔 뒤=둘 셋"
+    },
+    {
+     "ok": true,
+     "text": "붙인 뒤=하나 둘 셋"
+    }
+   ],
+   "hold": "",
+   "ms": 1615,
+   "n": 85,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 336MB · 칸 A1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "고르고 Backspace=둘 셋"
+    },
+    {
+     "ok": true,
+     "text": "고르고 입력=new"
+    }
+   ],
+   "hold": "",
+   "ms": 2421,
+   "n": 86,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 337MB · 칸 B1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "굵게 켬=true"
+    },
+    {
+     "ok": true,
+     "text": "굵게 풀림=false"
+    },
+    {
+     "ok": true,
+     "text": "기울임 켬=true"
+    },
+    {
+     "ok": true,
+     "text": "기울임 풀림=false"
+    },
+    {
+     "ok": true,
+     "text": "밑줄 켬=true"
+    },
+    {
+     "ok": true,
+     "text": "밑줄 풀림=false"
+    }
+   ],
+   "hold": "",
+   "ms": 1924,
+   "n": 87,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 348MB · 칸 A1 · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+] 뒤 크기=1100"
+    },
+    {
+     "ok": false,
+     "text": "글자 색: 기대 #C00000, 실제 #000000"
+    },
+    {
+     "ok": false,
+     "text": "빨간 점 0→0"
+    }
+   ],
+   "hold": "",
+   "ms": 4511,
+   "n": 88,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 362MB · 칸 A1 · ⚠︎ 글자 크기 11pt · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "리본 왼쪽: 기대 left, 실제 justify"
+    },
+    {
+     "ok": false,
+     "text": "리본 가운데: 기대 center, 실제 justify"
+    },
+    {
+     "ok": false,
+     "text": "리본 오른쪽: 기대 right, 실제 justify"
+    },
+    {
+     "ok": false,
+     "text": "글 자리도 왼쪽<가운데<오른쪽"
+    }
+   ],
+   "hold": "",
+   "ms": 2648,
+   "n": 89,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 362MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11554,
+   "n": 90,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '줄 간격' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 363MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 363MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11604,
+   "n": 91,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '왼쪽 여백' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 363MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 363MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11586,
+   "n": 92,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '첫 줄' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 365MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 365MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "문단 0 머리: 기대 Bullet, 실제 None"
+    },
+    {
+     "ok": false,
+     "text": "문단 1 머리: 기대 Bullet, 실제 None"
+    },
+    {
+     "ok": false,
+     "text": "문단 2 머리: 기대 Bullet, 실제 None"
+    },
+    {
+     "ok": false,
+     "text": "글머리표가 그려짐(39574→39574)"
+    },
+    {
+     "ok": true,
+     "text": "문단 0 머리 없앰=None"
+    },
+    {
+     "ok": true,
+     "text": "문단 1 머리 없앰=None"
+    },
+    {
+     "ok": true,
+     "text": "문단 2 머리 없앰=None"
+    },
+    {
+     "ok": true,
+     "text": "그림도 원래대로=39574"
+    }
+   ],
+   "hold": "",
+   "ms": 2568,
+   "n": 93,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 379MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "리본 번호: 기대 Number, 실제 None"
+    },
+    {
+     "ok": false,
+     "text": "번호가 그려짐"
+    },
+    {
+     "ok": false,
+     "text": "왼쪽 정렬: 기대 left, 실제 justify"
+    },
+    {
+     "ok": false,
+     "text": "가운데 정렬: 기대 center, 실제 justify"
+    },
+    {
+     "ok": false,
+     "text": "오른쪽 정렬: 기대 right, 실제 justify"
+    },
+    {
+     "ok": true,
+     "text": "양쪽 정렬=justify"
+    },
+    {
+     "ok": false,
+     "text": "줄 간격…: 기대 200, 실제 160"
+    },
+    {
+     "ok": false,
+     "text": "왼쪽 여백 늘리기/왼쪽 여백 줄이기: 0.0→0.0→0.0"
+    },
+    {
+     "ok": false,
+     "text": "첫 줄 들여쓰기/첫 줄 내어쓰기: 0.0→0.0→0.0"
+    },
+    {
+     "ok": false,
+     "text": "문단 위 간격 +5pt/문단 위 간격 −5pt: 0.0→0.0→0.0"
+    },
+    {
+     "ok": false,
+     "text": "문단 아래 간격 +5pt/문단 아래 간격 −5pt: 0.0→0.0→0.0"
+    },
+    {
+     "ok": true,
+     "text": "첫 줄 모양 없애기=0.0"
+    },
+    {
+     "ok": false,
+     "text": "글머리표: 기대 Bullet, 실제 None"
+    },
+    {
+     "ok": false,
+     "text": "문단 번호: 기대 Number, 실제 None"
+    }
+   ],
+   "hold": "",
+   "ms": 74982,
+   "n": 94,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 407MB · ⚠︎ 문단 번호 켜기/끄기 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "덮어쓴 뒤=가 둘 셋"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Z 한 번 뒤=하나 둘 셋"
+    }
+   ],
+   "hold": "",
+   "ms": 2077,
+   "n": 95,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 406MB · 칸 A1 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11969,
+   "n": 96,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '글꼴' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 414MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 414MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11983,
+   "n": 97,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '글꼴' — DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 428MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 428MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11430,
+   "n": 98,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '누름틀 2개' — DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 422MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 422MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11425,
+   "n": 99,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '누름틀' — DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 423MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 423MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "· 누름틀 자리 x=139"
+    }
+   ],
+   "hold": "",
+   "ms": 11564,
+   "n": 100,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '성명' — DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 422MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 422MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11410,
+   "n": 101,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '누름틀' — DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 423MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 423MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11585,
+   "n": 102,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '누름틀 넣기' — DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 436MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: field.hwpx · 쪽 1/1 · HWPX · 436MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "위 첨자"
+    },
+    {
+     "ok": false,
+     "text": "그림이 바뀜"
+    },
+    {
+     "ok": false,
+     "text": "아래 첨자로 바뀜(하나만)"
+    },
+    {
+     "ok": false,
+     "text": "다시 누르면 풀림"
+    },
+    {
+     "ok": false,
+     "text": "그림도 원래대로: 기대 39574, 실제 39494"
+    }
+   ],
+   "hold": "",
+   "ms": 10928,
+   "n": 103,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 459MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 12297,
+   "n": 104,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '글자 음영' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 488MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 488MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Alt+Shift+W 뒤 자간=1"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 '자간 1%'"
+    },
+    {
+     "ok": true,
+     "text": "Alt+Shift+W 뒤 자간=2"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 '자간 2%'"
+    },
+    {
+     "ok": true,
+     "text": "Alt+Shift+N 뒤 자간=1"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 '자간 1%'"
+    },
+    {
+     "ok": true,
+     "text": "글 끝 자리: 185.50 → 186.20 → 187.00 → 186.20"
+    }
+   ],
+   "hold": "",
+   "ms": 12371,
+   "n": 105,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '자간' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 492MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 492MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "문단이 2.5pt 내려감"
+    },
+    {
+     "ok": true,
+     "text": "· spacingBefore=6.7"
+    }
+   ],
+   "hold": "",
+   "ms": 8438,
+   "n": 106,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 486MB · ⚠︎ 문단 모양 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "보이는 쪽=2"
+    },
+    {
+     "ok": true,
+     "text": "앞 글=사과 바나나"
+    },
+    {
+     "ok": true,
+     "text": "뒤 글= 사과 포도 사과"
+    },
+    {
+     "ok": true,
+     "text": "캐럿=RhwpTextPosition(section: 0, paragraph: 2, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "뒤 글이 있는 쪽=2"
+    }
+   ],
+   "hold": "",
+   "ms": 1515,
+   "n": 107,
+   "ok": false,
+   "stopped": "engine(code: \"invalidArgument\", message: \"text position is outside the document\", op: \"caret\")",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 2/2 · HWPX · 487MB · ⚠︎ 쪽 나눔 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "상태줄 '칸 A1'"
+    },
+    {
+     "ok": true,
+     "text": "Tab=1"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 '칸 B1'"
+    },
+    {
+     "ok": true,
+     "text": "Tab 세 번 더 → '칸 B2'"
+    },
+    {
+     "ok": true,
+     "text": "Shift+Tab → '칸 A2'"
+    }
+   ],
+   "hold": "",
+   "ms": 1329,
+   "n": 108,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 486MB · 칸 A2 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "구분 끔: 모두 2곳"
+    },
+    {
+     "ok": true,
+     "text": "단추가 '켬'으로"
+    },
+    {
+     "ok": false,
+     "text": "구분 켬: 모두 1곳"
+    },
+    {
+     "ok": true,
+     "text": "고른 글=ABC"
+    },
+    {
+     "ok": true,
+     "text": "다시 찾아도 'ABC' 자리=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 4, cellPath: [])"
+    }
+   ],
+   "hold": "",
+   "ms": 5017,
+   "n": 109,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 494MB · ⚠︎ 찾음 · 모두 1곳 · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11542,
+   "n": 110,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '찾아가기' — DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1/8 · HWPX · 488MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1/8 · HWPX · 488MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "바탕: 굵고 빨간 글"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 '모양을 복사했습니다'"
+    },
+    {
+     "ok": false,
+     "text": "붙인 글이 굵고 빨강"
+    },
+    {
+     "ok": false,
+     "text": "정렬: 기대 center, 실제 justify"
+    },
+    {
+     "ok": false,
+     "text": "줄 간격: 기대 200.0, 실제 160.0"
+    }
+   ],
+   "hold": "",
+   "ms": 2735,
+   "n": 111,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 502MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11633,
+   "n": 112,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '문서 정보' — DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 489MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 489MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'방식: 사본'"
+    },
+    {
+     "ok": true,
+     "text": "'저장 경로:'"
+    },
+    {
+     "ok": true,
+     "text": "'다시 열어 1쪽'"
+    },
+    {
+     "ok": true,
+     "text": "'hwpx 구조:'"
+    },
+    {
+     "ok": true,
+     "text": "'(정상)'"
+    }
+   ],
+   "hold": "",
+   "ms": 2126,
+   "n": 113,
+   "ok": true,
+   "stopped": "",
+   "where": "창 '저장 검증 보고'"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11872,
+   "n": 114,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '저장' — DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 493MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 493MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 13663,
+   "n": 115,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '내보내기' — DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1/8 · HWPX · 493MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1/8 · HWPX · 493MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [],
+   "hold": "",
+   "ms": 11406,
+   "n": 116,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '내보내기' — DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 494MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 494MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "2분 안팎에 상태줄 '자동 저장'"
+    },
+    {
+     "ok": true,
+     "text": "저장하지 않고 닫음"
+    },
+    {
+     "ok": true,
+     "text": "복구한 글=auto"
+    }
+   ],
+   "hold": "",
+   "ms": 125601,
+   "n": 117,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.autosave.hwpx · 쪽 1/1 · HWPX · 498MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "넘긴 쪽=5"
+    },
+    {
+     "ok": true,
+     "text": "닫음"
+    },
+    {
+     "ok": true,
+     "text": "다시 열린 쪽=5"
+    }
+   ],
+   "hold": "",
+   "ms": 3280,
+   "n": 118,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 5/8 · HWPX · 498MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "안내 '2개 항목, 0MB 를 지웁니다.'"
+    },
+    {
+     "ok": true,
+     "text": "내려받은 문서 지워짐"
+    },
+    {
+     "ok": true,
+     "text": "저장한 사본 남음"
+    },
+    {
+     "ok": true,
+     "text": "자동 저장본 남음"
+    }
+   ],
+   "hold": "",
+   "ms": 5022,
+   "n": 119,
+   "ok": true,
+   "stopped": "",
+   "where": "RootViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "열자마자 캐럿 있음"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 자리=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 '[편집…'"
+    },
+    {
+     "ok": false,
+     "text": "상태줄 '[편집 한]'"
+    },
+    {
+     "ok": true,
+     "text": "넣은 글=가가나다 ABC abc 123"
+    }
+   ],
+   "hold": "",
+   "ms": 1148,
+   "n": 120,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 503MB · [편집 한] Esc=입력 취소 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "키보드로 닫힘(저장했으니 묻지 않음)"
+    },
+    {
+     "ok": true,
+     "text": "다시 연 글=key가나다 ABC abc 123"
+    }
+   ],
+   "hold": "",
+   "ms": 6487,
+   "n": 121,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body (편집).hwpx · 쪽 1/1 · HWPX · 506MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "쪽=2"
+    },
+    {
+     "ok": true,
+     "text": "캐럿=RhwpTextPosition(section: 0, paragraph: 4, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "그 쪽 첫 글: p22쪽 첫 문단입니다"
+    }
+   ],
+   "hold": "",
+   "ms": 1116,
+   "n": 122,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2/8 · HWPX · 507MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "↓ 로 지나간 자리: 칸0 → 칸3 → 칸6"
+    },
+    {
+     "ok": true,
+     "text": "↑ 로 다시 표 안으로"
+    }
+   ],
+   "hold": "",
+   "ms": 2182,
+   "n": 123,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 507MB · 칸 A2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "열자마자 캐럿이 칸 안"
+    },
+    {
+     "ok": true,
+     "text": "칸 1에 글이 들어감"
+    },
+    {
+     "ok": true,
+     "text": "저장본에 있음"
+    },
+    {
+     "ok": true,
+     "text": "실제 서식(.hwp)에도 들어감"
+    },
+    {
+     "ok": true,
+     "text": "그 저장본에 있음"
+    }
+   ],
+   "hold": "",
+   "ms": 4067,
+   "n": 124,
+   "ok": true,
+   "stopped": "",
+   "where": "창 '저장 검증 보고'"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+→(다음 낱말)=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 3, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+→ 한 번 더=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 7, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+←=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 3, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+↓(다음 문단)=RhwpTextPosition(section: 0, paragraph: 2, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+↑(앞 문단)=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Alt+End=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 15, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Alt+Home=RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+PgDn(문서 끝)=RhwpTextPosition(section: 0, paragraph: 7, scalarOffset: 6, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+PgUp(문서 처음)=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    }
+   ],
+   "hold": "",
+   "ms": 1530,
+   "n": 125,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 510MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+Backspace=사과 사과 포도 사과"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Backspace 뒤 Ctrl+Z 한 번에 되돌아옴"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+T=사과 사과 포도 사과"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+T 뒤 Ctrl+Z 한 번에 되돌아옴"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Y: 그 줄이 지워짐"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Y 뒤 Ctrl+Z 한 번에 되돌아옴"
+    },
+    {
+     "ok": true,
+     "text": "Alt+Y=사과 바나나 "
+    },
+    {
+     "ok": true,
+     "text": "Alt+Y 뒤 Ctrl+Z 한 번에 되돌아옴"
+    }
+   ],
+   "hold": "",
+   "ms": 2662,
+   "n": 126,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 516MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "F3 뒤 → 두 번=나나"
+    },
+    {
+     "ok": true,
+     "text": "F3 2번=바나나"
+    },
+    {
+     "ok": true,
+     "text": "F3 3번=사과 바나나 사과 포도 사과"
+    },
+    {
+     "ok": true,
+     "text": "F3 네 번: 전체(0~7문단)"
+    }
+   ],
+   "hold": "",
+   "ms": 2263,
+   "n": 127,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 525MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "F5 → 오른쪽 → M 뒤 칸 수=8"
+    },
+    {
+     "ok": true,
+     "text": "글자 m 은 안 들어감"
+    },
+    {
+     "ok": true,
+     "text": "F5 → S 뒤 칸 수=9"
+    },
+    {
+     "ok": false,
+     "text": "글은 남아 있음"
+    }
+   ],
+   "hold": "",
+   "ms": 1433,
+   "n": 128,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 518MB · 칸 A1 · ⚠︎ 칸 나눔 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+N, T: 표 만들기"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+M, R: 글자 색=#FF0000"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+G, W: 맞춤=fitWidth"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Q, I: 문서 정보"
+    },
+    {
+     "ok": true,
+     "text": "글은 그대로=가나다 ABC abc 123"
+    }
+   ],
+   "hold": "",
+   "ms": 4133,
+   "n": 129,
+   "ok": true,
+   "stopped": "",
+   "where": "창 '문서 정보'"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+Shift+L=left"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Shift+C=center"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Shift+R=right"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Shift+M=justify"
+    },
+    {
+     "ok": true,
+     "text": "Alt+Shift+Z 줄 간격=170.0"
+    },
+    {
+     "ok": true,
+     "text": "Alt+Shift+A 줄 간격=160.0"
+    },
+    {
+     "ok": true,
+     "text": "왼쪽 여백 Ctrl+Shift+G/E: 글 자리 113→126→113"
+    }
+   ],
+   "hold": "",
+   "ms": 2204,
+   "n": 130,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 524MB · ⚠︎ 왼쪽 여백 줄임 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Alt+←=3"
+    },
+    {
+     "ok": true,
+     "text": "Alt+→=4"
+    },
+    {
+     "ok": true,
+     "text": "Alt+↑=1"
+    },
+    {
+     "ok": true,
+     "text": "Alt+↓=4"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Enter 뒤 칸 수=12"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Backspace 뒤 칸 수=9"
+    },
+    {
+     "ok": true,
+     "text": "Alt+Insert 메뉴: 위에 줄 추가, 아래에 줄 추가, 왼쪽에 칸 추가, 오른쪽에 칸 추가, 취소"
+    }
+   ],
+   "hold": "",
+   "ms": 2459,
+   "n": 131,
+   "ok": true,
+   "stopped": "",
+   "where": "창 '줄·칸 추가하기'"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "Tab 뒤 문단: 기대 \t, 실제  "
+    },
+    {
+     "ok": true,
+     "text": "탭 간격 113→166"
+    },
+    {
+     "ok": false,
+     "text": "Shift+Enter 뒤 문단: 기대 \tab\ncd, 실제  ab cd"
+    },
+    {
+     "ok": true,
+     "text": "문단 수 그대로=8"
+    },
+    {
+     "ok": true,
+     "text": "뒤 글이 다음 줄에 있음 y 196→218"
+    }
+   ],
+   "hold": "",
+   "ms": 1903,
+   "n": 132,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 530MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "F1: 단축키 표"
+    },
+    {
+     "ok": true,
+     "text": "Esc 로 닫힘(문서는 열려 있음)"
+    },
+    {
+     "ok": false,
+     "text": "고른 기호: 기대 ○, 실제 "
+    }
+   ],
+   "hold": "",
+   "ms": 3854,
+   "n": 133,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 532MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "조합 중=가"
+    },
+    {
+     "ok": true,
+     "text": "Esc: 조합 취소="
+    },
+    {
+     "ok": true,
+     "text": "편집은 그대로"
+    },
+    {
+     "ok": true,
+     "text": "블록 있음"
+    },
+    {
+     "ok": true,
+     "text": "Esc: 블록만 풀림"
+    },
+    {
+     "ok": true,
+     "text": "Esc: 보기로, 문서는 열려 있음"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 '[보기]'"
+    }
+   ],
+   "hold": "",
+   "ms": 2479,
+   "n": 134,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 549MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "보기"
+    },
+    {
+     "ok": true,
+     "text": "Enter: 다시 편집"
+    },
+    {
+     "ok": true,
+     "text": "글은 그대로=8"
+    },
+    {
+     "ok": true,
+     "text": "고치지 않았으면 Esc 두 번에 닫힘"
+    },
+    {
+     "ok": true,
+     "text": "Esc 한 번: 보기"
+    },
+    {
+     "ok": true,
+     "text": "고쳤으면 저장을 물음"
+    },
+    {
+     "ok": true,
+     "text": "취소하면 문서가 남음"
+    }
+   ],
+   "hold": "",
+   "ms": 4542,
+   "n": 135,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 537MB · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "평소 접혀 있음"
+    },
+    {
+     "ok": true,
+     "text": "F10: 펼쳐짐"
+    },
+    {
+     "ok": true,
+     "text": "문서 자리(위에 덮임)=(0.0, 40.0, 1920.0, 1006.0)"
+    },
+    {
+     "ok": true,
+     "text": "Esc: 접힘"
+    },
+    {
+     "ok": true,
+     "text": "Shift+Tab: 펼쳐짐"
+    },
+    {
+     "ok": true,
+     "text": "문서 자리(위에 덮임)=(0.0, 40.0, 1920.0, 1006.0)"
+    },
+    {
+     "ok": true,
+     "text": "Esc: 접힘"
+    }
+   ],
+   "hold": "",
+   "ms": 2725,
+   "n": 136,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 539MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "상태줄이 화면 맨 아래(1052~1074 / 1080)"
+    },
+    {
+     "ok": true,
+     "text": "상태줄 줄 수=1"
+    },
+    {
+     "ok": true,
+     "text": "· 본문 10pt 글의 줄 높이 23px(1080 기준)"
+    }
+   ],
+   "hold": "3m 거리에서 읽히는지는 실제 TV 에서 봐야 함",
+   "ms": 1228,
+   "n": 137,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 538MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'줄 추가' 켜짐"
+    },
+    {
+     "ok": true,
+     "text": "'칸 추가' 켜짐"
+    },
+    {
+     "ok": true,
+     "text": "'합치기' 켜짐"
+    },
+    {
+     "ok": true,
+     "text": "'나누기' 켜짐"
+    },
+    {
+     "ok": true,
+     "text": "'줄 삭제' 켜짐"
+    },
+    {
+     "ok": true,
+     "text": "'칸 삭제' 켜짐"
+    },
+    {
+     "ok": true,
+     "text": "· 본문에서는 '줄 추가' 꺼짐"
+    }
+   ],
+   "hold": "",
+   "ms": 2512,
+   "n": 138,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 537MB · [리본] Esc·Tab=문서로"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "↓ 70번 뒤 문단=70"
+    },
+    {
+     "ok": true,
+     "text": "70번 내내 캐럿이 화면 안(지금 2쪽)"
+    }
+   ],
+   "hold": "",
+   "ms": 4880,
+   "n": 139,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: flow.hwpx · 쪽 2/3 · HWPX · 539MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "떠 있는 표 블록+Delete: '함께 지울까요?'"
+    },
+    {
+     "ok": true,
+     "text": "떠 있는 표 블록+Delete 취소: 그대로"
+    }
+   ],
+   "hold": "",
+   "ms": 12736,
+   "n": 140,
+   "ok": false,
+   "stopped": "10초 안에 안 됨: 창 '함께 지울까요?' — DocumentViewerViewController 상태줄: float.hwpx · 쪽 1/1 · HWPX · 547MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키",
+   "where": "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1/1 · HWPX · 547MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "본문 Home(줄 2/9 처음)=49"
+    },
+    {
+     "ok": true,
+     "text": "본문 End: 줄 끝 100, 캐럿 100"
+    },
+    {
+     "ok": true,
+     "text": "칸 Home(줄 2/3 처음)=16"
+    },
+    {
+     "ok": true,
+     "text": "칸 End: 줄 끝 31, 캐럿 30"
+    }
+   ],
+   "hold": "",
+   "ms": 2600,
+   "n": 141,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 540MB · 칸 A2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "본문: 둘째 줄(49~100)만 빠진 글=동해 물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려 강은 우리 기상일세 동해 물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려 강산 대한 사람 대한으로 길이 보전하세 남산 위에 저 소나무 철갑을 두른 듯 바람 서리 불변함은 우리 기상일세 동해 물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려 강산 대한 사람 대한으로 길이 보전하세 남산 위에 저 소나무 철갑을 두른 듯 바람 서리 불변함은 우리 기상일세 동해 물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세 무궁화 삼천리 화려 강산 대한 사람 대한으로 길이 보전하세 남산 위에 저 소나무 철갑을 두른 듯 바람 서리 불변함은 우리 기상일세 "
+    },
+    {
+     "ok": true,
+     "text": "문단 수=8"
+    },
+    {
+     "ok": true,
+     "text": "칸: 둘째 줄(16~31)만 빠진 글=칸 안의 긴 글이 여러 줄로 시험용 문장입니다 끝"
+    }
+   ],
+   "hold": "",
+   "ms": 2263,
+   "n": 142,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 543MB · 칸 A2 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "Tab 뒤: 기대 \t 바나나 사과 포도 사과, 실제   바나나 사과 포도 사과"
+    },
+    {
+     "ok": true,
+     "text": "Ctrl+Z 한 번 뒤=사과 바나나 사과 포도 사과"
+    }
+   ],
+   "hold": "",
+   "ms": 1779,
+   "n": 143,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 552MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "Ctrl+Z 뒤: 기대 사과, 실제 사과ab"
+    },
+    {
+     "ok": true,
+     "text": "캐럿 칸=1"
+    },
+    {
+     "ok": false,
+     "text": "이어서 입력: 기대 사과xy, 실제 사과abxy"
+    }
+   ],
+   "hold": "",
+   "ms": 1490,
+   "n": 144,
+   "ok": false,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 546MB · 칸 B1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Ctrl+PgUp 뒤 캐럿=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "→ 두 번 뒤=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 2, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "← 뒤=RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 1, cellPath: [])"
+    }
+   ],
+   "hold": "",
+   "ms": 1376,
+   "n": 145,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 547MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "F5 → Backspace 뒤 칸 글=[\"하나 둘 셋\", \"사과\", \"\", \"칸 안의 긴 글이 여러 줄로 나뉘도록 넉넉하게 적어 둔 시험용 문장입니다 끝\", \"abc ABC\", \"둘째 줄\", \"셋째 줄\", \"가운데\", \"마지막 칸\"]"
+    },
+    {
+     "ok": true,
+     "text": "F5 → a 뒤 칸 글=[\"하나 둘 셋\", \"사과\", \"\", \"칸 안의 긴 글이 여러 줄로 나뉘도록 넉넉하게 적어 둔 시험용 문장입니다 끝\", \"abc ABC\", \"둘째 줄\", \"셋째 줄\", \"가운데\", \"마지막 칸\"]"
+    },
+    {
+     "ok": true,
+     "text": "블록이 풀려 다음 글자는 들어감"
+    }
+   ],
+   "hold": "",
+   "ms": 1412,
+   "n": 146,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 548MB · 칸 B1 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "Shift+PgDn: 0~4문단"
+    },
+    {
+     "ok": true,
+     "text": "한 번 더=RhwpTextPosition(section: 0, paragraph: 8, scalarOffset: 0, cellPath: [])"
+    },
+    {
+     "ok": true,
+     "text": "Shift+PgUp: 앞 쪽 첫 자리로"
+    }
+   ],
+   "hold": "",
+   "ms": 1095,
+   "n": 147,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 2/8 · HWPX · 549MB · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "쪽=2"
+    },
+    {
+     "ok": true,
+     "text": "보기로 바뀜"
+    },
+    {
+     "ok": true,
+     "text": "안내: 이 쪽에는 캐럿을 둘 글이 없습니다 — 다른 쪽에서 Enter"
+    },
+    {
+     "ok": true,
+     "text": "앞 쪽 글=첫 쪽 글\n\n셋째 쪽 글\n"
+    }
+   ],
+   "hold": "",
+   "ms": 1135,
+   "n": 148,
+   "ok": true,
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: picpage.hwpx · 쪽 2/3 · HWPX · 552MB · ⚠︎ 이 쪽에는 캐럿을 둘 글이 없습니다 — 다른 쪽에서 Enter · [보기] Enter=편집 · Tab=리본 · F1=단축키 · Esc=닫기"
+  }
+ ]
+}

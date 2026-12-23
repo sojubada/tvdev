@@ -1,0 +1,30 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "위 첨자"
+    },
+    {
+      "ok" : false,
+      "text" : "그림이 바뀜"
+    },
+    {
+      "ok" : false,
+      "text" : "아래 첨자로 바뀜(하나만)"
+    },
+    {
+      "ok" : false,
+      "text" : "다시 누르면 풀림"
+    },
+    {
+      "ok" : false,
+      "text" : "그림도 원래대로: 기대 39574, 실제 39494"
+    }
+  ],
+  "hold" : "",
+  "ms" : 10928,
+  "n" : 103,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 459MB · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

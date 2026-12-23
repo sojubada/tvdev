@@ -1,0 +1,22 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "Ctrl+L: 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 7, cellPath: []), 실제 RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : false,
+      "text" : "Ctrl+L 한 번 더: 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 13, cellPath: []), 실제 RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    },
+    {
+      "ok" : false,
+      "text" : "Ctrl+Q, L(거꾸로): 기대 RhwpTextPosition(section: 0, paragraph: 1, scalarOffset: 7, cellPath: []), 실제 RhwpTextPosition(section: 0, paragraph: 0, scalarOffset: 0, cellPath: [])"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2629,
+  "n" : 38,
+  "ok" : false,
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 271MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}
