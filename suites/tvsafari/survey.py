@@ -108,7 +108,7 @@ while time.time() < LIMIT:
         subprocess.run(["sample", str(pid), "3", "-file", f"{OUT}/hang-{sid}.txt"], capture_output=True, timeout=90)
         take(f"{sid}-hang"); os.kill(pid, signal.SIGKILL)
     pull_log(); restarts += 1
-    if restarts > 40: note(event="gave-up"); break
+    if restarts > 20: note(event="gave-up"); break
     open(f"{D}/next", "w").write(str(nxt + 1))
     for f in ("state", "shot.req", "shot.ack"):
         if os.path.exists(f"{D}/{f}"): os.remove(f"{D}/{f}")
@@ -129,7 +129,7 @@ for f in glob.glob(os.path.expanduser("~/Library/Logs/DiagnosticReports/**/*.ips
     except Exception as e: rep.append(dict(file=os.path.basename(f), error=str(e)[:200]))
 json.dump(rep, open(f"{OUT}/crashes.json", "w"), ensure_ascii=False, indent=1)
 lg = simctl("spawn", udid, "log", "show", "--style", "compact", "--last", "90m", "--predicate",
-            'process BEGINSWITH "com.apple.WebKit" AND messageType >= 16', check=False, timeout=600).stdout
+            '(process BEGINSWITH "com.apple.WebKit" AND messageType >= 16 AND NOT (eventMessage CONTAINS "nw_")) OR eventMessage CONTAINS "uncaught exception"', check=False, timeout=600).stdout
 open(f"{OUT}/webkit-errors.log", "w").write(lg[-3_000_000:])
 n = len(rd(f"{OUT}/results.jsonl").splitlines()); note(event="end", results=n, restarts=restarts, crashes=len(rep))
 simctl("shutdown", udid, check=False)

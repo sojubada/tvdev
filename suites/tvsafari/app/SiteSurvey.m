@@ -32,6 +32,7 @@ typedef void (^SVJSON)(NSDictionary *_Nullable);
 @property (nonatomic, copy) NSString *mime;
 @property (nonatomic, weak) UIViewController *handled;
 @property (nonatomic) BOOL shooting;
+@property (nonatomic) NSInteger committed;
 @end
 
 static SiteSurvey *gSurvey;
@@ -184,6 +185,10 @@ static SiteSurvey *gSurvey;
         } @catch (__unused NSException *e) {}
         orig(me, sel, wv, resp, handler);
     }));
+    SEL sel2 = @selector(webViewDidCommitNavigation:);
+    Method m2 = class_getInstanceMethod(ViewController.class, sel2);
+    void (*orig2)(id, SEL, id) = (void *)method_getImplementation(m2);
+    method_setImplementation(m2, imp_implementationWithBlock(^(id me, id wv) { weak.committed += 1; orig2(me, sel2, wv); }));
     self.row = [@{@"events": [NSMutableArray array]} mutableCopy];
     [self next];
 }
@@ -198,12 +203,11 @@ static SiteSurvey *gSurvey;
     [self.remote setCursorModeEnabled:YES];
     [self.vc browserShowTopNav];
     [self prepareWeb];
-    self.t0 = CACurrentMediaTime(); self.status = 0; self.mime = nil; self.handled = nil;
+    self.t0 = CACurrentMediaTime(); self.status = 0; self.mime = nil; self.committed = 0; self.handled = nil;
     [self takeFrames];
     NSUInteger deaths = self.web.webContentTerminationCount;
     self.row[@"deaths0"] = @(deaths);
     [[BrowserDiagnosticsLog sharedLog] logEvent:@"SITE" detail:[NSString stringWithFormat:@"%@ %@", site[@"id"], site[@"url"]]];
-    NSURL *before = self.web.request.URL;
     __block BOOL began = NO;
     __block NSInteger quiet = 0;
     [self.vc openAddressOrSearch:site[@"url"]];
@@ -215,7 +219,6 @@ static SiteSurvey *gSurvey;
         // 로딩이 끝나고 1.5초 동안 새 이동이 없으면 다 열린 것으로 본다(스크립트 이동 대비).
         return began ? quiet >= 6 : (self.since.doubleValue > 8 && !loading);
     } then:^(BOOL met) {
-        (void)before;
         self.row[@"loaded"] = @(met && began);
         [self after:2.0 run:^{ [self afterLoad]; }];
     }];
@@ -230,7 +233,9 @@ static SiteSurvey *gSurvey;
         [self js:[self source:@"survey_probe.js"] then:^(NSDictionary *a) {
             self.row[@"a"] = a ?: @{};
             self.row[@"zoomWidth"] = @(self.web.cachedLayoutWidth);
-            [self shot:@"1" then:^{ [self scrollStep:0]; }];
+            BOOL opened = self.committed > 0;
+            self.row[@"opened"] = @(opened);
+            [self shot:@"1" then:^{ if (opened) { [self scrollStep:0]; } else { self.row[@"click"] = @"not-opened"; [self finish]; } }];
         }];
     };
     if (self.index % 25 == 0) {
