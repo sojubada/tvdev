@@ -3922,5 +3922,53 @@
 "url": "news.naver.com/section/100",
 "name": "네이버뉴스 정치",
 "cat": "릴리즈 확인"
+},
+{
+"id": 605,
+"url": "x.com",
+"name": "x.com",
+"cat": "릴리즈 확인"
+},
+{
+"id": 606,
+"url": "github.com",
+"name": "github.com",
+"cat": "릴리즈 확인"
+},
+{
+"id": 607,
+"url": "x.com",
+"name": "x.com",
+"cat": "릴리즈 확인"
+},
+{
+"id": 608,
+"url": "foxnews.com",
+"name": "foxnews.com",
+"cat": "릴리즈 확인"
+},
+{
+"id": 609,
+"url": "x.com",
+"name": "x.com",
+"cat": "릴리즈 확인"
+},
+{
+"id": 610,
+"url": "naver.com",
+"name": "naver.com",
+"cat": "릴리즈 확인"
+},
+{
+"id": 611,
+"url": "x.com",
+"name": "x.com",
+"cat": "릴리즈 확인"
+},
+{
+"id": 612,
+"url": "youtube.com",
+"name": "youtube.com",
+"cat": "릴리즈 확인"
 }
 ]
