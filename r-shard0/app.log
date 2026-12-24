@@ -1,0 +1,415 @@
+12-24 04:25:45  session  --- launch v1.4.6 (26) tvOS 16.4  mem 53MB used, 0MB left  disk 93298MB free ---
+12-24 04:25:45  INFO Media  [-] media-safety | privacyStance=stubbed avfSwitch=yes media=on adblock=on
+12-24 04:25:45  INFO Storage  [-] storage | siteData=own(9)
+12-24 04:25:45  INFO Media  [-] settings | fullscreenVideo=on fitPageWidth=on pageZoom=150% thickerText=on
+12-24 04:25:45  INFO Storage  [-] adblock | store in Caches/BrowserContentRules
+12-24 04:25:45  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-24 04:25:45  INFO Media  [-] capture handler | protocol=MISSING conforms=no receives=yes
+12-24 04:25:46  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-24 04:25:46  INFO Input  [-] keyboard | connected
+12-24 04:25:47  load  nav=1  mem 77MB used, 0MB left  https://www.google.com/
+12-24 04:25:48  done  nav=1  mem 77MB used, 0MB left  https://www.google.com/
+12-24 04:25:49  INFO UI  [-] fit page width | www.google.com too few blocks (n=1); measuring again in 1.5 s
+12-24 04:25:50  SITE  18 comic.naver.com
+12-24 04:25:50  load  nav=2  mem 71MB used, 0MB left  https://comic.naver.com/
+12-24 04:25:51  INFO Storage  [-] adblock | compiled; added to open pages, active from their next load
+12-24 04:25:51  INFO Storage  [-] adblock | rule list added to an open page
+12-24 04:25:52  done  nav=2  mem 76MB used, 0MB left  https://comic.naver.com/index
+12-24 04:25:53  INFO UI  [-] fit page width | comic.naver.com column=1063 of 1280 (83%, n=32) at 150% -> 159% (fit)
+12-24 04:25:54  INFO UI  [-] page zoom | applied=159% via=viewScale layoutWidth=1280 expected=1208 screen=1920 ok
+12-24 04:25:54  INFO Media  [-] page | top EVENT error #-1
+12-24 04:25:55  INFO UI  [-] fit page width | comic.naver.com page=1230 window=1208 at 159% -> at most 156% (right edge was cut off)
+12-24 04:25:56  INFO UI  [-] page zoom | applied=156% via=viewScale layoutWidth=1208 expected=1231 screen=1920 ok
+12-24 04:26:14  SITE  36 joongang.co.kr
+12-24 04:26:14  load  nav=3  mem 65MB used, 0MB left  https://joongang.co.kr/
+12-24 04:26:19  INFO Network  [-] www-retry | code=0 after=4s host=www.joongang.co.kr
+12-24 04:26:19  load-fail  nav=4 (an older one) -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.joongang.co.kr/
+12-24 04:26:19  load  nav=4  mem 65MB used, 0MB left  https://www.joongang.co.kr/
+12-24 04:26:19  INFO UI  [-] image-fallback | repaired=1 refused=0 host=image-comic.pstatic.net
+12-24 04:26:26  INFO Media  [-] page | top VIDEOS #0 player.admaru.com/small.mp4 d=- t=0 P w=0 m rs=0
+12-24 04:26:26  INFO Media  [-] page | top EVENT emptied #0
+12-24 04:26:26  done  nav=4  mem 67MB used, 0MB left  https://www.joongang.co.kr/
+12-24 04:26:27  INFO UI  [-] page zoom | applied=159% via=viewScale layoutWidth=1231 expected=1208 screen=1920 ok
+12-24 04:26:27  INFO UI  [-] fit page width | www.joongang.co.kr column=946 of 1208 (78%, n=105) at 159% -> 179% (fit)
+12-24 04:26:28  INFO UI  [-] page zoom | applied=179% via=viewScale layoutWidth=1075 expected=1075 screen=1920 ok
+12-24 04:26:42  load  nav=5  mem 66MB used, 0MB left  https://www.joongang.co.kr/article/25490212
+12-24 04:26:43  INFO Media  [-] page | top EVENT error #-1
+12-24 04:26:45  done  nav=5  mem 66MB used, 0MB left  https://www.joongang.co.kr/article/25490212
+12-24 04:26:46  INFO UI  [-] fit page width | www.joongang.co.kr column=1841 of 1075 (171%, n=14) at 179% -> 150% (page fills the width: zoom kept)
+12-24 04:26:47  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-24 04:26:49  load  nav=6  mem 66MB used, 0MB left  https://www.joongang.co.kr/
+12-24 04:26:49  INFO Media  [-] page | top EVENT abort #0 err=1
+12-24 04:26:49  INFO Media  [-] page | top EVENT emptied #0 err=1
+12-24 04:26:49  done  nav=6  mem 66MB used, 0MB left  https://www.joongang.co.kr/
+12-24 04:26:50  SITE  209 hanatour.com
+12-24 04:26:50  load  nav=7  mem 66MB used, 0MB left  https://hanatour.com/
+12-24 04:26:50  INFO UI  [-] fit page width | hanatour.com column=1200 of 1280 (94%, n=125) at 150% -> 150% (keep)
+12-24 04:26:55  INFO Network  [-] www-retry | code=0 after=4s host=www.hanatour.com
+12-24 04:26:55  load-fail  nav=8 (an older one) -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.hanatour.com/
+12-24 04:26:55  load  nav=8  mem 66MB used, 0MB left  https://www.hanatour.com/
+12-24 04:26:57  CRASH  deaths=1  consecutive=1  mem 67MB used, 0MB left  https://www.hanatour.com/v2/home
+12-24 04:26:57  INFO Media  [-] media-off-site | www.hanatour.com sites=1
+12-24 04:26:58  load  nav=1  mem 67MB used, 0MB left  https://www.hanatour.com/v2/home
+12-24 04:27:00  CRASH  deaths=1  consecutive=2  mem 67MB used, 0MB left  https://www.hanatour.com/v2/home
+12-24 04:27:00  INFO UI  [-] color-mix-off | deaths=1 host=www.hanatour.com
+12-24 04:27:04  load  nav=2  mem 68MB used, 0MB left  https://www.hanatour.com/v2/home
+12-24 04:27:09  done  nav=2  mem 67MB used, 0MB left  https://www.hanatour.com/v2/home
+12-24 04:27:10  INFO UI  [-] fit page width | www.hanatour.com column=1229 of 1280 (96%, n=42) at 150% -> 150% (page fills the width: zoom kept)
+12-24 04:27:11  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-24 04:27:11  INFO UI  [-] fit page width | www.hanatour.com page=1300 window=1280 at 150% -> at most 147% (right edge was cut off)
+12-24 04:27:12  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=387 rs=0
+12-24 04:27:12  INFO UI  [-] page zoom | applied=147% via=viewScale layoutWidth=1280 expected=1306 screen=1920 ok
+12-24 04:27:12  INFO Media  [-] page | top EVENT error #-1
+12-24 04:27:27  load  nav=3  mem 67MB used, 0MB left  https://www.hanatour.com/package/major-products
+12-24 04:27:48  load-fail  nav=3 -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.hanatour.com/v2/home
+12-24 04:27:48  load  nav=4  mem 67MB used, 0MB left  https://www.hanatour.com/v2/home
+12-24 04:27:49  SITE  226 dailymotion.com
+12-24 04:27:49  load-fail  nav=5 (an older one) -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://dailymotion.com/
+12-24 04:27:49  load  nav=5  mem 67MB used, 0MB left  https://dailymotion.com/
+12-24 04:27:50  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-24 04:27:50  INFO Media  [-] page | top EVENT error #-1
+12-24 04:27:50  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=387 rs=0
+12-24 04:27:50  INFO Media  [-] page | top EVENT error #-1
+12-24 04:27:52  INFO Media  [-] page | frm:geo.dailymotion.com EVENT error #-1
+12-24 04:27:52  INFO Media  [-] page | frm:geo.dailymotion.com VIDEOS #0  d=- t=0 P w=0 rs=0 | #1  d=- t=0 P w=0 rs=0
+12-24 04:27:53  done  nav=5  mem 69MB used, 0MB left  https://www.dailymotion.com/
+12-24 04:27:54  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-24 04:27:54  INFO UI  [-] fit page width | www.dailymotion.com column=2084 of 1280 (163%, n=23) at 150% -> 150% (page fills the width: zoom kept)
+12-24 04:27:56  INFO UI  [-] image-fallback | repaired=25 refused=1 host=static.neon-ssr.dailymotion.com
+12-24 04:28:10  INFO Media  [-] page | frm:geo.dailymotion.com VIDEOS #0  d=- t=0 > w=0 rs=0 | #1  d=- t=0 P w=0 rs=0
+12-24 04:28:10  INFO Media  [-] page | frm:geo.dailymotion.com VIDEOS #0  d=- t=0 > w=389 rs=0 | #1  d=- t=0 P w=0 rs=0
+12-24 04:28:11  INFO Media  [-] page | top EVENT error #-1
+12-24 04:28:12  INFO Media  [-] page | frm:geo.dailymotion.com VIDEOS #0  d=- t=0 > w=389 m rs=0 | #1  d=- t=0 P w=0 m rs=0
+12-24 04:28:12  INFO Media  [-] page | frm:geo.dailymotion.com Anfrage: cdndirector.dailymotion.com/cdn/manifest/video/xc6242m.m3u8?sec=pRFbY2
+12-24 04:28:12  INFO Media  [-] page | frm:geo.dailymotion.com Anfrage: dmxleo.dailymotion.com/cdn/manifest/video/xc6242m.m3u8?ps=389x692&ct=w
+12-24 04:28:12  INFO Media  [-] page | frm:geo.dailymotion.com Stream in Seite gefunden: vod3.cf.dmcdn.net/sec2(olOTzTeJ_vKVPvgsWGnlLagF7bNF7X868peKb8QsnsSlOwd
+12-24 04:28:12  INFO Media  [-] page | frm:geo.dailymotion.com Stream in Seite gefunden: vod3.cf.dmcdn.net/sec2(yYF47sMYkADFWJ87Ro76SWKgYwHWSHVKWLUTIuKQMAqsvd8
+12-24 04:28:12  INFO Media  [-] page | frm:geo.dailymotion.com Stream in Seite gefunden: vod3.cf.dmcdn.net/sec2(4UIMYpnzIiochmB3z4tIcY8EHZ88MDSEEbsI_UoIGw9vOaQ
+12-24 04:28:12  INFO Media  [-] page | frm:geo.dailymotion.com JSON cdndirector.dailymotion.com/cdn/manifest/video/xc6242m.m3u8?sec=pRFbY2 -> 3 stream(s)
+12-24 04:28:13  INFO Media  [-] page | frm:geo.dailymotion.com Stream in Seite gefunden: dmxleo.dailymotion.com/cdn/manifest/video/xc6242m.m3u8?auth=1798259293
+12-24 04:28:13  INFO Media  [-] page | frm:geo.dailymotion.com JSON dmxleo.dailymotion.com/cdn/manifest/video/xc6242m.m3u8?ps=389x692&ct=w -> 1 stream(s)
+12-24 04:28:13  INFO Media  [-] page | frm:geo.dailymotion.com VIDEOS #0 cdndirector.dailymotion.com/cdn/manife d=- t=0 > w=389 m rs=0 | #1  d=- t=0 P w=0 m rs=0
+12-24 04:28:23  INFO Media  [-] page | frm:geo.dailymotion.com EVENT abort #0
+12-24 04:28:23  INFO Media  [-] page | frm:geo.dailymotion.com EVENT emptied #0
+12-24 04:28:23  INFO Media  [-] page | frm:geo.dailymotion.com Stream in Seite gefunden: cdndirector.dailymotion.com/cdn/manifest/video/xc6242m.m3u8?sec=pRFbY2
+12-24 04:28:24  SITE  246 millie.co.kr
+12-24 04:28:25  INFO UI  [-] page-popup | closed=1 by=hidden host=millie.co.kr
+12-24 04:28:28  INFO Media  [-] page | frm:geo.dailymotion.com VIDEOS #0 cdndirector.dailymotion.com/cdn/manife d=- t=0 P w=0 m rs=0 | #1  d=- t=0 P w=0 m rs=0
+12-24 04:28:28  media-process  died 2 times  www.dailymotion.com
+12-24 04:28:28  INFO Media  [-] media-off-site | www.dailymotion.com sites=2
+12-24 04:28:30  load  nav=1  mem 69MB used, 0MB left  https://millie.co.kr/
+12-24 04:28:32  done  nav=1  mem 69MB used, 0MB left  https://www.millie.co.kr/
+12-24 04:28:33  INFO Media  [-] page | top EVENT error #-1
+12-24 04:28:33  INFO UI  [-] fit page width | www.millie.co.kr column=683 of 1280 (53%, n=11) at 150% -> 160% (fit)
+12-24 04:28:33  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-24 04:28:48  INFO UI  [-] image-fallback | repaired=50 refused=1 host=image.millie.co.kr
+12-24 04:28:52  INFO UI  [-] image-fallback | repaired=75 refused=1 host=image.millie.co.kr
+12-24 04:29:01  SITE  277 x.com
+12-24 04:29:01  load  nav=2  mem 72MB used, 0MB left  https://x.com/
+12-24 04:29:04  INFO UI  [-] image-fallback | repaired=100 refused=1 host=d1miajbjsyro89.cloudfront.net
+12-24 04:29:05  CRASH  deaths=1  consecutive=1  mem 72MB used, 0MB left  https://x.com/
+12-24 04:29:05  INFO Media  [-] media-off-site | x.com sites=3
+12-24 04:29:06  load  nav=1  mem 73MB used, 0MB left  https://x.com/
+12-24 04:29:06  CRASH  deaths=1  consecutive=2  mem 73MB used, 0MB left  https://x.com/
+12-24 04:29:06  INFO UI  [-] color-mix-off | deaths=1 host=x.com
+12-24 04:29:09  load  nav=2  mem 73MB used, 0MB left  https://x.com/
+12-24 04:29:10  done  nav=2  mem 73MB used, 0MB left  https://x.com/
+12-24 04:29:11  INFO UI  [-] fit page width | x.com too few blocks (n=2); measuring again in 1.5 s
+12-24 04:29:12  INFO UI  [-] fit page width | x.com too few blocks (n=4); measuring again in 1.5 s
+12-24 04:29:14  INFO UI  [-] fit page width | x.com too few blocks (n=4); zoom stays 150%
+12-24 04:29:23  load  nav=3  mem 72MB used, 0MB left  https://x.com/privacy
+12-24 04:29:26  INFO Network  [-] phone-page-retry | status=403 host=x.com
+12-24 04:29:26  load-fail  nav=3 -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://x.com/
+12-24 04:29:26  load  nav=5  mem 72MB used, 0MB left  https://x.com/privacy
+12-24 04:29:26  INFO Network  [-] phone-page-retry | status=403 again, undone host=x.com
+12-24 04:29:27  done  nav=5  mem 73MB used, 0MB left  https://x.com/privacy
+12-24 04:29:28  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 04:29:31  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 04:29:32  INFO UI  [-] fit page width | x.com too few blocks (n=3); zoom stays 150%
+12-24 04:29:32  load  nav=6  mem 72MB used, 0MB left  https://x.com/
+12-24 04:29:35  done  nav=6  mem 72MB used, 0MB left  https://x.com/
+12-24 04:29:35  SITE  306 foxnews.com
+12-24 04:29:35  load  nav=7  mem 73MB used, 0MB left  https://foxnews.com/
+12-24 04:29:35  INFO Network  [-] left-page-load | ignored nav=7 type=3 host=x.com
+12-24 04:29:35  INFO UI  [-] fit page width | www.foxnews.com too few blocks (n=0); measuring again in 1.5 s
+12-24 04:29:37  INFO Media  [-] page | top Stream in Seite gefunden: events.foxnews.com/hls/live/2003994/christmas2026/main.m3u8
+12-24 04:29:37  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=278 m rs=0 | #1  d=- t=0 P w=278 m rs=0 | #2  d=- t=0 P w=278 m rs=0 | #3  d=- t=0 P w=278 m rs=0 | #4  d=- t=0 P w=278 m rs=0
+12-24 04:29:37  INFO Media  [-] page | top EVENT error #-1
+12-24 04:29:38  INFO UI  [-] image-fallback | repaired=125 refused=1 host=static.foxnews.com
+12-24 04:29:40  INFO UI  [-] image-fallback | repaired=150 refused=1 host=static.foxnews.com
+12-24 04:29:42  done  nav=7  mem 76MB used, 0MB left  https://www.foxnews.com/
+12-24 04:29:43  INFO UI  [-] fit page width | www.foxnews.com column=1216 of 1280 (95%, n=80) at 150% -> 150% (page fills the width: zoom kept)
+12-24 04:29:43  INFO UI  [-] image-fallback | repaired=175 refused=1 host=static.foxnews.com
+12-24 04:29:45  INFO UI  [-] fit page width | www.foxnews.com page=1318 window=1280 at 150% -> at most 145% (right edge was cut off)
+12-24 04:29:45  INFO UI  [-] image-fallback | repaired=200 refused=1 host=static.foxnews.com
+12-24 04:29:45  INFO UI  [-] page zoom | applied=145% via=viewScale layoutWidth=1280 expected=1324 screen=1920 ok
+12-24 04:29:46  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=293 m rs=0 | #1  d=- t=0 P w=293 m rs=0 | #2  d=- t=0 P w=293 m rs=0 | #3  d=- t=0 P w=293 m rs=0 | #4  d=- t=0 P w=293 m rs=0
+12-24 04:29:47  INFO UI  [-] image-fallback | repaired=225 refused=1 host=static.foxnews.com
+12-24 04:29:50  INFO UI  [-] image-fallback | repaired=250 refused=1 host=static.foxnews.com
+12-24 04:29:52  INFO Media  [-] page | top EVENT error #-1
+12-24 04:29:52  INFO UI  [-] image-fallback | repaired=275 refused=1 host=static.foxnews.com
+12-24 04:29:53  INFO Media  [-] page | frm:www.google.com EVENT error #-1
+12-24 04:29:53  INFO UI  [-] image-fallback | repaired=300 refused=1 host=static.foxnews.com
+12-24 04:29:55  INFO Media  [-] page | top EVENT error #-1
+12-24 04:29:58  INFO Media  [-] page | top Anfrage: foxnews-bz.h-cdn.com/preview.mp4?customer=foxnews&url=https%3A%2F%2Fma
+12-24 04:29:58  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=293 m rs=0 | #1  d=- t=0 P w=293 m rs=0 | #2  d=- t=0 P w=293 m rs=0 | #3 foxnews-bz.h-cdn.com/preview.mp4?custo d=- t=0 P w=293 m rs=0 | #4  d=- t=0 P w=293 m rs=0 | #5  d=- t=0 P w=293 m rs=0
+12-24 04:30:01  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=293 m rs=0 | #1  d=- t=0 P w=293 m rs=0 | #2  d=- t=0 P w=293 m rs=0 | #3 foxnews-bz.h-cdn.com/preview.mp4?custo d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=293 m rs=0 | #5  d=- t=0 P w=293 m rs=0
+12-24 04:30:04  SITE  384 tomshardware.com
+12-24 04:30:04  load  nav=8  mem 74MB used, 0MB left  https://tomshardware.com/
+12-24 04:30:05  INFO Media  [-] page | top EVENT error #-1
+12-24 04:30:07  INFO Media  [-] page | frm:bot.tomshardware.com EVENT error #-1
+12-24 04:30:07  INFO Media  [-] page | top EVENT error #-1
+12-24 04:30:07  INFO Media  [-] page | frm:bot.tomshardware.com EVENT error #-1
+12-24 04:30:09  INFO Media  [-] page | top EVENT error #-1
+12-24 04:30:13  INFO Media  [-] page | frm:3.stg.html-load.com VIDEOS #0 stg.html-load.com/negotiate/v4/video?w d=- t=0 P w=300 rs=0
+12-24 04:30:19  done  nav=8  mem 80MB used, 0MB left  https://www.tomshardware.com/
+12-24 04:30:20  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1324 expected=1280 screen=1920 ok
+12-24 04:30:20  INFO UI  [-] fit page width | www.tomshardware.com column=1051 of 1324 (79%, n=48) at 150% -> 150% (keep)
+12-24 04:30:21  INFO Media  [-] page | top EVENT error #-1
+12-24 04:30:21  INFO Media  [-] page | frm:8.stg.html-load.com EVENT error #-1
+12-24 04:30:23  INFO Media  [-] page | frm:6.stg.html-load.com EVENT error #-1
+12-24 04:30:27  INFO Media  [-] page | frm:9.stg.html-load.com EVENT error #-1
+12-24 04:30:29  INFO Media  [-] page | frm:6.stg.html-load.com EVENT error #-1
+12-24 04:30:31  INFO Media  [-] page | frm:9.stg.html-load.com EVENT error #-1
+12-24 04:30:40  INFO Media  [-] page | frm:4.stg.html-load.com EVENT error #-1
+12-24 04:30:41  load  nav=9  mem 82MB used, 0MB left  https://www.tomshardware.com/news
+12-24 04:30:42  INFO Media  [-] page | top EVENT error #-1
+12-24 04:30:42  CRASH  deaths=2  consecutive=1  mem 82MB used, 0MB left  https://www.tomshardware.com/news
+12-24 04:30:42  INFO Media  [-] media-off-site | www.tomshardware.com sites=4
+12-24 04:30:44  load  nav=1  mem 82MB used, 0MB left  https://www.tomshardware.com/news
+12-24 04:30:45  CRASH  deaths=1  consecutive=2  mem 82MB used, 0MB left  https://www.tomshardware.com/news
+12-24 04:30:45  INFO UI  [-] color-mix-off | deaths=1 host=www.tomshardware.com
+12-24 04:30:47  load  nav=2  mem 82MB used, 0MB left  https://www.tomshardware.com/news
+12-24 04:30:57  done  nav=2  mem 82MB used, 0MB left  https://www.tomshardware.com/news
+12-24 04:30:58  INFO UI  [-] fit page width | www.tomshardware.com column=767 of 1280 (60%, n=97) at 150% -> 160% (fit)
+12-24 04:30:59  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-24 04:31:00  INFO UI  [-] page-popup | closed=1 by=button host=www.tomshardware.com
+12-24 04:31:01  INFO Media  [-] page | frm:6.stg.html-load.com EVENT error #-1
+12-24 04:31:03  load  nav=3  mem 82MB used, 0MB left  https://www.tomshardware.com/news
+12-24 04:31:03  INFO Media  [-] page | top EVENT error #-1
+12-24 04:31:06  done  nav=3  mem 82MB used, 0MB left  https://www.tomshardware.com/news
+12-24 04:31:07  INFO UI  [-] fit page width | www.tomshardware.com column=751 of 1200 (63%, n=92) at 160% -> 160% (keep)
+12-24 04:31:12  SITE  444 adobe.com
+12-24 04:31:12  load  nav=4  mem 82MB used, 0MB left  https://adobe.com/
+12-24 04:31:12  done  nav=4  mem 82MB used, 0MB left  https://www.adobe.com/
+12-24 04:31:13  INFO UI  [-] fit page width | www.adobe.com too few blocks (n=0); measuring again in 1.5 s
+12-24 04:31:13  INFO Media  [-] page | top JSON /homepage/manifests/2026/global/en-lingo-ip/en-lingo-ip.json -> 0 stream(s)
+12-24 04:31:13  INFO Media  [-] page | top JSON /homepage/manifests/2026/lingo-customization/footer-de-kr/separate-de. -> 0 stream(s)
+12-24 04:31:13  INFO Media  [-] page | top JSON /homepage/manifests/2026/global/ip-gnav-promobar/ip-gnav-promobar-ling -> 0 stream(s)
+12-24 04:31:14  INFO Media  [-] page | top JSON /homepage/manifests/2026/lingo-customization/footer-de-kr/separate-kr. -> 0 stream(s)
+12-24 04:31:15  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 m rs=0 | #1  d=- t=0 P w=0 m rs=0 | #2  d=- t=0 P w=0 m rs=0 | #3  d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=0 m rs=0
+12-24 04:31:15  INFO UI  [-] fit page width | www.adobe.com too few blocks (n=0); measuring again in 1.5 s
+12-24 04:31:15  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=1200 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=1200 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 P w=1200 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 P w=1200 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=1200 m rs=0 | #5  d=- t=0 P w=0 m rs=0 | #6  d=- t=0 P w=0 m rs
+12-24 04:31:18  INFO UI  [-] fit page width | www.adobe.com column=2272 of 1200 (189%, n=29) at 160% -> 150% (page fills the width: zoom kept)
+12-24 04:31:18  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1200 expected=1280 screen=1920 ok
+12-24 04:31:18  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=0 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=0 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 P w=0 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 P w=0 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=1280 m rs=0 | #6  d=- t=0 P w=1280 m rs=0 | #7  
+12-24 04:31:19  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=0 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=0 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 P w=0 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 P w=0 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=1280 m rs=0 | #6  d=- t=0 P w=1280 m rs=0 | #7  
+12-24 04:31:19  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=0 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=0 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 P w=0 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 P w=0 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=1280 m rs=0 | #6  d=- t=0 P w=1280 m rs=0 | #7  
+12-24 04:31:20  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=0 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=0 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 P w=0 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 P w=0 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=1280 m rs=0 | #6  d=- t=0 P w=1280 m rs=0 | #7  
+12-24 04:31:20  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=0 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=0 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 P w=0 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 P w=0 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=1280 m rs=0 | #6  d=- t=0 P w=1280 m rs=0 | #7  
+12-24 04:31:21  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=0 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=0 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 P w=0 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 P w=0 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=1280 m rs=0 | #6  d=- t=0 P w=1280 m rs=0 | #7  
+12-24 04:31:21  INFO Media  [-] page | top EVENT error #-1
+12-24 04:31:24  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=0 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=0 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 P w=0 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 P w=0 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=1280 m rs=0 | #6  d=- t=0 P w=1280 m rs=0 | #7  
+12-24 04:31:25  INFO Media  [-] page | top EVENT error #-1
+12-24 04:31:27  INFO Media  [-] page | top Anfrage: js.zi-scripts.com/unified/v1/master/getSubscriptions
+12-24 04:31:27  INFO Media  [-] page | top EVENT error #-1
+12-24 04:31:28  INFO Media  [-] page | frm:servedby.flashtalking.com EVENT error #-1
+12-24 04:31:28  INFO Media  [-] page | top EVENT error #-1
+12-24 04:31:36  INFO Media  [-] page | frm:commerce.adobe.com EVENT error #-1
+12-24 04:31:37  INFO Media  [-] page | top EVENT abort #2
+12-24 04:31:37  INFO Media  [-] page | top EVENT emptied #2
+12-24 04:31:37  INFO Media  [-] page | top EVENT abort #3
+12-24 04:31:37  INFO Media  [-] page | top EVENT emptied #3
+12-24 04:31:37  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=0 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=0 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 > w=0 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 P w=0 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=1280 m rs=0 | #6  d=- t=0 P w=1280 m rs=0 | #7  
+12-24 04:31:37  INFO Media  [-] page | top EVENT abort #4
+12-24 04:31:37  INFO Media  [-] page | top EVENT emptied #4
+12-24 04:31:37  INFO Media  [-] page | top EVENT abort #2
+12-24 04:31:37  INFO Media  [-] page | top EVENT emptied #2
+12-24 04:31:37  SITE  465 telegram.org
+12-24 04:31:42  INFO Network  [-] www-retry | code=0 after=4s host=www.telegram.org
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #12
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #12
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #0
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #0
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #15
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #15
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #1
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #1
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #13
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #13
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #14
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #14
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #11
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #11
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #10
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #10
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #3
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #3
+12-24 04:31:47  INFO UI  [-] page-popup | closed=1 by=escape host=www.telegram.org
+12-24 04:31:47  INFO Network  [-] left-page-load | ignored nav=6 type=-1 host=telegram.org
+12-24 04:31:47  load  nav=6  mem 82MB used, 0MB left  https://www.telegram.org/
+12-24 04:31:47  INFO Media  [-] page | top EVENT pause #2
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #4
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #4
+12-24 04:31:47  INFO Media  [-] page | top EVENT error #4
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #11
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #11
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #2
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #2
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #12
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #12
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #10
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #10
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #4
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #4
+12-24 04:31:47  INFO Media  [-] page | top EVENT abort #3
+12-24 04:31:47  INFO Media  [-] page | top EVENT emptied #3
+12-24 04:31:52  INFO Media  [-] page | top EVENT abort #14
+12-24 04:31:52  INFO Media  [-] page | top EVENT emptied #14
+12-24 04:31:52  INFO Media  [-] page | top EVENT abort #13
+12-24 04:31:52  INFO Media  [-] page | top EVENT emptied #13
+12-24 04:31:52  INFO Media  [-] page | top EVENT abort #15
+12-24 04:31:52  INFO Media  [-] page | top EVENT emptied #15
+12-24 04:31:52  INFO Media  [-] page | top EVENT abort #1
+12-24 04:31:52  INFO Media  [-] page | top EVENT emptied #1
+12-24 04:31:52  INFO Media  [-] page | top EVENT abort #0
+12-24 04:31:52  INFO Media  [-] page | top EVENT emptied #0
+12-24 04:31:52  INFO Media  [-] page | top VIDEOS #0 www.adobe.com/upp/media_126137c981629a d=- t=0 P w=0 m rs=0 | #1 www.adobe.com/upp/media_1c97d74a371465 d=- t=0 P w=0 m rs=0 | #2 www.adobe.com/upp/media_1a42397066428d d=- t=0 P w=0 m rs=0 | #3 www.adobe.com/upp/media_1fa8617c753dad d=- t=0 > w=0 m rs=0 | #4 www.adobe.com/upp/media_172ab3221a924e d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=1280 m rs=0 | #6  d=- t=0 P w=1280 m rs=0 | #7  
+12-24 04:31:53  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=300 m rs=0 | #1  d=- t=0 P w=300 m rs=0
+12-24 04:31:54  SITE  478 weibo.com
+12-24 04:31:55  INFO Media  [-] page | top VIDEOS #0 www.telegram.org/img/t_main_Android_de d=- t=0 P w=192 m rs=0 | #1 www.telegram.org/img/t_main_iOS_demo.m d=- t=0 P w=304 m rs=0
+12-24 04:31:55  load  nav=7  mem 82MB used, 0MB left  https://weibo.com/
+12-24 04:31:57  CRASH  deaths=2  consecutive=1  mem 83MB used, 0MB left  https://weibo.com
+12-24 04:31:57  INFO Media  [-] media-off-site | www.telegram.org sites=5
+12-24 04:31:59  load  nav=1  mem 84MB used, 0MB left  https://weibo.com/
+12-24 04:32:01  done  nav=1  mem 84MB used, 0MB left  https://passport.weibo.com/visitor/visitor
+12-24 04:32:02  INFO UI  [-] fit page width | passport.weibo.com too few blocks (n=0); measuring again in 1.5 s
+12-24 04:32:02  load  nav=2  mem 84MB used, 0MB left  https://login.sina.com.cn/visitor/visitor
+12-24 04:32:04  INFO UI  [-] fit page width | weibo.com too few blocks (n=0); measuring again in 1.5 s
+12-24 04:32:07  INFO Media  [-] page | top VIDEOS #0 a.sinaimg.cn/mintra/pic/2112130543/wei d=- t=0 P w=1920 m rs=0 | #1  d=- t=0 P w=0 rs=0
+12-24 04:32:08  done  nav=2  mem 83MB used, 0MB left  https://weibo.com/newlogin
+12-24 04:32:08  INFO UI  [-] fit page width | weibo.com too few blocks (n=2); measuring again in 1.5 s
+12-24 04:32:09  INFO Media  [-] page | top EVENT error #-1
+12-24 04:32:10  INFO UI  [-] fit page width | weibo.com column=642 of 1280 (50%, n=18) at 150% -> 160% (fit)
+12-24 04:32:10  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-24 04:32:12  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 rs=0
+12-24 04:32:16  INFO Media  [-] page | top VIDEOS #0 a.sinaimg.cn/mintra/pic/2112130543/wei d=- t=0 P w=1920 m rs=0 | #1  d=- t=0 P w=0 rs=0
+12-24 04:32:17  SITE  490 adidas.com
+12-24 04:32:17  load  nav=3  mem 83MB used, 0MB left  https://adidas.com/
+12-24 04:32:18  INFO Network  [-] phone-page-retry | status=403 host=www.adidas.com
+12-24 04:32:18  load-fail  nav=4 (an older one) 102 Frame load interrupted  https://www.adidas.com/
+12-24 04:32:18  load  nav=5  mem 83MB used, 0MB left  https://www.adidas.com/
+12-24 04:32:19  done  nav=5  mem 83MB used, 0MB left  https://www.adidas.com/
+12-24 04:32:20  INFO UI  [-] fit page width | www.adidas.com too few blocks (n=0); measuring again in 1.5 s
+12-24 04:32:21  load  nav=6  mem 83MB used, 0MB left  https://www.adidas.com/
+12-24 04:32:22  INFO Media  [-] page | top EVENT error #-1
+12-24 04:32:27  done  nav=6  mem 84MB used, 0MB left  https://www.adidas.com/us
+12-24 04:32:29  INFO UI  [-] fit page width | www.adidas.com column=1080 of 1200 (90%, n=13) at 160% -> 160% (keep)
+12-24 04:32:31  INFO UI  [-] image-fallback | repaired=313 refused=13 host=brand.assets.adidas.com
+12-24 04:32:41  load  nav=2  mem 90MB used, 0MB left  https://www.adidas.com/us/help/us-company-information/what-is-the-privacy-policy
+12-24 04:32:46  INFO UI  [-] back | no history: closing this tab
+12-24 04:32:47  SITE  517 plex.tv
+12-24 04:32:49  load  nav=8  mem 86MB used, 0MB left  https://plex.tv/
+12-24 04:32:52  done  nav=8  mem 88MB used, 0MB left  https://watch.plex.tv/
+12-24 04:32:54  INFO UI  [-] fit page width | watch.plex.tv column=3520 of 1200 (293%, n=240) at 160% -> 150% (page fills the width: zoom kept)
+12-24 04:32:56  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1200 expected=1280 screen=1920 ok
+12-24 04:32:56  INFO UI  [-] fit page width | watch.plex.tv page=1280 window=1200 at 150% -> at most 140% (right edge was cut off)
+12-24 04:32:58  INFO UI  [-] image-fallback | repaired=338 refused=13 host=images.plex.tv
+12-24 04:32:59  INFO UI  [-] page zoom | applied=140% via=viewScale layoutWidth=1280 expected=1371 screen=1920 ok
+12-24 04:33:06  INFO UI  [-] image-fallback | repaired=363 refused=13 host=images.plex.tv
+12-24 04:33:09  INFO UI  [-] image-fallback | repaired=388 refused=13 host=images.plex.tv
+12-24 04:33:27  SITE  526 themoviedb.org
+12-24 04:33:27  load  nav=9  mem 99MB used, 0MB left  https://themoviedb.org/
+12-24 04:33:29  CRASH  deaths=1  consecutive=1  mem 99MB used, 0MB left  https://www.themoviedb.org/
+12-24 04:33:29  INFO Media  [-] media-off-site | www.themoviedb.org sites=6
+12-24 04:33:32  load  nav=1  mem 96MB used, 0MB left  https://www.themoviedb.org/
+12-24 04:33:33  CRASH  deaths=1  consecutive=2  mem 96MB used, 0MB left  https://www.themoviedb.org/
+12-24 04:33:33  INFO UI  [-] color-mix-off | deaths=1 host=www.themoviedb.org
+12-24 04:33:33  load  nav=2  mem 96MB used, 0MB left  https://www.themoviedb.org/
+12-24 04:33:35  done  nav=2  mem 96MB used, 0MB left  https://www.themoviedb.org/
+12-24 04:33:36  INFO UI  [-] fit page width | www.themoviedb.org column=2308 of 1280 (180%, n=65) at 150% -> 150% (page fills the width: zoom kept)
+12-24 04:33:44  INFO UI  [-] image-fallback | repaired=413 refused=13 host=media.themoviedb.org
+12-24 04:33:46  INFO UI  [-] image-fallback | repaired=438 refused=13 host=media.themoviedb.org
+12-24 04:33:49  load  nav=3  mem 96MB used, 0MB left  https://www.themoviedb.org/tv/2224-the-daily-show
+12-24 04:33:51  done  nav=3  mem 96MB used, 0MB left  https://www.themoviedb.org/tv/2224-the-daily-show
+12-24 04:33:52  INFO UI  [-] fit page width | www.themoviedb.org column=1231 of 1280 (96%, n=92) at 150% -> 150% (page fills the width: zoom kept)
+12-24 04:33:55  load  nav=4  mem 96MB used, 0MB left  https://www.themoviedb.org/
+12-24 04:33:55  done  nav=4  mem 96MB used, 0MB left  https://www.themoviedb.org/
+12-24 04:33:55  SITE  553 gog.com
+12-24 04:33:56  INFO UI  [-] fit page width | gog.com column=5219 of 1280 (408%, n=170) at 150% -> 150% (page fills the width: zoom kept)
+12-24 04:33:56  load  nav=5  mem 96MB used, 0MB left  https://gog.com/
+12-24 04:34:01  INFO UI  [-] image-fallback | repaired=460 refused=16 host=images.gog.com
+12-24 04:34:03  INFO UI  [-] image-fallback | repaired=485 refused=16 host=images.gog-statics.com
+12-24 04:34:04  INFO UI  [-] image-fallback | repaired=510 refused=16 host=images.gog-statics.com
+12-24 04:34:05  done  nav=5  mem 93MB used, 0MB left  https://www.gog.com/en/
+12-24 04:34:06  INFO UI  [-] image-fallback | repaired=535 refused=16 host=images.gog-statics.com
+12-24 04:34:06  INFO UI  [-] fit page width | www.gog.com column=16438 of 1280 (1284%, n=159) at 150% -> 150% (page fills the width: zoom kept)
+12-24 04:34:06  INFO UI  [-] image-fallback | repaired=560 refused=16 host=images.gog-statics.com
+12-24 04:34:07  INFO UI  [-] image-fallback | repaired=585 refused=16 host=images.gog-statics.com
+12-24 04:34:08  INFO UI  [-] image-fallback | repaired=610 refused=16 host=images.gog-statics.com
+12-24 04:34:09  INFO UI  [-] image-fallback | repaired=635 refused=16 host=images.gog-statics.com
+12-24 04:34:21  load  nav=6  mem 93MB used, 0MB left  https://www.gog.com/en/game/heroes_of_might_and_magic_3_complete_edition
+12-24 04:34:23  INFO Media  [-] page | top VIDEOS #0 items.gog.com/heroes_of_might_and_magi d=- t=0 P w=624 m rs=0
+12-24 04:34:24  INFO Media  [-] page | top EVENT error #-1
+12-24 04:34:40  INFO Media  [-] page | top EVENT abort #0
+12-24 04:34:40  INFO Media  [-] page | top EVENT emptied #0
+12-24 04:34:42  media-process  died 2 times  www.gog.com
+12-24 04:34:42  INFO Media  [-] media-off-site | www.gog.com sites=7
+12-24 04:34:43  INFO Media  [-] page | top EVENT abort #0
+12-24 04:34:43  INFO Media  [-] page | top EVENT emptied #0
+12-24 04:34:43  load  nav=1  mem 93MB used, 0MB left  https://www.gog.com/en/game/heroes_of_might_and_magic_3_complete_edition
+12-24 04:34:46  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=624 m rs=0
+12-24 04:34:46  INFO Media  [-] page | top EVENT error #-1
+12-24 04:34:47  load  nav=2  mem 93MB used, 0MB left  https://www.gog.com/en/
+12-24 04:34:48  SITE  560 fifa.com
+12-24 04:34:48  load-fail  nav=3 (an older one) -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://fifa.com/
+12-24 04:34:48  INFO UI  [-] image-fallback | repaired=651 refused=25 host=images.gog-statics.com
+12-24 04:34:48  load  nav=3  mem 94MB used, 0MB left  https://fifa.com/
+12-24 04:34:49  INFO UI  [-] image-fallback | repaired=676 refused=25 host=images.gog-statics.com
+12-24 04:34:49  INFO UI  [-] image-fallback | repaired=701 refused=25 host=images.gog-statics.com
+12-24 04:34:53  INFO Network  [-] www-retry | code=0 after=4s host=www.fifa.com
+12-24 04:34:53  load-fail  nav=4 (an older one) -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.fifa.com/
+12-24 04:34:53  load  nav=4  mem 94MB used, 0MB left  https://www.fifa.com/
+12-24 04:34:56  done  nav=4  mem 93MB used, 0MB left  https://www.fifa.com/
+12-24 04:34:56  load  nav=5  mem 93MB used, 0MB left  https://www.fifa.com/ko
+12-24 04:34:57  done  nav=5  mem 93MB used, 0MB left  https://www.fifa.com/ko
+12-24 04:35:00  INFO UI  [-] fit page width | www.fifa.com column=1071 of 1280 (84%, n=9) at 150% -> 158% (fit)
+12-24 04:35:00  INFO UI  [-] page zoom | applied=158% via=viewScale layoutWidth=1280 expected=1217 screen=1920 ok
+12-24 04:35:11  INFO UI  [-] image-fallback | repaired=726 refused=25 host=fifa.cdn.usestoryteller.com
+12-24 04:35:29  load  nav=1  mem 94MB used, 0MB left  https://www.fifa.com/ko/tournaments/womens/womensworldcup/brazil-2027/tickets
+12-24 04:35:31  done  nav=1  mem 95MB used, 0MB left  https://www.fifa.com/ko/tournaments/womens/womensworldcup/brazil-2027/tickets
+12-24 04:35:32  INFO UI  [-] fit page width | www.fifa.com too few blocks (n=0); measuring again in 1.5 s
+12-24 04:35:35  INFO UI  [-] fit page width | www.fifa.com column=881 of 1280 (69%, n=8) at 150% -> 192% (fit)
+12-24 04:35:36  INFO UI  [-] page zoom | applied=192% via=viewScale layoutWidth=1001 expected=1001 screen=1920 ok
+12-24 04:35:40  INFO UI  [-] back | no history: closing this tab
+12-24 04:35:41  SITE  587 emirates.com
+12-24 04:35:41  load  nav=6  mem 95MB used, 0MB left  https://emirates.com/
+12-24 04:35:42  INFO Network  [-] phone-page-retry | status=403 host=www.emirates.com
+12-24 04:35:42  load-fail  nav=7 (an older one) 102 Frame load interrupted  https://www.emirates.com/error/accessrestricted.html
+12-24 04:35:42  load  nav=8  mem 95MB used, 0MB left  https://www.emirates.com/error/accessrestricted.html
+12-24 04:35:42  INFO Network  [-] phone-page-retry | status=403 again, undone host=www.emirates.com
+12-24 04:35:43  done  nav=8  mem 95MB used, 0MB left  https://www.emirates.com/error/accessrestricted.html
+12-24 04:35:44  INFO UI  [-] fit page width | www.emirates.com column=965 of 1217 (79%, n=10) at 158% -> 158% (keep)
+12-24 04:35:56  load  nav=9  mem 94MB used, 0MB left  https://fly2.emirates.com/CAB/MYB.aspx
+12-24 04:35:56  load-fail  nav=9 -1003 A server with the specified hostname could not be found.  https://www.emirates.com/error/accessrestricted.html
+12-24 04:35:56  INFO Network  [-] www-retry | code=-1003 host=www.fly2.emirates.com
+12-24 04:35:56  load  nav=10  mem 94MB used, 0MB left  https://www.fly2.emirates.com/CAB/MYB.aspx
+12-24 04:35:56  load-fail  nav=10 -1003 A server with the specified hostname could not be found.  https://www.emirates.com/error/accessrestricted.html
+12-24 04:35:56  WARN UI  [-] alert shown | title="Could Not Load Webpage" message="A server with the specified hostname could not be found." actions=[Google This Page, Reload Page, ?]
+12-24 04:36:07  SITE  596 mayoclinic.org
+12-24 04:36:07  load  nav=11  mem 95MB used, 0MB left  https://mayoclinic.org/
+12-24 04:36:10  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 m rs=0
+12-24 04:36:10  INFO Media  [-] page | top EVENT error #-1
+12-24 04:36:11  done  nav=11  mem 95MB used, 0MB left  https://www.mayoclinic.org/
+12-24 04:36:12  INFO UI  [-] fit page width | www.mayoclinic.org column=779 of 1217 (64%, n=16) at 158% -> 158% (keep)
+12-24 04:36:20  INFO UI  [-] image-fallback | repaired=751 refused=25 host=assets.mayoclinic.org
+12-24 04:36:25  load  nav=12  mem 97MB used, 0MB left  https://www.mayoclinic.org/about-mayo-clinic/quality/top-ranked
+12-24 04:36:29  done  nav=12  mem 97MB used, 0MB left  https://www.mayoclinic.org/about-mayo-clinic/quality/top-ranked
+12-24 04:36:30  INFO UI  [-] fit page width | www.mayoclinic.org column=913 of 1217 (75%, n=32) at 158% -> 185% (fit)
+12-24 04:36:30  INFO UI  [-] page zoom | applied=185% via=viewScale layoutWidth=1038 expected=1038 screen=1920 ok
+12-24 04:36:33  INFO UI  [-] page-popup | closed=1 by=escape, hidden host=www.mayoclinic.org
+12-24 04:36:35  load  nav=13  mem 97MB used, 0MB left  https://www.mayoclinic.org/
+12-24 04:36:35  load-fail  nav=13 -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.mayoclinic.org/
+12-24 04:36:36  INFO Media  [-] page | top EVENT abort #0 err=1
+12-24 04:36:36  INFO Media  [-] page | top EVENT emptied #0 err=1
+12-24 04:36:36  INFO Media  [-] page | top EVENT error #-1
