@@ -1,0 +1,447 @@
+{
+ "device": "Apple TV 4K (3rd generation)",
+ "tvos": "16.4",
+ "note": [
+  "끝까지 돌았음"
+ ],
+ "minutes": 1.7,
+ "rows": [
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "굵게 켬=true"
+    },
+    {
+     "ok": true,
+     "text": "굵게: 화면 글자가 바뀜"
+    },
+    {
+     "ok": true,
+     "text": "굵게 풀림=false"
+    },
+    {
+     "ok": true,
+     "text": "기울임 켬=true"
+    },
+    {
+     "ok": true,
+     "text": "기울임: 화면 글자가 바뀜"
+    },
+    {
+     "ok": true,
+     "text": "기울임 풀림=false"
+    },
+    {
+     "ok": true,
+     "text": "밑줄 켬=true"
+    },
+    {
+     "ok": true,
+     "text": "밑줄: 화면 글자가 바뀜"
+    },
+    {
+     "ok": true,
+     "text": "밑줄 풀림=false"
+    },
+    {
+     "ok": true,
+     "text": "· 화면: 굵게 그림 바뀜, 기울임 그림 바뀜, 밑줄 그림 바뀜"
+    }
+   ],
+   "hold": "",
+   "ms": 2015,
+   "n": 87,
+   "ok": true,
+   "perf": [],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 50MB · 칸 A1 · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "쪽=2"
+    },
+    {
+     "ok": true,
+     "text": "앞 쪽 글=첫 쪽 글"
+    },
+    {
+     "ok": true,
+     "text": "그림 문단에 캐럿이 놓이면 이 쪽에 들어가고, 못 놓으면 아무 데도 안 들어감(편집=true, 쪽=2)"
+    }
+   ],
+   "hold": "",
+   "ms": 1194,
+   "n": 148,
+   "ok": true,
+   "perf": [],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: picpage.hwpx · 쪽 2/3 · HWPX · 22MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "그림=1"
+    },
+    {
+     "ok": true,
+     "text": "빨간 점 1029→80430"
+    },
+    {
+     "ok": true,
+     "text": "· EMF·WMF 는 엔진의 변환 시험으로 본다(시험 파일 없음)"
+    }
+   ],
+   "hold": "",
+   "ms": 3984,
+   "n": 534,
+   "ok": true,
+   "perf": [],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 37MB · ⚠︎ 그림을 넣었습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'글자 겹치기' 창 열기 541ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "글자 겹침 적용 668ms (기준 1500ms)"
+    },
+    {
+     "ok": true,
+     "text": "글자 겹침: 화면이 바뀜"
+    }
+   ],
+   "hold": "",
+   "ms": 2511,
+   "n": 608,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 26,
+     "ms": 541,
+     "name": "'글자 겹치기' 창 열기"
+    },
+    {
+     "limit": 1500,
+     "mb": 27,
+     "ms": 668,
+     "name": "글자 겹침 적용"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 39MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "직선 83ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "직선=1"
+    },
+    {
+     "ok": true,
+     "text": "그리기 마침 78ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "자유선=1"
+    }
+   ],
+   "hold": "",
+   "ms": 2364,
+   "n": 634,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 27,
+     "ms": 83,
+     "name": "직선"
+    },
+    {
+     "limit": 1000,
+     "mb": 34,
+     "ms": 78,
+     "name": "그리기 마침"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1/1 · HWPX · 41MB · ⚠︎ 그렸습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'사각형 속성' 창 열기 563ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "배치 적용 628ms (기준 1500ms)"
+    },
+    {
+     "ok": true,
+     "text": "배치=BehindText"
+    },
+    {
+     "ok": true,
+     "text": "맨 앞으로 670ms (기준 1500ms)"
+    },
+    {
+     "ok": true,
+     "text": "맨 앞: [\"rectangle\": 2, \"ellipse\": 1]"
+    },
+    {
+     "ok": true,
+     "text": "맨 뒤로 654ms (기준 1500ms)"
+    },
+    {
+     "ok": true,
+     "text": "맨 뒤: [\"ellipse\": 1, \"rectangle\": 0]"
+    }
+   ],
+   "hold": "",
+   "ms": 9619,
+   "n": 638,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 57,
+     "ms": 563,
+     "name": "'사각형 속성' 창 열기"
+    },
+    {
+     "limit": 1500,
+     "mb": 87,
+     "ms": 628,
+     "name": "배치 적용"
+    },
+    {
+     "limit": 1500,
+     "mb": 87,
+     "ms": 670,
+     "name": "맨 앞으로"
+    },
+    {
+     "limit": 1500,
+     "mb": 87,
+     "ms": 654,
+     "name": "맨 뒤로"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1/1 · HWPX · 57MB · ⚠︎ 사각형 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'캡션' 창 열기 539ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "캡션 적용 605ms (기준 1500ms)"
+    },
+    {
+     "ok": true,
+     "text": "캡션: 화면이 바뀜"
+    }
+   ],
+   "hold": "",
+   "ms": 2985,
+   "n": 640,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 57,
+     "ms": 539,
+     "name": "'캡션' 창 열기"
+    },
+    {
+     "limit": 1500,
+     "mb": 86,
+     "ms": 605,
+     "name": "캡션 적용"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1/1 · HWPX · 70MB · ⚠︎ 그림 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'수식 넣기' 창 열기 564ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "미리보기 그림 495×150"
+    },
+    {
+     "ok": true,
+     "text": "미리보기 85ms (기준 700ms)"
+    },
+    {
+     "ok": true,
+     "text": "수식 넣기 668ms (기준 1500ms)"
+    },
+    {
+     "ok": true,
+     "text": "수식: 화면이 바뀜"
+    },
+    {
+     "ok": true,
+     "text": "수식=1"
+    }
+   ],
+   "hold": "",
+   "ms": 2655,
+   "n": 641,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 28,
+     "ms": 564,
+     "name": "'수식 넣기' 창 열기"
+    },
+    {
+     "limit": 700,
+     "mb": 28,
+     "ms": 85,
+     "name": "미리보기"
+    },
+    {
+     "limit": 1500,
+     "mb": 29,
+     "ms": 668,
+     "name": "수식 넣기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 41MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "수식 번호 넣기 153ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "수식 번호: 화면이 바뀜"
+    }
+   ],
+   "hold": "",
+   "ms": 1364,
+   "n": 728,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 29,
+     "ms": 153,
+     "name": "수식 번호 넣기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 42MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "그림으로 바꾸기 380ms (기준 2000ms)"
+    },
+    {
+     "ok": true,
+     "text": "수식=0"
+    },
+    {
+     "ok": true,
+     "text": "그림=1"
+    },
+    {
+     "ok": true,
+     "text": "같은 크기 1858→1860"
+    }
+   ],
+   "hold": "",
+   "ms": 2177,
+   "n": 729,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 2000,
+     "mb": 28,
+     "ms": 380,
+     "name": "그림으로 바꾸기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 28MB · ⚠︎ 수식을(를) 그림으로 바꿨습니다(되돌리기 두 번) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'차트 속성' 창 열기 551ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "차트 크기 적용 620ms (기준 1500ms)"
+    },
+    {
+     "ok": true,
+     "text": "너비"
+    },
+    {
+     "ok": true,
+     "text": "그림으로 바꾸기 117ms (기준 2000ms)"
+    },
+    {
+     "ok": true,
+     "text": "남은 차트=0"
+    }
+   ],
+   "hold": "",
+   "ms": 3660,
+   "n": 731,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 58,
+     "ms": 551,
+     "name": "'차트 속성' 창 열기"
+    },
+    {
+     "limit": 1500,
+     "mb": 88,
+     "ms": 620,
+     "name": "차트 크기 적용"
+    },
+    {
+     "limit": 2000,
+     "mb": 58,
+     "ms": 117,
+     "name": "그림으로 바꾸기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: chart.hwpx · 쪽 1/1 · HWPX · 58MB · ⚠︎ 차트을(를) 그림으로 바꿨습니다(되돌리기 두 번) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  }
+ ]
+}

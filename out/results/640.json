@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'캡션' 창 열기 539ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "캡션 적용 605ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "캡션: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2985,
+  "n" : 640,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 57,
+      "ms" : 539,
+      "name" : "'캡션' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 86,
+      "ms" : 605,
+      "name" : "캡션 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: float.hwpx · 쪽 1\/1 · HWPX · 70MB · ⚠︎ 그림 — 방향키 이동 · Shift+방향 크기 · Alt+Enter 속성 · Enter 편집 · Del 지우기 · Esc 풀기 · [개체]"
+}

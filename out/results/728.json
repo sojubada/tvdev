@@ -1,0 +1,26 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "수식 번호 넣기 153ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "수식 번호: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1364,
+  "n" : 728,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 29,
+      "ms" : 153,
+      "name" : "수식 번호 넣기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 42MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

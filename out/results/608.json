@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'글자 겹치기' 창 열기 541ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "글자 겹침 적용 668ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "글자 겹침: 화면이 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2511,
+  "n" : 608,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 26,
+      "ms" : 541,
+      "name" : "'글자 겹치기' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 27,
+      "ms" : 668,
+      "name" : "글자 겹침 적용"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 39MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

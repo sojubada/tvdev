@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "직선 83ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "직선=1"
+    },
+    {
+      "ok" : true,
+      "text" : "그리기 마침 78ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "자유선=1"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2364,
+  "n" : 634,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 27,
+      "ms" : 83,
+      "name" : "직선"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 34,
+      "ms" : 78,
+      "name" : "그리기 마침"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: onepage.hwpx · 쪽 1\/1 · HWPX · 41MB · ⚠︎ 그렸습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}
