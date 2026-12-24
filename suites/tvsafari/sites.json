@@ -3898,5 +3898,29 @@
 "name": "imf.org",
 "cat": "생활·건강·금융",
 "region": "해외"
+},
+{
+"id": 601,
+"url": "youtube.com",
+"name": "유튜브",
+"cat": "릴리즈 확인"
+},
+{
+"id": 602,
+"url": "youtube.com/watch?v=aqz-KE-bpKQ",
+"name": "유튜브 영상",
+"cat": "릴리즈 확인"
+},
+{
+"id": 603,
+"url": "news.naver.com",
+"name": "네이버뉴스",
+"cat": "릴리즈 확인"
+},
+{
+"id": 604,
+"url": "news.naver.com/section/100",
+"name": "네이버뉴스 정치",
+"cat": "릴리즈 확인"
 }
 ]
