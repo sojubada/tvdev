@@ -6,9 +6,10 @@ extension TVDriver {
 
     func openPrint() async throws -> FormSheet {
         let from = Date()
-        await key("p", .control)
+        await tap(K.plain["p"]!, .control)
         let f = try await waitSheet("인쇄")
-        measured("'인쇄' 창 열기", Int(Date().timeIntervalSince(from) * 1000), Limit.open)
+        measured("'인쇄' 창 열기", Int(Date().timeIntervalSince(from) * 1000), Limit.open)     // 다른 창과 같게: 누른 때부터 다 열릴 때까지
+        await sleep(100)
         return f
     }
     /// 찾은 목록에서 고른다. 시험 기계에서 찾기가 막히면 주소로 넣는다(그 사실을 적는다).
