@@ -1,0 +1,306 @@
+12-24 09:28:40  session  --- launch v1.4.7 (27) tvOS 16.4  mem 53MB used, 0MB left  disk 92998MB free ---
+12-24 09:28:40  INFO Media  [-] media-safety | privacyStance=stubbed avfSwitch=yes media=on adblock=on
+12-24 09:28:40  INFO Storage  [-] storage | siteData=own(9)
+12-24 09:28:40  INFO Media  [-] settings | fullscreenVideo=on fitPageWidth=on pageZoom=150% thickerText=on
+12-24 09:28:40  INFO Storage  [-] adblock | store in Caches/BrowserContentRules
+12-24 09:28:40  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-24 09:28:40  INFO Media  [-] capture handler | protocol=MISSING conforms=no receives=yes
+12-24 09:28:40  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-24 09:28:41  INFO Input  [-] keyboard | connected
+12-24 09:28:42  load  nav=1  mem 72MB used, 0MB left  https://www.google.com/
+12-24 09:28:43  done  nav=1  mem 74MB used, 0MB left  https://www.google.com/
+12-24 09:28:43  INFO UI  [-] fit page width | www.google.com too few blocks (n=1); measuring again in 1.5 s
+12-24 09:28:44  SITE  602 youtube.com/watch?v=aqz-KE-bpKQ
+12-24 09:28:44  load  nav=3  mem 184MB used, 0MB left  https://youtube.com/watch
+12-24 09:28:46  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=700 rs=0
+12-24 09:28:46  done  nav=3  mem 85MB used, 0MB left  https://m.youtube.com/watch
+12-24 09:28:47  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 rs=0
+12-24 09:28:47  INFO UI  [-] fit page width | m.youtube.com column=484 of 1280 (38%, n=20) at 150% -> 160% (fit)
+12-24 09:28:47  INFO Media  [-] youtube offer | asking full screen for https://m.youtube.com/watch
+12-24 09:28:47  WARN UI  [-] alert shown | title="Video Playing" message="How would you like to watch it?" actions=[Full Screen, Stay on Page]
+12-24 09:28:47  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-24 09:28:48  INFO Storage  [-] adblock | compiled; added to open pages, active from their next load
+12-24 09:28:48  INFO Storage  [-] adblock | rule list added to an open page
+12-24 09:29:06  SITE  603 news.naver.com
+12-24 09:29:06  load  nav=5  mem 65MB used, 0MB left  https://news.naver.com/
+12-24 09:29:09  INFO Media  [-] page | top EVENT error #-1
+12-24 09:29:10  done  nav=5  mem 65MB used, 0MB left  https://news.naver.com/
+12-24 09:29:11  INFO UI  [-] fit page width | news.naver.com column=1048 of 1200 (87%, n=80) at 160% -> 160% (keep)
+12-24 09:29:12  INFO UI  [-] fit page width | news.naver.com page=1320 window=1200 at 160% -> at most 145% (right edge was cut off)
+12-24 09:29:14  INFO UI  [-] page zoom | applied=145% via=viewScale layoutWidth=1324 expected=1324 screen=1920 ok
+12-24 09:29:38  SITE  604 news.naver.com/section/100
+12-24 09:29:38  load  nav=6  mem 67MB used, 0MB left  https://news.naver.com/section/100
+12-24 09:29:39  done  nav=6  mem 66MB used, 0MB left  https://news.naver.com/section/100
+12-24 09:29:40  INFO UI  [-] fit page width | news.naver.com column=1410 of 1324 (106%, n=81) at 145% -> 145% (page fills the width: zoom kept)
+12-24 09:29:41  INFO UI  [-] fit page width | news.naver.com page=1390 window=1324 at 145% -> at most 138% (right edge was cut off)
+12-24 09:29:41  INFO UI  [-] page zoom | applied=138% via=viewScale layoutWidth=1391 expected=1391 screen=1920 ok
+12-24 09:29:51  load  nav=7  mem 66MB used, 0MB left  https://media.naver.com/channel/settings
+12-24 09:29:53  done  nav=7  mem 66MB used, 0MB left  https://media.naver.com/my/channel/press
+12-24 09:29:53  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-24 09:29:54  INFO UI  [-] fit page width | media.naver.com column=674 of 1280 (53%, n=69) at 150% -> 150% (keep)
+12-24 09:29:56  load  nav=8  mem 66MB used, 0MB left  https://news.naver.com/section/100
+12-24 09:29:57  done  nav=8  mem 66MB used, 0MB left  https://news.naver.com/section/100
+12-24 09:29:57  SITE  605 x.com
+12-24 09:29:58  load  nav=9  mem 67MB used, 0MB left  https://x.com/
+12-24 09:29:58  INFO UI  [-] fit page width | x.com column=584 of 1280 (46%, n=49) at 150% -> 150% (keep)
+12-24 09:29:59  INFO UI  [-] fit page width | x.com page=1368 window=1280 at 150% -> at most 140% (right edge was cut off)
+12-24 09:29:59  INFO UI  [-] page zoom | applied=140% via=viewScale layoutWidth=1371 expected=1371 screen=1920 ok
+12-24 09:30:02  CRASH  deaths=1  consecutive=1  mem 67MB used, 0MB left  https://x.com/
+12-24 09:30:02  INFO Media  [-] media-off-site | x.com sites=1
+12-24 09:30:03  load  nav=1  mem 68MB used, 0MB left  https://x.com/
+12-24 09:30:04  CRASH  deaths=1  consecutive=2  mem 68MB used, 0MB left  https://x.com/
+12-24 09:30:04  INFO UI  [-] color-mix-off | deaths=1 host=x.com
+12-24 09:30:06  load  nav=2  mem 68MB used, 0MB left  https://x.com/
+12-24 09:30:08  done  nav=2  mem 68MB used, 0MB left  https://x.com/
+12-24 09:30:09  INFO UI  [-] fit page width | x.com too few blocks (n=2); measuring again in 1.5 s
+12-24 09:30:11  INFO UI  [-] fit page width | x.com too few blocks (n=4); measuring again in 1.5 s
+12-24 09:30:12  INFO UI  [-] fit page width | x.com too few blocks (n=4); zoom stays 150%
+12-24 09:30:22  load  nav=3  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 09:30:24  INFO Network  [-] phone-page-retry | status=403 host=x.com
+12-24 09:30:24  load-fail  nav=3 -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://x.com/
+12-24 09:30:24  load  nav=5  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 09:30:24  INFO Network  [-] phone-page-retry | status=403 again, undone host=x.com
+12-24 09:30:25  done  nav=5  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 09:30:26  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 09:30:28  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 09:30:28  load  nav=6  mem 68MB used, 0MB left  https://x.com/
+12-24 09:30:30  INFO UI  [-] fit page width | x.com too few blocks (n=3); zoom stays 150%
+12-24 09:30:32  INFO Network  [-] left-page-load | ignored nav=6 type=2 host=x.com
+12-24 09:30:32  done  nav=6  mem 68MB used, 0MB left  https://x.com/
+12-24 09:30:33  SITE  606 github.com
+12-24 09:30:33  load  nav=7  mem 68MB used, 0MB left  https://github.com/
+12-24 09:30:33  INFO Network  [-] left-page-load | ignored nav=7 type=3 host=x.com
+12-24 09:30:33  INFO UI  [-] fit page width | github.com too few blocks (n=0); measuring again in 1.5 s
+12-24 09:30:35  done  nav=7  mem 69MB used, 0MB left  https://github.com/
+12-24 09:30:35  INFO UI  [-] image-fallback | repaired=1 refused=0 host=github.githubassets.com
+12-24 09:30:35  INFO Media  [-] page | top VIDEOS #0 github.githubassets.com/assets/hero-li d=- t=0 P w=1138 m rs=0 | #1 videos.ctfassets.net/8aevphvgewt8/2Jnq d=- t=0 P w=894 m rs=0
+12-24 09:30:36  INFO UI  [-] fit page width | github.com column=1806 of 1280 (141%, n=91) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:30:47  load  nav=8  mem 69MB used, 0MB left  https://github.com/ACDevkit/Kerosene
+12-24 09:30:48  INFO Media  [-] page | top EVENT error #-1
+12-24 09:30:48  done  nav=8  mem 69MB used, 0MB left  https://github.com/ACDevkit/Kerosene
+12-24 09:30:49  INFO UI  [-] fit page width | github.com column=1232 of 1280 (96%, n=172) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:30:56  load  nav=9  mem 70MB used, 0MB left  https://github.com/
+12-24 09:30:57  INFO Media  [-] page | top EVENT abort #0 err=1
+12-24 09:30:57  INFO Media  [-] page | top EVENT emptied #0 err=1
+12-24 09:30:57  INFO Media  [-] page | top EVENT abort #1 err=1
+12-24 09:30:57  INFO Media  [-] page | top EVENT emptied #1 err=1
+12-24 09:30:57  done  nav=9  mem 70MB used, 0MB left  https://github.com/
+12-24 09:30:57  SITE  607 x.com
+12-24 09:30:57  load  nav=10  mem 70MB used, 0MB left  https://x.com/
+12-24 09:30:58  INFO UI  [-] fit page width | x.com column=4143 of 1280 (324%, n=24) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:31:00  done  nav=10  mem 70MB used, 0MB left  https://x.com/
+12-24 09:31:01  INFO UI  [-] fit page width | x.com too few blocks (n=2); measuring again in 1.5 s
+12-24 09:31:02  INFO UI  [-] fit page width | x.com too few blocks (n=4); measuring again in 1.5 s
+12-24 09:31:04  INFO UI  [-] fit page width | x.com too few blocks (n=4); zoom stays 150%
+12-24 09:31:15  load  nav=11  mem 70MB used, 0MB left  https://x.com/privacy
+12-24 09:31:16  done  nav=11  mem 70MB used, 0MB left  https://x.com/privacy
+12-24 09:31:17  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 09:31:20  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 09:31:20  load  nav=12  mem 70MB used, 0MB left  https://x.com/
+12-24 09:31:22  done  nav=12  mem 70MB used, 0MB left  https://x.com/
+12-24 09:31:23  SITE  608 foxnews.com
+12-24 09:31:23  load  nav=13  mem 70MB used, 0MB left  https://foxnews.com/
+12-24 09:31:23  INFO Media  [-] page | top EVENT error #-1
+12-24 09:31:23  INFO UI  [-] fit page width | www.foxnews.com too few blocks (n=0); measuring again in 1.5 s
+12-24 09:31:25  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=278 m rs=0 | #1  d=- t=0 P w=278 m rs=0 | #2  d=- t=0 P w=278 m rs=0 | #3  d=- t=0 P w=278 m rs=0
+12-24 09:31:25  INFO Media  [-] page | top EVENT error #-1
+12-24 09:31:25  INFO Media  [-] page | top Stream in Seite gefunden: events.foxnews.com/hls/live/2003994/christmas2026/main.m3u8
+12-24 09:31:25  INFO Media  [-] page | top EVENT error #-1
+12-24 09:31:26  INFO UI  [-] image-fallback | repaired=26 refused=0 host=a57.foxnews.com
+12-24 09:31:27  INFO UI  [-] image-fallback | repaired=51 refused=0 host=static.foxnews.com
+12-24 09:31:28  INFO UI  [-] image-fallback | repaired=76 refused=0 host=static.foxnews.com
+12-24 09:31:28  done  nav=13  mem 71MB used, 0MB left  https://www.foxnews.com/
+12-24 09:31:30  INFO UI  [-] fit page width | www.foxnews.com column=1216 of 1280 (95%, n=80) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:31:30  INFO UI  [-] image-fallback | repaired=101 refused=0 host=static.foxnews.com
+12-24 09:31:30  INFO UI  [-] image-fallback | repaired=126 refused=0 host=static.foxnews.com
+12-24 09:31:30  INFO UI  [-] image-fallback | repaired=151 refused=0 host=static.foxnews.com
+12-24 09:31:30  INFO UI  [-] image-fallback | repaired=176 refused=0 host=static.foxnews.com
+12-24 09:31:30  INFO UI  [-] image-fallback | repaired=201 refused=0 host=static.foxnews.com
+12-24 09:31:38  INFO Media  [-] page | top Anfrage: foxnews-bz.h-cdn.com/preview.mp4?customer=foxnews&url=https%3A%2F%2Fma
+12-24 09:31:39  INFO Media  [-] page | frm: EVENT error #-1
+12-24 09:31:39  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=278 m rs=0 | #1  d=- t=0 P w=278 m rs=0 | #2 foxnews-bz.h-cdn.com/preview.mp4?custo d=- t=0 P w=278 m rs=0 | #3  d=- t=0 P w=278 m rs=0 | #4  d=- t=0 P w=278 m rs=0
+12-24 09:31:40  INFO Media  [-] page | frm:www.google.com EVENT error #-1
+12-24 09:31:40  INFO Media  [-] page | frm:financegrab.com EVENT error #-1
+12-24 09:31:43  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=278 m rs=0 | #1  d=- t=0 P w=278 m rs=0 | #2 foxnews-bz.h-cdn.com/preview.mp4?custo d=- t=0 P w=0 m rs=0 | #3  d=- t=0 P w=278 m rs=0 | #4  d=- t=0 P w=278 m rs=0
+12-24 09:31:46  SITE  609 x.com
+12-24 09:31:46  load  nav=14  mem 71MB used, 0MB left  https://x.com/
+12-24 09:31:48  done  nav=14  mem 71MB used, 0MB left  https://x.com/
+12-24 09:31:49  INFO UI  [-] fit page width | x.com too few blocks (n=2); measuring again in 1.5 s
+12-24 09:31:51  INFO UI  [-] fit page width | x.com too few blocks (n=4); measuring again in 1.5 s
+12-24 09:31:52  INFO UI  [-] fit page width | x.com too few blocks (n=4); zoom stays 150%
+12-24 09:32:02  load  nav=15  mem 71MB used, 0MB left  https://x.com/privacy
+12-24 09:32:03  done  nav=15  mem 71MB used, 0MB left  https://x.com/privacy
+12-24 09:32:03  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 09:32:06  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 09:32:07  load  nav=16  mem 71MB used, 0MB left  https://x.com/
+12-24 09:32:08  INFO UI  [-] fit page width | x.com too few blocks (n=3); zoom stays 150%
+12-24 09:32:09  SITE  610 naver.com
+12-24 09:32:09  done  nav=17  mem 71MB used, 0MB left  https://naver.com/
+12-24 09:32:09  load  nav=17  mem 72MB used, 0MB left  https://naver.com/
+12-24 09:32:09  INFO Media  [-] page | top EVENT error #-1
+12-24 09:32:09  load-fail  nav=17 -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://x.com/
+12-24 09:32:09  INFO Network  [-] left-page-load | ignored, asked again=1 type=3 host=x.com
+12-24 09:32:10  load  nav=18  mem 72MB used, 0MB left  https://naver.com/
+12-24 09:32:10  INFO UI  [-] fit page width | www.naver.com too few blocks (n=0); measuring again in 1.5 s
+12-24 09:32:14  done  nav=18  mem 71MB used, 0MB left  https://www.naver.com/
+12-24 09:32:15  INFO UI  [-] fit page width | www.naver.com column=1240 of 1190 (104%, n=57) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:32:16  INFO UI  [-] fit page width | www.naver.com page=1340 window=1190 at 150% -> at most 133% (right edge was cut off)
+12-24 09:32:17  INFO UI  [-] page zoom | applied=133% via=viewScale layoutWidth=1190 expected=1444 screen=1920 NO EFFECT (page fixes its width: viewport "width=1190"; not counted)
+12-24 09:32:28  load  nav=1  mem 72MB used, 0MB left  https://m.naver.com/shorts
+12-24 09:32:30  done  nav=1  mem 72MB used, 0MB left  https://m.naver.com/shorts/
+12-24 09:32:31  INFO UI  [-] fit page width | m.naver.com too few blocks (n=4); measuring again in 1.5 s
+12-24 09:32:31  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=320 m rs=0
+12-24 09:32:31  INFO Media  [-] page | top VIDEOS #0 data:application/x-mpegURL,%23EXTM3U%0 d=- t=0 P w=320 m rs=0
+12-24 09:32:32  INFO UI  [-] fit page width | m.naver.com column=320 of 1280 (25%, n=10) at 150% -> 160% (fit)
+12-24 09:32:33  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-24 09:32:33  INFO UI  [-] back | no history: closing this tab
+12-24 09:32:34  SITE  611 x.com
+12-24 09:32:34  load  nav=19  mem 72MB used, 0MB left  https://x.com/
+12-24 09:32:36  done  nav=19  mem 72MB used, 0MB left  https://x.com/
+12-24 09:32:37  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-24 09:32:37  INFO UI  [-] fit page width | x.com too few blocks (n=2); measuring again in 1.5 s
+12-24 09:32:39  INFO UI  [-] fit page width | x.com too few blocks (n=4); measuring again in 1.5 s
+12-24 09:32:40  INFO UI  [-] fit page width | x.com too few blocks (n=4); zoom stays 150%
+12-24 09:32:49  load  nav=20  mem 72MB used, 0MB left  https://x.com/privacy
+12-24 09:32:51  done  nav=20  mem 72MB used, 0MB left  https://x.com/privacy
+12-24 09:32:52  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 09:32:54  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 09:32:55  INFO UI  [-] fit page width | x.com too few blocks (n=3); zoom stays 150%
+12-24 09:32:55  load  nav=21  mem 72MB used, 0MB left  https://x.com/
+12-24 09:32:56  done  nav=21  mem 72MB used, 0MB left  https://x.com/
+12-24 09:32:57  SITE  612 youtube.com
+12-24 09:32:57  load  nav=23  mem 72MB used, 0MB left  https://youtube.com/
+12-24 09:32:57  INFO Media  [-] page | top EVENT error #-1
+12-24 09:32:57  INFO UI  [-] fit page width | m.youtube.com too few blocks (n=0); measuring again in 1.5 s
+12-24 09:32:58  done  nav=23  mem 72MB used, 0MB left  https://m.youtube.com/
+12-24 09:32:59  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 rs=0
+12-24 09:32:59  INFO UI  [-] fit page width | m.youtube.com too few blocks (n=2); measuring again in 1.5 s
+12-24 09:32:59  INFO Media  [-] page | top EVENT error #-1
+12-24 09:33:01  INFO UI  [-] fit page width | m.youtube.com too few blocks (n=2); measuring again in 1.5 s
+12-24 09:33:02  INFO UI  [-] fit page width | m.youtube.com too few blocks (n=2); zoom stays 150%
+12-24 09:33:12  SITE  613 news1.kr
+12-24 09:33:12  load  nav=25  mem 72MB used, 0MB left  https://news1.kr/
+12-24 09:33:17  INFO UI  [-] image-fallback | repaired=222 refused=4 host=www.news1.kr
+12-24 09:33:18  done  nav=25  mem 73MB used, 0MB left  https://www.news1.kr/
+12-24 09:33:19  INFO UI  [-] fit page width | www.news1.kr column=3175 of 1280 (248%, n=109) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:33:19  INFO UI  [-] image-fallback | repaired=222 refused=29 host=www.news1.kr
+12-24 09:33:20  INFO UI  [-] fit page width | www.news1.kr page=1348 window=1280 at 150% -> at most 142% (right edge was cut off)
+12-24 09:33:20  INFO UI  [-] page zoom | applied=142% via=viewScale layoutWidth=1352 expected=1352 screen=1920 ok
+12-24 09:33:21  INFO UI  [-] image-fallback | repaired=222 refused=54 host=www.news1.kr
+12-24 09:33:23  INFO UI  [-] image-fallback | repaired=222 refused=79 host=www.news1.kr
+12-24 09:33:25  INFO UI  [-] image-fallback | repaired=222 refused=104 host=www.news1.kr
+12-24 09:33:27  INFO UI  [-] image-fallback | repaired=222 refused=129 host=www.news1.kr
+12-24 09:33:28  INFO UI  [-] image-fallback | repaired=222 refused=154 host=www.news1.kr
+12-24 09:33:32  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=876 rs=0
+12-24 09:33:32  INFO Media  [-] page | top Stream in Seite gefunden: vod.news1.kr/2026/12/24/2026-12-24162149_0000025688_1080.mp4?Policy=ey
+12-24 09:33:32  INFO Media  [-] page | top JSON rest.news1.kr/video/get/stream -> 1 stream(s)
+12-24 09:33:32  INFO UI  [-] image-fallback | repaired=222 refused=179 host=www.news1.kr
+12-24 09:33:32  INFO Media  [-] page | top EVENT error #-1
+12-24 09:33:32  INFO Media  [-] page | top VIDEOS #0 vod.news1.kr/2026/12/24/2026-12-241621 d=- t=0 P w=876 rs=0
+12-24 09:33:32  INFO Media  [-] page | top EVENT error #-1
+12-24 09:33:34  SITE  614 kr.tradingview.com
+12-24 09:33:34  load  nav=26  mem 73MB used, 0MB left  https://kr.tradingview.com/
+12-24 09:33:35  INFO Media  [-] page | top VIDEOS keine
+12-24 09:33:35  INFO Media  [-] page | top EVENT error #-1
+12-24 09:33:38  INFO Media  [-] page | top VIDEOS #0 static.tradingview.com/static/bundles/ d=- t=0 P w=1352 m rs=0 | #1 static.tradingview.com/static/bundles/ d=- t=0 P w=1352 m rs=0 | #2 static.tradingview.com/static/bundles/ d=- t=0 P w=919 m rs=0
+12-24 09:33:38  INFO Media  [-] page | top EVENT error #-1
+12-24 09:33:41  done  nav=26  mem 74MB used, 0MB left  https://kr.tradingview.com/
+12-24 09:33:42  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1352 expected=1280 screen=1920 ok
+12-24 09:33:42  INFO Media  [-] page | top VIDEOS #0 static.tradingview.com/static/bundles/ d=- t=0 P w=1280 m rs=0 | #1 static.tradingview.com/static/bundles/ d=- t=0 P w=1280 m rs=0 | #2 static.tradingview.com/static/bundles/ d=- t=0 P w=919 m rs=0
+12-24 09:33:42  INFO UI  [-] fit page width | kr.tradingview.com column=1280 of 1352 (95%, n=18) at 150% -> 150% (fit)
+12-24 09:33:44  INFO Media  [-] page | top EVENT error #-1
+12-24 09:33:54  INFO Media  [play-1975] play-path | page-video url=https://static.tradingview.com/static/bundles/earth.hvc1.8b593d5a601c93b15aa1.mp4 page=https://kr.tradingview.com/
+12-24 09:33:54  INFO Media  [play-1975] file-check | playable=1 status=206 type=video/mp4 host=static.tradingview.com
+12-24 09:33:55  INFO Media  [play-1975] avplayer | created player url=https://static.tradingview.com/static/bundles/earth.hvc1.8b593d5a601c93b15aa1.mp4
+12-24 09:33:55  INFO Media  [play-1975] avplayer | item status=unknown error=(null)
+12-24 09:33:55  INFO Media  [play-1975] avplayer | timeControlStatus=paused reason=
+12-24 09:33:56  INFO Media  [play-1975] avplayer | item status=ready duration=43.880000 likelyToKeepUp=1 bufferEmpty=0
+12-24 09:33:56  INFO Media  [play-1975] avplayer | viewDidAppear play
+12-24 09:33:56  INFO Media  [play-1975] avplayer | timeControlStatus=waiting reason=AVPlayerWaitingWhileEvaluatingBufferingRateReason
+12-24 09:33:56  INFO Media  [play-1975] avplayer | timeControlStatus=playing reason=
+12-24 09:34:06  INFO Media  [play-1975] avplayer closed | status=1 position=8s duration=44s watched=9s stalls=0 indicatedKbps=3970 observedKbps=115308 type=FILE host=static.tradingview.com errors=0
+12-24 09:34:06  INFO Media  [play-1975] avplayer | timeControlStatus=paused reason=
+12-24 09:34:06  SITE  615 news1.kr
+12-24 09:34:07  load  nav=27  mem 90MB used, 0MB left  https://news1.kr/
+12-24 09:34:13  INFO UI  [play-1975] image-fallback | repaired=224 refused=202 host=www.news1.kr
+12-24 09:34:13  done  nav=27  mem 89MB used, 0MB left  https://www.news1.kr/
+12-24 09:34:14  INFO UI  [play-1975] fit page width | www.news1.kr column=3175 of 1280 (248%, n=109) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:34:15  INFO UI  [play-1975] image-fallback | repaired=224 refused=227 host=www.news1.kr
+12-24 09:34:15  INFO UI  [play-1975] fit page width | www.news1.kr page=1348 window=1280 at 150% -> at most 142% (right edge was cut off)
+12-24 09:34:16  INFO UI  [play-1975] page zoom | applied=142% via=viewScale layoutWidth=1280 expected=1352 screen=1920 ok
+12-24 09:34:17  INFO UI  [play-1975] image-fallback | repaired=224 refused=252 host=www.news1.kr
+12-24 09:34:18  INFO UI  [play-1975] image-fallback | repaired=224 refused=277 host=www.news1.kr
+12-24 09:34:22  INFO UI  [play-1975] image-fallback | repaired=224 refused=302 host=www.news1.kr
+12-24 09:34:24  INFO UI  [play-1975] image-fallback | repaired=224 refused=327 host=www.news1.kr
+12-24 09:34:25  INFO UI  [play-1975] image-fallback | repaired=224 refused=352 host=www.news1.kr
+12-24 09:34:26  INFO UI  [play-1975] image-fallback | repaired=224 refused=377 host=www.news1.kr
+12-24 09:34:30  INFO Media  [play-1975] page | top VIDEOS #0  d=- t=0 P w=876 rs=0
+12-24 09:34:30  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:34:30  INFO Media  [play-1975] page | top Stream in Seite gefunden: vod.news1.kr/2026/12/24/2026-12-24162149_0000025688_1080.mp4?Policy=ey
+12-24 09:34:30  INFO Media  [play-1975] page | top JSON rest.news1.kr/video/get/stream -> 1 stream(s)
+12-24 09:34:30  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:34:30  INFO Media  [play-1975] page | top VIDEOS #0 vod.news1.kr/2026/12/24/2026-12-241621 d=- t=0 P w=876 rs=0
+12-24 09:34:30  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:34:33  SITE  616 github.com
+12-24 09:34:33  load  nav=28  mem 90MB used, 0MB left  https://github.com/
+12-24 09:34:34  done  nav=28  mem 90MB used, 0MB left  https://github.com/
+12-24 09:34:34  INFO UI  [play-1975] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-24 09:34:34  INFO Media  [play-1975] page | top VIDEOS #0 github.githubassets.com/assets/hero-li d=- t=0 P w=1138 m rs=0 | #1 videos.ctfassets.net/8aevphvgewt8/2Jnq d=- t=0 P w=894 m rs=0
+12-24 09:34:35  INFO UI  [play-1975] fit page width | github.com column=2038 of 1280 (159%, n=91) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:34:40  INFO UI  [play-1975] image-fallback | repaired=235 refused=391 host=github.githubassets.com
+12-24 09:34:45  load  nav=29  mem 90MB used, 0MB left  https://github.com/limaoarielle-create/test/commit/d9a1eef1ea3394057ca261a7327b6c8ecc2c5a97
+12-24 09:34:45  done  nav=29  mem 90MB used, 0MB left  https://github.com/limaoarielle-create/test/commit/d9a1eef1ea3394057ca261a7327b6c8ecc2c5a97
+12-24 09:34:45  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:34:47  INFO UI  [play-1975] fit page width | github.com column=1239 of 1280 (97%, n=129) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:34:49  load  nav=30  mem 90MB used, 0MB left  https://github.com/
+12-24 09:34:50  INFO Media  [play-1975] page | top EVENT abort #1 err=1
+12-24 09:34:50  INFO Media  [play-1975] page | top EVENT emptied #1 err=1
+12-24 09:34:50  INFO Media  [play-1975] page | top EVENT abort #0 err=1
+12-24 09:34:50  INFO Media  [play-1975] page | top EVENT emptied #0 err=1
+12-24 09:34:50  done  nav=30  mem 90MB used, 0MB left  https://github.com/
+12-24 09:34:50  SITE  617 news1.kr
+12-24 09:34:50  load  nav=31  mem 90MB used, 0MB left  https://news1.kr/
+12-24 09:34:51  INFO UI  [play-1975] fit page width | www.news1.kr column=4294 of 1280 (335%, n=24) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:34:52  done  nav=31  mem 90MB used, 0MB left  https://www.news1.kr/
+12-24 09:34:53  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:34:53  INFO UI  [play-1975] fit page width | www.news1.kr column=3535 of 1280 (276%, n=96) at 150% -> 150% (page fills the width: zoom kept)
+12-24 09:34:54  INFO UI  [play-1975] fit page width | www.news1.kr page=1348 window=1280 at 150% -> at most 142% (right edge was cut off)
+12-24 09:34:54  INFO UI  [play-1975] image-fallback | repaired=248 refused=403 host=www.news1.kr
+12-24 09:34:55  INFO UI  [play-1975] page zoom | applied=142% via=viewScale layoutWidth=1280 expected=1352 screen=1920 ok
+12-24 09:34:56  INFO UI  [play-1975] image-fallback | repaired=255 refused=421 host=www.news1.kr
+12-24 09:34:57  INFO UI  [play-1975] image-fallback | repaired=255 refused=446 host=www.news1.kr
+12-24 09:34:58  INFO UI  [play-1975] image-fallback | repaired=256 refused=470 host=www.news1.kr
+12-24 09:35:00  INFO UI  [play-1975] image-fallback | repaired=257 refused=494 host=www.news1.kr
+12-24 09:35:01  INFO UI  [play-1975] image-fallback | repaired=257 refused=519 host=www.news1.kr
+12-24 09:35:02  INFO UI  [play-1975] image-fallback | repaired=259 refused=542 host=www.news1.kr
+12-24 09:35:06  INFO Media  [play-1975] page | top VIDEOS #0  d=- t=0 P w=876 rs=0
+12-24 09:35:06  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:35:06  INFO UI  [play-1975] image-fallback | repaired=259 refused=567 host=www.news1.kr
+12-24 09:35:06  INFO Media  [play-1975] page | top Stream in Seite gefunden: vod.news1.kr/2026/12/24/2026-12-24162149_0000025688_1080.mp4?Policy=ey
+12-24 09:35:06  INFO Media  [play-1975] page | top JSON rest.news1.kr/video/get/stream -> 1 stream(s)
+12-24 09:35:07  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:35:07  INFO Media  [play-1975] page | top VIDEOS #0 vod.news1.kr/2026/12/24/2026-12-241621 d=- t=0 P w=876 rs=0
+12-24 09:35:07  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:35:09  SITE  618 daum.net
+12-24 09:35:09  load  nav=32  mem 90MB used, 0MB left  https://daum.net/
+12-24 09:35:09  INFO Media  [play-1975] page | top VIDEOS keine
+12-24 09:35:09  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:35:13  INFO Media  [play-1975] page | top VIDEOS #0  d=- t=0 P w=0 m rs=0 | #1  d=- t=0 P w=0 m rs=0 | #2  d=- t=0 P w=0 m rs=0 | #3  d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=0 m rs=0 | #6  d=- t=0 P w=0 m rs=0 | #7  d=- t=0 P w=0 m rs=0 | #8  d=- t=0 P w=0 m rs=0 | #9  d=- t=0 P w=0 m rs=0
+12-24 09:35:15  done  nav=32  mem 91MB used, 0MB left  https://www.daum.net/
+12-24 09:35:15  INFO UI  [play-1975] page zoom | applied=150% via=viewScale layoutWidth=1352 expected=1280 screen=1920 ok
+12-24 09:35:16  INFO UI  [play-1975] fit page width | www.daum.net column=1119 of 1280 (87%, n=137) at 150% -> 150% (keep)
+12-24 09:35:22  INFO Media  [play-1975] page | top VIDEOS #0  d=- t=0 P w=230 m rs=0 | #1  d=- t=0 P w=0 m rs=0 | #2  d=- t=0 P w=0 m rs=0 | #3  d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=0 m rs=0 | #6  d=- t=0 P w=0 m rs=0 | #7  d=- t=0 P w=0 m rs=0 | #8  d=- t=0 P w=0 m rs=0 | #9  d=- t=0 P w=0 m rs=0 | #10  d=- t=0 P w=0 m rs=0
+12-24 09:35:23  INFO Media  [play-1975] page | top VIDEOS #0  d=- t=0 P w=0 m rs=0 | #1  d=- t=0 P w=0 m rs=0 | #2  d=- t=0 P w=0 m rs=0 | #3  d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=0 m rs=0 | #6  d=- t=0 P w=0 m rs=0 | #7  d=- t=0 P w=0 m rs=0 | #8  d=- t=0 P w=0 m rs=0 | #9  d=- t=0 P w=0 m rs=0
+12-24 09:35:23  INFO Media  [play-1975] page | top VIDEOS #0 www.daum.net/video/preview/a0bs8636rga d=- t=0 P w=0 m rs=0 | #1  d=- t=0 P w=0 m rs=0 | #2  d=- t=0 P w=0 m rs=0 | #3  d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=0 m rs=0 | #6  d=- t=0 P w=0 m rs=0 | #7  d=- t=0 P w=0 m rs=0 | #8  d=- t=0 P w=0 m rs=0 | #9  d=- t=0 P w=0 m rs=0
+12-24 09:35:26  INFO Media  [play-1975] page | top EVENT abort #0
+12-24 09:35:26  INFO Media  [play-1975] page | top EVENT emptied #0
+12-24 09:35:29  load  nav=33  mem 90MB used, 0MB left  https://search.daum.net/search
+12-24 09:35:33  done  nav=33  mem 90MB used, 0MB left  https://search.daum.net/search
+12-24 09:35:34  INFO UI  [play-1975] fit page width | search.daum.net column=1184 of 1280 (92%, n=96) at 150% -> 150% (keep)
+12-24 09:35:37  load  nav=34  mem 90MB used, 0MB left  https://www.daum.net/
+12-24 09:35:38  INFO Media  [play-1975] page | top EVENT error #-1
+12-24 09:35:38  INFO Media  [play-1975] page | top VIDEOS #0  d=- t=0 P w=0 m rs=0 | #1  d=- t=0 P w=0 m rs=0 | #2  d=- t=0 P w=0 m rs=0 | #3  d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=0 m rs=0 | #6  d=- t=0 P w=0 m rs=0 | #7  d=- t=0 P w=0 m rs=0 | #8  d=- t=0 P w=0 m rs=0 | #9  d=- t=0 P w=0 m rs=0
+12-24 09:35:39  INFO Media  [play-1975] page | top VIDEOS #0 www.daum.net/video/preview/a0bs8636rga d=- t=0 P w=0 m rs=0 | #1  d=- t=0 P w=0 m rs=0 | #2  d=- t=0 P w=0 m rs=0 | #3  d=- t=0 P w=0 m rs=0 | #4  d=- t=0 P w=0 m rs=0 | #5  d=- t=0 P w=0 m rs=0 | #6  d=- t=0 P w=0 m rs=0 | #7  d=- t=0 P w=0 m rs=0 | #8  d=- t=0 P w=0 m rs=0 | #9  d=- t=0 P w=0 m rs=0
+12-24 09:35:39  done  nav=34  mem 90MB used, 0MB left  https://www.daum.net/
+12-24 09:35:39  INFO UI  [play-1975] image-fallback | repaired=274 refused=577 host=img1.daumcdn.net
+12-24 09:35:40  INFO UI  [play-1975] fit page width | www.daum.net column=1128 of 1280 (88%, n=203) at 150% -> 150% (keep)
