@@ -1,0 +1,384 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-24 09:00:03.734 E  com.apple.WebKit.Networking[4042:41ff] [com.apple.WebKit:Network] 0x12a0fc100 - ResourceLoadStatisticsDatabaseStore::turnOnIncrementalAutoVacuum failed, error message: not an error
+2026-12-24 09:00:04.040 E  com.apple.WebKit.WebContent[4040:41e0] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:00:04.567 E  com.apple.WebKit.GPU[4049:4229] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:00:04.693 E  com.apple.WebKit.GPU[4049:4230] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-24 09:00:04.693 E  com.apple.WebKit.GPU[4049:4230] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-24 09:00:04.846 E  com.apple.WebKit.GPU[4049:4230] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-24 09:00:04.846 E  com.apple.WebKit.GPU[4049:4230] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-24 09:00:24.464 E  com.apple.WebKit.GPU[4049:4229] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000012e44a0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 09:00:42.263 E  com.apple.WebKit.Networking[4042:4e82] (CFNetwork) Connection 25: received failure notification
+2026-12-24 09:00:42.263 E  com.apple.WebKit.Networking[4042:4e82] (CFNetwork) Connection 25: failed to connect 12:8, reason -1
+2026-12-24 09:00:42.263 E  com.apple.WebKit.Networking[4042:4e82] (CFNetwork) Connection 25: encountered error(12:8)
+2026-12-24 09:00:42.268 E  com.apple.WebKit.Networking[4042:4e82] (CFNetwork) Task <2DC7B2DC-E348-443E-9FEB-BD141ED7BB72>.<211> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 09:00:42.269 E  com.apple.WebKit.Networking[4042:41ff] (CFNetwork) Task <2DC7B2DC-E348-443E-9FEB-BD141ED7BB72>.<211> finished with error [-1003] <private>
+2026-12-24 09:00:45.708 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:45.708 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:45.712 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:45.712 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:45.712 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:45.718 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:45.718 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:45.718 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:45.718 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:45.718 E  com.apple.WebKit.WebContent[4040:4f50] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 09:00:47.669 E  com.apple.WebKit.Networking[4042:41ff] (CFNetwork) Connection 45: received failure notification
+2026-12-24 09:00:47.669 E  com.apple.WebKit.Networking[4042:41ff] (CFNetwork) Connection 45: failed to connect 12:8, reason -1
+2026-12-24 09:00:47.669 E  com.apple.WebKit.Networking[4042:41ff] (CFNetwork) Connection 45: encountered error(12:8)
+2026-12-24 09:00:47.670 E  com.apple.WebKit.Networking[4042:41ff] (CFNetwork) Task <9EF4FC98-1DE9-4FE1-9057-EDAA5E0CAC40>.<8> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 09:00:47.670 E  com.apple.WebKit.Networking[4042:4685] (CFNetwork) Task <9EF4FC98-1DE9-4FE1-9057-EDAA5E0CAC40>.<8> finished with error [-1003] <private>
+2026-12-24 09:00:47.670 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a31ca00 - [pageProxyID=8, webPageID=9, frameID=3, resourceID=3350, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=1, errorCode=-1003)
+2026-12-24 09:01:01.926 Df com.apple.WebKit.GPU[4049:4f1f] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000020e4990'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010621af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001050f4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010622955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010621edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010622109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x00000001219078e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000106e8f670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000106e90e<\M-b\M^@\M-&>
+2026-12-24 09:01:04.174 E  com.apple.WebKit.GPU[6028:58c9] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:01:04.330 E  com.apple.WebKit.GPU[6028:58c9] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000023d58a0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 09:01:04.550 Df com.apple.WebKit.GPU[6028:5b31] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000011d7840'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000102182f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001012f0350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010219155c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000102186dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010218909c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011bf1f8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000101d27670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000101d28e<\M-b\M^@\M-&>
+2026-12-24 09:01:04.575 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.575 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.576 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.576 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.576 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.576 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.577 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.577 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.577 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.578 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.578 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.578 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.578 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.579 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.579 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.579 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.580 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.580 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.580 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.581 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.581 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.581 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.581 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.582 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.582 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.582 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.582 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.582 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.582 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.583 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.583 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.583 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.583 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.583 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.583 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.584 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.584 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.584 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.585 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.585 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.586 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.586 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.586 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.587 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.587 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.587 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.588 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.588 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.588 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.588 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.588 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.589 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.589 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.589 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.589 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.590 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.590 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.590 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.590 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.591 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.591 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.591 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.591 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.591 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.592 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.592 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.592 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.592 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.593 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.593 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.593 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.593 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.593 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.594 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.594 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.594 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.594 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.594 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.595 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.595 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.595 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.595 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.596 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.596 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.596 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.596 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.597 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.597 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.597 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.597 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.597 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.598 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.598 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.598 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.598 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.598 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.599 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.599 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.599 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.599 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.599 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.600 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.600 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.600 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.600 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.600 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.601 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.601 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.601 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.601 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.601 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:04.602 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:05.487 E  com.apple.WebKit.WebContent[6018:588b] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:01:06.672 E  com.apple.WebKit.GPU[6281:5b39] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:01:07.882 E  com.apple.WebKit.Networking[4042:4e83] (CFNetwork) Connection 58: received failure notification
+2026-12-24 09:01:07.884 E  com.apple.WebKit.Networking[4042:4e83] (CFNetwork) Connection 58: failed to connect 12:8, reason -1
+2026-12-24 09:01:07.884 E  com.apple.WebKit.Networking[4042:4e83] (CFNetwork) Connection 58: encountered error(12:8)
+2026-12-24 09:01:07.888 E  com.apple.WebKit.Networking[4042:4e83] (CFNetwork) Task <19C25C81-84A3-46D6-B493-638A6A38A034>.<16> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 09:01:07.891 E  com.apple.WebKit.Networking[4042:5551] (CFNetwork) Task <19C25C81-84A3-46D6-B493-638A6A38A034>.<16> finished with error [-1003] <private>
+2026-12-24 09:01:07.891 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a335300 - [pageProxyID=21, webPageID=22, frameID=3, resourceID=259, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=1, errorCode=-1003)
+2026-12-24 09:01:09.709 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:11.184 E  com.apple.WebKit.WebContent[6018:588b] [com.apple.WebKit:ProcessSuspension] 0x1280500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-24 09:01:11.215 E  com.apple.WebKit.WebContent[6018:588b] [com.apple.WebKit:ProcessSuspension] 0x1280500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-24 09:01:12.715 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:15.724 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:18.731 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:21.739 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:24.752 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:27.758 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:30.765 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:33.551 E  com.apple.WebKit.WebContent[6979:633a] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:01:33.769 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:34.781 E  com.apple.WebKit.GPU[6281:5b39] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000005ab8c0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 09:01:36.775 F  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 73.
+2026-12-24 09:01:39.124 Df com.apple.WebKit.GPU[6281:655f] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000037bc870'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001057caf00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000104680350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001057d955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001057cedc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001057d109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x0000000120eb78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x000000010643f670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000106440e<\M-b\M^@\M-&>
+2026-12-24 09:01:39.124 Df com.apple.WebKit.GPU[6281:5b5a] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000037b1cb0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001057caf00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000104680350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001057d955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001057cedc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001057d109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x0000000120eb78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x000000010643f670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000106440e<\M-b\M^@\M-&>
+2026-12-24 09:01:39.124 Df com.apple.WebKit.GPU[6281:6615] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000037b3e70'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001057caf00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000104680350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001057d955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001057cedc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001057d109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x0000000120eb78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x000000010643f670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000106440e<\M-b\M^@\M-&>
+2026-12-24 09:01:39.124 Df com.apple.WebKit.GPU[6281:6613] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000037b9cb0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001057caf00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000104680350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001057d955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001057cedc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001057d109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x0000000120eb78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x000000010643f670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000106440e<\M-b\M^@\M-&>
+2026-12-24 09:01:39.124 Df com.apple.WebKit.GPU[6281:655e] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000037b95f0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001057caf00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000104680350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001057d955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001057cedc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001057d109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x0000000120eb78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x000000010643f670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000106440e<\M-b\M^@\M-&>
+2026-12-24 09:01:39.124 Df com.apple.WebKit.GPU[6281:6611] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000037b1b90'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001057caf00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000104680350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001057d955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001057cedc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001057d109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x0000000120eb78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x000000010643f670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000106440e<\M-b\M^@\M-&>
+2026-12-24 09:01:40.149 E  com.apple.WebKit.GPU[7262:6648] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:01:41.945 E  com.apple.WebKit.GPU[7262:6648] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000030edd60> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 09:01:43.999 E  com.apple.WebKit.WebContent[4040:41e0] [com.apple.WebKit:ProcessSuspension] 0x12b0500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-24 09:01:49.337 Df com.apple.WebKit.GPU[7262:6a2c] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000002e7180'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000106366f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x000000010521c350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010637555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010636adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010636d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x0000000121a538e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000106fdb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000106fdce<\M-b\M^@\M-&>
+2026-12-24 09:01:49.337 Df com.apple.WebKit.GPU[7262:665e] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000002e61c0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000106366f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x000000010521c350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010637555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010636adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010636d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x0000000121a538e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000106fdb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000106fdce<\M-b\M^@\M-&>
+2026-12-24 09:01:50.476 E  com.apple.WebKit.GPU[7691:6a57] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:01:50.644 E  com.apple.WebKit.GPU[7691:6a57] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x60000197bbe0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 09:01:50.910 Df com.apple.WebKit.GPU[7691:6a66] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002b7ebe0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000103d1af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000102bf4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000103d2955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000103d1edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000103d2109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011f4078e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x000000010498f670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104990e<\M-b\M^@\M-&>
+2026-12-24 09:01:51.973 E  com.apple.WebKit.GPU[7699:6a9d] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:01:52.466 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:01:52.716 E  com.apple.WebKit.GPU[7699:6a9d] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000021413a0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 09:02:48.286 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a11a500 - [pageProxyID=34, webPageID=35, frameID=3, resourceID=5889, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 09:02:54.724 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x17665c0c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:54.724 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x17665c0c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:54.746 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1766c8c40 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:54.746 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1766c8c40 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:54.865 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x176936ec0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:54.865 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x176936ec0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:54.980 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x17691eec0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:54.980 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x17691eec0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:55.081 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x17691c680 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:55.081 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x17691c680 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:55.181 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1605040c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:55.181 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1605040c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:55.282 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x160504680 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:55.282 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x160504680 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:55.384 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1605040c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:55.384 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1605040c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:55.485 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x160504c40 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:55.485 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x160504c40 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:55.587 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1728797c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:55.587 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1728797c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:55.689 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1728797c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call loadDone()
+2026-12-24 09:02:55.689 E  com.apple.WebKit.WebContent[7698:6a8a] [com.apple.WebKit:ResourceLoading] 0x1728797c0 - [pageID=35, frameID=3, frameLoader=0x12a02cb60, resourceID=0] SubresourceLoader::notifyDone: document loader is null. Could not call removeSubresourceLoader()
+2026-12-24 09:02:57.491 E  com.apple.WebKit.GPU[10267:851c] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:03:03.026 E  com.apple.WebKit.WebContent[10401:864b] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:03:03.154 E  com.apple.WebKit.GPU[10267:851c] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600003c23400> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 09:03:15.530 E  com.apple.WebKit.WebContent[10410:8695] [com.apple.WebKit:ProcessSuspension] 0x1280500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=0, error=-1
+2026-12-24 09:03:15.535 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:SharedWorker] WebSharedWorkerServer::sharedWorkerTerminated: sharedWorkerIdentifier=1875
+2026-12-24 09:03:15.806 E  com.apple.WebKit.WebContent[11024:8d21] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:03:17.299 E  com.apple.WebKit.Networking[4042:82f4] (CFNetwork) Connection 108: received failure notification
+2026-12-24 09:03:17.299 E  com.apple.WebKit.Networking[4042:82f4] (CFNetwork) Connection 108: failed to connect 12:8, reason -1
+2026-12-24 09:03:17.299 E  com.apple.WebKit.Networking[4042:82f4] (CFNetwork) Connection 108: encountered error(12:8)
+2026-12-24 09:03:17.303 E  com.apple.WebKit.Networking[4042:82f4] (CFNetwork) Task <12C745F2-9381-48C6-A858-370136624229>.<1151> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 09:03:17.304 E  com.apple.WebKit.Networking[4042:82f2] (CFNetwork) Task <12C745F2-9381-48C6-A858-370136624229>.<1151> finished with error [-1003] <private>
+2026-12-24 09:03:17.304 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a11a500 - [pageProxyID=59, webPageID=102, frameID=103, resourceID=181, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 09:03:23.475 E  com.apple.WebKit.WebContent[11304:9092] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:03:44.934 E  com.apple.WebKit.WebContent[12118:9875] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:03:58.617 E  com.apple.WebKit.WebContent[12245:99b2] [com.apple.WebKit:ProcessSuspension] 0x1280500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=0, error=-1
+2026-12-24 09:03:58.623 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:SharedWorker] WebSharedWorkerServer::sharedWorkerTerminated: sharedWorkerIdentifier=2183
+2026-12-24 09:03:59.022 E  com.apple.WebKit.WebContent[12466:9c9b] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:04:01.163 E  com.apple.WebKit.Networking[4042:9de5] (CFNetwork) Connection 115: received failure notification
+2026-12-24 09:04:01.163 E  com.apple.WebKit.Networking[4042:9de5] (CFNetwork) Connection 115: failed to connect 12:8, reason -1
+2026-12-24 09:04:01.163 E  com.apple.WebKit.Networking[4042:9de5] (CFNetwork) Connection 115: encountered error(12:8)
+2026-12-24 09:04:01.165 E  com.apple.WebKit.Networking[4042:9de5] (CFNetwork) Task <002DA168-7F6E-4FE6-81CB-38750F54D746>.<1346> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 09:04:01.166 E  com.apple.WebKit.Networking[4042:9de5] (CFNetwork) Task <002DA168-7F6E-4FE6-81CB-38750F54D746>.<1346> finished with error [-1003] <private>
+2026-12-24 09:04:01.166 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a119c00 - [pageProxyID=59, webPageID=122, frameID=111, resourceID=187, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 09:04:07.228 E  com.apple.WebKit.Networking[4042:9de4] (CFNetwork) Connection 128: received failure notification
+2026-12-24 09:04:07.228 E  com.apple.WebKit.Networking[4042:9de4] (CFNetwork) Connection 128: failed to connect 12:8, reason -1
+2026-12-24 09:04:07.228 E  com.apple.WebKit.Networking[4042:9de4] (CFNetwork) Connection 128: encountered error(12:8)
+2026-12-24 09:04:07.235 E  com.apple.WebKit.Networking[4042:9de4] (CFNetwork) Task <71E6CEF7-6909-41EF-B423-2A4D98F0DC73>.<1374> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 09:04:07.239 E  com.apple.WebKit.Networking[4042:9f8f] (CFNetwork) Task <71E6CEF7-6909-41EF-B423-2A4D98F0DC73>.<1374> finished with error [-1003] <private>
+2026-12-24 09:04:07.360 E  com.apple.WebKit.WebContent[12735:9fa3] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:04:08.856 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a29b700 - [pageProxyID=59, webPageID=130, frameID=3, resourceID=358, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=1, errorCode=0)
+2026-12-24 09:04:15.420 E  com.apple.WebKit.Networking[4042:9537] (CFNetwork) Connection 163: default TLS Trust evaluation failed(-9813)
+2026-12-24 09:04:15.420 E  com.apple.WebKit.Networking[4042:9537] (CFNetwork) Connection 163: TLS Trust encountered error 3:-9813
+2026-12-24 09:04:15.420 E  com.apple.WebKit.Networking[4042:9537] (CFNetwork) Connection 163: encountered error(3:-9813)
+2026-12-24 09:04:15.423 E  com.apple.WebKit.Networking[4042:9537] (CFNetwork) Task <EBA4E5ED-1B85-4EF8-A1B0-C7713DD445CE>.<1569> HTTP load failed, 0/0 bytes (error code: -1202 [3:-9813])
+2026-12-24 09:04:15.424 E  com.apple.WebKit.Networking[4042:9de4] (CFNetwork) Task <EBA4E5ED-1B85-4EF8-A1B0-C7713DD445CE>.<1569> finished with error [-1202] <private>
+2026-12-24 09:04:15.424 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a15f700 - [pageProxyID=59, webPageID=130, frameID=3, resourceID=718, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1202)
+2026-12-24 09:04:16.071 E  com.apple.WebKit.Networking[4042:9de5] (CFNetwork) Connection 164: default TLS Trust evaluation failed(-9813)
+2026-12-24 09:04:16.071 E  com.apple.WebKit.Networking[4042:9de5] (CFNetwork) Connection 164: TLS Trust encountered error 3:-9813
+2026-12-24 09:04:16.071 E  com.apple.WebKit.Networking[4042:9de5] (CFNetwork) Connection 164: encountered error(3:-9813)
+2026-12-24 09:04:16.074 E  com.apple.WebKit.Networking[4042:9de5] (CFNetwork) Task <8C565079-4D52-4C3E-A0B1-3DFB02B7D6A0>.<1574> HTTP load failed, 0/0 bytes (error code: -1202 [3:-9813])
+2026-12-24 09:04:16.074 E  com.apple.WebKit.Networking[4042:9f8b] (CFNetwork) Task <8C565079-4D52-4C3E-A0B1-3DFB02B7D6A0>.<1574> finished with error [-1202] <private>
+2026-12-24 09:04:16.075 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a11a500 - [pageProxyID=59, webPageID=130, frameID=3, resourceID=727, isMainResource=0, destination=6, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1202)
+2026-12-24 09:04:30.325 E  com.apple.WebKit.WebContent[13281:a59d] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:04:43.560 E  com.apple.WebKit.WebContent[13377:a692] [com.apple.WebKit:ProcessSuspension] 0x1270500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=0, error=-1
+2026-12-24 09:04:43.600 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:SharedWorker] WebSharedWorkerServer::sharedWorkerTerminated: sharedWorkerIdentifier=2827
+2026-12-24 09:04:43.978 E  com.apple.WebKit.WebContent[14214:aeea] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:04:46.262 E  com.apple.WebKit.Networking[4042:a43b] (CFNetwork) Connection 173: received failure notification
+2026-12-24 09:04:46.262 E  com.apple.WebKit.Networking[4042:a43b] (CFNetwork) Connection 173: failed to connect 12:8, reason -1
+2026-12-24 09:04:46.262 E  com.apple.WebKit.Networking[4042:a43b] (CFNetwork) Connection 173: encountered error(12:8)
+2026-12-24 09:04:46.265 E  com.apple.WebKit.Networking[4042:a43b] (CFNetwork) Task <4F21BC12-3635-4C0D-8EB6-3DEF0BB58701>.<1744> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 09:04:46.265 E  com.apple.WebKit.Networking[4042:a43b] (CFNetwork) Task <4F21BC12-3635-4C0D-8EB6-3DEF0BB58701>.<1744> finished with error [-1003] <private>
+2026-12-24 09:04:46.266 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a119c00 - [pageProxyID=59, webPageID=142, frameID=139, resourceID=218, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 09:04:53.159 E  com.apple.WebKit.WebContent[14671:b394] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:05:10.970 E  com.apple.WebKit.WebContent[15174:b90d] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:05:18.892 E  com.apple.WebKit.WebContent[15174:b90d] [com.apple.WebKit:ProcessSuspension] 0x1280500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-24 09:05:21.788 E  com.apple.WebKit.WebContent[15603:bd0c] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:05:34.393 E  com.apple.WebKit.WebContent[15645:bd85] [com.apple.WebKit:ProcessSuspension] 0x12a0500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=0, error=-1
+2026-12-24 09:05:34.394 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:SharedWorker] WebSharedWorkerServer::sharedWorkerTerminated: sharedWorkerIdentifier=3432
+2026-12-24 09:05:34.632 E  com.apple.WebKit.WebContent[16065:c1c9] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 09:05:36.465 E  com.apple.WebKit.Networking[4042:b981] (CFNetwork) Connection 222: received failure notification
+2026-12-24 09:05:36.465 E  com.apple.WebKit.Networking[4042:b981] (CFNetwork) Connection 222: failed to connect 12:8, reason -1
+2026-12-24 09:05:36.465 E  com.apple.WebKit.Networking[4042:b981] (CFNetwork) Connection 222: encountered error(12:8)
+2026-12-24 09:05:36.467 E  com.apple.WebKit.Networking[4042:b981] (CFNetwork) Task <5E1E5051-B561-49CC-896B-96727949B921>.<2204> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 09:05:36.468 E  com.apple.WebKit.Networking[4042:b981] (CFNetwork) Task <5E1E5051-B561-49CC-896B-96727949B921>.<2204> finished with error [-1003] <private>
+2026-12-24 09:05:36.468 E  com.apple.WebKit.Networking[4042:41e5] [com.apple.WebKit:Network] 0x12a04ae00 - [pageProxyID=59, webPageID=171, frameID=155, resourceID=237, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 09:05:40.963 E  com.apple.WebKit.WebContent[16143:c306] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
