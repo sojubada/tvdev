@@ -1,0 +1,308 @@
+2026-12-24T12:46:37.271+0000 [Lifecycle] info [-] app launch | stage=1
+2026-12-24T12:46:37.284+0000 [Input] info [-] key router start | path=uiPress gcAvailable=0 swGC=1
+2026-12-24T12:46:37.284+0000 [Input] info [-] app keyboard | installed=1
+2026-12-24T12:46:37.285+0000 [Input] info [-] gcmouse probe start | present=0
+2026-12-24T12:46:37.288+0000 [Input] info [-] x1 state | state=2
+2026-12-24T12:46:37.289+0000 [Input] info [-] x1 start | speed=0.4
+2026-12-24T12:46:37.291+0000 [Lifecycle] info [-] diag start | app=0.1.0(1) model=Apple TV tvos=16.4 dir=Diag freeMB=40196 webdav=-
+2026-12-24T12:46:37.421+0000 [UI] info [-] screen enter | screen=root
+2026-12-24T12:46:37.552+0000 [Input] info [-] pointer | available=0
+2026-12-24T12:46:37.590+0000 [Input] info [-] gc keyboard attach | vendor=Generic Keyboard path=gcKeyboard
+2026-12-24T12:46:40.133+0000 [Lifecycle] info [-] tvdev test | n=115 begin=1
+2026-12-24T12:46:40.220+0000 [Lifecycle] info [-] engine thread start | stack=4194304 qos=userInitiated
+2026-12-24T12:46:40.226+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:46:40.231+0000 [Lifecycle] info [-] diag webdav changed | host=127.0.0.1 user=있음 insecure=0 keychain=fallback(-34018)
+2026-12-24T12:46:40.383+0000 [Input] info [-] activate | control=UIButton event=primary
+2026-12-24T12:46:40.421+0000 [Storage] info [2gebrv9] nas list | path=dav dirs=0 docs=1 hidden=0 ms=16
+2026-12-24T12:46:40.924+0000 [Input] info [-] activate | table row=0/0
+2026-12-24T12:46:40.946+0000 [Storage] info [2gebrv9] nas download | file=pages.hwpx bytes=8789 ms=16 cached=0
+2026-12-24T12:46:41.043+0000 [Parse] info [dmmhvyi] format | format=hwpx readonly=0 bytes=8789
+2026-12-24T12:46:41.163+0000 [Parse] info [dmmhvyi] open | handle=1 bytes=8789 pages=8 rev=0 pw=0 ms=119
+2026-12-24T12:46:41.172+0000 [Render] info [-] 번들 글꼴 | n=6 이름=NanumMyeongjo-Bold.ttf,NanumMyeongjo-Regular.ttf,NotoSerifKR-Regular.otf,Pretendard-Bold.otf,Pretendard-Regular.otf,STIXTwoMath-Regular.ttf
+2026-12-24T12:46:41.341+0000 [Render] info [tgh6598] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8622 fonts=6 engineMs=136 rasterMs=35 stale버림=0 ms=171
+2026-12-24T12:46:41.348+0000 [Edit] info [4qktjdg] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=5
+2026-12-24T12:46:41.371+0000 [Render] info [h89ag6j] page | p=2 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8510 fonts=6 engineMs=12 rasterMs=9 stale버림=0 ms=22
+2026-12-24T12:46:41.641+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-24T12:46:41.698+0000 [Edit] info [d9gz6fq] feature query | name=pageObjects ms=2 ok=1
+2026-12-24T12:46:41.819+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-24T12:46:41.943+0000 [Input] info [-] focus moved | target=RibbonActionButton in=DocumentViewerViewController focused=RibbonActionButton requests=1 misses=0
+2026-12-24T12:46:42.399+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-24T12:46:43.413+0000 [Input] info [-] alert action | title=PDF enabled=1
+2026-12-24T12:46:44.114+0000 [Storage] info [ch9b9zv] export | kind=pdf pages=8 bytes=59906 ms=179
+2026-12-24T12:46:44.192+0000 [Input] info [-] viewer mode | mode=document
+2026-12-24T12:46:44.425+0000 [Lifecycle] info [-] tvdev test | n=115 ok=1
+2026-12-24T12:46:44.426+0000 [Lifecycle] info [-] tvdev test | n=116 begin=1
+2026-12-24T12:46:44.432+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:46:44.432+0000 [Lifecycle] info [-] session close | handle=1
+2026-12-24T12:46:44.440+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:46:44.641+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:46:44.767+0000 [Parse] info [xcumvc9] format | format=hwpx readonly=0 bytes=9304
+2026-12-24T12:46:44.780+0000 [Parse] info [xcumvc9] open | handle=12 bytes=9304 pages=1 rev=0 pw=0 ms=12
+2026-12-24T12:46:44.857+0000 [Render] info [y3gfq6k] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=19637 fonts=6 engineMs=35 rasterMs=16 stale버림=0 ms=52
+2026-12-24T12:46:44.858+0000 [Edit] info [7mkfkww] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-24T12:46:45.211+0000 [Edit] info [wtiehaa] feature query | name=pageObjects ms=1 ok=1
+2026-12-24T12:46:45.212+0000 [Edit] info [pt82pyz] feature query | name=objects ms=0 ok=1
+2026-12-24T12:46:45.380+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-24T12:46:45.562+0000 [Input] info [-] activate | control=RibbonTabButton event=primary
+2026-12-24T12:46:46.139+0000 [Input] info [-] activate | control=RibbonActionButton event=primary
+2026-12-24T12:46:47.045+0000 [Input] info [-] alert action | title=글(txt) enabled=1
+2026-12-24T12:46:47.567+0000 [Storage] info [gfaatr9] export | kind=txt pages=0 bytes=225 ms=6
+2026-12-24T12:46:47.712+0000 [Input] info [-] viewer mode | mode=document
+2026-12-24T12:46:47.809+0000 [Lifecycle] info [-] tvdev test | n=116 ok=1
+2026-12-24T12:46:47.809+0000 [Lifecycle] info [-] tvdev test | n=508 begin=1
+2026-12-24T12:46:47.811+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:46:47.812+0000 [Lifecycle] info [-] session close | handle=12
+2026-12-24T12:46:47.819+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:46:48.021+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:46:48.127+0000 [Parse] info [c9bzmyd] format | format=hwpx readonly=0 bytes=8915
+2026-12-24T12:46:48.131+0000 [Parse] info [c9bzmyd] open | handle=14 bytes=8915 pages=1 rev=0 pw=0 ms=3
+2026-12-24T12:46:48.302+0000 [Render] info [5d3krb9] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=6 engineMs=141 rasterMs=14 stale버림=0 ms=156
+2026-12-24T12:46:48.303+0000 [Edit] info [bhzcu8n] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-24T12:46:48.654+0000 [Edit] info [dcf943v] feature query | name=pageObjects ms=0 ok=1
+2026-12-24T12:46:48.701+0000 [UI] info [-] feature | id=FL-26
+2026-12-24T12:46:49.657+0000 [Input] info [-] alert action | title=200dpi enabled=1
+2026-12-24T12:46:50.491+0000 [UI] info [-] feature | id=FL-08.png
+2026-12-24T12:46:50.631+0000 [Storage] info [-] export png | pages=1 dpi=200 bytes=221949 ms=139
+2026-12-24T12:46:50.737+0000 [Lifecycle] info [-] tvdev test | n=508 ok=1
+2026-12-24T12:46:50.738+0000 [Lifecycle] info [-] tvdev test | n=901 begin=1
+2026-12-24T12:46:50.740+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:46:50.740+0000 [Lifecycle] info [-] session close | handle=14
+2026-12-24T12:46:50.751+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:46:50.946+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:46:51.051+0000 [Parse] info [rd3mmaq] format | format=hwpx readonly=0 bytes=8915
+2026-12-24T12:46:51.054+0000 [Parse] info [rd3mmaq] open | handle=17 bytes=8915 pages=1 rev=0 pw=0 ms=2
+2026-12-24T12:46:51.215+0000 [Render] info [fe9sybs] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=6 engineMs=133 rasterMs=11 stale버림=0 ms=144
+2026-12-24T12:46:51.217+0000 [Edit] info [m3unsad] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-24T12:46:51.567+0000 [Edit] info [uvzn2ab] feature query | name=pageObjects ms=0 ok=1
+2026-12-24T12:46:51.710+0000 [UI] info [-] form open | title=인쇄 rows=10
+2026-12-24T12:46:52.064+0000 [Storage] info [-] printer found | count=1 secure=1 port=8631 ms=419
+2026-12-24T12:46:52.071+0000 [Storage] info [-] printer found | count=2 secure=1 port=8632 ms=425
+2026-12-24T12:46:52.078+0000 [Storage] info [-] printer found | count=2 secure=0 port=8632 ms=432
+2026-12-24T12:46:52.079+0000 [Storage] info [-] printer found | count=3 secure=1 port=8633 ms=433
+2026-12-24T12:46:52.080+0000 [Storage] info [-] printer found | count=3 secure=0 port=8631 ms=434
+2026-12-24T12:46:52.082+0000 [Storage] info [-] printer found | count=3 secure=0 port=8633 ms=436
+2026-12-24T12:46:52.298+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/urf dpi=600 color=1 duplex=1 media=10 ms=217
+2026-12-24T12:46:52.704+0000 [Lifecycle] info [-] tvdev test | n=901 ok=1
+2026-12-24T12:46:52.705+0000 [Lifecycle] info [-] tvdev test | n=902 begin=1
+2026-12-24T12:46:53.139+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:46:53.139+0000 [Lifecycle] info [-] session close | handle=17
+2026-12-24T12:46:53.147+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:46:53.276+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:46:53.405+0000 [Parse] info [2fkqn4j] format | format=hwpx readonly=0 bytes=8789
+2026-12-24T12:46:53.409+0000 [Parse] info [2fkqn4j] open | handle=19 bytes=8789 pages=8 rev=0 pw=0 ms=3
+2026-12-24T12:46:53.455+0000 [Render] info [ykduv4g] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8622 fonts=6 engineMs=14 rasterMs=11 stale버림=0 ms=26
+2026-12-24T12:46:53.456+0000 [Edit] info [trnk249] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-24T12:46:53.476+0000 [Render] info [39zbijj] page | p=2 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=8510 fonts=6 engineMs=12 rasterMs=6 stale버림=0 ms=19
+2026-12-24T12:46:53.808+0000 [Edit] info [fe22xsg] feature query | name=pageObjects ms=0 ok=1
+2026-12-24T12:46:54.022+0000 [UI] info [-] form open | title=인쇄 rows=10
+2026-12-24T12:46:54.334+0000 [Storage] info [-] printer found | count=1 secure=1 port=8632 ms=333
+2026-12-24T12:46:54.337+0000 [Storage] info [-] printer found | count=2 secure=0 port=8631 ms=336
+2026-12-24T12:46:54.338+0000 [Storage] info [-] printer found | count=2 secure=0 port=8632 ms=338
+2026-12-24T12:46:54.359+0000 [Storage] info [-] printer found | count=2 secure=1 port=8631 ms=358
+2026-12-24T12:46:54.361+0000 [Storage] info [-] printer found | count=3 secure=1 port=8633 ms=360
+2026-12-24T12:46:54.379+0000 [Storage] info [-] printer found | count=3 secure=0 port=8633 ms=378
+2026-12-24T12:46:54.895+0000 [Input] info [-] form run | form=인쇄 section=0 row=0 title=TVDev Color
+2026-12-24T12:46:54.980+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/urf dpi=600 color=1 duplex=1 media=10 ms=84
+2026-12-24T12:46:55.134+0000 [Input] info [-] form apply | form=인쇄 changed=4 preview=0
+2026-12-24T12:46:55.972+0000 [Storage] info [-] print send | format=image/urf dpi=600 pages=3 bytes=393294 ms=323
+2026-12-24T12:47:04.064+0000 [Storage] info [-] print job | id=1 state=9 sheets=0 ms=8414
+2026-12-24T12:47:04.065+0000 [Storage] info [-] print done | pages=3 copies=1 bytes=393294 watched=1 ms=8414
+2026-12-24T12:47:04.158+0000 [Lifecycle] info [-] tvdev test | n=902 ok=1
+2026-12-24T12:47:04.159+0000 [Lifecycle] info [-] tvdev test | n=903 begin=1
+2026-12-24T12:47:04.162+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:47:04.163+0000 [Lifecycle] info [-] session close | handle=19
+2026-12-24T12:47:04.173+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:47:04.368+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:47:04.493+0000 [Parse] info [qupug74] format | format=hwpx readonly=0 bytes=8915
+2026-12-24T12:47:04.501+0000 [Parse] info [qupug74] open | handle=26 bytes=8915 pages=1 rev=0 pw=0 ms=8
+2026-12-24T12:47:04.709+0000 [Render] info [k8qpgpq] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=6 engineMs=183 rasterMs=13 stale버림=0 ms=197
+2026-12-24T12:47:04.710+0000 [Edit] info [2qs7g5s] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-24T12:47:05.062+0000 [Edit] info [j5d9fnq] feature query | name=pageObjects ms=0 ok=1
+2026-12-24T12:47:05.117+0000 [UI] info [-] form open | title=인쇄 rows=10
+2026-12-24T12:47:05.466+0000 [Storage] info [-] printer found | count=1 secure=0 port=8631 ms=399
+2026-12-24T12:47:05.469+0000 [Storage] info [-] printer found | count=2 secure=0 port=8632 ms=403
+2026-12-24T12:47:05.493+0000 [Storage] info [-] printer found | count=2 secure=1 port=8631 ms=426
+2026-12-24T12:47:05.500+0000 [Storage] info [-] printer found | count=2 secure=1 port=8632 ms=434
+2026-12-24T12:47:05.503+0000 [Storage] info [-] printer found | count=3 secure=1 port=8633 ms=436
+2026-12-24T12:47:05.515+0000 [Storage] info [-] printer found | count=3 secure=0 port=8632 ms=448
+2026-12-24T12:47:05.516+0000 [Storage] info [-] printer found | count=3 secure=0 port=8633 ms=450
+2026-12-24T12:47:05.583+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/urf dpi=600 color=1 duplex=1 media=10 ms=89
+2026-12-24T12:47:06.029+0000 [Input] info [-] form run | form=인쇄 section=0 row=1 title=TVDev Mono
+2026-12-24T12:47:06.141+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/pwg-raster dpi=300 color=0 duplex=0 media=5 ms=111
+2026-12-24T12:47:06.262+0000 [Input] info [-] form apply | form=인쇄 changed=2 preview=0
+2026-12-24T12:47:07.166+0000 [Storage] info [-] print send | format=image/pwg-raster dpi=300 pages=1 bytes=481785 ms=388
+2026-12-24T12:47:07.290+0000 [Input] info [-] x1 stats | xy=0 merged=0 buttons=0 clicks=0 wheel=0 dist=0 speed=0.4 state=블루투스 꺼짐
+2026-12-24T12:47:13.210+0000 [Storage] info [-] print job | id=1 state=9 sheets=0 ms=6432
+2026-12-24T12:47:13.213+0000 [Storage] info [-] print done | pages=1 copies=2 bytes=481785 watched=1 ms=6432
+2026-12-24T12:47:13.274+0000 [Lifecycle] info [-] tvdev test | n=903 ok=1
+2026-12-24T12:47:13.276+0000 [Lifecycle] info [-] tvdev test | n=904 begin=1
+2026-12-24T12:47:13.278+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:47:13.278+0000 [Lifecycle] info [-] session close | handle=26
+2026-12-24T12:47:13.286+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:47:13.484+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:47:13.590+0000 [Parse] info [dh8i6ub] format | format=hwpx readonly=0 bytes=9304
+2026-12-24T12:47:13.593+0000 [Parse] info [dh8i6ub] open | handle=31 bytes=9304 pages=1 rev=0 pw=0 ms=3
+2026-12-24T12:47:13.656+0000 [Render] info [dm9km8s] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=19637 fonts=6 engineMs=34 rasterMs=17 stale버림=0 ms=51
+2026-12-24T12:47:13.657+0000 [Edit] info [z7krfqq] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-24T12:47:14.007+0000 [Edit] info [tmdnr8a] feature query | name=pageObjects ms=0 ok=1
+2026-12-24T12:47:14.008+0000 [Edit] info [zc92m3n] feature query | name=objects ms=0 ok=1
+2026-12-24T12:47:14.196+0000 [UI] info [-] form open | title=인쇄 rows=10
+2026-12-24T12:47:14.533+0000 [Storage] info [-] printer found | count=1 secure=1 port=8631 ms=370
+2026-12-24T12:47:14.543+0000 [Storage] info [-] printer found | count=2 secure=1 port=8632 ms=379
+2026-12-24T12:47:14.544+0000 [Storage] info [-] printer found | count=3 secure=0 port=8633 ms=381
+2026-12-24T12:47:14.545+0000 [Storage] info [-] printer found | count=3 secure=1 port=8633 ms=383
+2026-12-24T12:47:14.546+0000 [Storage] info [-] printer found | count=3 secure=0 port=8631 ms=384
+2026-12-24T12:47:14.550+0000 [Storage] info [-] printer found | count=3 secure=0 port=8632 ms=387
+2026-12-24T12:47:14.579+0000 [Storage] info [-] printer found | count=3 secure=0 port=8633 ms=416
+2026-12-24T12:47:14.691+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/urf dpi=600 color=1 duplex=1 media=10 ms=144
+2026-12-24T12:47:15.061+0000 [Input] info [-] form run | form=인쇄 section=0 row=2 title=TVDev PDF
+2026-12-24T12:47:15.189+0000 [Storage] info [-] printer info | ok=1 secure=0 format=application/pdf dpi=300 color=1 duplex=0 media=10 ms=127
+2026-12-24T12:47:15.299+0000 [Input] info [-] form apply | form=인쇄 changed=2 preview=0
+2026-12-24T12:47:15.866+0000 [Storage] info [-] print send | format=application/pdf dpi=0 pages=1 bytes=20434 ms=52
+2026-12-24T12:47:29.984+0000 [Storage] info [-] print job | id=1 state=9 sheets=0 ms=14171
+2026-12-24T12:47:29.985+0000 [Storage] info [-] print done | pages=1 copies=1 bytes=20434 watched=1 ms=14171
+2026-12-24T12:47:30.041+0000 [Lifecycle] info [-] tvdev test | n=904 ok=0
+2026-12-24T12:47:30.043+0000 [Lifecycle] info [-] tvdev test | n=905 begin=1
+2026-12-24T12:47:30.046+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:47:30.046+0000 [Lifecycle] info [-] session close | handle=31
+2026-12-24T12:47:30.059+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:47:30.261+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:47:30.372+0000 [Parse] info [skbj24q] format | format=hwpx readonly=0 bytes=8915
+2026-12-24T12:47:30.379+0000 [Parse] info [skbj24q] open | handle=35 bytes=8915 pages=1 rev=0 pw=0 ms=6
+2026-12-24T12:47:30.587+0000 [Render] info [7c6q3ht] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=6 engineMs=172 rasterMs=19 stale버림=0 ms=192
+2026-12-24T12:47:30.589+0000 [Edit] info [4gcbk5d] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-24T12:47:30.940+0000 [Edit] info [5ee8grj] feature query | name=pageObjects ms=0 ok=1
+2026-12-24T12:47:30.984+0000 [UI] info [-] feature | id=VW-01
+2026-12-24T12:47:31.179+0000 [Render] info [wk94tsi] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=38839 fonts=6 engineMs=175 rasterMs=16 stale버림=0 ms=192
+2026-12-24T12:47:31.386+0000 [UI] info [-] form open | title=인쇄 rows=10
+2026-12-24T12:47:31.718+0000 [Storage] info [-] printer found | count=1 secure=1 port=8632 ms=361
+2026-12-24T12:47:31.721+0000 [Storage] info [-] printer found | count=2 secure=0 port=8631 ms=364
+2026-12-24T12:47:31.722+0000 [Storage] info [-] printer found | count=2 secure=0 port=8632 ms=365
+2026-12-24T12:47:31.724+0000 [Edit] info [3vxdvgr] feature query | name=pageObjects ms=6 ok=1
+2026-12-24T12:47:31.757+0000 [Storage] info [-] printer found | count=2 secure=1 port=8631 ms=400
+2026-12-24T12:47:31.762+0000 [Storage] info [-] printer found | count=3 secure=1 port=8633 ms=405
+2026-12-24T12:47:31.766+0000 [Storage] info [-] printer found | count=3 secure=0 port=8633 ms=409
+2026-12-24T12:47:31.815+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/pwg-raster dpi=300 color=0 duplex=0 media=5 ms=93
+2026-12-24T12:47:32.292+0000 [Input] info [-] form run | form=인쇄 section=0 row=0 title=TVDev Color
+2026-12-24T12:47:32.392+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/urf dpi=600 color=1 duplex=1 media=10 ms=99
+2026-12-24T12:47:32.528+0000 [Input] info [-] form apply | form=인쇄 changed=0 preview=0
+2026-12-24T12:47:33.513+0000 [Storage] info [-] print send | format=image/urf dpi=600 pages=1 bytes=1184426 ms=461
+2026-12-24T12:47:37.290+0000 [Input] info [-] x1 stats | xy=0 merged=0 buttons=0 clicks=0 wheel=0 dist=0 speed=0.4 state=블루투스 꺼짐
+2026-12-24T12:47:45.621+0000 [Storage] info [-] print job | id=2 state=9 sheets=0 ms=12569
+2026-12-24T12:47:45.623+0000 [Storage] info [-] print done | pages=1 copies=1 bytes=1184426 watched=1 ms=12569
+2026-12-24T12:47:45.788+0000 [Render] info [iti2sey] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=38839 fonts=6 engineMs=149 rasterMs=11 stale버림=0 ms=160
+2026-12-24T12:47:46.116+0000 [UI] info [-] feature | id=VW-01
+2026-12-24T12:47:46.236+0000 [Render] info [iy7e8gv] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=6 engineMs=107 rasterMs=11 stale버림=0 ms=119
+2026-12-24T12:47:46.236+0000 [Edit] info [nx9k7a7] feature query | name=pageObjects ms=96 ok=1
+2026-12-24T12:47:46.298+0000 [Lifecycle] info [-] tvdev test | n=905 ok=0
+2026-12-24T12:47:46.300+0000 [Lifecycle] info [-] tvdev test | n=906 begin=1
+2026-12-24T12:47:46.306+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:47:46.306+0000 [Lifecycle] info [-] session close | handle=35
+2026-12-24T12:47:46.316+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:47:46.518+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:47:46.636+0000 [Parse] info [cejtzjz] format | format=hwp5 readonly=0 bytes=2752512
+2026-12-24T12:47:47.214+0000 [Parse] info [cejtzjz] open | handle=42 bytes=2752512 pages=178 rev=0 pw=0 ms=578
+2026-12-24T12:47:47.408+0000 [Render] info [md677qb] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=181684 fonts=6 engineMs=134 rasterMs=58 stale버림=0 ms=192
+2026-12-24T12:47:47.455+0000 [Edit] info [vn45w25] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=47
+2026-12-24T12:47:47.472+0000 [Render] info [aagbwtg] page | p=2 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=1354 fonts=6 engineMs=1 rasterMs=14 stale버림=0 ms=15
+2026-12-24T12:47:47.555+0000 [UI] info [-] form open | title=인쇄 rows=10
+2026-12-24T12:47:47.888+0000 [Storage] info [-] printer found | count=1 secure=1 port=8631 ms=365
+2026-12-24T12:47:47.894+0000 [Storage] info [-] printer found | count=2 secure=1 port=8632 ms=370
+2026-12-24T12:47:47.896+0000 [Storage] info [-] printer found | count=2 secure=0 port=8631 ms=372
+2026-12-24T12:47:47.898+0000 [Edit] info [jiur8hw] feature query | name=pageObjects ms=2 ok=1
+2026-12-24T12:47:47.904+0000 [Storage] info [-] printer found | count=3 secure=0 port=8633 ms=381
+2026-12-24T12:47:47.906+0000 [Storage] info [-] printer found | count=3 secure=1 port=8633 ms=382
+2026-12-24T12:47:47.907+0000 [Storage] info [-] printer found | count=3 secure=0 port=8632 ms=384
+2026-12-24T12:47:47.908+0000 [Edit] info [nb8mrm5] feature query | name=objects ms=9 ok=1
+2026-12-24T12:47:48.038+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/urf dpi=600 color=1 duplex=1 media=10 ms=142
+2026-12-24T12:47:48.435+0000 [Input] info [-] form apply | form=인쇄 changed=2 preview=0
+2026-12-24T12:47:48.984+0000 [UI] info [-] form open | title=인쇄 rows=10
+2026-12-24T12:47:49.297+0000 [Storage] info [-] printer found | count=1 secure=1 port=8631 ms=339
+2026-12-24T12:47:49.300+0000 [Storage] info [-] printer found | count=2 secure=1 port=8633 ms=342
+2026-12-24T12:47:49.301+0000 [Storage] info [-] printer found | count=2 secure=0 port=8631 ms=343
+2026-12-24T12:47:49.315+0000 [Storage] info [-] printer found | count=3 secure=1 port=8632 ms=357
+2026-12-24T12:47:49.316+0000 [Storage] info [-] printer found | count=3 secure=0 port=8632 ms=359
+2026-12-24T12:47:49.330+0000 [Storage] info [-] printer found | count=3 secure=0 port=8633 ms=372
+2026-12-24T12:47:49.440+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/urf dpi=600 color=1 duplex=1 media=10 ms=138
+2026-12-24T12:47:49.827+0000 [Input] info [-] form apply | form=인쇄 changed=0 preview=0
+2026-12-24T12:47:51.411+0000 [UI] info [-] form open | title=인쇄 중 rows=1
+2026-12-24T12:47:52.110+0000 [Input] info [-] form run | form=인쇄 중 section=0 row=0 title=인쇄 취소
+2026-12-24T12:47:53.155+0000 [Storage] warn [-] WARN print fail | code=5
+2026-12-24T12:47:53.186+0000 [Lifecycle] info [-] tvdev test | n=906 ok=1
+2026-12-24T12:47:53.187+0000 [Lifecycle] info [-] tvdev test | n=907 begin=1
+2026-12-24T12:47:53.190+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:47:53.190+0000 [Lifecycle] info [-] session close | handle=42
+2026-12-24T12:47:53.206+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:47:53.402+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:47:53.508+0000 [Parse] info [izwhmcp] format | format=hwp5 readonly=0 bytes=2752512
+2026-12-24T12:47:53.997+0000 [Parse] info [izwhmcp] open | handle=51 bytes=2752512 pages=178 rev=0 pw=0 ms=488
+2026-12-24T12:47:54.139+0000 [Render] info [iqgi9a3] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=181684 fonts=6 engineMs=79 rasterMs=61 stale버림=0 ms=140
+2026-12-24T12:47:54.202+0000 [Edit] warn [c5eqdx4] WARN 느린 요청 | op=hwp4PageStart ms=62 bytes=31
+2026-12-24T12:47:54.211+0000 [Edit] info [c5eqdx4] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=71
+2026-12-24T12:47:54.223+0000 [Render] info [evyanaq] page | p=2 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=1354 fonts=6 engineMs=1 rasterMs=10 stale버림=0 ms=12
+2026-12-24T12:47:54.298+0000 [UI] info [-] form open | title=인쇄 rows=10
+2026-12-24T12:47:54.605+0000 [Storage] info [-] printer found | count=1 secure=1 port=8632 ms=330
+2026-12-24T12:47:54.612+0000 [Storage] info [-] printer found | count=2 secure=1 port=8633 ms=336
+2026-12-24T12:47:54.613+0000 [Storage] info [-] printer found | count=2 secure=0 port=8632 ms=338
+2026-12-24T12:47:54.615+0000 [Edit] info [z3gzxyy] feature query | name=pageObjects ms=3 ok=1
+2026-12-24T12:47:54.639+0000 [Edit] info [9eshkfb] feature query | name=objects ms=23 ok=1
+2026-12-24T12:47:54.645+0000 [Storage] info [-] printer found | count=3 secure=1 port=8631 ms=370
+2026-12-24T12:47:54.647+0000 [Storage] info [-] printer found | count=3 secure=0 port=8631 ms=372
+2026-12-24T12:47:54.649+0000 [Storage] info [-] printer found | count=3 secure=0 port=8633 ms=373
+2026-12-24T12:47:54.706+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/pwg-raster dpi=300 color=0 duplex=0 media=5 ms=93
+2026-12-24T12:47:55.172+0000 [Input] info [-] form run | form=인쇄 section=0 row=0 title=TVDev Color
+2026-12-24T12:47:55.255+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/urf dpi=600 color=1 duplex=1 media=10 ms=83
+2026-12-24T12:47:55.403+0000 [Input] info [-] form apply | form=인쇄 changed=3 preview=0
+2026-12-24T12:48:05.227+0000 [Storage] info [-] print send | format=image/urf dpi=600 pages=20 bytes=45016985 ms=9311
+2026-12-24T12:48:07.290+0000 [Input] info [-] x1 stats | xy=0 merged=0 buttons=0 clicks=0 wheel=0 dist=0 speed=0.4 state=블루투스 꺼짐
+2026-12-24T12:48:15.565+0000 [Storage] info [-] print job | id=3 state=9 sheets=0 ms=19649
+2026-12-24T12:48:15.568+0000 [Storage] info [-] print done | pages=20 copies=1 bytes=45016985 watched=1 ms=19649
+2026-12-24T12:48:15.673+0000 [Lifecycle] info [-] tvdev test | n=907 ok=1
+2026-12-24T12:48:15.674+0000 [Lifecycle] info [-] tvdev test | n=908 begin=1
+2026-12-24T12:48:15.676+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:48:15.676+0000 [Lifecycle] info [-] session close | handle=51
+2026-12-24T12:48:15.689+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:48:15.889+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:48:16.017+0000 [Parse] info [fy8wxwh] format | format=hwpx readonly=0 bytes=8915
+2026-12-24T12:48:16.026+0000 [Parse] info [fy8wxwh] open | handle=75 bytes=8915 pages=1 rev=0 pw=0 ms=8
+2026-12-24T12:48:16.195+0000 [Render] info [bgp6xwf] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=6 engineMs=145 rasterMs=16 stale버림=0 ms=161
+2026-12-24T12:48:16.197+0000 [Edit] info [ybmk6cb] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-24T12:48:16.550+0000 [Edit] info [7s3usvw] feature query | name=pageObjects ms=0 ok=1
+2026-12-24T12:48:17.468+0000 [Input] info [-] alert action | title=취소 enabled=1
+2026-12-24T12:48:17.574+0000 [Lifecycle] info [-] tvdev test | n=908 ok=1
+2026-12-24T12:48:17.574+0000 [Lifecycle] info [-] tvdev test | n=909 begin=1
+2026-12-24T12:48:17.989+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:48:17.993+0000 [Lifecycle] info [-] session close | handle=75
+2026-12-24T12:48:17.998+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:48:18.171+0000 [Input] info [-] keyboard profile saved | 단축키 Ctrl · 한/영 오른Alt·한/영(LANG1) · 한자 한자(LANG2) · 오른쪽 Ctrl 오른Ctrl
+2026-12-24T12:48:18.286+0000 [Parse] info [3mft2ir] format | format=hwpx readonly=0 bytes=8915
+2026-12-24T12:48:18.292+0000 [Parse] info [3mft2ir] open | handle=77 bytes=8915 pages=1 rev=0 pw=0 ms=6
+2026-12-24T12:48:18.458+0000 [Render] info [esv5tpz] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1122 px=1587x2245 pdfBytes=34650 fonts=6 engineMs=142 rasterMs=17 stale버림=0 ms=160
+2026-12-24T12:48:18.459+0000 [Edit] info [2wdkgdt] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=0
+2026-12-24T12:48:18.811+0000 [Edit] info [xs3j8n7] feature query | name=pageObjects ms=0 ok=1
+2026-12-24T12:48:18.883+0000 [Edit] info [dbyndnx] edit | intent=goTo rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=1
+2026-12-24T12:48:18.933+0000 [UI] info [-] feature | id=PG-01
+2026-12-24T12:48:18.938+0000 [Edit] info [d4sgaeb] feature query | name=page ms=2 ok=1
+2026-12-24T12:48:18.939+0000 [UI] info [-] form open | title=용지·여백 rows=14
+2026-12-24T12:48:19.586+0000 [Input] info [-] form apply | form=용지·여백 changed=1 preview=0
+2026-12-24T12:48:20.109+0000 [Edit] info [ra4jwa4] edit | intent=op.pageDef rev=1 changed=1 history=1 compose=- caretPage=1 rects=0 cell=- pages=1 ms=11
+2026-12-24T12:48:20.109+0000 [Edit] info [ra4jwa4] feature op | name=pageDef ms=11 pages=1 mb=39
+2026-12-24T12:48:20.193+0000 [Render] info [y5s8bye] page | p=1 scale=2.0 rev=1 fg=0 pt=1122x794 px=2245x1587 pdfBytes=34770 fonts=6 engineMs=73 rasterMs=9 stale버림=1 ms=83
+2026-12-24T12:48:20.430+0000 [UI] info [-] form open | title=인쇄 rows=10
+2026-12-24T12:48:20.667+0000 [Storage] info [-] printer found | count=1 secure=1 port=8631 ms=256
+2026-12-24T12:48:20.669+0000 [Storage] info [-] printer found | count=1 secure=0 port=8631 ms=258
+2026-12-24T12:48:20.675+0000 [Edit] info [s7ugeiq] feature query | name=pageObjects ms=5 ok=1
+2026-12-24T12:48:20.682+0000 [Storage] info [-] printer found | count=2 secure=0 port=8633 ms=271
+2026-12-24T12:48:20.684+0000 [Storage] info [-] printer found | count=3 secure=1 port=8632 ms=272
+2026-12-24T12:48:20.685+0000 [Storage] info [-] printer found | count=3 secure=1 port=8633 ms=274
+2026-12-24T12:48:20.686+0000 [Storage] info [-] printer found | count=3 secure=0 port=8632 ms=275
+2026-12-24T12:48:20.790+0000 [Storage] info [-] printer info | ok=1 secure=0 format=image/urf dpi=600 color=1 duplex=1 media=10 ms=120
+2026-12-24T12:48:21.198+0000 [Input] info [-] form apply | form=인쇄 changed=0 preview=0
+2026-12-24T12:48:22.178+0000 [Storage] info [-] print send | format=image/urf dpi=600 pages=1 bytes=1863850 ms=470
+2026-12-24T12:48:34.297+0000 [Storage] info [-] print job | id=4 state=9 sheets=0 ms=12588
+2026-12-24T12:48:34.301+0000 [Storage] info [-] print done | pages=1 copies=1 bytes=1863850 watched=1 ms=12588
+2026-12-24T12:48:34.357+0000 [Lifecycle] info [-] tvdev test | n=909 ok=0
+2026-12-24T12:48:34.362+0000 [Edit] info [-] close with edits | hint=저장하지 않은 편집은 버려짐
+2026-12-24T12:48:34.363+0000 [Lifecycle] info [-] session close | handle=77
+2026-12-24T12:48:34.377+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-24T12:48:37.290+0000 [Input] info [-] x1 stats | xy=0 merged=0 buttons=0 clicks=0 wheel=0 dist=0 speed=0.4 state=블루투스 꺼짐

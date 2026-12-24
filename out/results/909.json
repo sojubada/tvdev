@@ -1,0 +1,56 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'용지·여백' 창 열기 543ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "가로로 바꾸기 664ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 787ms (기준 1000ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "가로 쪽 인쇄 13110ms (기준 10000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "body.hwpx · 쪽 1\/1 · HWPX · 39MB · ⚠︎ TVDev Color — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+  ],
+  "hold" : "",
+  "ms" : 16780,
+  "n" : 909,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 39,
+      "ms" : 543,
+      "name" : "'용지·여백' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 39,
+      "ms" : 664,
+      "name" : "가로로 바꾸기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 39,
+      "ms" : 787,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 10000,
+      "mb" : 39,
+      "ms" : 13110,
+      "name" : "가로 쪽 인쇄"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 39MB · ⚠︎ TVDev Color — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

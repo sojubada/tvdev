@@ -1,0 +1,67 @@
+printer-more-info="https://sat12-bq150-fd87c3cc-e760-4563-ae79-3138a606bee3-56bafc3acde5.local.:8633/"
+printer-supply-info-uri="https://sat12-bq150-fd87c3cc-e760-4563-ae79-3138a606bee3-56bafc3acde5.local.:8633/supplies"
+printer-uri="ipp://sat12-bq150-fd87c3cc-e760-4563-ae79-3138a606bee3-56bafc3acde5.local.:8633/ipp/print","ipps://sat12-bq150-fd87c3cc-e760-4563-ae79-3138a606bee3-56bafc3acde5.local.:8633/ipp/print"
+Accepted connection from localhost
+localhost Starting HTTPS session.
+localhost Unable to encrypt connection: Server credentials not set.
+Closing connection from localhost
+Accepted connection from localhost
+localhost Starting HTTPS session.
+localhost Unable to encrypt connection: Server credentials not set.
+Closing connection from localhost
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Print-Job document-format="application/pdf"
+Created job file "/Users/runner/work/tvdev/tvdev/print-spool/8633/1-table.pdf", format "application/pdf".
+localhost Print-Job successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost Client closed connection.
+Closing connection from localhost

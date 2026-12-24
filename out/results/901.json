@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 944ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "프린터 찾기 0ms (기준 3000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "선택 줄 ✓ TVDev Color, TVDev Mono, TVDev PDF, 주소로 추가…, 범위, 직접 정한 쪽, 부수, 양면, 컬러, 용지, 인쇄 영역에 맞추기(끄면 실제 크기), 곱게(느림)"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1965,
+  "n" : 901,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 26,
+      "ms" : 944,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 3000,
+      "mb" : 26,
+      "ms" : 0,
+      "name" : "프린터 찾기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 26MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

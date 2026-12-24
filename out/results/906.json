@@ -1,0 +1,50 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 907ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 866ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "취소 1747ms (기준 5000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "도는 인쇄 없음"
+    },
+    {
+      "ok" : true,
+      "text" : "임시 파일=0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 6884,
+  "n" : 906,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 82,
+      "ms" : 907,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 1000,
+      "mb" : 83,
+      "ms" : 866,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 5000,
+      "mb" : 84,
+      "ms" : 1747,
+      "name" : "취소"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: big.hwp · 쪽 1\/178 · HWP5 · 84MB · ⚠︎ 인쇄를 취소했습니다 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

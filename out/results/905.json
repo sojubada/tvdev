@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "화면에 기호"
+    },
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 935ms (기준 1000ms)"
+    },
+    {
+      "ok" : false,
+      "text" : "인쇄 13123ms (기준 10000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "body.hwpx · 쪽 1\/1 · HWPX · 42MB · ⚠︎ TVDev Color — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+      "ok" : true,
+      "text" : "화면은 그대로"
+    }
+  ],
+  "hold" : "",
+  "ms" : 16253,
+  "n" : 905,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 43,
+      "ms" : 935,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 10000,
+      "mb" : 43,
+      "ms" : 13123,
+      "name" : "인쇄"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 42MB · ⚠︎ TVDev Color — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "해상도 정하기 674ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "설정=200"
+    },
+    {
+      "ok" : true,
+      "text" : "PNG 내보내기(1쪽) 214ms (기준 5000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "그림 폭 1654점"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2926,
+  "n" : 508,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 26,
+      "ms" : 674,
+      "name" : "해상도 정하기"
+    },
+    {
+      "limit" : 5000,
+      "mb" : 26,
+      "ms" : 214,
+      "name" : "PNG 내보내기(1쪽)"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 26MB · ⚠︎ PNG 1쪽 내보냄 · 200dpi · 216KB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

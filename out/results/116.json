@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'표 위 문단'"
+    },
+    {
+      "ok" : true,
+      "text" : "'하나 둘 셋'"
+    },
+    {
+      "ok" : true,
+      "text" : "'마지막 칸'"
+    },
+    {
+      "ok" : true,
+      "text" : "'본문 끝'"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3381,
+  "n" : 116,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 24MB · ⚠︎ 내보냄 table.txt · 0KB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}
