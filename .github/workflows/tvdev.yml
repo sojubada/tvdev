@@ -41,6 +41,9 @@ jobs:
         if: steps.cfg.outputs.prebuild != ''
         uses: actions/cache/restore@v4
         with: {path: target/prebuilt, key: "pre-${{ inputs.app }}-sim-${{ hashFiles(steps.cfg.outputs.cache_files, steps.cfg.outputs.prebuild) }}"}
+      - name: 글꼴 캐시(매번 받으면 서버가 429 로 막는다)
+        uses: actions/cache@v4
+        with: {path: "${{ steps.cfg.outputs.dir }}/Fonts", key: "fonts-${{ inputs.app }}-${{ hashFiles(format('{0}/scripts/fetch-fonts.sh', steps.cfg.outputs.dir)) }}"}
       - name: 엔진 등 사전 빌드
         if: steps.cfg.outputs.prebuild != ''
         env: {DIR: "${{ steps.cfg.outputs.dir }}", PRE: "${{ steps.cfg.outputs.prebuild }}"}
