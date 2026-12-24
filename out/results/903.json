@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : false,
+      "text" : "'인쇄' 창 열기 1052ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "흑백 프린터에는 컬러 줄이 없음"
+    },
+    {
+      "ok" : true,
+      "text" : "지금 쪽 2부 917ms (기준 10000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "body.hwpx · 쪽 1\/1 · HWPX · 26MB · ⚠︎ TVDev Mono — 1쪽 × 2부 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+      "ok" : true,
+      "text" : "body.hwpx · 쪽 1\/1 · HWPX · 26MB · ⚠︎ TVDev Mono — 1쪽 × 2부 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+  ],
+  "hold" : "",
+  "ms" : 9062,
+  "n" : 903,
+  "ok" : false,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 25,
+      "ms" : 1052,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 10000,
+      "mb" : 26,
+      "ms" : 917,
+      "name" : "지금 쪽 2부"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 26MB · ⚠︎ TVDev Mono — 1쪽 × 2부 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,161 @@
+printer-more-info="https://iad20-eo1211-0c0a5abb-b0ad-4003-83dd-42891384beed-d250ac969d3c.local.:8632/"
+printer-supply-info-uri="https://iad20-eo1211-0c0a5abb-b0ad-4003-83dd-42891384beed-d250ac969d3c.local.:8632/supplies"
+printer-uri="ipp://iad20-eo1211-0c0a5abb-b0ad-4003-83dd-42891384beed-d250ac969d3c.local.:8632/ipp/print","ipps://iad20-eo1211-0c0a5abb-b0ad-4003-83dd-42891384beed-d250ac969d3c.local.:8632/ipp/print"
+Accepted connection from localhost
+localhost Starting HTTPS session.
+Accepted connection from localhost
+localhost Starting HTTPS session.
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+localhost OK
+localhost Client closed connection.
+Closing connection from localhost
+Accepted connection from localhost
+localhost Starting HTTPS session.
+Accepted connection from localhost
+localhost Starting HTTPS session.
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Print-Job document-format="image/pwg-raster"
+Created job file "/Users/runner/work/tvdev/tvdev/print-spool/8632/1-body.pwg", format "image/pwg-raster".
+localhost Print-Job successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost Client closed connection.
+Closing connection from localhost
+Accepted connection from localhost
+localhost Starting HTTPS session.
+Accepted connection from localhost
+localhost Starting HTTPS session.
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost Client closed connection.
+Closing connection from localhost
+Accepted connection from localhost
+Accepted connection from localhost
+localhost Starting HTTPS session.
+localhost Starting HTTPS session.
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost Client closed connection.
+Closing connection from localhost
+Accepted connection from localhost
+localhost POST /ipp/print
+Accepted connection from localhost
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost Starting HTTPS session.
+localhost Client closed connection.
+Closing connection from localhost
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost Client closed connection.
+Closing connection from localhost
+[Job 1] Removing job from history.
+Accepted connection from localhost
+localhost Starting HTTPS session.
+Accepted connection from localhost
+localhost Starting HTTPS session.
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost Client closed connection.
+Closing connection from localhost
+Accepted connection from localhost
+localhost Starting HTTPS session.
+Accepted connection from localhost
+localhost Starting HTTPS session.
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Print-Job document-format="image/pwg-raster"
+Created job file "/Users/runner/work/tvdev/tvdev/print-spool/8632/2-body.pwg", format "image/pwg-raster".
+localhost Print-Job successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Cancel-Job successful-ok
+localhost OK
+localhost POST /ipp/print
+localhost Get-Job-Attributes successful-ok
+localhost OK
+localhost Client closed connection.
+Closing connection from localhost
+Accepted connection from localhost
+Accepted connection from localhost
+localhost Starting HTTPS session.
+localhost Starting HTTPS session.
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost Client closed connection.
+Closing connection from localhost

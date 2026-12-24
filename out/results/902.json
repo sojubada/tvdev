@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 906ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "범위가 저절로 바뀜=some"
+    },
+    {
+      "ok" : true,
+      "text" : "3쪽 만들고 보내기 836ms (기준 15000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "pages.hwpx · 쪽 1\/8 · HWPX · 23MB · ⚠︎ TVDev Color — 3쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+      "ok" : true,
+      "text" : "쪽 수"
+    }
+  ],
+  "hold" : "",
+  "ms" : 15271,
+  "n" : 902,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 23,
+      "ms" : 906,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 15000,
+      "mb" : 24,
+      "ms" : 836,
+      "name" : "3쪽 만들고 보내기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1\/8 · HWPX · 23MB · ⚠︎ TVDev Color — 3쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 927ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "20쪽 만들고 보내기 9698ms (기준 90000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "big.hwp · 쪽 1\/178 · HWP5 · 73MB · ⚠︎ TVDev Color — 20쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+  ],
+  "hold" : "",
+  "ms" : 24175,
+  "n" : 907,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 63,
+      "ms" : 927,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 90000,
+      "mb" : 73,
+      "ms" : 9698,
+      "name" : "20쪽 만들고 보내기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: big.hwp · 쪽 1\/178 · HWP5 · 73MB · ⚠︎ TVDev Color — 20쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

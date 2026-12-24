@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 800ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "없는 주소 알리기 1903ms (기준 10000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· Could not connect to the server."
+    },
+    {
+      "ok" : true,
+      "text" : "도는 인쇄 없음"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4212,
+  "n" : 912,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 32,
+      "ms" : 800,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 10000,
+      "mb" : 33,
+      "ms" : 1903,
+      "name" : "없는 주소 알리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 32MB · ⚠︎ 인쇄하지 않았습니다 — localhost:9: Could not connect to the server. · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

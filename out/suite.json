@@ -1,0 +1,487 @@
+{
+ "device": "Apple TV 4K (3rd generation)",
+ "tvos": "16.4",
+ "note": [
+  "끝까지 돌았음"
+ ],
+ "minutes": 3.1,
+ "rows": [
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "'인쇄' 창 열기 1023ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "프린터 찾기 3ms (기준 3000ms)"
+    },
+    {
+     "ok": true,
+     "text": "선택 줄 ✓ TVDev Color, TVDev Mono, TVDev PDF, 주소로 추가…, 범위, 직접 정한 쪽, 부수, 양면, 컬러, 용지, 인쇄 영역에 맞추기(끄면 실제 크기), 곱게(느림)"
+    }
+   ],
+   "hold": "",
+   "ms": 2343,
+   "n": 901,
+   "ok": false,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 23,
+     "ms": 1023,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 3000,
+     "mb": 23,
+     "ms": 3,
+     "name": "프린터 찾기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 22MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 906ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "범위가 저절로 바뀜=some"
+    },
+    {
+     "ok": true,
+     "text": "3쪽 만들고 보내기 836ms (기준 15000ms)"
+    },
+    {
+     "ok": true,
+     "text": "pages.hwpx · 쪽 1/8 · HWPX · 23MB · ⚠︎ TVDev Color — 3쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+     "ok": true,
+     "text": "쪽 수"
+    }
+   ],
+   "hold": "",
+   "ms": 15271,
+   "n": 902,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 23,
+     "ms": 906,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 15000,
+     "mb": 24,
+     "ms": 836,
+     "name": "3쪽 만들고 보내기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: pages.hwpx · 쪽 1/8 · HWPX · 23MB · ⚠︎ TVDev Color — 3쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": false,
+     "text": "'인쇄' 창 열기 1052ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "흑백 프린터에는 컬러 줄이 없음"
+    },
+    {
+     "ok": true,
+     "text": "지금 쪽 2부 917ms (기준 10000ms)"
+    },
+    {
+     "ok": true,
+     "text": "body.hwpx · 쪽 1/1 · HWPX · 26MB · ⚠︎ TVDev Mono — 1쪽 × 2부 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+     "ok": true,
+     "text": "body.hwpx · 쪽 1/1 · HWPX · 26MB · ⚠︎ TVDev Mono — 1쪽 × 2부 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+   ],
+   "hold": "",
+   "ms": 9062,
+   "n": 903,
+   "ok": false,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 25,
+     "ms": 1052,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 10000,
+     "mb": 26,
+     "ms": 917,
+     "name": "지금 쪽 2부"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 26MB · ⚠︎ TVDev Mono — 1쪽 × 2부 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 865ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "PDF 로 보내기 593ms (기준 10000ms)"
+    },
+    {
+     "ok": true,
+     "text": "table.hwpx · 쪽 1/1 · HWPX · 26MB · ⚠︎ TVDev PDF — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+   ],
+   "hold": "",
+   "ms": 14796,
+   "n": 904,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 27,
+     "ms": 865,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 10000,
+     "mb": 27,
+     "ms": 593,
+     "name": "PDF 로 보내기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 26MB · ⚠︎ TVDev PDF — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "화면에 기호"
+    },
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 863ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "인쇄 844ms (기준 10000ms)"
+    },
+    {
+     "ok": true,
+     "text": "body.hwpx · 쪽 1/1 · HWPX · 40MB · ⚠︎ TVDev Color — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+     "ok": true,
+     "text": "화면은 그대로"
+    }
+   ],
+   "hold": "",
+   "ms": 13739,
+   "n": 905,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 40,
+     "ms": 863,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 10000,
+     "mb": 41,
+     "ms": 844,
+     "name": "인쇄"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 40MB · ⚠︎ TVDev Color — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 924ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 916ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "취소 1822ms (기준 5000ms)"
+    },
+    {
+     "ok": true,
+     "text": "도는 인쇄 없음"
+    },
+    {
+     "ok": true,
+     "text": "임시 파일=0"
+    }
+   ],
+   "hold": "",
+   "ms": 7444,
+   "n": 906,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 80,
+     "ms": 924,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 1000,
+     "mb": 80,
+     "ms": 916,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 5000,
+     "mb": 82,
+     "ms": 1822,
+     "name": "취소"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: big.hwp · 쪽 1/178 · HWP5 · 82MB · ⚠︎ 인쇄를 취소했습니다 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 927ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "20쪽 만들고 보내기 9698ms (기준 90000ms)"
+    },
+    {
+     "ok": true,
+     "text": "big.hwp · 쪽 1/178 · HWP5 · 73MB · ⚠︎ TVDev Color — 20쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+   ],
+   "hold": "",
+   "ms": 24175,
+   "n": 907,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 63,
+     "ms": 927,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 90000,
+     "mb": 73,
+     "ms": 9698,
+     "name": "20쪽 만들고 보내기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: big.hwp · 쪽 1/178 · HWP5 · 73MB · ⚠︎ TVDev Color — 20쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "내보내기 메뉴"
+    }
+   ],
+   "hold": "",
+   "ms": 1967,
+   "n": 908,
+   "ok": true,
+   "perf": [],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 31MB · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'용지·여백' 창 열기 550ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "가로로 바꾸기 666ms (기준 1500ms)"
+    },
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 809ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "가로 쪽 인쇄 919ms (기준 10000ms)"
+    },
+    {
+     "ok": true,
+     "text": "body.hwpx · 쪽 1/1 · HWPX · 31MB · ⚠︎ TVDev Color — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+   ],
+   "hold": "",
+   "ms": 18786,
+   "n": 909,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 31,
+     "ms": 550,
+     "name": "'용지·여백' 창 열기"
+    },
+    {
+     "limit": 1500,
+     "mb": 31,
+     "ms": 666,
+     "name": "가로로 바꾸기"
+    },
+    {
+     "limit": 1000,
+     "mb": 31,
+     "ms": 809,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 10000,
+     "mb": 31,
+     "ms": 919,
+     "name": "가로 쪽 인쇄"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 31MB · ⚠︎ TVDev Color — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 925ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "아직 저장 안 됨"
+    },
+    {
+     "ok": true,
+     "text": "암호화해 보내기 837ms (기준 10000ms)"
+    },
+    {
+     "ok": true,
+     "text": "body.hwpx · 쪽 1/1 · HWPX · 31MB · ⚠︎ localhost:8641 — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+   ],
+   "hold": "",
+   "ms": 18931,
+   "n": 910,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 31,
+     "ms": 925,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 10000,
+     "mb": 32,
+     "ms": 837,
+     "name": "암호화해 보내기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 31MB · ⚠︎ localhost:8641 — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 814ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "취소 2024ms (기준 8000ms)"
+    },
+    {
+     "ok": true,
+     "text": "body.hwpx · 쪽 1/1 · HWPX · 31MB · ⚠︎ 인쇄를 취소했습니다 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+   ],
+   "hold": "",
+   "ms": 4489,
+   "n": 911,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 32,
+     "ms": 814,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 8000,
+     "mb": 31,
+     "ms": 2024,
+     "name": "취소"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 31MB · ⚠︎ 인쇄를 취소했습니다 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 800ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "없는 주소 알리기 1903ms (기준 10000ms)"
+    },
+    {
+     "ok": true,
+     "text": "· Could not connect to the server."
+    },
+    {
+     "ok": true,
+     "text": "도는 인쇄 없음"
+    }
+   ],
+   "hold": "",
+   "ms": 4212,
+   "n": 912,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 32,
+     "ms": 800,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 10000,
+     "mb": 33,
+     "ms": 1903,
+     "name": "없는 주소 알리기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 32MB · ⚠︎ 인쇄하지 않았습니다 — localhost:9: Could not connect to the server. · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  }
+ ]
+}

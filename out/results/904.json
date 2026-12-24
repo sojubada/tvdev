@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 865ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "PDF 로 보내기 593ms (기준 10000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "table.hwpx · 쪽 1\/1 · HWPX · 26MB · ⚠︎ TVDev PDF — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+  ],
+  "hold" : "",
+  "ms" : 14796,
+  "n" : 904,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 27,
+      "ms" : 865,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 10000,
+      "mb" : 27,
+      "ms" : 593,
+      "name" : "PDF 로 보내기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 26MB · ⚠︎ TVDev PDF — 1쪽 인쇄 끝 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

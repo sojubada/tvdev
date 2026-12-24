@@ -1,0 +1,36 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 814ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "취소 2024ms (기준 8000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "body.hwpx · 쪽 1\/1 · HWPX · 31MB · ⚠︎ 인쇄를 취소했습니다 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4489,
+  "n" : 911,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 32,
+      "ms" : 814,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 8000,
+      "mb" : 31,
+      "ms" : 2024,
+      "name" : "취소"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 31MB · ⚠︎ 인쇄를 취소했습니다 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}
