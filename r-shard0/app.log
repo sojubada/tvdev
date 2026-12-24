@@ -1,0 +1,188 @@
+12-24 08:02:51  session  --- launch v1.4.7 (27) tvOS 16.4  mem 53MB used, 0MB left  disk 93011MB free ---
+12-24 08:02:51  INFO Media  [-] media-safety | privacyStance=stubbed avfSwitch=yes media=on adblock=on
+12-24 08:02:51  INFO Storage  [-] storage | siteData=own(9)
+12-24 08:02:51  INFO Media  [-] settings | fullscreenVideo=on fitPageWidth=on pageZoom=150% thickerText=on
+12-24 08:02:51  INFO Storage  [-] adblock | store in Caches/BrowserContentRules
+12-24 08:02:51  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-24 08:02:51  INFO Media  [-] capture handler | protocol=MISSING conforms=no receives=yes
+12-24 08:02:51  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-24 08:02:52  INFO Input  [-] keyboard | connected
+12-24 08:02:52  load  nav=1  mem 73MB used, 0MB left  https://www.google.com/
+12-24 08:02:55  INFO Storage  [-] adblock | compiled; added to open pages, active from their next load
+12-24 08:02:55  INFO Storage  [-] adblock | rule list added to an open page
+12-24 08:02:55  SITE  1 naver.com
+12-24 08:02:56  done  nav=2  mem 63MB used, 0MB left  https://www.google.com/
+12-24 08:02:56  load  nav=2  mem 63MB used, 0MB left  https://naver.com/
+12-24 08:02:56  INFO Media  [-] page | top EVENT error #-1
+12-24 08:02:56  INFO UI  [-] fit page width | www.naver.com too few blocks (n=1); measuring again in 1.5 s
+12-24 08:03:03  done  nav=2  mem 64MB used, 0MB left  https://www.naver.com/
+12-24 08:03:04  INFO UI  [-] fit page width | www.naver.com column=1214 of 1190 (102%, n=45) at 150% -> 150% (page fills the width: zoom kept)
+12-24 08:03:05  INFO UI  [-] fit page width | www.naver.com page=1340 window=1190 at 150% -> at most 133% (right edge was cut off)
+12-24 08:03:05  INFO UI  [-] page zoom | applied=133% via=viewScale layoutWidth=1190 expected=1444 screen=1920 NO EFFECT (page fixes its width: viewport "width=1190"; not counted)
+12-24 08:03:20  load  nav=1  mem 65MB used, 0MB left  https://shopping.naver.com/event/6b04fc22ca01042ed4c8ce84
+12-24 08:03:21  done  nav=1  mem 65MB used, 0MB left  https://shopping.naver.com/event/6b04fc22ca01042ed4c8ce84
+12-24 08:03:22  INFO UI  [-] back | no history: closing this tab
+12-24 08:03:22  INFO UI  [-] fit page width | shopping.naver.com column=960 of 1280 (75%, n=14) at 150% -> 176% (fit)
+12-24 08:03:23  INFO UI  [-] page zoom | applied=176% via=viewScale layoutWidth=1091 expected=1091 screen=1920 ok
+12-24 08:03:23  SITE  23 tv.naver.com
+12-24 08:03:23  load  nav=3  mem 65MB used, 0MB left  https://tv.naver.com/
+12-24 08:03:24  done  nav=3  mem 65MB used, 0MB left  https://tv.naver.com/
+12-24 08:03:25  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-24 08:03:25  INFO UI  [-] fit page width | tv.naver.com column=740 of 1280 (58%, n=7) at 150% -> 150% (keep)
+12-24 08:03:36  load  nav=4  mem 65MB used, 0MB left  https://help.naver.com/service/17223/category/7467
+12-24 08:03:39  done  nav=4  mem 65MB used, 0MB left  https://help.naver.com/service/17223/category/7467
+12-24 08:03:39  INFO UI  [-] fit page width | help.naver.com column=1130 of 1280 (88%, n=33) at 150% -> 150% (keep)
+12-24 08:03:42  load  nav=5  mem 65MB used, 0MB left  https://tv.naver.com/
+12-24 08:03:42  done  nav=5  mem 65MB used, 0MB left  https://tv.naver.com/
+12-24 08:03:43  INFO UI  [-] fit page width | tv.naver.com column=740 of 1280 (58%, n=7) at 150% -> 150% (keep)
+12-24 08:03:43  SITE  24 chzzk.naver.com
+12-24 08:03:43  load  nav=6  mem 65MB used, 0MB left  https://chzzk.naver.com/
+12-24 08:03:46  done  nav=6  mem 65MB used, 0MB left  https://chzzk.naver.com/
+12-24 08:03:46  INFO UI  [-] fit page width | chzzk.naver.com column=1240 of 1280 (97%, n=29) at 150% -> 150% (page fills the width: zoom kept)
+12-24 08:03:49  INFO Media  [-] page | top Anfrage: livecloud.akamaized.net/chzzk/lip2_kr/cflexnmss2u0007/nzkc0ye0nzdxxyde
+12-24 08:03:49  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=673 rs=0
+12-24 08:03:50  INFO Media  [-] page | top Anfrage: livecloud.akamaized.net/chzzk/lip2_kr/cflexnmss2u0007/nzkc0ye0nzdxxyde
+12-24 08:03:50  INFO Media  [-] page | top VIDEOS #0 data:application/x-mpegURL,%23EXTM3U%0 d=- t=0 P w=673 m rs=0
+12-24 08:03:58  INFO Media  [-] page | top VIDEOS keine
+12-24 08:03:59  INFO Media  [-] page | top Anfrage: livecloud.akamaized.net/chzzk/lip2_kr/cflexnmss2u0008/7kg1xhxsjcfr0qrn
+12-24 08:03:59  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=980 rs=0
+12-24 08:04:00  INFO Media  [-] page | top Anfrage: livecloud.akamaized.net/chzzk/lip2_kr/cflexnmss2u0008/7kg1xhxsjcfr0qrn
+12-24 08:04:00  INFO Media  [-] page | top VIDEOS #0 data:application/x-mpegURL,%23EXTM3U%0 d=- t=0 P w=980 m rs=0
+12-24 08:04:02  INFO Media  [-] page | top VIDEOS keine
+12-24 08:04:02  SITE  59 kbs.co.kr
+12-24 08:04:03  load  nav=7  mem 66MB used, 0MB left  https://kbs.co.kr/
+12-24 08:04:03  INFO Media  [-] page | top Anfrage: livecloud.akamaized.net/chzzk/lip2_kr/cflexnmss2u0007/nzkc0ye0nzdxxyde
+12-24 08:04:03  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=673 rs=0
+12-24 08:04:04  INFO Media  [-] page | top EVENT error #-1
+12-24 08:04:06  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 rs=0
+12-24 08:04:06  INFO Media  [-] page | frm:www.youtube.com EVENT error #-1
+12-24 08:04:07  INFO Media  [-] page | frm:vod.kbs.co.kr Stream in Seite gefunden: news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1l
+12-24 08:04:07  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT error #-1
+12-24 08:04:07  INFO Media  [-] page | frm:www.youtube.com VIDEOS #0  d=- t=0 P w=508 m rs=0
+12-24 08:04:07  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0  d=- t=0 P w=508 m rs=0
+12-24 08:04:08  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0 news24.gscdn.kbs.co.kr/news24-02/news2 d=- t=0 P w=508 m rs=0
+12-24 08:04:08  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0 bbsvod.gscdn.kbs.co.kr/T2019-0296-04-8 d=- t=0 P w=508 m rs=0
+12-24 08:04:08  INFO Media  [-] page | frm:vod.kbs.co.kr VIDEOS #0 bbsvod.gscdn.kbs.co.kr/T2010-1657-04-6 d=- t=0 P w=508 m rs=0
+12-24 08:04:08  INFO UI  [-] image-fallback | repaired=0 refused=1 host=www.kbs.co.kr
+12-24 08:04:08  INFO Media  [-] page | top EVENT error #-1
+12-24 08:04:08  done  nav=7  mem 67MB used, 0MB left  https://www.kbs.co.kr/
+12-24 08:04:09  INFO UI  [-] fit page width | www.kbs.co.kr column=1200 of 1280 (94%, n=38) at 150% -> 150% (keep)
+12-24 08:04:09  INFO Media  [-] page | frm:vod.kbs.co.kr Stream in Seite gefunden: news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1l
+12-24 08:04:19  load  nav=8  mem 66MB used, 0MB left  https://news.kbs.co.kr/news/pc/view/view.do
+12-24 08:04:20  INFO Media  [-] page | top EVENT error #-1
+12-24 08:04:23  done  nav=8  mem 67MB used, 0MB left  https://news.kbs.co.kr/news/pc/view/view.do
+12-24 08:04:24  INFO UI  [-] fit page width | news.kbs.co.kr column=1065 of 1280 (83%, n=92) at 150% -> 150% (keep)
+12-24 08:04:26  load  nav=9  mem 67MB used, 0MB left  https://www.kbs.co.kr/
+12-24 08:04:27  load-fail  nav=9 -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://www.kbs.co.kr/
+12-24 08:04:27  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0 err=1
+12-24 08:04:27  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0 err=1
+12-24 08:04:27  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0 err=1
+12-24 08:04:27  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0 err=1
+12-24 08:04:27  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0 err=1
+12-24 08:04:27  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0 err=1
+12-24 08:04:27  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT abort #0 err=1
+12-24 08:04:27  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0 err=1
+12-24 08:04:27  INFO Media  [-] page | frm:vod.kbs.co.kr EVENT emptied #0
+12-24 08:04:27  SITE  146 zigzag.kr
+12-24 08:04:27  load  nav=10  mem 67MB used, 0MB left  https://zigzag.kr/
+12-24 08:04:27  done  nav=10  mem 67MB used, 0MB left  https://zigzag.kr/
+12-24 08:04:28  INFO UI  [-] fit page width | zigzag.kr too few blocks (n=0); measuring again in 1.5 s
+12-24 08:04:30  INFO UI  [-] fit page width | zigzag.kr too few blocks (n=0); measuring again in 1.5 s
+12-24 08:04:31  INFO UI  [-] fit page width | zigzag.kr too few blocks (n=0); zoom stays 150%
+12-24 08:04:48  SITE  277 x.com
+12-24 08:04:48  load  nav=11  mem 67MB used, 0MB left  https://x.com/
+12-24 08:04:51  CRASH  deaths=1  consecutive=1  mem 67MB used, 0MB left  https://x.com/
+12-24 08:04:51  INFO Media  [-] media-off-site | x.com sites=1
+12-24 08:04:52  load  nav=1  mem 68MB used, 0MB left  https://x.com/
+12-24 08:04:52  CRASH  deaths=1  consecutive=2  mem 68MB used, 0MB left  https://x.com/
+12-24 08:04:52  INFO UI  [-] color-mix-off | deaths=1 host=x.com
+12-24 08:04:55  load  nav=2  mem 68MB used, 0MB left  https://x.com/
+12-24 08:04:56  done  nav=2  mem 68MB used, 0MB left  https://x.com/
+12-24 08:04:57  INFO UI  [-] fit page width | x.com too few blocks (n=2); measuring again in 1.5 s
+12-24 08:04:58  INFO UI  [-] fit page width | x.com too few blocks (n=4); measuring again in 1.5 s
+12-24 08:05:00  INFO UI  [-] fit page width | x.com too few blocks (n=4); zoom stays 150%
+12-24 08:05:07  load  nav=3  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 08:05:08  INFO Network  [-] phone-page-retry | status=403 host=x.com
+12-24 08:05:08  load-fail  nav=3 -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://x.com/
+12-24 08:05:08  load  nav=5  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 08:05:08  INFO Network  [-] phone-page-retry | status=403 again, undone host=x.com
+12-24 08:05:09  done  nav=5  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 08:05:10  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 08:05:13  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 08:05:15  INFO UI  [-] fit page width | x.com too few blocks (n=3); zoom stays 150%
+12-24 08:05:15  load  nav=6  mem 68MB used, 0MB left  https://x.com/
+12-24 08:05:17  done  nav=6  mem 68MB used, 0MB left  https://x.com/
+12-24 08:05:17  SITE  287 github.com
+12-24 08:05:17  load  nav=7  mem 68MB used, 0MB left  https://github.com/
+12-24 08:05:17  INFO Media  [-] page | top EVENT error #-1
+12-24 08:05:18  load-fail  nav=7 -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://x.com/
+12-24 08:05:18  load  nav=8  mem 68MB used, 0MB left  https://x.com/
+12-24 08:05:18  done  nav=8  mem 68MB used, 0MB left  https://x.com/
+12-24 08:05:19  INFO UI  [-] fit page width | x.com too few blocks (n=2); measuring again in 1.5 s
+12-24 08:05:21  INFO UI  [-] fit page width | x.com too few blocks (n=4); measuring again in 1.5 s
+12-24 08:05:22  INFO UI  [-] fit page width | x.com too few blocks (n=4); zoom stays 150%
+12-24 08:05:33  load  nav=9  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 08:05:34  done  nav=9  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 08:05:35  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 08:05:38  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 08:05:38  load  nav=10  mem 68MB used, 0MB left  https://x.com/
+12-24 08:05:40  SITE  601 youtube.com
+12-24 08:05:40  done  nav=12  mem 68MB used, 0MB left  https://youtube.com/
+12-24 08:05:40  load  nav=12  mem 68MB used, 0MB left  https://youtube.com/
+12-24 08:05:40  load-fail  nav=12 -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://x.com/
+12-24 08:05:40  load  nav=13  mem 68MB used, 0MB left  https://x.com/
+12-24 08:05:41  done  nav=13  mem 68MB used, 0MB left  https://x.com/
+12-24 08:05:42  INFO UI  [-] fit page width | x.com too few blocks (n=2); measuring again in 1.5 s
+12-24 08:05:43  INFO UI  [-] fit page width | x.com too few blocks (n=4); measuring again in 1.5 s
+12-24 08:05:45  INFO UI  [-] fit page width | x.com too few blocks (n=4); zoom stays 150%
+12-24 08:05:54  load  nav=14  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 08:05:55  done  nav=14  mem 68MB used, 0MB left  https://x.com/privacy
+12-24 08:05:56  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 08:05:58  INFO UI  [-] fit page width | x.com too few blocks (n=3); measuring again in 1.5 s
+12-24 08:06:00  load  nav=15  mem 68MB used, 0MB left  https://x.com/
+12-24 08:06:00  INFO UI  [-] fit page width | x.com too few blocks (n=3); zoom stays 150%
+12-24 08:06:01  SITE  602 youtube.com/watch?v=aqz-KE-bpKQ
+12-24 08:06:02  done  nav=16  mem 68MB used, 0MB left  https://x.com/
+12-24 08:06:02  load  nav=17  mem 68MB used, 0MB left  https://youtube.com/watch
+12-24 08:06:02  INFO UI  [-] fit page width | m.youtube.com too few blocks (n=0); measuring again in 1.5 s
+12-24 08:06:04  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=700 rs=0
+12-24 08:06:04  INFO Media  [-] page | top EVENT error #-1
+12-24 08:06:04  done  nav=17  mem 68MB used, 0MB left  https://m.youtube.com/watch
+12-24 08:06:04  INFO Media  [-] youtube offer | asking full screen for https://m.youtube.com/watch
+12-24 08:06:04  WARN UI  [-] alert shown | title="Video Playing" message="How would you like to watch it?" actions=[Full Screen, Stay on Page]
+12-24 08:06:04  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=0 rs=0
+12-24 08:06:05  INFO UI  [-] fit page width | m.youtube.com column=484 of 1280 (38%, n=10) at 150% -> 160% (fit)
+12-24 08:06:05  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1280 expected=1200 screen=1920 ok
+12-24 08:06:19  SITE  603 news.naver.com
+12-24 08:06:19  load  nav=19  mem 69MB used, 0MB left  https://news.naver.com/
+12-24 08:06:22  INFO Media  [-] page | top EVENT error #-1
+12-24 08:06:23  done  nav=19  mem 69MB used, 0MB left  https://news.naver.com/
+12-24 08:06:24  INFO UI  [-] fit page width | news.naver.com column=1048 of 1200 (87%, n=78) at 160% -> 160% (keep)
+12-24 08:06:25  INFO UI  [-] fit page width | news.naver.com page=1320 window=1200 at 160% -> at most 145% (right edge was cut off)
+12-24 08:06:26  INFO UI  [-] page zoom | applied=145% via=viewScale layoutWidth=1324 expected=1324 screen=1920 ok
+12-24 08:06:36  load  nav=20  mem 71MB used, 0MB left  https://media.naver.com/j/73699
+12-24 08:06:40  done  nav=20  mem 70MB used, 0MB left  https://media.naver.com/journalist/021/73699
+12-24 08:06:40  INFO UI  [-] page zoom | applied=160% via=viewScale layoutWidth=1200 expected=1200 screen=1920 ok
+12-24 08:06:41  INFO UI  [-] fit page width | media.naver.com column=638 of 1200 (53%, n=63) at 160% -> 160% (keep)
+12-24 08:06:42  INFO UI  [-] fit page width | media.naver.com page=1323 window=1200 at 160% -> at most 145% (right edge was cut off)
+12-24 08:06:42  INFO UI  [-] page zoom | applied=145% via=viewScale layoutWidth=1324 expected=1324 screen=1920 ok
+12-24 08:06:43  load  nav=21  mem 70MB used, 0MB left  https://news.naver.com/
+12-24 08:06:44  SITE  604 news.naver.com/section/100
+12-24 08:06:44  load-fail  nav=22 (an older one) -999 The operation couldn’t be completed. (NSURLErrorDomain error -999.)  https://news.naver.com/
+12-24 08:06:44  load  nav=22  mem 69MB used, 0MB left  https://news.naver.com/section/100
+12-24 08:06:45  done  nav=22  mem 69MB used, 0MB left  https://news.naver.com/section/100
+12-24 08:06:46  INFO UI  [-] fit page width | news.naver.com column=584 of 1200 (49%, n=49) at 160% -> 160% (keep)
+12-24 08:06:47  INFO UI  [-] fit page width | news.naver.com page=1328 window=1200 at 160% -> at most 144% (right edge was cut off)
+12-24 08:06:48  INFO UI  [-] page zoom | applied=144% via=viewScale layoutWidth=1333 expected=1333 screen=1920 ok
+12-24 08:06:57  load  nav=23  mem 69MB used, 0MB left  https://media.naver.com/press/660
+12-24 08:07:00  done  nav=23  mem 69MB used, 0MB left  https://media.naver.com/press/660
+12-24 08:07:01  INFO UI  [-] fit page width | media.naver.com column=1145 of 1200 (95%, n=66) at 160% -> 150% (page fills the width: zoom kept)
+12-24 08:07:01  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-24 08:07:02  INFO UI  [-] fit page width | media.naver.com page=1360 window=1280 at 150% -> at most 141% (right edge was cut off)
+12-24 08:07:02  INFO UI  [-] page zoom | applied=141% via=viewScale layoutWidth=1362 expected=1362 screen=1920 ok
+12-24 08:07:03  load  nav=24  mem 69MB used, 0MB left  https://news.naver.com/section/100
+12-24 08:07:03  done  nav=24  mem 69MB used, 0MB left  https://news.naver.com/section/100
+12-24 08:07:04  INFO UI  [-] page zoom | applied=150% via=viewScale layoutWidth=1280 expected=1280 screen=1920 ok
+12-24 08:07:04  INFO UI  [-] fit page width | news.naver.com column=1410 of 1280 (110%, n=84) at 150% -> 150% (page fills the width: zoom kept)
+12-24 08:07:05  INFO UI  [-] fit page width | news.naver.com page=1368 window=1280 at 150% -> at most 140% (right edge was cut off)
+12-24 08:07:06  INFO UI  [-] page zoom | applied=140% via=viewScale layoutWidth=1371 expected=1371 screen=1920 ok
