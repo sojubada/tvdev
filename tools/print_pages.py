@@ -45,7 +45,7 @@ def body(b, i, w, t, bpp):
 
 def main(src, dst):
     for f in sorted(pathlib.Path(src).rglob("*")):
-        if not f.is_file() or f.suffix in (".log", ".pdf"):
+        if not f.is_file() or f.suffix in (".log", ".pdf", ".key", ".crt"):
             continue
         b = f.read_bytes()
         if b[:8] != b"UNIRAST\0" and b[:4] != b"RaS2":

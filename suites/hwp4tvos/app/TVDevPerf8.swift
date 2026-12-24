@@ -23,12 +23,14 @@ extension TVDriver {
         }
         try await wait("프린터 준비됨") { f.sections[0].rows.contains { $0.title.hasPrefix("✓") && $0.detail == "준비됨" } }
     }
-    /// 보내고 끝까지 기다린다.
+    /// 보내고 끝까지 기다린다. 재는 것은 프린터가 받을 때까지다 — 그 뒤는 가상 프린터가 일부러 5~15초 쉬는 시간이라 앱의 빠르기가 아니다.
     func printNow(_ f: FormSheet, _ name: String, _ limit: Int) async throws {
         let from = Date()
         await tap(HIDKey.returnKey, .control)
-        try await wait("인쇄 끝", 90) { PrintCenter.current == nil && (self.status.contains("인쇄 끝") || self.status.contains("실패") || self.status.contains("보냄") || self.status.contains("않았습니다")) }
+        func over() -> Bool { PrintCenter.current == nil && ["인쇄 끝", "실패", " 보냄", "않았습니다"].contains { self.status.contains($0) } }
+        try await wait("프린터가 받음", 90) { ["기다리는 중", "— 인쇄 중", "프린터가 멈췄"].contains { self.status.contains($0) } || PrintCenter.status.hasPrefix("인쇄 중") || over() }
         measured(name, Int(Date().timeIntervalSince(from) * 1000), limit)
+        try await wait("인쇄 끝", 60) { over() }
         check(status.contains("인쇄 끝"), status)
     }
 }
@@ -61,6 +63,15 @@ extension TVDevSuite {
         }
         item(909, "FL-29", "인쇄", "가로 문서", "용지를 가로로 바꾼 뒤 인쇄", "가로 쪽이 돌려져 A4 에 꽉 차게 나감") { t in
             try await t.open("body.hwpx"); try await t.put(1); let p = try await t.open(form: "PG-01", "용지·여백"); p.set("landscape", true); try await t.apply(p, "가로로 바꾸기"); let f = try await t.openPrint(); try await t.printer(f, "TVDev Color"); try await t.printNow(f, "가로 쪽 인쇄", 10000)
+        }
+        item(910, "FL-29", "인쇄", "암호화 연결(ipps)·주소로 추가", "스스로 서명한 인증서를 쓰는 주소를 방식 없이 넣고 인쇄", "암호화로 연결되어 끝까지 인쇄됨") { t in
+            try await t.open("body.hwpx"); let f = try await t.openPrint(); try await t.press(f, "주소로 추가"); try await t.answer("프린터 주소", ["localhost:8641"]); try await t.wait("준비됨", 15) { f.sections[0].rows.contains { $0.title == "✓ localhost:8641" && $0.detail == "준비됨" } }; t.check(FeatureStore.printerName != "localhost:8641", "아직 저장 안 됨"); try await t.printNow(f, "암호화해 보내기", 10000)
+        }
+        item(911, "FL-29", "인쇄", "프린터가 찍는 중 취소", "보낸 뒤 Ctrl+P 로 취소", "프린터의 작업이 취소되고 그렇게 알림") { t in
+            try await t.open("body.hwpx"); let f = try await t.openPrint(); try await t.printer(f, "TVDev Mono"); await t.tap(HIDKey.returnKey, .control); try await t.wait("보냄", 20) { PrintCenter.status.hasPrefix("프린터에 보냈") || PrintCenter.status.hasPrefix("인쇄 중") }; let from = Date(); await t.key("p", .control); let g = try await t.waitSheet("인쇄 중"); try await t.press(g, "인쇄 취소"); try await t.wait("끝", 20) { PrintCenter.current == nil }; t.measured("취소", Int(Date().timeIntervalSince(from) * 1000), 8000); t.check(t.status.contains("취소했습니다"), t.status)
+        }
+        item(912, "FL-29", "인쇄", "없는 주소", "프린터가 없는 주소를 넣고 인쇄", "까닭이 줄에 나오고 인쇄하지 않음. 앱은 멈추지 않음") { t in
+            try await t.open("body.hwpx"); let f = try await t.openPrint(); let from = Date(); try await t.press(f, "주소로 추가"); try await t.answer("프린터 주소", ["localhost:9"]); try await t.wait("까닭", 20) { f.sections[0].rows.contains { $0.title == "✓ localhost:9" && !["", "확인하는 중…"].contains($0.detail) } }; t.measured("없는 주소 알리기", Int(Date().timeIntervalSince(from) * 1000), 10000); t.note(f.sections[0].rows.first { $0.title == "✓ localhost:9" }?.detail ?? ""); t.shot("912-bad"); await t.tap(HIDKey.returnKey, .control); try await t.waitStatus("인쇄하지 않았습니다", 10); t.check(PrintCenter.current == nil, "도는 인쇄 없음")
         }
     }
 }

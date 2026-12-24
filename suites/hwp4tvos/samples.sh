@@ -18,4 +18,7 @@ start() { # 이름 포트 형식 [더]
 start "TVDev Color" 8631 image/urf,image/pwg-raster,application/pdf -2 -s 120,120
 start "TVDev Mono"  8632 image/pwg-raster -s 120
 start "TVDev PDF"   8633 application/pdf -s 120,120
+# 암호화(ipps)만 받는 프린터 흉내: 스스로 서명한 인증서로 받아 8631 로 넘긴다.
+openssl req -x509 -newkey rsa:2048 -nodes -days 2 -subj "/CN=printer.invalid" -keyout "$W/tls.key" -out "$W/tls.crt" 2> /dev/null
+RUNNER_TRACKING_ID="" nohup python3 "$(dirname "$0")/../../tools/tls_relay.py" 8641 8631 "$W/tls.crt" "$W/tls.key" > "$W/8641.log" 2>&1 &
 sleep 3; tail -n 3 "$W"/*.log || true

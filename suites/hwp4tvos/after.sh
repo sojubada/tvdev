@@ -5,5 +5,6 @@ mkdir -p "$1/print"
 cp print-spool/*.log "$1/print/" 2>/dev/null
 .venv/bin/python tools/print_pages.py print-spool "$1/print"
 for f in $(find print-spool -name '*.pdf'); do sips -s format png --resampleWidth 800 "$f" --out "$1/print/$(basename "$f" .pdf).png" > /dev/null; done
+pkill -f 'tls_relay.py 8641' || true
 pkill -f 'ippeveprinter.*TVDev' || true
 ls -l "$1/print"
