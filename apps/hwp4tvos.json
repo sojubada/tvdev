@@ -1,6 +1,6 @@
 {
  "repo": "sojubada/HWP4tvOS",
- "ref": "feat/airprint",
+ "ref": "main",
  "scheme": "HWP4tvOS",
  "scenario": "scenarios/hwp4tvos.json",
  "prebuild": "prebuild/hwp4tvos.sh",
