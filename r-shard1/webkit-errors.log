@@ -1,0 +1,673 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-23 23:54:32.853 E  com.apple.WebKit.Networking[3795:3e9e] [com.apple.WebKit:Network] 0x1260fc100 - ResourceLoadStatisticsDatabaseStore::turnOnIncrementalAutoVacuum failed, error message: not an error
+2026-12-23 23:54:33.147 E  com.apple.WebKit.WebContent[3793:3e5c] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:54:33.636 E  com.apple.WebKit.GPU[3813:3eaf] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:54:33.738 E  com.apple.WebKit.GPU[3813:3ebc] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-23 23:54:33.738 E  com.apple.WebKit.GPU[3813:3ebc] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-23 23:54:33.881 E  com.apple.WebKit.GPU[3813:3ebc] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-23 23:54:33.882 E  com.apple.WebKit.GPU[3813:3ebc] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-23 23:54:37.862 E  com.apple.WebKit.GPU[3813:3eaf] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600000a892c0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-23 23:55:11.034 E  com.apple.WebKit.WebContent[4942:4c59] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:55:13.150 E  com.apple.WebKit.Networking[3795:4629] (CFNetwork) Connection 14: received failure notification
+2026-12-23 23:55:13.150 E  com.apple.WebKit.Networking[3795:4629] (CFNetwork) Connection 14: failed to connect 12:8, reason -1
+2026-12-23 23:55:13.150 E  com.apple.WebKit.Networking[3795:4629] (CFNetwork) Connection 14: encountered error(12:8)
+2026-12-23 23:55:13.150 E  com.apple.WebKit.Networking[3795:4629] (CFNetwork) Task <B34E2A9E-CB82-42D3-912E-9C7ECA83827D>.<59> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:55:13.152 E  com.apple.WebKit.Networking[3795:4629] (CFNetwork) Task <B34E2A9E-CB82-42D3-912E-9C7ECA83827D>.<59> finished with error [-1003] <private>
+2026-12-23 23:55:13.152 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x12604b700 - [pageProxyID=8, webPageID=18, frameID=78, resourceID=165, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:56:07.399 E  com.apple.WebKit.WebContent[5692:5460] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:56:07.821 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:07.821 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:07.821 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:07.821 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:07.821 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:07.824 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:07.824 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:07.824 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:07.824 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:07.825 E  com.apple.WebKit.WebContent[5692:67e9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:22.237 E  com.apple.WebKit.WebContent[8021:6e07] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:56:23.752 E  com.apple.WebKit.Networking[3795:6e31] (CFNetwork) Connection 29: received failure notification
+2026-12-23 23:56:23.753 E  com.apple.WebKit.Networking[3795:6e31] (CFNetwork) Connection 29: failed to connect 12:8, reason -1
+2026-12-23 23:56:23.753 E  com.apple.WebKit.Networking[3795:6e31] (CFNetwork) Connection 29: encountered error(12:8)
+2026-12-23 23:56:23.753 E  com.apple.WebKit.Networking[3795:6e31] (CFNetwork) Task <E7AD1C0A-7E9D-48A9-BC66-A53967644259>.<91> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:56:23.753 E  com.apple.WebKit.Networking[3795:6e31] (CFNetwork) Task <E7AD1C0A-7E9D-48A9-BC66-A53967644259>.<91> finished with error [-1003] <private>
+2026-12-23 23:56:23.754 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x12604b700 - [pageProxyID=8, webPageID=26, frameID=90, resourceID=168, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:56:50.298 E  com.apple.WebKit.WebContent[9306:7c09] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:56:51.709 E  com.apple.WebKit.Networking[3795:7cfb] (CFNetwork) Connection 33: received failure notification
+2026-12-23 23:56:51.709 E  com.apple.WebKit.Networking[3795:7cfb] (CFNetwork) Connection 33: failed to connect 12:8, reason -1
+2026-12-23 23:56:51.709 E  com.apple.WebKit.Networking[3795:7cfb] (CFNetwork) Connection 33: encountered error(12:8)
+2026-12-23 23:56:51.710 E  com.apple.WebKit.Networking[3795:7cfb] (CFNetwork) Task <BF1EED5C-F63D-458E-B56F-46F4C6AB2792>.<105> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:56:51.710 E  com.apple.WebKit.Networking[3795:7b88] (CFNetwork) Task <BF1EED5C-F63D-458E-B56F-46F4C6AB2792>.<105> finished with error [-1003] <private>
+2026-12-23 23:56:51.710 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c6e00 - [pageProxyID=8, webPageID=34, frameID=93, resourceID=180, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:57:05.405 E  com.apple.WebKit.WebContent[9972:8343] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:57:07.005 E  com.apple.WebKit.Networking[3795:82f9] (CFNetwork) Connection 37: received failure notification
+2026-12-23 23:57:07.005 E  com.apple.WebKit.Networking[3795:82f9] (CFNetwork) Connection 37: failed to connect 12:8, reason -1
+2026-12-23 23:57:07.006 E  com.apple.WebKit.Networking[3795:82f9] (CFNetwork) Connection 37: encountered error(12:8)
+2026-12-23 23:57:07.006 E  com.apple.WebKit.Networking[3795:82f9] (CFNetwork) Task <113595CD-8C06-436E-918C-D7D6508BFA6A>.<117> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:57:07.006 E  com.apple.WebKit.Networking[3795:4c57] (CFNetwork) Task <113595CD-8C06-436E-918C-D7D6508BFA6A>.<117> finished with error [-1003] <private>
+2026-12-23 23:57:07.007 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150100 - [pageProxyID=8, webPageID=38, frameID=112, resourceID=195, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:57:19.714 E  com.apple.WebKit.WebContent[10786:8bee] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:57:22.374 E  com.apple.WebKit.Networking[3795:8c37] (CFNetwork) Connection 42: received failure notification
+2026-12-23 23:57:22.374 E  com.apple.WebKit.Networking[3795:8c37] (CFNetwork) Connection 42: failed to connect 12:8, reason -1
+2026-12-23 23:57:22.375 E  com.apple.WebKit.Networking[3795:8c37] (CFNetwork) Connection 42: encountered error(12:8)
+2026-12-23 23:57:22.377 E  com.apple.WebKit.Networking[3795:8c37] (CFNetwork) Task <B377BEEE-E6AE-4145-8E56-9F6610897B8B>.<131> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:57:22.377 E  com.apple.WebKit.Networking[3795:7b88] (CFNetwork) Task <B377BEEE-E6AE-4145-8E56-9F6610897B8B>.<131> finished with error [-1003] <private>
+2026-12-23 23:57:22.377 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c5c00 - [pageProxyID=8, webPageID=42, frameID=131, resourceID=238, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:57:34.840 E  com.apple.WebKit.WebContent[11222:90de] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:57:40.765 E  com.apple.WebKit.WebContent[11288:9204] [com.apple.WebKit:ProcessSuspension] 0x12b0500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=0, error=-1
+2026-12-23 23:57:40.784 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:SharedWorker] WebSharedWorkerServer::sharedWorkerTerminated: sharedWorkerIdentifier=239
+2026-12-23 23:57:40.916 E  com.apple.WebKit.WebContent[11316:92d6] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:57:42.311 E  com.apple.WebKit.WebContent[11321:92f8] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:57:43.876 E  com.apple.WebKit.Networking[3795:91d7] (CFNetwork) Connection 56: received failure notification
+2026-12-23 23:57:43.876 E  com.apple.WebKit.Networking[3795:91d7] (CFNetwork) Connection 56: failed to connect 12:8, reason -1
+2026-12-23 23:57:43.876 E  com.apple.WebKit.Networking[3795:91d7] (CFNetwork) Connection 56: encountered error(12:8)
+2026-12-23 23:57:43.877 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Task <71967228-2010-4782-A757-A961C0AE5945>.<213> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:57:43.877 E  com.apple.WebKit.Networking[3795:9225] (CFNetwork) Task <71967228-2010-4782-A757-A961C0AE5945>.<213> finished with error [-1003] <private>
+2026-12-23 23:57:43.877 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c7700 - [pageProxyID=8, webPageID=58, frameID=133, resourceID=212, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:57:56.534 E  com.apple.WebKit.WebContent[11821:9811] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:57:58.180 E  com.apple.WebKit.Networking[3795:9167] (CFNetwork) Connection 61: received failure notification
+2026-12-23 23:57:58.180 E  com.apple.WebKit.Networking[3795:9167] (CFNetwork) Connection 61: failed to connect 12:8, reason -1
+2026-12-23 23:57:58.180 E  com.apple.WebKit.Networking[3795:9167] (CFNetwork) Connection 61: encountered error(12:8)
+2026-12-23 23:57:58.181 E  com.apple.WebKit.Networking[3795:9861] (CFNetwork) Task <1FB93483-FD87-414E-88DA-3D15F717AFA8>.<225> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:57:58.181 E  com.apple.WebKit.Networking[3795:9167] (CFNetwork) Task <1FB93483-FD87-414E-88DA-3D15F717AFA8>.<225> finished with error [-1003] <private>
+2026-12-23 23:57:58.181 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c7700 - [pageProxyID=8, webPageID=62, frameID=145, resourceID=224, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:58:11.539 E  com.apple.WebKit.WebContent[12747:a192] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:58:13.399 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Connection 66: received failure notification
+2026-12-23 23:58:13.399 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Connection 66: failed to connect 12:8, reason -1
+2026-12-23 23:58:13.400 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Connection 66: encountered error(12:8)
+2026-12-23 23:58:13.403 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Task <2D3CF81E-00A3-4A8F-A89D-E68B1492C942>.<237> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:58:13.403 E  com.apple.WebKit.Networking[3795:9861] (CFNetwork) Task <2D3CF81E-00A3-4A8F-A89D-E68B1492C942>.<237> finished with error [-1003] <private>
+2026-12-23 23:58:13.404 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c7700 - [pageProxyID=8, webPageID=66, frameID=147, resourceID=230, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:58:25.768 E  com.apple.WebKit.WebContent[13233:a679] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:58:28.159 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Connection 70: received failure notification
+2026-12-23 23:58:28.159 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Connection 70: failed to connect 12:8, reason -1
+2026-12-23 23:58:28.159 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Connection 70: encountered error(12:8)
+2026-12-23 23:58:28.160 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Task <FF977E87-F5DE-4E2B-9A75-39359C01ED57>.<247> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:58:28.160 E  com.apple.WebKit.Networking[3795:9861] (CFNetwork) Task <FF977E87-F5DE-4E2B-9A75-39359C01ED57>.<247> finished with error [-1003] <private>
+2026-12-23 23:58:28.161 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c6e00 - [pageProxyID=8, webPageID=70, frameID=139, resourceID=229, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:58:41.479 E  com.apple.WebKit.WebContent[13735:ab86] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:58:43.367 E  com.apple.WebKit.Networking[3795:ac7c] (CFNetwork) Connection 74: received failure notification
+2026-12-23 23:58:43.367 E  com.apple.WebKit.Networking[3795:ac7c] (CFNetwork) Connection 74: failed to connect 12:8, reason -1
+2026-12-23 23:58:43.367 E  com.apple.WebKit.Networking[3795:ac7c] (CFNetwork) Connection 74: encountered error(12:8)
+2026-12-23 23:58:43.373 E  com.apple.WebKit.Networking[3795:ac7c] (CFNetwork) Task <6742A0A1-2590-471F-A610-B36055147981>.<259> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:58:43.373 E  com.apple.WebKit.Networking[3795:8c48] (CFNetwork) Task <6742A0A1-2590-471F-A610-B36055147981>.<259> finished with error [-1003] <private>
+2026-12-23 23:58:43.373 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c7700 - [pageProxyID=8, webPageID=74, frameID=154, resourceID=257, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:58:56.773 E  com.apple.WebKit.WebContent[14262:b174] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:01.762 E  com.apple.WebKit.Networking[3795:b2e8] (CFNetwork) Task <E72BB2FF-0083-45BF-BEC5-1F7E24B6E2CD>.<410> HTTP load failed, 0/0 bytes (error code: -1005 [1:57])
+2026-12-23 23:59:01.785 E  com.apple.WebKit.Networking[3795:b2e8] (CFNetwork) Task <A16BF3F6-D91F-405C-B231-C7F04E9DD9BA>.<400> HTTP load failed, 0/0 bytes (error code: -1005 [1:57])
+2026-12-23 23:59:01.937 Df com.apple.WebKit.GPU[3813:9844] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x60000388e490'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105db6f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000104f24350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000105dc555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000105dbadc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000105dbd09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x00000001212e38e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x00000001058db670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x00000001058dce<\M-b\M^@\M-&>
+2026-12-23 23:59:02.047 F  com.apple.WebKit.WebContent[14262:b174] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 206.
+2026-12-23 23:59:02.047 F  com.apple.WebKit.WebContent[14262:b174] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 206.
+2026-12-23 23:59:02.337 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1262d2e00 - [pageProxyID=8, webPageID=78, frameID=3, resourceID=486, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-23 23:59:02.389 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1262d0a00 - [pageProxyID=8, webPageID=78, frameID=3, resourceID=467, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-23 23:59:02.462 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1262d3700 - [pageProxyID=8, webPageID=78, frameID=3, resourceID=509, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-23 23:59:04.859 E  com.apple.WebKit.GPU[14656:b535] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:05.043 E  com.apple.WebKit.GPU[14656:b535] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600003b8cc20> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-23 23:59:05.385 Df com.apple.WebKit.GPU[14656:b55a] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600000984a20'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001061e2f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000105350350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001061f155c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001061e6dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001061e909c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011edf38e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000105d87670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000105d88e<\M-b\M^@\M-&>
+2026-12-23 23:59:05.475 F  com.apple.WebKit.WebContent[14262:b174] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 206.
+2026-12-23 23:59:05.476 F  com.apple.WebKit.WebContent[14262:b174] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 206.
+2026-12-23 23:59:05.476 F  com.apple.WebKit.WebContent[14262:b174] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 206.
+2026-12-23 23:59:05.477 F  com.apple.WebKit.WebContent[14262:b174] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 206.
+2026-12-23 23:59:05.477 F  com.apple.WebKit.WebContent[14262:b174] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 206.
+2026-12-23 23:59:05.478 F  com.apple.WebKit.WebContent[14262:b174] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 206.
+2026-12-23 23:59:05.949 E  com.apple.WebKit.GPU[14665:b5a0] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:06.411 Df com.apple.WebKit.GPU[14665:b5ab] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002310d80'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000101f9ef00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000101050350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000101fad55c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000101fa2dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000101fa509c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011d6438e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000101a3f670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000101a40e<\M-b\M^@\M-&>
+2026-12-23 23:59:07.163 E  com.apple.WebKit.GPU[14670:b5c9] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:08.093 E  com.apple.WebKit.WebContent[14673:b5de] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:10.542 E  com.apple.WebKit.Networking[3795:ac7c] (CFNetwork) Connection 103: received failure notification
+2026-12-23 23:59:10.542 E  com.apple.WebKit.Networking[3795:ac7c] (CFNetwork) Connection 103: failed to connect 12:8, reason -1
+2026-12-23 23:59:10.542 E  com.apple.WebKit.Networking[3795:ac7c] (CFNetwork) Connection 103: encountered error(12:8)
+2026-12-23 23:59:10.545 E  com.apple.WebKit.Networking[3795:ac7c] (CFNetwork) Task <3A897CC5-4CD0-4288-A378-499EB00DBA14>.<425> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:59:10.545 E  com.apple.WebKit.Networking[3795:b2b5] (CFNetwork) Task <3A897CC5-4CD0-4288-A378-499EB00DBA14>.<425> finished with error [-1003] <private>
+2026-12-23 23:59:10.545 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c6e00 - [pageProxyID=93, webPageID=120, frameID=188, resourceID=278, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:59:13.520 E  com.apple.WebKit.GPU[14670:b5c9] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000018f7b40> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-23 23:59:28.231 E  com.apple.WebKit.Networking[3795:bde0] (CFNetwork) Connection 106: received failure notification
+2026-12-23 23:59:28.231 E  com.apple.WebKit.Networking[3795:bde0] (CFNetwork) Connection 106: failed to connect 12:8, reason -1
+2026-12-23 23:59:28.231 E  com.apple.WebKit.Networking[3795:bde0] (CFNetwork) Connection 106: encountered error(12:8)
+2026-12-23 23:59:28.233 E  com.apple.WebKit.Networking[3795:bde0] (CFNetwork) Task <B08F3749-3A5A-478B-8194-A078F0090465>.<438> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:59:28.233 E  com.apple.WebKit.Networking[3795:b2e4] (CFNetwork) Task <B08F3749-3A5A-478B-8194-A078F0090465>.<438> finished with error [-1003] <private>
+2026-12-23 23:59:28.233 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c7700 - [pageProxyID=93, webPageID=124, frameID=199, resourceID=277, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:59:28.980 E  com.apple.WebKit.WebContent[15580:bec6] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:41.214 E  com.apple.WebKit.WebContent[16044:c366] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:43.098 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Connection 111: received failure notification
+2026-12-23 23:59:43.098 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Connection 111: failed to connect 12:8, reason -1
+2026-12-23 23:59:43.099 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Connection 111: encountered error(12:8)
+2026-12-23 23:59:43.100 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Task <15D6665D-4E08-4914-9BA0-0B5B5EEE1FFC>.<449> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:59:43.100 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Task <15D6665D-4E08-4914-9BA0-0B5B5EEE1FFC>.<449> finished with error [-1003] <private>
+2026-12-23 23:59:43.100 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c6e00 - [pageProxyID=93, webPageID=128, frameID=211, resourceID=291, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:59:56.383 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Connection 115: received failure notification
+2026-12-23 23:59:56.383 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Connection 115: failed to connect 12:8, reason -1
+2026-12-23 23:59:56.383 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Connection 115: encountered error(12:8)
+2026-12-23 23:59:56.399 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Task <D335717A-975D-4CEB-B4AB-32F8C127C6C2>.<462> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:59:56.399 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Task <D335717A-975D-4CEB-B4AB-32F8C127C6C2>.<462> finished with error [-1003] <private>
+2026-12-23 23:59:56.400 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150100 - [pageProxyID=93, webPageID=132, frameID=211, resourceID=300, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:59:57.042 E  com.apple.WebKit.WebContent[16514:c832] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:00:10.864 E  com.apple.WebKit.Networking[3795:cd85] (CFNetwork) Connection 118: received failure notification
+2026-12-24 00:00:10.864 E  com.apple.WebKit.Networking[3795:cd85] (CFNetwork) Connection 118: failed to connect 12:8, reason -1
+2026-12-24 00:00:10.864 E  com.apple.WebKit.Networking[3795:cd85] (CFNetwork) Connection 118: encountered error(12:8)
+2026-12-24 00:00:10.865 E  com.apple.WebKit.Networking[3795:cd85] (CFNetwork) Task <CF8E7DBC-DA0B-459B-9B6E-3F8C59D26C28>.<473> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:00:10.865 E  com.apple.WebKit.Networking[3795:bddf] (CFNetwork) Task <CF8E7DBC-DA0B-459B-9B6E-3F8C59D26C28>.<473> finished with error [-1003] <private>
+2026-12-24 00:00:10.865 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150100 - [pageProxyID=93, webPageID=136, frameID=213, resourceID=339, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:00:11.651 E  com.apple.WebKit.WebContent[17001:cd87] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:00:24.732 E  com.apple.WebKit.WebContent[17577:d2ef] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:00:24.854 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:24.854 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:24.854 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:24.854 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:24.854 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:24.858 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:24.858 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:24.858 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:24.858 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:24.858 E  com.apple.WebKit.WebContent[17577:d52c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.236 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.237 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.238 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.238 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.238 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.238 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.238 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.239 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.239 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:36.239 E  com.apple.WebKit.WebContent[17577:dab4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.816 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.817 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.817 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.817 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.818 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.818 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.818 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.818 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.818 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:00:57.818 E  com.apple.WebKit.WebContent[17577:e2d5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.223 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.223 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.223 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.223 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.223 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.223 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.223 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.224 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.224 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:12.224 E  com.apple.WebKit.WebContent[17577:e72f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:26.076 E  com.apple.WebKit.WebContent[20186:eb5c] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:01:27.631 E  com.apple.WebKit.Networking[3795:c84c] (CFNetwork) Connection 165: received failure notification
+2026-12-24 00:01:27.631 E  com.apple.WebKit.Networking[3795:c84c] (CFNetwork) Connection 165: failed to connect 12:8, reason -1
+2026-12-24 00:01:27.631 E  com.apple.WebKit.Networking[3795:c84c] (CFNetwork) Connection 165: encountered error(12:8)
+2026-12-24 00:01:27.631 E  com.apple.WebKit.Networking[3795:c84c] (CFNetwork) Task <C17ED793-1D68-4203-9289-6374CEE9531C>.<621> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:01:27.631 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Task <C17ED793-1D68-4203-9289-6374CEE9531C>.<621> finished with error [-1003] <private>
+2026-12-24 00:01:27.631 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126151300 - [pageProxyID=93, webPageID=144, frameID=250, resourceID=335, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:01:40.019 E  com.apple.WebKit.WebContent[21055:f3b0] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:01:41.710 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 169: received failure notification
+2026-12-24 00:01:41.710 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 169: failed to connect 12:8, reason -1
+2026-12-24 00:01:41.710 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 169: encountered error(12:8)
+2026-12-24 00:01:41.713 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Task <E528A799-1012-4560-9DE8-AFD1840DD0FD>.<632> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:01:41.713 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Task <E528A799-1012-4560-9DE8-AFD1840DD0FD>.<632> finished with error [-1003] <private>
+2026-12-24 00:01:41.713 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c5c00 - [pageProxyID=93, webPageID=148, frameID=261, resourceID=341, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:01:53.895 E  com.apple.WebKit.WebContent[21567:f87a] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:01:55.611 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 174: received failure notification
+2026-12-24 00:01:55.611 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 174: failed to connect 12:8, reason -1
+2026-12-24 00:01:55.611 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 174: encountered error(12:8)
+2026-12-24 00:01:55.613 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Task <B173D011-52E0-46DF-8761-40A6F83D9B43>.<644> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:01:55.614 E  com.apple.WebKit.Networking[3795:f3dc] (CFNetwork) Task <B173D011-52E0-46DF-8761-40A6F83D9B43>.<644> finished with error [-1003] <private>
+2026-12-24 00:01:55.614 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c5c00 - [pageProxyID=93, webPageID=152, frameID=272, resourceID=350, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:02:09.321 E  com.apple.WebKit.WebContent[22043:fd8a] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:02:11.517 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Connection 177: received failure notification
+2026-12-24 00:02:11.517 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Connection 177: failed to connect 12:8, reason -1
+2026-12-24 00:02:11.517 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Connection 177: encountered error(12:8)
+2026-12-24 00:02:11.518 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Task <6393DC91-FEF2-4CBE-8D92-F6393E492CB7>.<658> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:02:11.518 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Task <6393DC91-FEF2-4CBE-8D92-F6393E492CB7>.<658> finished with error [-1003] <private>
+2026-12-24 00:02:11.518 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150a00 - [pageProxyID=93, webPageID=156, frameID=283, resourceID=416, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:02:23.156 E  com.apple.WebKit.WebContent[22521:10205] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:02:25.036 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 181: received failure notification
+2026-12-24 00:02:25.036 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 181: failed to connect 12:8, reason -1
+2026-12-24 00:02:25.036 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 181: encountered error(12:8)
+2026-12-24 00:02:25.036 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Task <BCA3A444-34E8-4FBF-84F4-A32C43344F75>.<668> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:02:25.037 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Task <BCA3A444-34E8-4FBF-84F4-A32C43344F75>.<668> finished with error [-1003] <private>
+2026-12-24 00:02:25.038 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c5c00 - [pageProxyID=93, webPageID=160, frameID=294, resourceID=421, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:02:38.834 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Connection 185: received failure notification
+2026-12-24 00:02:38.834 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Connection 185: failed to connect 12:8, reason -1
+2026-12-24 00:02:38.834 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Connection 185: encountered error(12:8)
+2026-12-24 00:02:38.841 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Task <FA3B66A8-C68D-4C49-AB4D-944EB0010E45>.<680> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:02:38.842 E  com.apple.WebKit.Networking[3795:10203] (CFNetwork) Task <FA3B66A8-C68D-4C49-AB4D-944EB0010E45>.<680> finished with error [-1003] <private>
+2026-12-24 00:02:38.842 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c6e00 - [pageProxyID=93, webPageID=164, frameID=284, resourceID=368, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:02:40.247 E  com.apple.WebKit.WebContent[22994:10678] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:02:52.083 E  com.apple.WebKit.WebContent[23912:10f2e] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:02:53.403 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 189: received failure notification
+2026-12-24 00:02:53.404 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 189: failed to connect 12:8, reason -1
+2026-12-24 00:02:53.404 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Connection 189: encountered error(12:8)
+2026-12-24 00:02:53.404 E  com.apple.WebKit.Networking[3795:eb59] (CFNetwork) Task <95C1C58D-459E-4478-8298-1E9FF5BD0FAB>.<692> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:02:53.405 E  com.apple.WebKit.Networking[3795:ebc0] (CFNetwork) Task <95C1C58D-459E-4478-8298-1E9FF5BD0FAB>.<692> finished with error [-1003] <private>
+2026-12-24 00:02:53.405 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c6e00 - [pageProxyID=93, webPageID=168, frameID=316, resourceID=394, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:03:05.955 E  com.apple.WebKit.WebContent[24391:113e0] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:03:07.860 E  com.apple.WebKit.Networking[3795:10f27] (CFNetwork) Connection 194: received failure notification
+2026-12-24 00:03:07.860 E  com.apple.WebKit.Networking[3795:10f27] (CFNetwork) Connection 194: failed to connect 12:8, reason -1
+2026-12-24 00:03:07.860 E  com.apple.WebKit.Networking[3795:10f27] (CFNetwork) Connection 194: encountered error(12:8)
+2026-12-24 00:03:07.861 E  com.apple.WebKit.Networking[3795:10f27] (CFNetwork) Task <0E2ADD8A-AA45-4454-A609-80A8DA3A8FFA>.<705> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:03:07.861 E  com.apple.WebKit.Networking[3795:10f27] (CFNetwork) Task <0E2ADD8A-AA45-4454-A609-80A8DA3A8FFA>.<705> finished with error [-1003] <private>
+2026-12-24 00:03:07.862 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150100 - [pageProxyID=93, webPageID=172, frameID=327, resourceID=412, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:03:21.460 E  com.apple.WebKit.WebContent[25002:1195f] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:03:22.544 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:22.544 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:22.544 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:22.544 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:22.544 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:22.544 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:22.544 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:22.544 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:22.545 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:22.545 E  com.apple.WebKit.WebContent[25002:11b39] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.979 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.979 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.979 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.979 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.979 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.979 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.979 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.979 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.979 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:27.980 E  com.apple.WebKit.WebContent[25002:11c21] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:54.136 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150a00 - [pageProxyID=93, webPageID=176, frameID=3, resourceID=8016, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.528 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150100 - [pageProxyID=93, webPageID=176, frameID=4672, resourceID=8027, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.550 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126153700 - [pageProxyID=93, webPageID=176, frameID=5610, resourceID=8030, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.551 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126151300 - [pageProxyID=93, webPageID=176, frameID=5586, resourceID=8029, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.563 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126152e00 - [pageProxyID=93, webPageID=176, frameID=5634, resourceID=8031, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.575 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261bc100 - [pageProxyID=93, webPageID=176, frameID=5642, resourceID=8032, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.596 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261be500 - [pageProxyID=93, webPageID=176, frameID=5870, resourceID=8034, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.596 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261bdc00 - [pageProxyID=93, webPageID=176, frameID=5829, resourceID=8033, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.609 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261bee00 - [pageProxyID=93, webPageID=176, frameID=5910, resourceID=8035, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.627 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150100 - [pageProxyID=93, webPageID=176, frameID=5576, resourceID=8037, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.638 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c5c00 - [pageProxyID=93, webPageID=176, frameID=5618, resourceID=8038, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.639 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150a00 - [pageProxyID=93, webPageID=176, frameID=5626, resourceID=8039, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.671 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126151300 - [pageProxyID=93, webPageID=176, frameID=5666, resourceID=8040, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.671 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126152e00 - [pageProxyID=93, webPageID=176, frameID=5840, resourceID=8041, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.676 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126153700 - [pageProxyID=93, webPageID=176, frameID=5850, resourceID=8042, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.686 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261bc100 - [pageProxyID=93, webPageID=176, frameID=5890, resourceID=8043, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.690 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261bdc00 - [pageProxyID=93, webPageID=176, frameID=4425, resourceID=8044, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.704 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261bee00 - [pageProxyID=93, webPageID=176, frameID=5602, resourceID=8046, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.716 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261be500 - [pageProxyID=93, webPageID=176, frameID=5594, resourceID=8045, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.717 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261bf700 - [pageProxyID=93, webPageID=176, frameID=5650, resourceID=8047, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.735 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150a00 - [pageProxyID=93, webPageID=176, frameID=5860, resourceID=8049, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.735 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150100 - [pageProxyID=93, webPageID=176, frameID=5658, resourceID=8048, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.754 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1260c5c00 - [pageProxyID=93, webPageID=176, frameID=5880, resourceID=8050, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.764 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1262c9300 - [pageProxyID=93, webPageID=176, frameID=5900, resourceID=8051, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:54.784 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1262c9c00 - [pageProxyID=93, webPageID=176, frameID=3222, resourceID=8052, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:03:57.450 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:57.450 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:57.450 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:57.450 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:57.450 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:57.450 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:57.450 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:57.450 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:57.450 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:57.451 E  com.apple.WebKit.WebContent[25002:12393] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.187 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.187 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.187 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.188 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.188 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.188 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.188 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.188 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.188 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:58.188 E  com.apple.WebKit.WebContent[25002:12405] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.565 Df com.apple.WebKit.GPU[14670:1266c] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002afb3c0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010141af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100588350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010142955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010141edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010142109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b1b78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000100f53670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000100f54e<\M-b\M^@\M-&>
+2026-12-24 00:04:03.565 Df com.apple.WebKit.GPU[14670:119fd] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002af81b0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010141af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100588350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010142955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010141edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010142109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b1b78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000100f53670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000100f54e<\M-b\M^@\M-&>
+2026-12-24 00:04:03.565 Df com.apple.WebKit.GPU[14670:1266e] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002afb210'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010141af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100588350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010142955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010141edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010142109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b1b78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000100f53670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000100f54e<\M-b\M^@\M-&>
+2026-12-24 00:04:03.565 Df com.apple.WebKit.GPU[14670:1266b] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002af8ea0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010141af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100588350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010142955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010141edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010142109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b1b78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000100f53670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000100f54e<\M-b\M^@\M-&>
+2026-12-24 00:04:03.565 Df com.apple.WebKit.GPU[14670:11454] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002afaac0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010141af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100588350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010142955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010141edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010142109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b1b78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000100f53670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000100f54e<\M-b\M^@\M-&>
+2026-12-24 00:04:03.565 Df com.apple.WebKit.GPU[14670:1266d] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002afbb10'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010141af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100588350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010142955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010141edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010142109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b1b78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000100f53670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000100f54e<\M-b\M^@\M-&>
+2026-12-24 00:04:03.565 Df com.apple.WebKit.GPU[14670:1266a] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002af8c60'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010141af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100588350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010142955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010141edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010142109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b1b78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000100f53670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000100f54e<\M-b\M^@\M-&>
+2026-12-24 00:04:03.565 Df com.apple.WebKit.GPU[14670:12690] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002afb060'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010141af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100588350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010142955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010141edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010142109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b1b78e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000100f53670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000100f54e<\M-b\M^@\M-&>
+2026-12-24 00:04:04.990 E  com.apple.WebKit.GPU[26393:126af] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:04:05.758 Df com.apple.WebKit.GPU[26393:12733] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002fb3cc0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105456f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001045c4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010546555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010545adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010545d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011deef8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000104ffb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104ffce<\M-b\M^@\M-&>
+2026-12-24 00:04:05.758 Df com.apple.WebKit.GPU[26393:12716] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002fb3e70'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105456f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001045c4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010546555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010545adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010545d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011deef8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000104ffb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104ffce<\M-b\M^@\M-&>
+2026-12-24 00:04:05.758 Df com.apple.WebKit.GPU[26393:12731] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002fb3de0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105456f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001045c4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010546555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010545adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010545d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011deef8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000104ffb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104ffce<\M-b\M^@\M-&>
+2026-12-24 00:04:05.758 Df com.apple.WebKit.GPU[26393:12732] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002fb3f00'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105456f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001045c4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010546555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010545adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010545d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011deef8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000104ffb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104ffce<\M-b\M^@\M-&>
+2026-12-24 00:04:05.758 Df com.apple.WebKit.GPU[26393:12717] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002fbc120'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105456f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001045c4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010546555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010545adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010545d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011deef8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000104ffb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104ffce<\M-b\M^@\M-&>
+2026-12-24 00:04:05.759 Df com.apple.WebKit.GPU[26393:12730] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002fb3d50'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105456f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001045c4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010546555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010545adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010545d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011deef8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000104ffb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104ffce<\M-b\M^@\M-&>
+2026-12-24 00:04:05.759 Df com.apple.WebKit.GPU[26393:12734] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002fbc000'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105456f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001045c4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010546555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010545adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010545d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011deef8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000104ffb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104ffce<\M-b\M^@\M-&>
+2026-12-24 00:04:06.367 E  com.apple.WebKit.GPU[26432:1274a] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:04:07.017 E  com.apple.WebKit.WebContent[25002:1195f] [com.apple.imageio:com.apple.WebKit.WebContent] seek:413: *** IIOScanner::seek reached EOF
+2026-12-24 00:04:07.270 Df com.apple.WebKit.GPU[26432:1277b] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002174fc0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000101efaf00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100da0350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000101f0955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000101efedc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000101f0109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011d59f8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x00000001017a3670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x00000001017a4e<\M-b\M^@\M-&>
+2026-12-24 00:04:08.224 E  com.apple.WebKit.GPU[26447:1279e] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:04:08.586 E  com.apple.WebKit.WebContent[26439:12781] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:04:11.315 E  com.apple.WebKit.GPU[26447:1279e] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600001426ac0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:04:11.372 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:11.372 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:11.372 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:11.372 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:11.372 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:11.373 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:11.373 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:11.373 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:11.373 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:11.373 E  com.apple.WebKit.WebContent[26439:12869] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.320 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.321 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.321 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.321 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.322 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.322 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.322 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.323 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.323 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:12.323 E  com.apple.WebKit.WebContent[26439:128ea] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:24.031 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261bc100 - [pageProxyID=187, webPageID=188, frameID=1733, resourceID=2488, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:04:24.034 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x1261bdc00 - [pageProxyID=187, webPageID=188, frameID=1691, resourceID=2489, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:04:25.309 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:25.309 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:25.309 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:25.309 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:25.309 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:25.309 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:25.309 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:25.309 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:25.309 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:25.310 E  com.apple.WebKit.WebContent[26439:12e73] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:28.541 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.541 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.541 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.541 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.541 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.541 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.649 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.649 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.649 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.649 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.649 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.649 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.747 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.747 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.747 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.747 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.747 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.747 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.849 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.849 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.849 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.849 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.849 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.849 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.943 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.943 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.943 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.943 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.943 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:28.943 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.110 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.110 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.110 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.110 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.110 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.110 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.210 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.210 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.210 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.210 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.210 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:29.210 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:41.363 E  com.apple.WebKit.WebContent[26439:13305] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:42.307 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.307 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.307 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.307 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.307 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.307 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.439 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.439 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.439 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.439 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.439 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.439 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.574 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.574 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.574 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.574 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.574 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.574 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.671 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.671 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.671 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.671 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.671 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.671 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.788 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.788 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.788 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.788 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.788 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.788 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.899 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.899 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.899 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.899 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.899 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:42.899 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:43.039 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextScaleCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:43.039 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextTranslateCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:43.039 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextAddRect: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:43.039 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] clip: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:43.039 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextConcatCTM: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:04:43.039 E  com.apple.WebKit.GPU[26447:127b2] [com.apple.coregraphics:Unknown process name] CGContextDrawRadialGradient: invalid context 0x0. If you want to see the backtrace, please set CG_CONTEXT_SHOW_BACKTRACE environmental variable.
+2026-12-24 00:05:12.905 E  com.apple.WebKit.WebContent[28794:13dac] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:05:14.261 E  com.apple.WebKit.Networking[3795:13bff] (CFNetwork) Connection 447: received failure notification
+2026-12-24 00:05:14.262 E  com.apple.WebKit.Networking[3795:13bff] (CFNetwork) Connection 447: failed to connect 12:8, reason -1
+2026-12-24 00:05:14.262 E  com.apple.WebKit.Networking[3795:13bff] (CFNetwork) Connection 447: encountered error(12:8)
+2026-12-24 00:05:14.265 E  com.apple.WebKit.Networking[3795:13bff] (CFNetwork) Task <99CDF78E-0824-4F1A-8AA9-3F1A725F2BC9>.<2273> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:05:14.265 E  com.apple.WebKit.Networking[3795:13784] (CFNetwork) Task <99CDF78E-0824-4F1A-8AA9-3F1A725F2BC9>.<2273> finished with error [-1003] <private>
+2026-12-24 00:05:14.265 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126190100 - [pageProxyID=187, webPageID=271, frameID=547, resourceID=640, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:05:27.262 E  com.apple.WebKit.WebContent[29606:14529] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:05:29.133 E  com.apple.WebKit.Networking[3795:12c7f] (CFNetwork) Connection 451: received failure notification
+2026-12-24 00:05:29.134 E  com.apple.WebKit.Networking[3795:12c7f] (CFNetwork) Connection 451: failed to connect 12:8, reason -1
+2026-12-24 00:05:29.134 E  com.apple.WebKit.Networking[3795:12c7f] (CFNetwork) Connection 451: encountered error(12:8)
+2026-12-24 00:05:29.135 E  com.apple.WebKit.Networking[3795:12c7f] (CFNetwork) Task <8137DC5A-02E5-417D-894E-79A0D72672CC>.<2286> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:05:29.135 E  com.apple.WebKit.Networking[3795:13785] (CFNetwork) Task <8137DC5A-02E5-417D-894E-79A0D72672CC>.<2286> finished with error [-1003] <private>
+2026-12-24 00:05:29.135 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126150100 - [pageProxyID=187, webPageID=275, frameID=558, resourceID=691, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:05:42.796 E  com.apple.WebKit.Networking[3795:12c7f] (CFNetwork) Connection 455: received failure notification
+2026-12-24 00:05:42.796 E  com.apple.WebKit.Networking[3795:12c7f] (CFNetwork) Connection 455: failed to connect 12:8, reason -1
+2026-12-24 00:05:42.796 E  com.apple.WebKit.Networking[3795:12c7f] (CFNetwork) Connection 455: encountered error(12:8)
+2026-12-24 00:05:42.797 E  com.apple.WebKit.Networking[3795:12c7f] (CFNetwork) Task <DD9A31F2-BF79-411C-895E-5BD0249239D3>.<2296> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:05:42.798 E  com.apple.WebKit.Networking[3795:14b51] (CFNetwork) Task <DD9A31F2-BF79-411C-895E-5BD0249239D3>.<2296> finished with error [-1003] <private>
+2026-12-24 00:05:42.798 E  com.apple.WebKit.Networking[3795:3e5d] [com.apple.WebKit:Network] 0x126190100 - [pageProxyID=187, webPageID=279, frameID=537, resourceID=628, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:05:44.002 E  com.apple.WebKit.WebContent[30281:14b7e] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'

@@ -1,0 +1,957 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-23 23:55:08.741 E  com.apple.WebKit.Networking[3213:3753] [com.apple.WebKit:Network] 0x12b0ac0c0 - ResourceLoadStatisticsDatabaseStore::turnOnIncrementalAutoVacuum failed, error message: not an error
+2026-12-23 23:55:09.031 E  com.apple.WebKit.WebContent[3211:373e] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:55:13.672 E  com.apple.WebKit.GPU[3244:37a4] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:55:13.755 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b1bd300 - [pageProxyID=8, webPageID=9, frameID=3, resourceID=43, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-23 23:55:13.765 E  com.apple.WebKit.GPU[3244:399d] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-23 23:55:13.765 E  com.apple.WebKit.GPU[3244:399d] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-23 23:55:14.236 E  com.apple.WebKit.GPU[3244:399d] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-23 23:55:14.236 E  com.apple.WebKit.GPU[3244:399d] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-23 23:55:16.277 E  com.apple.WebKit.GPU[3244:37a4] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000026bc4a0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-23 23:55:44.664 E  com.apple.WebKit.WebContent[4184:4358] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:55:46.590 E  com.apple.WebKit.Networking[3213:43f5] (CFNetwork) Connection 11: received failure notification
+2026-12-23 23:55:46.590 E  com.apple.WebKit.Networking[3213:43f5] (CFNetwork) Connection 11: failed to connect 12:8, reason -1
+2026-12-23 23:55:46.590 E  com.apple.WebKit.Networking[3213:43f5] (CFNetwork) Connection 11: encountered error(12:8)
+2026-12-23 23:55:46.594 E  com.apple.WebKit.Networking[3213:43f5] (CFNetwork) Task <8B963690-63BC-47B6-8420-AF6B562449C2>.<36> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:55:46.594 E  com.apple.WebKit.Networking[3213:3a7f] (CFNetwork) Task <8B963690-63BC-47B6-8420-AF6B562449C2>.<36> finished with error [-1003] <private>
+2026-12-23 23:55:46.594 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b048100 - [pageProxyID=8, webPageID=18, frameID=78, resourceID=155, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:56:44.819 E  com.apple.WebKit.WebContent[4798:49e5] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:56:47.589 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:47.590 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:47.590 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:47.590 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:47.590 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:47.594 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:47.594 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:47.594 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:47.595 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:47.595 E  com.apple.WebKit.WebContent[4798:5b74] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:49.568 Df com.apple.WebKit.GPU[3244:448e] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000014b4ea0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000104286f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000103128350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010429555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010428adc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010428d09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011f31f8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000104efb670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104efce<\M-b\M^@\M-&>
+2026-12-23 23:56:49.737 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:49.745 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:49.745 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:49.746 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:49.746 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:49.747 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:49.747 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:49.748 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:49.748 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:49.748 F  com.apple.WebKit.WebContent[4798:49e5] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 33.
+2026-12-23 23:56:52.263 E  com.apple.WebKit.GPU[6414:5c44] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:56:52.693 E  com.apple.WebKit.GPU[6414:5c44] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600003ebb4a0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-23 23:56:53.477 Df com.apple.WebKit.GPU[6414:5cbe] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600000cb0630'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105a32f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000104ba0350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000105a4155c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000105a36dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000105a3909c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011e4cb8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x00000001055d7670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x00000001055d8e<\M-b\M^@\M-&>
+2026-12-23 23:56:54.598 E  com.apple.WebKit.GPU[6644:5e57] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:56:55.141 Df com.apple.WebKit.GPU[6644:5e70] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000010c8630'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000101852f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x00000001006f4350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010186155c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000101856dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010185909c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011c8eb8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x00000001024c7670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x00000001024c8e<\M-b\M^@\M-&>
+2026-12-23 23:56:56.428 E  com.apple.WebKit.GPU[6657:5e92] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:56:57.207 E  com.apple.WebKit.GPU[6657:5e92] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600002ef7a00> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-23 23:56:57.376 E  com.apple.WebKit.WebContent[6654:5e7d] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:56:58.732 E  com.apple.WebKit.WebContent[6654:5ec8] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.286 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.286 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.286 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.286 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.286 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.287 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.287 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.288 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.288 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:21.288 E  com.apple.WebKit.WebContent[6654:645f] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-23 23:57:29.463 E  com.apple.WebKit.WebContent[7546:6810] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:57:31.160 E  com.apple.WebKit.Networking[3213:3a7f] (CFNetwork) Connection 51: received failure notification
+2026-12-23 23:57:31.160 E  com.apple.WebKit.Networking[3213:3a7f] (CFNetwork) Connection 51: failed to connect 12:8, reason -1
+2026-12-23 23:57:31.161 E  com.apple.WebKit.Networking[3213:3a7f] (CFNetwork) Connection 51: encountered error(12:8)
+2026-12-23 23:57:31.183 E  com.apple.WebKit.Networking[3213:3a7f] (CFNetwork) Task <BE7240B0-80B1-424A-AA7E-0ACD182B5DF2>.<447> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:57:31.187 E  com.apple.WebKit.Networking[3213:5e51] (CFNetwork) Task <BE7240B0-80B1-424A-AA7E-0ACD182B5DF2>.<447> finished with error [-1003] <private>
+2026-12-23 23:57:31.187 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b1bdc00 - [pageProxyID=33, webPageID=57, frameID=92, resourceID=168, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:57:59.850 E  com.apple.WebKit.WebContent[8633:740f] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:58:02.972 E  com.apple.WebKit.Networking[3213:5ac4] (CFNetwork) Connection 55: received failure notification
+2026-12-23 23:58:02.972 E  com.apple.WebKit.Networking[3213:5ac4] (CFNetwork) Connection 55: failed to connect 12:8, reason -1
+2026-12-23 23:58:02.972 E  com.apple.WebKit.Networking[3213:5ac4] (CFNetwork) Connection 55: encountered error(12:8)
+2026-12-23 23:58:02.973 E  com.apple.WebKit.Networking[3213:5ac4] (CFNetwork) Task <EACCD03C-E5BB-4E30-9343-1018B8E08946>.<462> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:58:02.973 E  com.apple.WebKit.Networking[3213:5ac4] (CFNetwork) Task <EACCD03C-E5BB-4E30-9343-1018B8E08946>.<462> finished with error [-1003] <private>
+2026-12-23 23:58:02.973 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b048100 - [pageProxyID=33, webPageID=65, frameID=102, resourceID=236, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:58:16.191 E  com.apple.WebKit.WebContent[9075:78cb] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:58:18.297 E  com.apple.WebKit.Networking[3213:78c8] (CFNetwork) Connection 58: received failure notification
+2026-12-23 23:58:18.297 E  com.apple.WebKit.Networking[3213:78c8] (CFNetwork) Connection 58: failed to connect 12:8, reason -1
+2026-12-23 23:58:18.297 E  com.apple.WebKit.Networking[3213:78c8] (CFNetwork) Connection 58: encountered error(12:8)
+2026-12-23 23:58:18.298 E  com.apple.WebKit.Networking[3213:7428] (CFNetwork) Task <4522D998-80B6-4043-870E-E0AC68BD0575>.<474> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:58:18.298 E  com.apple.WebKit.Networking[3213:78c9] (CFNetwork) Task <4522D998-80B6-4043-870E-E0AC68BD0575>.<474> finished with error [-1003] <private>
+2026-12-23 23:58:18.298 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04a500 - [pageProxyID=33, webPageID=69, frameID=112, resourceID=190, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:58:31.041 E  com.apple.WebKit.WebContent[9507:7e05] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:58:33.373 E  com.apple.WebKit.Networking[3213:6f48] (CFNetwork) Connection 63: received failure notification
+2026-12-23 23:58:33.373 E  com.apple.WebKit.Networking[3213:6f48] (CFNetwork) Connection 63: failed to connect 12:8, reason -1
+2026-12-23 23:58:33.373 E  com.apple.WebKit.Networking[3213:6f48] (CFNetwork) Connection 63: encountered error(12:8)
+2026-12-23 23:58:33.380 E  com.apple.WebKit.Networking[3213:6f48] (CFNetwork) Task <A3A494EE-E37C-436E-B1FD-C775095F9873>.<488> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:58:33.384 E  com.apple.WebKit.Networking[3213:78c8] (CFNetwork) Task <A3A494EE-E37C-436E-B1FD-C775095F9873>.<488> finished with error [-1003] <private>
+2026-12-23 23:58:33.387 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b0f5c00 - [pageProxyID=33, webPageID=73, frameID=131, resourceID=231, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:58:50.022 E  com.apple.WebKit.WebContent[10195:852f] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:58:53.959 E  com.apple.WebKit.WebContent[10480:87fa] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:58:55.587 E  com.apple.WebKit.WebContent[10597:890b] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:58:56.851 E  com.apple.WebKit.WebContent[10320:8662] [com.apple.WebKit:ProcessSuspension] 0x1260500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=0, error=-1
+2026-12-23 23:58:57.223 E  com.apple.WebKit.Networking[3213:8607] (CFNetwork) Connection 75: received failure notification
+2026-12-23 23:58:57.223 E  com.apple.WebKit.Networking[3213:8607] (CFNetwork) Connection 75: failed to connect 12:8, reason -1
+2026-12-23 23:58:57.223 E  com.apple.WebKit.Networking[3213:8607] (CFNetwork) Connection 75: encountered error(12:8)
+2026-12-23 23:58:57.225 E  com.apple.WebKit.Networking[3213:8607] (CFNetwork) Task <C6090E7D-CA09-4887-8FBF-5873146C485F>.<563> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:58:57.226 E  com.apple.WebKit.Networking[3213:8670] (CFNetwork) Task <C6090E7D-CA09-4887-8FBF-5873146C485F>.<563> finished with error [-1003] <private>
+2026-12-23 23:58:57.227 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04a500 - [pageProxyID=33, webPageID=89, frameID=134, resourceID=212, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:59:10.429 E  com.apple.WebKit.WebContent[11159:8f16] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:12.129 E  com.apple.WebKit.Networking[3213:8660] (CFNetwork) Connection 79: received failure notification
+2026-12-23 23:59:12.129 E  com.apple.WebKit.Networking[3213:8660] (CFNetwork) Connection 79: failed to connect 12:8, reason -1
+2026-12-23 23:59:12.129 E  com.apple.WebKit.Networking[3213:8660] (CFNetwork) Connection 79: encountered error(12:8)
+2026-12-23 23:59:12.130 E  com.apple.WebKit.Networking[3213:8660] (CFNetwork) Task <CAEBC6E8-B5B1-4A20-BE34-CB524FCA41DF>.<575> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:59:12.130 E  com.apple.WebKit.Networking[3213:8660] (CFNetwork) Task <CAEBC6E8-B5B1-4A20-BE34-CB524FCA41DF>.<575> finished with error [-1003] <private>
+2026-12-23 23:59:12.130 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04a500 - [pageProxyID=33, webPageID=93, frameID=145, resourceID=228, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:59:24.657 E  com.apple.WebKit.WebContent[11562:93a4] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:26.815 E  com.apple.WebKit.Networking[3213:8f0e] (CFNetwork) Connection 83: received failure notification
+2026-12-23 23:59:26.815 E  com.apple.WebKit.Networking[3213:8f0e] (CFNetwork) Connection 83: failed to connect 12:8, reason -1
+2026-12-23 23:59:26.815 E  com.apple.WebKit.Networking[3213:8f0e] (CFNetwork) Connection 83: encountered error(12:8)
+2026-12-23 23:59:26.820 E  com.apple.WebKit.Networking[3213:8f0e] (CFNetwork) Task <3B4FCF72-F503-489D-BB40-DFAE1F450838>.<587> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:59:26.821 E  com.apple.WebKit.Networking[3213:8670] (CFNetwork) Task <3B4FCF72-F503-489D-BB40-DFAE1F450838>.<587> finished with error [-1003] <private>
+2026-12-23 23:59:26.821 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04a500 - [pageProxyID=33, webPageID=97, frameID=147, resourceID=229, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:59:41.660 E  com.apple.WebKit.WebContent[11993:989d] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-23 23:59:45.155 E  com.apple.WebKit.Networking[3213:98e6] (CFNetwork) Connection 87: received failure notification
+2026-12-23 23:59:45.155 E  com.apple.WebKit.Networking[3213:98e6] (CFNetwork) Connection 87: failed to connect 12:8, reason -1
+2026-12-23 23:59:45.155 E  com.apple.WebKit.Networking[3213:98e6] (CFNetwork) Connection 87: encountered error(12:8)
+2026-12-23 23:59:45.168 E  com.apple.WebKit.Networking[3213:98e6] (CFNetwork) Task <3A0AE02A-D853-4C25-A630-0E0DB65287C7>.<598> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-23 23:59:45.169 E  com.apple.WebKit.Networking[3213:8f0e] (CFNetwork) Task <3A0AE02A-D853-4C25-A630-0E0DB65287C7>.<598> finished with error [-1003] <private>
+2026-12-23 23:59:45.169 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b048100 - [pageProxyID=33, webPageID=101, frameID=141, resourceID=230, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-23 23:59:58.824 E  com.apple.WebKit.WebContent[12497:9f34] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:00:01.610 E  com.apple.WebKit.Networking[3213:9fad] (CFNetwork) Connection 91: received failure notification
+2026-12-24 00:00:01.610 E  com.apple.WebKit.Networking[3213:9fad] (CFNetwork) Connection 91: failed to connect 12:8, reason -1
+2026-12-24 00:00:01.610 E  com.apple.WebKit.Networking[3213:9fad] (CFNetwork) Connection 91: encountered error(12:8)
+2026-12-24 00:00:01.616 E  com.apple.WebKit.Networking[3213:9fad] (CFNetwork) Task <43AA0909-5541-4C9A-934D-6B0C38F28928>.<609> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:00:01.617 E  com.apple.WebKit.Networking[3213:98e6] (CFNetwork) Task <43AA0909-5541-4C9A-934D-6B0C38F28928>.<609> finished with error [-1003] <private>
+2026-12-24 00:00:01.617 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04a500 - [pageProxyID=33, webPageID=105, frameID=161, resourceID=250, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:00:17.987 E  com.apple.WebKit.WebContent[13346:a888] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:00:24.411 E  com.apple.WebKit.Networking[3213:a8f1] (CFNetwork) Task <C0024CD7-D5A5-45E6-B3ED-4A1E81C5C290>.<760> HTTP load failed, 0/0 bytes (error code: -1005 [1:57])
+2026-12-24 00:00:24.451 Df com.apple.WebKit.GPU[6657:8f32] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600001ceae20'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000103fb2f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000103120350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000103fc155c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000103fb6dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000103fb909c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011dd4f8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000103b57670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000103b58e<\M-b\M^@\M-&>
+2026-12-24 00:00:24.571 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b2e5c00 - [pageProxyID=33, webPageID=109, frameID=3, resourceID=473, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:00:24.571 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b3c0a00 - [pageProxyID=33, webPageID=109, frameID=3, resourceID=505, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:00:24.572 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b2e6500 - [pageProxyID=33, webPageID=109, frameID=3, resourceID=497, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:00:24.572 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b29b700 - [pageProxyID=33, webPageID=109, frameID=3, resourceID=449, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:00:27.338 E  com.apple.WebKit.GPU[13755:acb6] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:00:27.938 E  com.apple.WebKit.GPU[13755:acb6] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000034b93a0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:00:28.517 Df com.apple.WebKit.GPU[13755:acd1] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000006b39f0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001017caf00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100938350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001017d955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001017cedc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001017d109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b5678e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000101303670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000101304e<\M-b\M^@\M-&>
+2026-12-24 00:00:31.009 E  com.apple.WebKit.GPU[13766:ad21] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:00:31.314 E  com.apple.WebKit.WebContent[13765:ad1c] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:00:33.844 E  com.apple.WebKit.Networking[3213:acff] (CFNetwork) Connection 118: received failure notification
+2026-12-24 00:00:33.844 E  com.apple.WebKit.Networking[3213:acff] (CFNetwork) Connection 118: failed to connect 12:8, reason -1
+2026-12-24 00:00:33.844 E  com.apple.WebKit.Networking[3213:acff] (CFNetwork) Connection 118: encountered error(12:8)
+2026-12-24 00:00:33.882 E  com.apple.WebKit.Networking[3213:acff] (CFNetwork) Task <9448DB82-AA1D-4A88-AF52-E9F67A9ABCC0>.<771> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:00:33.882 E  com.apple.WebKit.Networking[3213:ad02] (CFNetwork) Task <9448DB82-AA1D-4A88-AF52-E9F67A9ABCC0>.<771> finished with error [-1003] <private>
+2026-12-24 00:00:33.882 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04a500 - [pageProxyID=33, webPageID=115, frameID=191, resourceID=280, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:00:36.319 E  com.apple.WebKit.GPU[13766:ad21] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600003838ce0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:00:49.058 E  com.apple.WebKit.Networking[3213:acff] (CFNetwork) Connection 121: received failure notification
+2026-12-24 00:00:49.058 E  com.apple.WebKit.Networking[3213:acff] (CFNetwork) Connection 121: failed to connect 12:8, reason -1
+2026-12-24 00:00:49.058 E  com.apple.WebKit.Networking[3213:acff] (CFNetwork) Connection 121: encountered error(12:8)
+2026-12-24 00:00:49.059 E  com.apple.WebKit.Networking[3213:ad04] (CFNetwork) Task <FD0D6CE4-E1BA-448C-BFB3-563BD95400F5>.<782> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:00:49.063 E  com.apple.WebKit.Networking[3213:ad04] (CFNetwork) Task <FD0D6CE4-E1BA-448C-BFB3-563BD95400F5>.<782> finished with error [-1003] <private>
+2026-12-24 00:00:49.064 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b048100 - [pageProxyID=33, webPageID=121, frameID=195, resourceID=284, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:00:49.162 E  com.apple.WebKit.WebContent[14227:b22f] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:01:02.271 E  com.apple.WebKit.WebContent[14651:b6bf] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:01:03.825 E  com.apple.WebKit.Networking[3213:b6bc] (CFNetwork) Connection 125: received failure notification
+2026-12-24 00:01:03.825 E  com.apple.WebKit.Networking[3213:b6bc] (CFNetwork) Connection 125: failed to connect 12:8, reason -1
+2026-12-24 00:01:03.825 E  com.apple.WebKit.Networking[3213:b6bc] (CFNetwork) Connection 125: encountered error(12:8)
+2026-12-24 00:01:03.828 E  com.apple.WebKit.Networking[3213:ad04] (CFNetwork) Task <1FA639C7-2FAE-47FC-BEC9-2DB34CE10819>.<794> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:01:03.829 E  com.apple.WebKit.Networking[3213:ad04] (CFNetwork) Task <1FA639C7-2FAE-47FC-BEC9-2DB34CE10819>.<794> finished with error [-1003] <private>
+2026-12-24 00:01:03.829 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b048100 - [pageProxyID=33, webPageID=125, frameID=207, resourceID=289, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:01:19.629 E  com.apple.WebKit.Networking[3213:b6bc] (CFNetwork) Connection 128: received failure notification
+2026-12-24 00:01:19.629 E  com.apple.WebKit.Networking[3213:b6bc] (CFNetwork) Connection 128: failed to connect 12:8, reason -1
+2026-12-24 00:01:19.629 E  com.apple.WebKit.Networking[3213:b6bc] (CFNetwork) Connection 128: encountered error(12:8)
+2026-12-24 00:01:19.630 E  com.apple.WebKit.Networking[3213:b6bc] (CFNetwork) Task <9AC5DD54-6BB9-4D71-A658-89379447EB7D>.<806> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:01:19.630 E  com.apple.WebKit.Networking[3213:b6bc] (CFNetwork) Task <9AC5DD54-6BB9-4D71-A658-89379447EB7D>.<806> finished with error [-1003] <private>
+2026-12-24 00:01:19.630 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b048100 - [pageProxyID=33, webPageID=129, frameID=208, resourceID=289, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:01:20.969 E  com.apple.WebKit.WebContent[15126:bbad] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:01:34.606 E  com.apple.WebKit.WebContent[15950:c3b5] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:01:34.613 E  com.apple.WebKit.Networking[3213:bc36] (CFNetwork) Connection 131: received failure notification
+2026-12-24 00:01:34.613 E  com.apple.WebKit.Networking[3213:bc36] (CFNetwork) Connection 131: failed to connect 12:8, reason -1
+2026-12-24 00:01:34.613 E  com.apple.WebKit.Networking[3213:bc36] (CFNetwork) Connection 131: encountered error(12:8)
+2026-12-24 00:01:34.614 E  com.apple.WebKit.Networking[3213:bc36] (CFNetwork) Task <4AD2BDBA-D15B-4BE0-82D9-90F83B1654C0>.<819> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:01:34.614 E  com.apple.WebKit.Networking[3213:bc36] (CFNetwork) Task <4AD2BDBA-D15B-4BE0-82D9-90F83B1654C0>.<819> finished with error [-1003] <private>
+2026-12-24 00:01:34.615 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b049c00 - [pageProxyID=33, webPageID=133, frameID=213, resourceID=304, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:01:48.726 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:48.726 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:48.727 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:48.727 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:48.727 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:48.727 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:48.727 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:48.727 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:48.727 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:48.727 E  com.apple.WebKit.WebContent[16403:c959] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.629 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:SharedWorker] WebSharedWorkerServer::sharedWorkerTerminated: sharedWorkerIdentifier=1148
+2026-12-24 00:01:49.840 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:SharedWorker] WebSharedWorkerServer::sharedWorkerTerminated: sharedWorkerIdentifier=1152
+2026-12-24 00:01:49.856 E  com.apple.WebKit.WebContent[10320:8662] [com.apple.WebKit:ProcessSuspension] 0x1260500c0 - [sessionID=2] WebProcess::updateFreezerStatus: isFreezable=0, error=-1
+2026-12-24 00:01:49.896 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.897 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.897 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.897 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.897 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.897 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.897 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.897 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.897 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:49.897 E  com.apple.WebKit.WebContent[16403:c9fd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:01:51.436 E  com.apple.WebKit.WebContent[16403:c834] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:01:52.165 Df com.apple.WebKit.GPU[13766:c8c2] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600000a0ebe0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000101d6ef00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100edc350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000101d7d55c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000101d72dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000101d7509c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011a8078e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000101913670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000101914e<\M-b\M^@\M-&>
+2026-12-24 00:01:52.870 F  com.apple.WebKit.WebContent[16403:c834] [com.apple.WebKit:SharedDisplayLists] Exceeded timeout while waiting for flush in remote rendering backend: 195.
+2026-12-24 00:01:54.449 E  com.apple.WebKit.GPU[16688:cb17] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:01:55.059 E  com.apple.WebKit.GPU[16688:cb17] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600002567000> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:01:55.343 Df com.apple.WebKit.GPU[16688:cb63] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600001773570'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000105d3ef00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000104eac350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000105d4d55c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000105d42dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000105d4509c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011fadb8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x00000001058e3670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x00000001058e4e<\M-b\M^@\M-&>
+2026-12-24 00:01:59.083 E  com.apple.WebKit.GPU[16719:cbd0] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:02:00.095 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.095 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.095 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.095 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.095 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.095 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.096 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.096 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.096 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.096 E  com.apple.WebKit.WebContent[16403:cc22] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:00.108 Df com.apple.WebKit.GPU[16719:cc1b] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000018d0360'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000101982f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x000000010080c350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010199155c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000101986dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010198909c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011a1978e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000101403670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000101404e<\M-b\M^@\M-&>
+2026-12-24 00:02:00.108 Df com.apple.WebKit.GPU[16719:cc1d] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x6000018d0240'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000101982f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x000000010080c350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010199155c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000101986dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010198909c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011a1978e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000101403670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000101404e<\M-b\M^@\M-&>
+2026-12-24 00:02:01.463 E  com.apple.WebKit.WebContent[16733:cc27] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:02:03.898 E  com.apple.WebKit.GPU[16739:cc54] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:02:04.077 E  com.apple.WebKit.GPU[16739:cc54] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600003517660> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:02:09.352 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:09.353 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:09.520 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:09.523 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:09.523 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:09.524 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:09.524 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:09.524 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:09.524 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:09.546 E  com.apple.WebKit.WebContent[16733:cd8d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.082 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.082 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.082 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.082 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.082 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.082 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.082 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.083 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.083 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:17.083 E  com.apple.WebKit.WebContent[16733:ceaa] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.810 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.810 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.810 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.810 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.810 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.810 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.810 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.810 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.812 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:23.813 E  com.apple.WebKit.WebContent[16733:d10c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:24.683 E  com.apple.WebKit.WebContent[16733:d126] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.543 E  com.apple.WebKit.WebContent[16733:d340] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.702 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.702 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.702 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.703 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.703 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.703 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.703 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.703 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.703 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:32.703 E  com.apple.WebKit.WebContent[16733:d372] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.116 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.116 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.116 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.116 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.116 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.117 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.117 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.117 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.117 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:52.117 E  com.apple.WebKit.WebContent[16733:dafd] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.116 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.116 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.116 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.117 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.117 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.117 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.117 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.117 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.117 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:02:58.117 E  com.apple.WebKit.WebContent[16733:dd6a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:02.152 E  com.apple.WebKit.Networking[3213:d5a9] (CFNetwork) Task <BE0CF7B4-3F70-43DB-A771-FFC103B9B7A5>.<1422> HTTP load failed, 5499/0 bytes (error code: -1005 [1:57])
+2026-12-24 00:03:03.697 Df com.apple.WebKit.GPU[16739:cc5c] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600000731290'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000103ad6f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000102c44350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000103ae555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000103adadc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000103add09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011d8738e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x000000010367b670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x000000010367ce<\M-b\M^@\M-&>
+2026-12-24 00:03:07.951 E  com.apple.WebKit.GPU[18433:dde1] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:03:08.651 E  com.apple.WebKit.GPU[18433:dde1] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600003649200> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:03:09.275 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:09.276 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:09.276 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:09.276 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:09.276 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:09.276 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:09.276 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:09.276 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:09.276 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:09.276 E  com.apple.WebKit.WebContent[16733:e10d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.537 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.537 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.538 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.538 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.538 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.538 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.538 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.538 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.538 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:10.538 E  com.apple.WebKit.WebContent[16733:e133] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:14.627 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b291300 - [pageProxyID=148, webPageID=149, frameID=3, resourceID=6898, isMainResource=0, destination=6, isSynchronous=0] NetworkResourceLoader::continueWillSendRequest: Failing load because it redirected to a scheme that is not HTTP(S)
+2026-12-24 00:03:14.627 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b291300 - [pageProxyID=148, webPageID=149, frameID=3, resourceID=6898, isMainResource=0, destination=6, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=1, errorCode=0)
+2026-12-24 00:03:15.633 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:15.633 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:15.633 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:15.633 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:15.633 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:15.633 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:15.633 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:15.633 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:15.634 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:15.634 E  com.apple.WebKit.WebContent[16733:e1ab] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.279 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.284 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.284 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.284 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.284 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.284 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.284 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.284 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.285 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.285 E  com.apple.WebKit.WebContent[16733:e259] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:19.334 E  com.apple.WebKit.WebContent[16733:e25d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.623 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.623 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.623 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.623 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.624 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.624 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.624 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.624 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.624 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:20.624 E  com.apple.WebKit.WebContent[16733:e2dc] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:40.863 Df com.apple.WebKit.GPU[18433:ddfe] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600000454750'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001035cef00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000102484350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001035dd55c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001035d2dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001035d509c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011cf578e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000104243670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000104244e<\M-b\M^@\M-&>
+2026-12-24 00:03:42.452 E  com.apple.WebKit.GPU[19418:e7a1] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:03:42.533 E  com.apple.WebKit.GPU[19418:e7a1] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000028ecfe0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:03:45.565 F  com.apple.WebKit.WebContent[16733:cc27] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 300.
+2026-12-24 00:03:47.014 Df com.apple.WebKit.GPU[19418:e7cf] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600001ae1830'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010380af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000102978350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010381955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010380edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010381109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011c41b8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x00000001033af670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x00000001033b0e<\M-b\M^@\M-&>
+2026-12-24 00:03:47.014 Df com.apple.WebKit.GPU[19418:e7d2] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600001ae0120'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010380af00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000102978350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010381955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x000000010380edc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010381109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011c41b8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x00000001033af670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x00000001033b0e<\M-b\M^@\M-&>
+2026-12-24 00:03:47.450 E  com.apple.WebKit.GPU[19763:ead5] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:03:47.733 E  com.apple.WebKit.GPU[19763:ead5] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600000431000> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:03:47.878 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:47.878 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:47.878 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:47.878 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:47.878 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:47.878 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:47.878 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:47.878 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:47.879 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:47.879 E  com.apple.WebKit.WebContent[16733:eb07] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:03:49.784 E  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:03:50.108 Df com.apple.WebKit.GPU[19763:eae5] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600003628750'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000103ac6f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000102968350 objc_exception_throw + 56
+	2   CoreFoundation                      0x0000000103ad555c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000103acadc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x0000000103acd09c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011eb5f8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x000000010473b670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x000000010473ce<\M-b\M^@\M-&>
+2026-12-24 00:03:50.218 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.219 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.219 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.219 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.219 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.219 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.220 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.220 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.220 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.220 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.220 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.220 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.220 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.220 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.221 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.221 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.221 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:50.222 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:52.557 E  com.apple.WebKit.GPU[19835:ebc3] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:03:55.579 F  com.apple.WebKit.WebContent[19798:eb3f] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 315.
+2026-12-24 00:03:59.324 E  com.apple.WebKit.GPU[19835:ebc3] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600001058820> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:04:00.725 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:00.725 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:00.726 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:00.726 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:00.726 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:00.726 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:00.726 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:00.726 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:00.726 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:00.726 E  com.apple.WebKit.WebContent[19798:f161] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.790 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.790 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.790 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.790 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.790 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.790 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.790 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.790 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.790 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:03.791 E  com.apple.WebKit.WebContent[19798:f186] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.198 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.198 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.198 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.198 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.198 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.198 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.198 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.199 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.199 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:04.199 E  com.apple.WebKit.WebContent[19798:f18b] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:16.327 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b16e500 - [pageProxyID=213, webPageID=214, frameID=3, resourceID=1161, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:17.898 E  com.apple.WebKit.WebContent[19798:f591] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.222 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.222 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.222 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.222 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.222 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.222 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.222 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.222 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.222 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:18.223 E  com.apple.WebKit.WebContent[19798:f59c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.073 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.073 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.073 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.073 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.073 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.073 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.074 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.075 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.075 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:22.075 E  com.apple.WebKit.WebContent[19798:f8df] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:04:23.543 E  com.apple.WebKit.WebContent[21242:f8dd] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:04:25.034 E  com.apple.WebKit.Networking[3213:f588] (CFNetwork) Connection 251: received failure notification
+2026-12-24 00:04:25.035 E  com.apple.WebKit.Networking[3213:f588] (CFNetwork) Connection 251: failed to connect 12:8, reason -1
+2026-12-24 00:04:25.035 E  com.apple.WebKit.Networking[3213:f588] (CFNetwork) Connection 251: encountered error(12:8)
+2026-12-24 00:04:25.036 E  com.apple.WebKit.Networking[3213:f588] (CFNetwork) Task <0BE8BF48-F6EF-4AAE-88DA-40C901184DBB>.<1980> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:04:25.036 E  com.apple.WebKit.Networking[3213:e484] (CFNetwork) Task <0BE8BF48-F6EF-4AAE-88DA-40C901184DBB>.<1980> finished with error [-1003] <private>
+2026-12-24 00:04:25.036 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b049c00 - [pageProxyID=213, webPageID=273, frameID=268, resourceID=353, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:04:38.575 E  com.apple.WebKit.WebContent[21692:fe18] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:04:40.470 E  com.apple.WebKit.Networking[3213:f588] (CFNetwork) Connection 255: received failure notification
+2026-12-24 00:04:40.470 E  com.apple.WebKit.Networking[3213:f588] (CFNetwork) Connection 255: failed to connect 12:8, reason -1
+2026-12-24 00:04:40.470 E  com.apple.WebKit.Networking[3213:f588] (CFNetwork) Connection 255: encountered error(12:8)
+2026-12-24 00:04:40.478 E  com.apple.WebKit.Networking[3213:f588] (CFNetwork) Task <DC59BF11-132C-4000-B2DF-E7C447D2FC0A>.<1993> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:04:40.487 E  com.apple.WebKit.Networking[3213:eafb] (CFNetwork) Task <DC59BF11-132C-4000-B2DF-E7C447D2FC0A>.<1993> finished with error [-1003] <private>
+2026-12-24 00:04:40.489 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b0f5c00 - [pageProxyID=213, webPageID=277, frameID=277, resourceID=361, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:04:52.954 E  com.apple.WebKit.WebContent[22137:102a4] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:04:54.412 E  com.apple.WebKit.Networking[3213:eafb] (CFNetwork) Connection 259: received failure notification
+2026-12-24 00:04:54.412 E  com.apple.WebKit.Networking[3213:eafb] (CFNetwork) Connection 259: failed to connect 12:8, reason -1
+2026-12-24 00:04:54.412 E  com.apple.WebKit.Networking[3213:eafb] (CFNetwork) Connection 259: encountered error(12:8)
+2026-12-24 00:04:54.413 E  com.apple.WebKit.Networking[3213:eafb] (CFNetwork) Task <17640C99-EF15-4928-8271-2043F2888B28>.<2005> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:04:54.413 E  com.apple.WebKit.Networking[3213:eafb] (CFNetwork) Task <17640C99-EF15-4928-8271-2043F2888B28>.<2005> finished with error [-1003] <private>
+2026-12-24 00:04:54.413 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b049c00 - [pageProxyID=213, webPageID=281, frameID=288, resourceID=372, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:05:07.766 E  com.apple.WebKit.WebContent[23014:10b84] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:05:09.545 E  com.apple.WebKit.Networking[3213:102c9] (CFNetwork) Connection 262: received failure notification
+2026-12-24 00:05:09.545 E  com.apple.WebKit.Networking[3213:102c9] (CFNetwork) Connection 262: failed to connect 12:8, reason -1
+2026-12-24 00:05:09.545 E  com.apple.WebKit.Networking[3213:102c9] (CFNetwork) Connection 262: encountered error(12:8)
+2026-12-24 00:05:09.548 E  com.apple.WebKit.Networking[3213:102c9] (CFNetwork) Task <7A5B50C7-0DA3-4310-BF4E-9754DD3F33CD>.<2016> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:05:09.548 E  com.apple.WebKit.Networking[3213:eafb] (CFNetwork) Task <7A5B50C7-0DA3-4310-BF4E-9754DD3F33CD>.<2016> finished with error [-1003] <private>
+2026-12-24 00:05:09.548 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b0f4100 - [pageProxyID=213, webPageID=285, frameID=299, resourceID=384, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:05:22.423 E  com.apple.WebKit.WebContent[23458:1100a] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:05:24.094 E  com.apple.WebKit.Networking[3213:10ba7] (CFNetwork) Connection 267: received failure notification
+2026-12-24 00:05:24.094 E  com.apple.WebKit.Networking[3213:10ba7] (CFNetwork) Connection 267: failed to connect 12:8, reason -1
+2026-12-24 00:05:24.094 E  com.apple.WebKit.Networking[3213:10ba7] (CFNetwork) Connection 267: encountered error(12:8)
+2026-12-24 00:05:24.095 E  com.apple.WebKit.Networking[3213:10ba7] (CFNetwork) Task <473C5719-92E4-4B79-BC60-E03FD4CED945>.<2029> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:05:24.095 E  com.apple.WebKit.Networking[3213:10ba7] (CFNetwork) Task <473C5719-92E4-4B79-BC60-E03FD4CED945>.<2029> finished with error [-1003] <private>
+2026-12-24 00:05:24.095 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04b700 - [pageProxyID=213, webPageID=289, frameID=310, resourceID=394, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:05:39.671 E  com.apple.WebKit.Networking[3213:11054] (CFNetwork) Connection 272: received failure notification
+2026-12-24 00:05:39.671 E  com.apple.WebKit.Networking[3213:11054] (CFNetwork) Connection 272: failed to connect 12:8, reason -1
+2026-12-24 00:05:39.671 E  com.apple.WebKit.Networking[3213:11054] (CFNetwork) Connection 272: encountered error(12:8)
+2026-12-24 00:05:39.674 E  com.apple.WebKit.Networking[3213:11054] (CFNetwork) Task <8A3765BB-00A1-4EFC-AE89-F3BFD6E71CA7>.<2039> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:05:39.674 E  com.apple.WebKit.Networking[3213:11055] (CFNetwork) Task <8A3765BB-00A1-4EFC-AE89-F3BFD6E71CA7>.<2039> finished with error [-1003] <private>
+2026-12-24 00:05:39.675 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b049c00 - [pageProxyID=213, webPageID=293, frameID=300, resourceID=378, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:05:39.839 E  com.apple.WebKit.WebContent[23899:11467] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:05:52.432 E  com.apple.WebKit.WebContent[24458:119ad] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:05:53.879 E  com.apple.WebKit.Networking[3213:1196b] (CFNetwork) Connection 276: received failure notification
+2026-12-24 00:05:53.879 E  com.apple.WebKit.Networking[3213:1196b] (CFNetwork) Connection 276: failed to connect 12:8, reason -1
+2026-12-24 00:05:53.879 E  com.apple.WebKit.Networking[3213:1196b] (CFNetwork) Connection 276: encountered error(12:8)
+2026-12-24 00:05:53.881 E  com.apple.WebKit.Networking[3213:1196b] (CFNetwork) Task <B7AE9B09-B28E-4673-BECD-21A8ADE61CC6>.<2051> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:05:53.882 E  com.apple.WebKit.Networking[3213:1196a] (CFNetwork) Task <B7AE9B09-B28E-4673-BECD-21A8ADE61CC6>.<2051> finished with error [-1003] <private>
+2026-12-24 00:05:53.882 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b049c00 - [pageProxyID=213, webPageID=297, frameID=332, resourceID=417, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:06:07.503 E  com.apple.WebKit.WebContent[25015:11f50] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:06:09.728 E  com.apple.WebKit.Networking[3213:11054] (CFNetwork) Connection 280: received failure notification
+2026-12-24 00:06:09.729 E  com.apple.WebKit.Networking[3213:11054] (CFNetwork) Connection 280: failed to connect 12:8, reason -1
+2026-12-24 00:06:09.729 E  com.apple.WebKit.Networking[3213:11054] (CFNetwork) Connection 280: encountered error(12:8)
+2026-12-24 00:06:09.733 E  com.apple.WebKit.Networking[3213:12086] (CFNetwork) Task <2068483B-0D55-4B35-8DD2-CCD89242CE42>.<2064> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:06:09.733 E  com.apple.WebKit.Networking[3213:11002] (CFNetwork) Task <2068483B-0D55-4B35-8DD2-CCD89242CE42>.<2064> finished with error [-1003] <private>
+2026-12-24 00:06:09.734 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04b700 - [pageProxyID=213, webPageID=301, frameID=343, resourceID=432, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:06:25.527 E  com.apple.WebKit.WebContent[26059:128ff] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:26.871 E  com.apple.WebKit.WebContent[26059:1294c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.913 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.914 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.914 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.914 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.914 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.914 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.914 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.915 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.915 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:31.915 E  com.apple.WebKit.WebContent[26059:12b9e] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:46.035 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b0f4100 - [pageProxyID=213, webPageID=305, frameID=3, resourceID=5273, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:06:47.840 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:47.844 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:47.844 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:47.844 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:47.844 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:47.844 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:47.844 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:47.844 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:47.844 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:47.844 E  com.apple.WebKit.WebContent[26059:13075] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.117 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.117 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.118 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.118 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.118 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.118 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.118 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.118 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.118 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:48.118 E  com.apple.WebKit.WebContent[26059:13099] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:06:51.216 Df com.apple.WebKit.GPU[19835:12081] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600002279b00'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x0000000104202f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000103370350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010421155c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000104206dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010420909c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011df8b8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000103867670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000103868e<\M-b\M^@\M-&>
+2026-12-24 00:07:13.036 E  com.apple.WebKit.GPU[27591:137bd] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:07:15.087 E  com.apple.WebKit.WebContent[27524:1371b] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:07:15.744 E  com.apple.WebKit.GPU[27591:137bd] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000008f03c0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:07:15.799 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:15.800 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:15.800 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:15.800 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:15.800 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:15.800 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:15.800 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:15.800 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:15.800 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:15.800 E  com.apple.WebKit.WebContent[27524:139d1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.669 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.669 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.669 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.669 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.670 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.670 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.670 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.670 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.670 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:29.670 E  com.apple.WebKit.WebContent[27524:14061] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:35.421 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b1bee00 - [pageProxyID=312, webPageID=313, frameID=3, resourceID=2951, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:07:35.612 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b31e500 - [pageProxyID=312, webPageID=313, frameID=2816, resourceID=2969, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didReceiveResponse: NetworkLoadChecker::validateResponse returned an error (error.domain=WebKitInternal, error.code=0)
+2026-12-24 00:07:35.613 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b31e500 - [pageProxyID=312, webPageID=313, frameID=2816, resourceID=2969, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=1, errorCode=0)
+2026-12-24 00:07:37.141 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:37.142 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:37.142 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:37.142 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:37.143 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:37.143 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:37.143 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:37.143 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:37.143 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:37.144 E  com.apple.WebKit.WebContent[27524:1420d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.634 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.635 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.635 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.635 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.635 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.635 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.636 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.636 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.636 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:40.636 E  com.apple.WebKit.WebContent[27524:142f1] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.352 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.352 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.352 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.352 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.352 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.353 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.353 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.353 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.353 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:43.353 E  com.apple.WebKit.WebContent[27524:1449d] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:52.707 Df com.apple.WebKit.GPU[27591:13817] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600003adb9f0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001013b2f00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000100520350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001013c155c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001013b6dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001013b909c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011b14f8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000100f57670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000100f58e<\M-b\M^@\M-&>
+2026-12-24 00:07:54.059 E  com.apple.WebKit.GPU[29180:146e2] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:07:54.200 E  com.apple.WebKit.GPU[29180:146e2] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600003a10a00> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:07:54.762 Df com.apple.WebKit.GPU[29180:146fd] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600000810cf0'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000010236ef00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000101420350 objc_exception_throw + 56
+	2   CoreFoundation                      0x000000010237d55c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x0000000102372dc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x000000010237509c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011ac178e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000101e2b670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000101e2ce<\M-b\M^@\M-&>
+2026-12-24 00:07:54.785 F  com.apple.WebKit.WebContent[27524:1371b] [com.apple.WebKit:SharedDisplayLists] Exceeded max number of timeouts waiting for image buffer backend creation in remote rendering backend 299.
+2026-12-24 00:07:55.161 E  com.apple.WebKit.GPU[29191:1471d] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:07:55.611 Df com.apple.WebKit.GPU[29191:14734] (CoreFoundation) *** Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[WebCoreNSURLSessionTaskTransactionMetrics _privacyStance]: unrecognized selector sent to instance 0x600001998120'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001040aaf00 __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000102f74350 objc_exception_throw + 56
+	2   CoreFoundation                      0x00000001040b955c +[NSObject(NSObject) instanceMethodSignatureForSelector:] + 0
+	3   CoreFoundation                      0x00000001040aedc0 ___forwarding___ + 1276
+	4   CoreFoundation                      0x00000001040b109c _CF_forwarding_prep_0 + 92
+	5   AVFCore                             0x000000011f3ff8e0 __78-[AVAssetCustomURLBridgeForNSURLSession URLSession:task:didCompleteWithError:]_block_invoke + 124
+	6   libdispatch.dylib                   0x0000000103967670 _dispatch_call_block_and_release + 24
+	7   libdispatch.dylib                   0x0000000103968e<\M-b\M^@\M-&>
+2026-12-24 00:07:56.266 E  com.apple.WebKit.GPU[29198:1474c] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:07:56.835 E  com.apple.WebKit.WebContent[29199:14752] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:07:58.393 E  com.apple.WebKit.GPU[29198:1474c] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600003aca3c0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:07:58.447 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:58.449 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:58.449 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:58.449 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:58.449 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:58.449 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:58.449 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:58.449 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:58.450 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:07:58.450 E  com.apple.WebKit.WebContent[29199:14866] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.016 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.019 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.041 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.041 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.041 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.041 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.048 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.049 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.050 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:00.050 E  com.apple.WebKit.WebContent[29199:148e5] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.850 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.850 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.851 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.851 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.851 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.851 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.852 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.852 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.852 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:09.852 E  com.apple.WebKit.WebContent[29199:14b3c] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.022 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.023 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.023 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.023 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.023 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.023 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.023 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.023 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.023 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:11.023 E  com.apple.WebKit.WebContent[29199:14b5a] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:13.834 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b1bd300 - [pageProxyID=364, webPageID=365, frameID=3, resourceID=2222, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:08:14.026 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b292500 - [pageProxyID=364, webPageID=365, frameID=3, resourceID=2238, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:08:14.102 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b290100 - [pageProxyID=364, webPageID=365, frameID=3, resourceID=2231, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:08:14.102 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b292e00 - [pageProxyID=364, webPageID=365, frameID=3, resourceID=2239, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:08:14.313 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04b700 - [pageProxyID=364, webPageID=365, frameID=3, resourceID=2230, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=1, isAccessControl=0, errorCode=-999)
+2026-12-24 00:08:16.586 E  com.apple.WebKit.GPU[29639:14be1] [com.apple.imageio:com.apple.WebKit.GPU] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:08:17.307 E  com.apple.WebKit.WebContent[29636:14bad] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:08:18.464 E  com.apple.WebKit.GPU[29639:14be1] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600003ed0e20> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:18.503 E  com.apple.WebKit.WebContent[29636:14cdf] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.724 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.724 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.725 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.725 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.725 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.725 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.725 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.725 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.725 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.725 E  com.apple.WebKit.WebContent[29636:14fb9] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:29.882 E  com.apple.WebKit.WebContent[29636:14fc0] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.095 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.095 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.095 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.095 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.095 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.095 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.095 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.095 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.095 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.096 E  com.apple.WebKit.WebContent[29636:154cb] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.127 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.127 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.127 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.127 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.127 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.127 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.127 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.128 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.128 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:44.128 E  com.apple.WebKit.WebContent[29636:154ce] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.547 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.547 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.547 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.547 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.547 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.547 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.547 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.547 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.547 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.548 E  com.apple.WebKit.WebContent[29636:158f4] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.756 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.760 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.762 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.762 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.762 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.762 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.762 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.762 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.762 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:49.762 E  com.apple.WebKit.WebContent[29636:15908] (AudioToolboxCore)  DataSource read insufficient amount
+2026-12-24 00:08:50.606 E  com.apple.WebKit.WebContent[31010:158fc] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:08:52.463 E  com.apple.WebKit.Networking[3213:14307] (CFNetwork) Connection 396: received failure notification
+2026-12-24 00:08:52.463 E  com.apple.WebKit.Networking[3213:14307] (CFNetwork) Connection 396: failed to connect 12:8, reason -1
+2026-12-24 00:08:52.463 E  com.apple.WebKit.Networking[3213:14307] (CFNetwork) Connection 396: encountered error(12:8)
+2026-12-24 00:08:52.464 E  com.apple.WebKit.Networking[3213:14307] (CFNetwork) Task <A880ABF3-918D-4E02-923C-CB3E5A1D417A>.<3651> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:08:52.465 E  com.apple.WebKit.Networking[3213:14e81] (CFNetwork) Task <A880ABF3-918D-4E02-923C-CB3E5A1D417A>.<3651> finished with error [-1003] <private>
+2026-12-24 00:08:52.465 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b0f5c00 - [pageProxyID=364, webPageID=452, frameID=373, resourceID=457, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:09:05.287 E  com.apple.WebKit.WebContent[31766:16008] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'
+2026-12-24 00:09:06.598 E  com.apple.WebKit.Networking[3213:14e81] (CFNetwork) Connection 400: received failure notification
+2026-12-24 00:09:06.598 E  com.apple.WebKit.Networking[3213:14e81] (CFNetwork) Connection 400: failed to connect 12:8, reason -1
+2026-12-24 00:09:06.598 E  com.apple.WebKit.Networking[3213:14e81] (CFNetwork) Connection 400: encountered error(12:8)
+2026-12-24 00:09:06.604 E  com.apple.WebKit.Networking[3213:14e81] (CFNetwork) Task <E36A6C63-CF97-4036-B349-86758AC3BD34>.<3663> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:09:06.604 E  com.apple.WebKit.Networking[3213:15442] (CFNetwork) Task <E36A6C63-CF97-4036-B349-86758AC3BD34>.<3663> finished with error [-1003] <private>
+2026-12-24 00:09:06.604 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b04b700 - [pageProxyID=364, webPageID=456, frameID=382, resourceID=465, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:09:20.924 E  com.apple.WebKit.Networking[3213:15498] (CFNetwork) Connection 404: received failure notification
+2026-12-24 00:09:20.924 E  com.apple.WebKit.Networking[3213:15498] (CFNetwork) Connection 404: failed to connect 12:8, reason -1
+2026-12-24 00:09:20.924 E  com.apple.WebKit.Networking[3213:15498] (CFNetwork) Connection 404: encountered error(12:8)
+2026-12-24 00:09:20.925 E  com.apple.WebKit.Networking[3213:15498] (CFNetwork) Task <1BED6EC5-58EF-4C0C-AE8E-2C555CB0B8E1>.<3673> HTTP load failed, 0/0 bytes (error code: -1003 [12:8])
+2026-12-24 00:09:20.925 E  com.apple.WebKit.Networking[3213:15442] (CFNetwork) Task <1BED6EC5-58EF-4C0C-AE8E-2C555CB0B8E1>.<3673> finished with error [-1003] <private>
+2026-12-24 00:09:20.925 E  com.apple.WebKit.Networking[3213:3742] [com.apple.WebKit:Network] 0x12b049c00 - [pageProxyID=364, webPageID=460, frameID=361, resourceID=435, isMainResource=0, destination=0, isSynchronous=0] NetworkResourceLoader::didFailLoading: (wasServiceWorkerLoad=0, isTimeout=0, isCancellation=0, isAccessControl=0, errorCode=-1003)
+2026-12-24 00:09:22.240 E  com.apple.WebKit.WebContent[32252:16487] [com.apple.imageio:com.apple.WebKit.WebContent] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, no dyld cache)'

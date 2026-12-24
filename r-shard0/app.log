@@ -1,0 +1,391 @@
+12-24 00:12:17  session  --- launch v1.4.6 (26) tvOS 16.4  mem 53MB used, 0MB left  disk 93038MB free ---
+12-24 00:12:17  INFO Media  [-] media-safety | privacyStance=stubbed avfSwitch=yes media=on adblock=on
+12-24 00:12:17  INFO Storage  [-] storage | siteData=own(9)
+12-24 00:12:17  INFO Media  [-] settings | fullscreenVideo=on fitPageWidth=on pageZoom=150% thickerText=on
+12-24 00:12:17  INFO Storage  [-] adblock | store in Caches/BrowserContentRules
+12-24 00:12:17  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-24 00:12:17  INFO Media  [-] capture handler | protocol=MISSING conforms=no receives=yes
+12-24 00:12:18  INFO Input  [-] x1 off | BrowserX1MouseEnabled = NO; Bluetooth not used
+12-24 00:12:18  INFO Input  [-] keyboard | connected
+12-24 00:12:19  load  mem 77MB used, 0MB left  https://www.google.com/
+12-24 00:12:21  INFO Storage  [-] adblock | compiled; added to open pages, active from their next load
+12-24 00:12:21  INFO Storage  [-] adblock | rule list added to an open page
+12-24 00:12:22  SITE  89 yozm.wishket.com
+12-24 00:12:22  done  mem 64MB used, 0MB left  https://www.google.com/
+12-24 00:12:22  load  mem 64MB used, 0MB left  https://yozm.wishket.com/
+12-24 00:12:22  INFO Media  [-] page | top EVENT error #-1
+12-24 00:12:25  done  mem 64MB used, 0MB left  https://yozm.wishket.com/
+12-24 00:12:26  INFO UI  [-] fit page width | yozm.wishket.com too few blocks (n=2); measuring again in 1.5 s
+12-24 00:12:27  INFO UI  [-] fit page width | yozm.wishket.com too few blocks (n=2); measuring again in 1.5 s
+12-24 00:12:30  INFO UI  [-] fit page width | yozm.wishket.com too few blocks (n=2); zoom stays 150%
+12-24 00:12:40  SITE  107 ppomppu.co.kr
+12-24 00:12:40  load  mem 64MB used, 0MB left  https://ppomppu.co.kr/
+12-24 00:12:42  done  mem 64MB used, 0MB left  https://www.ppomppu.co.kr/
+12-24 00:12:43  INFO UI  [-] fit page width | www.ppomppu.co.kr too few blocks (n=0); measuring again in 1.5 s
+12-24 00:12:45  INFO UI  [-] fit page width | www.ppomppu.co.kr too few blocks (n=0); measuring again in 1.5 s
+12-24 00:12:46  INFO UI  [-] fit page width | www.ppomppu.co.kr too few blocks (n=0); zoom stays 150%
+12-24 00:12:56  SITE  120 arca.live
+12-24 00:12:56  load  mem 64MB used, 0MB left  https://arca.live/
+12-24 00:12:57  done  mem 66MB used, 0MB left  https://arca.live/
+12-24 00:12:58  INFO UI  [-] image-fallback | repaired=0 refused=1 host=arca.live
+12-24 00:12:58  INFO UI  [-] fit page width | arca.live too few blocks (n=3); measuring again in 1.5 s
+12-24 00:13:01  INFO UI  [-] fit page width | arca.live too few blocks (n=3); measuring again in 1.5 s
+12-24 00:13:02  INFO UI  [-] fit page width | arca.live too few blocks (n=3); zoom stays 150%
+12-24 00:13:12  SITE  142 oliveyoung.co.kr
+12-24 00:13:12  load  mem 65MB used, 0MB left  https://oliveyoung.co.kr/
+12-24 00:13:14  done  mem 65MB used, 0MB left  https://oliveyoung.co.kr/
+12-24 00:13:15  INFO UI  [-] fit page width | oliveyoung.co.kr too few blocks (n=0); measuring again in 1.5 s
+12-24 00:13:16  INFO UI  [-] fit page width | oliveyoung.co.kr too few blocks (n=0); measuring again in 1.5 s
+12-24 00:13:18  INFO UI  [-] fit page width | oliveyoung.co.kr too few blocks (n=0); zoom stays 150%
+12-24 00:13:33  SITE  143 danawa.com
+12-24 00:13:33  load  mem 65MB used, 0MB left  https://danawa.com/
+12-24 00:13:34  done  mem 65MB used, 0MB left  https://www.danawa.com/
+12-24 00:13:35  INFO UI  [-] fit page width | www.danawa.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:13:36  INFO UI  [-] fit page width | www.danawa.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:13:38  INFO UI  [-] fit page width | www.danawa.com too few blocks (n=0); zoom stays 150%
+12-24 00:13:49  SITE  149 bunjang.co.kr
+12-24 00:13:49  load  mem 65MB used, 0MB left  https://bunjang.co.kr/
+12-24 00:13:51  done  mem 65MB used, 0MB left  https://m.bunjang.co.kr/
+12-24 00:13:51  INFO UI  [-] fit page width | m.bunjang.co.kr too few blocks (n=0); measuring again in 1.5 s
+12-24 00:13:52  load  mem 65MB used, 0MB left  https://globalbunjang.com/
+12-24 00:13:52  done  mem 65MB used, 0MB left  https://globalbunjang.com/
+12-24 00:13:53  INFO UI  [-] fit page width | globalbunjang.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:13:54  INFO UI  [-] fit page width | globalbunjang.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:13:56  INFO UI  [-] fit page width | globalbunjang.com too few blocks (n=0); zoom stays 150%
+12-24 00:14:05  SITE  160 ebay.com
+12-24 00:14:05  load  mem 65MB used, 0MB left  https://ebay.com/
+12-24 00:14:07  done  mem 76MB used, 0MB left  https://www.ebay.com/
+12-24 00:14:08  INFO UI  [-] fit page width | www.ebay.com column=1240 of 1280 (97%, n=5) at 150% -> 150% (page fills the width: zoom kept)
+12-24 00:14:20  SITE  177 investing.com
+12-24 00:14:20  load  mem 71MB used, 0MB left  https://investing.com/
+12-24 00:14:21  done  mem 71MB used, 0MB left  https://investing.com/
+12-24 00:14:22  INFO UI  [-] fit page width | investing.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:14:24  INFO UI  [-] fit page width | investing.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:14:26  INFO UI  [-] fit page width | investing.com too few blocks (n=3); zoom stays 150%
+12-24 00:14:36  SITE  252 wanted.co.kr
+12-24 00:14:36  load  mem 71MB used, 0MB left  https://wanted.co.kr/
+12-24 00:14:38  done  mem 71MB used, 0MB left  https://wanted.co.kr/
+12-24 00:14:39  INFO UI  [-] fit page width | wanted.co.kr too few blocks (n=0); measuring again in 1.5 s
+12-24 00:14:40  INFO UI  [-] fit page width | wanted.co.kr too few blocks (n=0); measuring again in 1.5 s
+12-24 00:14:42  INFO UI  [-] fit page width | wanted.co.kr too few blocks (n=0); zoom stays 150%
+12-24 00:14:51  SITE  266 lguplus.com
+12-24 00:14:51  load  mem 71MB used, 0MB left  https://lguplus.com/
+12-24 00:14:52  done  mem 71MB used, 0MB left  https://lguplus.com/
+12-24 00:14:54  INFO UI  [-] fit page width | lguplus.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:14:55  INFO UI  [-] fit page width | lguplus.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:14:57  INFO UI  [-] fit page width | lguplus.com too few blocks (n=3); zoom stays 150%
+12-24 00:15:06  SITE  290 claude.ai
+12-24 00:15:06  load  mem 72MB used, 0MB left  https://claude.ai/
+12-24 00:15:07  done  mem 72MB used, 0MB left  https://claude.ai/
+12-24 00:15:08  INFO UI  [-] fit page width | claude.ai too few blocks (n=3); measuring again in 1.5 s
+12-24 00:15:10  INFO UI  [-] fit page width | claude.ai too few blocks (n=3); measuring again in 1.5 s
+12-24 00:15:11  INFO UI  [-] fit page width | claude.ai too few blocks (n=3); zoom stays 150%
+12-24 00:15:20  SITE  294 canva.com/ko_kr
+12-24 00:15:20  load  mem 72MB used, 0MB left  https://canva.com/ko_kr
+12-24 00:15:21  done  mem 72MB used, 0MB left  https://www.canva.com/ko_kr
+12-24 00:15:22  INFO UI  [-] fit page width | www.canva.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:15:24  INFO UI  [-] fit page width | www.canva.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:15:26  INFO UI  [-] fit page width | www.canva.com too few blocks (n=3); zoom stays 150%
+12-24 00:15:40  load  mem 72MB used, 0MB left  https://www.canva.com/en/help/troubleshoot-cloudflare-error/
+12-24 00:15:44  done  mem 72MB used, 0MB left  https://www.canva.com/help/troubleshoot-cloudflare-error/
+12-24 00:15:45  INFO UI  [-] fit page width | www.canva.com column=700 of 1280 (55%, n=39) at 150% -> 150% (keep)
+12-24 00:15:48  load  mem 72MB used, 0MB left  https://www.canva.com/ko_kr
+12-24 00:15:49  SITE  311 apnews.com
+12-24 00:15:49  done  mem 73MB used, 0MB left  https://apnews.com/
+12-24 00:15:49  INFO Media  [-] page | top VIDEOS #0  d=- t=0 P w=922 m rs=0
+12-24 00:15:49  load  mem 73MB used, 0MB left  https://apnews.com/
+12-24 00:15:49  INFO Media  [-] page | top EVENT error #-1
+12-24 00:15:50  done  mem 73MB used, 0MB left  https://apnews.com/
+12-24 00:15:51  INFO UI  [-] fit page width | apnews.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:15:52  INFO UI  [-] fit page width | apnews.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:15:54  INFO UI  [-] fit page width | apnews.com too few blocks (n=3); zoom stays 150%
+12-24 00:16:04  SITE  312 politico.com
+12-24 00:16:04  load  mem 73MB used, 0MB left  https://politico.com/
+12-24 00:16:05  done  mem 73MB used, 0MB left  https://www.politico.com/
+12-24 00:16:05  INFO UI  [-] fit page width | www.politico.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:16:07  INFO UI  [-] fit page width | www.politico.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:16:09  INFO UI  [-] fit page width | www.politico.com too few blocks (n=3); zoom stays 150%
+12-24 00:16:17  SITE  313 axios.com
+12-24 00:16:17  load  mem 73MB used, 0MB left  https://axios.com/
+12-24 00:16:18  done  mem 73MB used, 0MB left  https://www.axios.com/
+12-24 00:16:19  INFO UI  [-] fit page width | www.axios.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:16:21  INFO UI  [-] fit page width | www.axios.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:16:23  INFO UI  [-] fit page width | www.axios.com too few blocks (n=3); zoom stays 150%
+12-24 00:16:31  SITE  316 theatlantic.com
+12-24 00:16:31  load  mem 73MB used, 0MB left  https://theatlantic.com/
+12-24 00:16:32  done  mem 73MB used, 0MB left  https://www.theatlantic.com/
+12-24 00:16:33  INFO UI  [-] fit page width | www.theatlantic.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:16:35  INFO UI  [-] fit page width | www.theatlantic.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:16:36  INFO UI  [-] fit page width | www.theatlantic.com too few blocks (n=3); zoom stays 150%
+12-24 00:16:45  SITE  333 ft.com
+12-24 00:16:45  load  mem 73MB used, 0MB left  https://ft.com/
+12-24 00:16:47  done  mem 73MB used, 0MB left  https://www.ft.com/
+12-24 00:16:48  INFO UI  [-] fit page width | www.ft.com column=814 of 1280 (64%, n=10) at 150% -> 200% (fit)
+12-24 00:16:49  INFO UI  [-] page zoom | applied=200% via=viewScale layoutWidth=960 expected=960 screen=1920 ok
+12-24 00:16:58  load  mem 73MB used, 0MB left  https://help.ft.com/
+12-24 00:17:00  done  mem 73MB used, 0MB left  https://help.ft.com/
+12-24 00:17:01  INFO UI  [-] fit page width | help.ft.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:17:02  INFO UI  [-] fit page width | help.ft.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:17:03  load  mem 73MB used, 0MB left  https://www.ft.com/
+12-24 00:17:03  done  mem 73MB used, 0MB left  https://www.ft.com/
+12-24 00:17:04  SITE  409 npmjs.com
+12-24 00:17:04  load  mem 73MB used, 0MB left  https://npmjs.com/
+12-24 00:17:04  INFO UI  [-] fit page width | www.npmjs.com column=912 of 960 (95%, n=10) at 200% -> 150% (page fills the width: zoom kept)
+12-24 00:17:05  done  mem 73MB used, 0MB left  https://www.npmjs.com/
+12-24 00:17:06  INFO UI  [-] fit page width | www.npmjs.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:17:08  INFO UI  [-] fit page width | www.npmjs.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:17:09  INFO UI  [-] fit page width | www.npmjs.com too few blocks (n=3); zoom stays 150%
+12-24 00:17:18  SITE  428 codepen.io
+12-24 00:17:18  load  mem 73MB used, 0MB left  https://codepen.io/
+12-24 00:17:19  done  mem 73MB used, 0MB left  https://codepen.io/
+12-24 00:17:20  INFO UI  [-] fit page width | codepen.io too few blocks (n=3); measuring again in 1.5 s
+12-24 00:17:21  INFO UI  [-] fit page width | codepen.io too few blocks (n=3); measuring again in 1.5 s
+12-24 00:17:23  INFO UI  [-] fit page width | codepen.io too few blocks (n=3); zoom stays 150%
+12-24 00:17:31  SITE  448 perplexity.ai
+12-24 00:17:31  load  mem 73MB used, 0MB left  https://perplexity.ai/
+12-24 00:17:32  done  mem 73MB used, 0MB left  https://www.perplexity.ai/
+12-24 00:17:33  INFO UI  [-] fit page width | www.perplexity.ai too few blocks (n=3); measuring again in 1.5 s
+12-24 00:17:35  INFO UI  [-] fit page width | www.perplexity.ai too few blocks (n=3); measuring again in 1.5 s
+12-24 00:17:36  INFO UI  [-] fit page width | www.perplexity.ai too few blocks (n=3); zoom stays 150%
+12-24 00:17:45  SITE  449 openai.com
+12-24 00:17:45  load  mem 73MB used, 0MB left  https://openai.com/
+12-24 00:17:45  INFO Media  [-] page | frm: EVENT error #-1
+12-24 00:17:46  done  mem 73MB used, 0MB left  https://openai.com/
+12-24 00:17:46  INFO UI  [-] fit page width | openai.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:17:48  INFO UI  [-] fit page width | openai.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:17:50  INFO UI  [-] fit page width | openai.com too few blocks (n=0); zoom stays 150%
+12-24 00:17:58  SITE  472 artstation.com
+12-24 00:17:58  load  mem 74MB used, 0MB left  https://artstation.com/
+12-24 00:17:59  done  mem 74MB used, 0MB left  https://artstation.com/
+12-24 00:18:00  INFO UI  [-] fit page width | artstation.com too few blocks (n=4); measuring again in 1.5 s
+12-24 00:18:02  INFO UI  [-] fit page width | artstation.com too few blocks (n=4); measuring again in 1.5 s
+12-24 00:18:03  INFO UI  [-] fit page width | artstation.com too few blocks (n=4); zoom stays 150%
+12-24 00:18:13  SITE  486 macys.com
+12-24 00:18:13  load  mem 74MB used, 0MB left  https://macys.com/
+12-24 00:18:15  INFO Media  [-] page | top EVENT error #-1
+12-24 00:18:16  done  mem 74MB used, 0MB left  https://www.macys.com/
+12-24 00:18:17  INFO UI  [-] fit page width | www.macys.com column=1126 of 1280 (88%, n=58) at 150% -> 150% (keep)
+12-24 00:18:27  load  mem 74MB used, 0MB left  https://www.macys.com/shop/gifts/gift-cards
+12-24 00:18:28  done  mem 74MB used, 0MB left  https://www.macys.com/shop/gifts/gift-cards
+12-24 00:18:29  INFO UI  [-] fit page width | www.macys.com column=1126 of 1280 (88%, n=58) at 150% -> 150% (keep)
+12-24 00:18:31  load  mem 74MB used, 0MB left  https://www.macys.com/
+12-24 00:18:31  done  mem 74MB used, 0MB left  https://www.macys.com/
+12-24 00:18:32  INFO UI  [-] fit page width | www.macys.com column=1126 of 1280 (88%, n=58) at 150% -> 150% (keep)
+12-24 00:18:32  SITE  490 adidas.com
+12-24 00:18:32  load  mem 74MB used, 0MB left  https://adidas.com/
+12-24 00:18:34  done  mem 74MB used, 0MB left  https://www.adidas.com/
+12-24 00:18:35  INFO UI  [-] fit page width | www.adidas.com column=1224 of 1280 (96%, n=6) at 150% -> 150% (page fills the width: zoom kept)
+12-24 00:18:47  SITE  491 uniqlo.com/us/en
+12-24 00:18:47  load  mem 74MB used, 0MB left  https://uniqlo.com/us/en
+12-24 00:18:48  done  mem 74MB used, 0MB left  https://www.uniqlo.com/us/en
+12-24 00:18:49  INFO UI  [-] fit page width | www.uniqlo.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:18:51  INFO UI  [-] fit page width | www.uniqlo.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:18:52  INFO UI  [-] fit page width | www.uniqlo.com too few blocks (n=0); zoom stays 150%
+12-24 00:19:01  SITE  493 hm.com
+12-24 00:19:01  load  mem 74MB used, 0MB left  https://hm.com/
+12-24 00:19:03  done  mem 74MB used, 0MB left  https://www2.hm.com/en_us/index.html
+12-24 00:19:04  INFO UI  [-] fit page width | www2.hm.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:19:05  INFO UI  [-] fit page width | www2.hm.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:19:07  INFO UI  [-] fit page width | www2.hm.com too few blocks (n=0); zoom stays 150%
+12-24 00:19:16  SITE  497 iherb.com
+12-24 00:19:16  load  mem 74MB used, 0MB left  https://iherb.com/
+12-24 00:19:16  done  mem 74MB used, 0MB left  https://iherb.com/
+12-24 00:19:17  INFO UI  [-] fit page width | iherb.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:19:19  INFO UI  [-] fit page width | iherb.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:19:21  INFO UI  [-] fit page width | iherb.com too few blocks (n=3); zoom stays 150%
+12-24 00:19:29  SITE  500 lego.com
+12-24 00:19:29  load  mem 74MB used, 0MB left  https://lego.com/
+12-24 00:19:30  done  mem 74MB used, 0MB left  https://www.lego.com/
+12-24 00:19:31  INFO UI  [-] fit page width | www.lego.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:19:32  INFO UI  [-] fit page width | www.lego.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:19:34  INFO UI  [-] fit page width | www.lego.com too few blocks (n=3); zoom stays 150%
+12-24 00:19:43  SITE  505 mercari.com
+12-24 00:19:43  load  mem 74MB used, 0MB left  https://mercari.com/
+12-24 00:19:44  done  mem 74MB used, 0MB left  https://www.mercari.com/
+12-24 00:19:45  INFO UI  [-] fit page width | www.mercari.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:19:46  INFO UI  [-] fit page width | www.mercari.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:19:48  INFO UI  [-] fit page width | www.mercari.com too few blocks (n=3); zoom stays 150%
+12-24 00:19:56  SITE  525 letterboxd.com
+12-24 00:19:56  load  mem 74MB used, 0MB left  https://letterboxd.com/
+12-24 00:19:57  done  mem 74MB used, 0MB left  https://letterboxd.com/
+12-24 00:19:58  INFO UI  [-] fit page width | letterboxd.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:20:00  INFO UI  [-] fit page width | letterboxd.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:20:01  INFO UI  [-] fit page width | letterboxd.com too few blocks (n=3); zoom stays 150%
+12-24 00:20:10  SITE  538 gamespot.com
+12-24 00:20:10  load  mem 74MB used, 0MB left  https://gamespot.com/
+12-24 00:20:11  done  mem 74MB used, 0MB left  https://www.gamespot.com/
+12-24 00:20:11  INFO UI  [-] fit page width | www.gamespot.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:20:13  INFO UI  [-] fit page width | www.gamespot.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:20:15  INFO UI  [-] fit page width | www.gamespot.com too few blocks (n=3); zoom stays 150%
+12-24 00:20:23  SITE  546 epicgames.com
+12-24 00:20:23  load  mem 74MB used, 0MB left  https://epicgames.com/
+12-24 00:20:24  done  mem 74MB used, 0MB left  https://www.epicgames.com/
+12-24 00:20:25  INFO UI  [-] fit page width | www.epicgames.com too few blocks (n=4); measuring again in 1.5 s
+12-24 00:20:26  INFO UI  [-] fit page width | www.epicgames.com too few blocks (n=4); measuring again in 1.5 s
+12-24 00:20:28  INFO UI  [-] fit page width | www.epicgames.com too few blocks (n=4); zoom stays 150%
+12-24 00:20:36  SITE  551 chess.com
+12-24 00:20:36  load  mem 74MB used, 0MB left  https://chess.com/
+12-24 00:20:37  done  mem 74MB used, 0MB left  https://www.chess.com/
+12-24 00:20:38  INFO UI  [-] fit page width | www.chess.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:20:40  INFO UI  [-] fit page width | www.chess.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:20:41  INFO UI  [-] fit page width | www.chess.com too few blocks (n=3); zoom stays 150%
+12-24 00:20:50  SITE  554 fandom.com
+12-24 00:20:50  load  mem 74MB used, 0MB left  https://fandom.com/
+12-24 00:20:51  done  mem 74MB used, 0MB left  https://www.fandom.com/
+12-24 00:20:51  INFO UI  [-] fit page width | www.fandom.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:20:53  INFO UI  [-] fit page width | www.fandom.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:20:55  INFO UI  [-] fit page width | www.fandom.com too few blocks (n=3); zoom stays 150%
+12-24 00:21:03  SITE  556 nba.com
+12-24 00:21:03  load  mem 74MB used, 0MB left  https://nba.com/
+12-24 00:21:09  done  mem 82MB used, 0MB left  https://www.nba.com/
+12-24 00:21:10  INFO UI  [-] fit page width | www.nba.com column=14020 of 1280 (1095%, n=358) at 150% -> 150% (page fills the width: zoom kept)
+12-24 00:21:12  INFO Media  [-] page | frm:i.liadm.com EVENT error #-1
+12-24 00:21:17  INFO UI  [-] image-fallback | repaired=17 refused=9 host=cdn.nba.com
+12-24 00:21:22  load  mem 84MB used, 0MB left  https://www.nba.com/news/kia-rookie-ladder-december-23-2026
+12-24 00:21:22  INFO Media  [-] page | top EVENT error #-1
+12-24 00:21:24  done  mem 85MB used, 0MB left  https://www.nba.com/news/kia-rookie-ladder-december-23-2026
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135553700470915073/pl/z0hWHu2wJK0hfjNl.
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135553700470915073/vid/avc1/320x320/3wO
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135553700470915073/vid/avc1/540x540/Aek
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135553700470915073/vid/avc1/720x720/Fgk
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135553700470915073/vid/avc1/1080x1080/m
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com JSON cdn.syndication.twimg.com/tweet-result?features=tfw_timeline_list%3A%3 -> 10 stream(s)
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134823657209827328/pl/e9S-CT7JIwC2ejA6.
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134823657209827328/vid/avc1/320x400/oSo
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134823657209827328/vid/avc1/480x600/V9X
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134823657209827328/vid/avc1/720x900/cZO
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134823657209827328/vid/avc1/1080x1350/J
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com JSON cdn.syndication.twimg.com/tweet-result?features=tfw_timeline_list%3A%3 -> 10 stream(s)
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135194885602840576/pl/zIak23tfkZVwUyXM.
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135194885602840576/vid/avc1/320x400/pWY
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135194885602840576/vid/avc1/480x600/lFa
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135194885602840576/vid/avc1/720x900/5Op
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135194885602840576/vid/avc1/864x1080/PW
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com JSON cdn.syndication.twimg.com/tweet-result?features=tfw_timeline_list%3A%3 -> 10 stream(s)
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2133280275924762625/pl/sLYXwBRqyMDIDj_e.
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2133280275924762625/vid/avc1/320x400/Tsa
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2133280275924762625/vid/avc1/480x600/N-B
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2133280275924762625/vid/avc1/720x900/w9V
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2133280275924762625/vid/avc1/864x1080/on
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com JSON cdn.syndication.twimg.com/tweet-result?features=tfw_timeline_list%3A%3 -> 10 stream(s)
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135419499356790784/pl/vSTgPqGQdy1rzZpc.
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135419499356790784/vid/avc1/320x320/BWS
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135419499356790784/vid/avc1/540x540/-qs
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135419499356790784/vid/avc1/720x720/nO7
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135419499356790784/vid/avc1/1080x1080/O
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com JSON cdn.syndication.twimg.com/tweet-result?features=tfw_timeline_list%3A%3 -> 10 stream(s)
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135547757754515456/pl/mp7NFCRatt0n1k5k.
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135547757754515456/vid/avc1/320x320/-_9
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135547757754515456/vid/avc1/540x540/zUG
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135547757754515456/vid/avc1/720x720/WD8
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135547757754515456/vid/avc1/1080x1080/m
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com JSON cdn.syndication.twimg.com/tweet-result?features=tfw_timeline_list%3A%3 -> 10 stream(s)
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135227542927806464/pl/s7OlKSm6C0wiMKFP.
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135227542927806464/vid/avc1/480x270/iTN
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135227542927806464/vid/avc1/640x360/3NA
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135227542927806464/vid/avc1/1280x720/J1
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2135227542927806464/vid/avc1/1920x1080/R
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com JSON cdn.syndication.twimg.com/tweet-result?features=tfw_timeline_list%3A%3 -> 10 stream(s)
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134775231373889536/pl/jo7ZJUTCvBoWU72T.
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134775231373889536/vid/avc1/320x320/bhs
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134775231373889536/vid/avc1/540x540/dPA
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134775231373889536/vid/avc1/720x720/bvW
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com Stream in Seite gefunden: video.twimg.com/amplify_video/2134775231373889536/vid/avc1/1080x1080/w
+12-24 00:21:24  INFO Media  [-] page | frm:platform.twitter.com JSON cdn.syndication.twimg.com/tweet-result?features=tfw_timeline_list%3A%3 -> 10 stream(s)
+12-24 00:21:24  INFO Media  [-] page | top EVENT error #-1
+12-24 00:21:25  INFO UI  [-] image-fallback | repaired=42 refused=9 host=cdn.nba.com
+12-24 00:21:25  INFO UI  [-] fit page width | www.nba.com column=1135 of 1280 (89%, n=157) at 150% -> 150% (keep)
+12-24 00:21:25  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21332802 d=- t=0 P w=464 rs=0
+12-24 00:21:25  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21347752 d=- t=0 P w=464 rs=0
+12-24 00:21:25  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21354194 d=- t=0 P w=466 rs=0
+12-24 00:21:25  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21355477 d=- t=0 P w=466 rs=0
+12-24 00:21:25  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21355537 d=- t=0 P w=464 rs=0
+12-24 00:21:25  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21352275 d=- t=0 P w=466 rs=0
+12-24 00:21:25  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21348236 d=- t=0 P w=464 rs=0
+12-24 00:21:25  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21351948 d=- t=0 P w=464 rs=0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21332802 d=- t=0 P w=466 rs=0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21347752 d=- t=0 P w=466 rs=0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21355537 d=- t=0 P w=466 rs=0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21348236 d=- t=0 P w=466 rs=0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com VIDEOS #0 video.twimg.com/amplify_video/21351948 d=- t=0 P w=466 rs=0
+12-24 00:21:29  INFO Media  [-] page | frm:i.liadm.com EVENT error #-1
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT abort #0
+12-24 00:21:29  INFO Media  [-] page | frm:platform.twitter.com EVENT emptied #0
+12-24 00:21:30  media-process  died 2 times  www.nba.com
+12-24 00:21:30  INFO Media  [-] media-off-site | www.nba.com sites=1
+12-24 00:21:30  CRASH  deaths=1  consecutive=1  mem 87MB used, 0MB left  https://www.nba.com/news/kia-rookie-ladder-december-23-2026
+12-24 00:21:31  load  mem 86MB used, 0MB left  https://www.nba.com/news/kia-rookie-ladder-december-23-2026
+12-24 00:21:31  INFO Media  [-] page | top EVENT error #-1
+12-24 00:21:34  INFO UI  [-] image-fallback | repaired=65 refused=11 host=cdn.nba.com
+12-24 00:21:34  load  mem 86MB used, 0MB left  https://www.nba.com/
+12-24 00:21:36  SITE  573 expedia.com
+12-24 00:21:36  load  mem 86MB used, 0MB left  https://expedia.com/
+12-24 00:21:38  done  mem 85MB used, 0MB left  https://www.expedia.com/
+12-24 00:21:38  INFO UI  [-] fit page width | www.expedia.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:21:41  INFO UI  [-] fit page width | www.expedia.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:21:43  INFO UI  [-] fit page width | www.expedia.com too few blocks (n=3); zoom stays 150%
+12-24 00:21:52  SITE  575 hotels.com
+12-24 00:21:52  load  mem 83MB used, 0MB left  https://hotels.com/
+12-24 00:21:53  done  mem 83MB used, 0MB left  https://www.hotels.com/
+12-24 00:21:54  INFO UI  [-] fit page width | www.hotels.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:21:56  INFO UI  [-] fit page width | www.hotels.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:21:57  INFO UI  [-] fit page width | www.hotels.com too few blocks (n=3); zoom stays 150%
+12-24 00:22:06  SITE  587 emirates.com
+12-24 00:22:06  load  mem 83MB used, 0MB left  https://emirates.com/
+12-24 00:22:08  done  mem 83MB used, 0MB left  https://www.emirates.com/error/accessrestricted.html
+12-24 00:22:09  INFO UI  [-] fit page width | www.emirates.com column=965 of 1280 (75%, n=10) at 150% -> 175% (fit)
+12-24 00:22:09  INFO UI  [-] page zoom | applied=175% via=viewScale layoutWidth=1097 expected=1097 screen=1920 ok
+12-24 00:22:19  load  mem 83MB used, 0MB left  https://fly2.emirates.com/CAB/MYB.aspx
+12-24 00:22:19  load-fail  -1003 A server with the specified hostname could not be found.  https://www.emirates.com/error/accessrestricted.html
+12-24 00:22:19  INFO Network  [-] www-retry | code=-1003 host=www.fly2.emirates.com
+12-24 00:22:19  load  mem 83MB used, 0MB left  https://www.fly2.emirates.com/CAB/MYB.aspx
+12-24 00:22:19  load-fail  -1003 A server with the specified hostname could not be found.  https://www.emirates.com/error/accessrestricted.html
+12-24 00:22:19  WARN UI  [-] alert shown | title="Could Not Load Webpage" message="A server with the specified hostname could not be found." actions=[Google This Page, Reload Page, ?]
+12-24 00:22:29  SITE  588 britannica.com
+12-24 00:22:29  load  mem 84MB used, 0MB left  https://britannica.com/
+12-24 00:22:31  done  mem 84MB used, 0MB left  https://www.britannica.com/
+12-24 00:22:32  INFO UI  [-] fit page width | www.britannica.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:22:33  INFO UI  [-] fit page width | www.britannica.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:22:35  INFO UI  [-] fit page width | www.britannica.com too few blocks (n=3); zoom stays 175%
+12-24 00:22:45  SITE  591 merriam-webster.com
+12-24 00:22:45  load  mem 84MB used, 0MB left  https://merriam-webster.com/
+12-24 00:22:46  done  mem 84MB used, 0MB left  https://www.merriam-webster.com/
+12-24 00:22:47  INFO UI  [-] fit page width | www.merriam-webster.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:22:49  INFO UI  [-] fit page width | www.merriam-webster.com too few blocks (n=3); measuring again in 1.5 s
+12-24 00:22:50  INFO UI  [-] fit page width | www.merriam-webster.com too few blocks (n=3); zoom stays 175%
+12-24 00:23:00  SITE  594 allrecipes.com
+12-24 00:23:00  load  mem 84MB used, 0MB left  https://allrecipes.com/
+12-24 00:23:01  done  mem 84MB used, 0MB left  https://www.allrecipes.com/
+12-24 00:23:02  INFO UI  [-] fit page width | www.allrecipes.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:23:04  INFO UI  [-] fit page width | www.allrecipes.com too few blocks (n=0); measuring again in 1.5 s
+12-24 00:23:05  INFO UI  [-] fit page width | www.allrecipes.com too few blocks (n=0); zoom stays 175%
