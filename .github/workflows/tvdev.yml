@@ -63,6 +63,9 @@ jobs:
         if: inputs.suite
         env: {RT: "${{ inputs.runtime }}", ONLY: "${{ inputs.only }}"}
         run: python3 -u tools/suite.py --app "$(cat app-path.txt)" --fixtures fixtures --out out --runtime "${RT#latest}" --only "$ONLY"
+      - name: 시험 뒤 정리(가상 프린터가 받은 쪽을 그림으로)
+        if: always() && inputs.suite
+        run: "[ ! -f suites/$APP/after.sh ] || bash suites/$APP/after.sh out"
       - name: 설치·실행·리모컨 시험
         if: ${{ !inputs.suite }}
         env: {DIR: "${{ steps.cfg.outputs.dir }}", RT: "${{ inputs.runtime }}"}

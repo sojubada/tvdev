@@ -10,7 +10,7 @@ def items(app="hwp4tvos"):
         for m in re.finditer(r'^\s+item\((\d+), "([^"]*)", "([^"]*)", "([^"]*)", "([^"]*)", "([^"]*)"\)', open(f).read(), re.M):
             n = int(m[1])
             out.append(dict(n=n, ids=m[2], group=m[3], name=m[4], how=m[5].replace("\\\\", "\\"), want=m[6],
-                            stage={5: "5단계", 6: "6단계", 7: "7단계"}.get(n // 100, "5~7단계")))
+                            stage={5: "5단계", 6: "6단계", 7: "7단계", 9: "추가"}.get(n // 100, "5~7단계")))
     return sorted(out, key=lambda x: x["n"])
 
 

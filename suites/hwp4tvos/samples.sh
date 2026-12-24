@@ -8,3 +8,14 @@ get() { curl -fsSL --retry 3 -o "$2" "https://raw.githubusercontent.com/edwardki
 get chart/%EC%84%B8%EB%A1%9C%EB%A7%89%EB%8C%80%ED%98%95/%EB%AC%B6%EC%9D%80%EC%84%B8%EB%A1%9C%EB%A7%89%EB%8C%80%ED%98%95.hwpx "$1/chart.hwpx"
 get hwpx/143E433F503322BD33-ole.hwpx "$1/ole.hwpx"
 ls -l "$1"
+# 인쇄 시험용 가상 프린터 셋(CUPS 의 ippeveprinter, 맥에 들어 있다). 시뮬레이터는 맥의 네트워크를 그대로 쓴다.
+W="$PWD/print-spool"; mkdir -p "$W"
+start() { # 이름 포트 형식 [더]
+  local name="$1" port="$2" formats="$3"; shift 3
+  mkdir -p "$W/$port"
+  RUNNER_TRACKING_ID="" nohup ippeveprinter -v -k -d "$W/$port" -p "$port" -f "$formats" "$@" "$name" > "$W/$port.log" 2>&1 &
+}
+start "TVDev Color" 8631 image/urf,image/pwg-raster,application/pdf -2 -s 120,120
+start "TVDev Mono"  8632 image/pwg-raster -s 120
+start "TVDev PDF"   8633 application/pdf -s 120,120
+sleep 3; tail -n 3 "$W"/*.log || true

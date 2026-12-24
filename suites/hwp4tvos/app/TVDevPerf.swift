@@ -24,7 +24,7 @@ extension TVDriver {
     func resetFeatures() {
         OpenDocuments.list.removeAll()
         for k in ["glossary", "autocorrect", "autocorrect.on", "autocapital.on", "autoindent.on", "style.keys", "user.keys", "memo.author", "status.items", "memo.show",
-                  "export.dpi", "object.snap", "object.grid", "char.spaces", "last.edit", "form.livePreview"] { UserDefaults.standard.removeObject(forKey: k) }
+                  "export.dpi", "object.snap", "object.grid", "char.spaces", "last.edit", "form.livePreview", "print.name", "print.uris", "print.options"] { UserDefaults.standard.removeObject(forKey: k) }
         HangulLayout.customKeys = [:]
         HangulLayout.current = HangulLayout.allCases[0]
         try? FileManager.default.removeItem(at: caches.appendingPathComponent("Pictures"))

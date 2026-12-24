@@ -10,7 +10,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 from perf_items import items
 
-TAB, LOG = "5~7단계 성능평가", "성능 측정값"
+TAB, LOG = "5~7단계·인쇄 성능평가", "성능 측정값"
 FONT, HEAD = Font(name="Arial", size=10), PatternFill("solid", fgColor="F3F3F3")
 WRAP = Alignment(vertical="top", wrap_text=True)
 COLORS = {"통과": "C6EFCE", "실패": "FFC7CE", "보류": "FFEB9C", "미확인": "EDEDED"}
@@ -45,7 +45,7 @@ def main(src, dst, *files):
     for f in files:
         got |= {r["n"]: r for r in json.load(open(f))["rows"]}
     wb = load_workbook(src)
-    for t in (TAB, LOG):
+    for t in (TAB, LOG, "5~7단계 성능평가"):
         if t in wb.sheetnames:
             del wb[t]
     old = wb.worksheets[0]

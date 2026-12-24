@@ -10,7 +10,7 @@ final class TVDevSuite: NSObject {
 
     @objc static func start() {
         Task { @MainActor in
-            sheet1(); sheet2(); sheet3(); sheet4(); perf1(); perf2(); perf3()
+            sheet1(); sheet2(); sheet3(); sheet4(); perf1(); perf2(); perf3(); perf4()
             await run()
         }
     }
