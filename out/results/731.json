@@ -1,0 +1,50 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'차트 속성' 창 열기 543ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "차트 크기 적용 612ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "너비"
+    },
+    {
+      "ok" : true,
+      "text" : "그림으로 바꾸기 128ms (기준 2000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "남은 차트=0"
+    }
+  ],
+  "hold" : "",
+  "ms" : 3682,
+  "n" : 731,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 87,
+      "ms" : 543,
+      "name" : "'차트 속성' 창 열기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 117,
+      "ms" : 612,
+      "name" : "차트 크기 적용"
+    },
+    {
+      "limit" : 2000,
+      "mb" : 87,
+      "ms" : 128,
+      "name" : "그림으로 바꾸기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: chart.hwpx · 쪽 1\/1 · HWPX · 87MB · ⚠︎ 차트을(를) 그림으로 바꿨습니다(되돌리기 두 번) · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

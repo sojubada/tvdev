@@ -1,0 +1,53 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "굵게 켬=true"
+    },
+    {
+      "ok" : true,
+      "text" : "굵게: 화면 글자가 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "굵게 풀림=false"
+    },
+    {
+      "ok" : true,
+      "text" : "기울임 켬=true"
+    },
+    {
+      "ok" : true,
+      "text" : "기울임: 화면 글자가 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "기울임 풀림=false"
+    },
+    {
+      "ok" : true,
+      "text" : "밑줄 켬=true"
+    },
+    {
+      "ok" : true,
+      "text" : "밑줄: 화면 글자가 바뀜"
+    },
+    {
+      "ok" : true,
+      "text" : "밑줄 풀림=false"
+    },
+    {
+      "ok" : true,
+      "text" : "· 화면: 굵게 그림 바뀜, 기울임 그림 바뀜, 밑줄 그림 바뀜"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2190,
+  "n" : 87,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 54MB · 칸 A1 · [편집 한] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+}

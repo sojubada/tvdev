@@ -1,0 +1,44 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "· 후보: 大寒, 大旱, 大韓, 大漢, 對韓"
+    },
+    {
+      "ok" : true,
+      "text" : "한자 넣기 672ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "본문 끝 大寒"
+    },
+    {
+      "ok" : true,
+      "text" : "문서 전체 변환 657ms (기준 1500ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "여섯째 문단 대한민국 만세"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5248,
+  "n" : 701,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1500,
+      "mb" : 56,
+      "ms" : 672,
+      "name" : "한자 넣기"
+    },
+    {
+      "limit" : 1500,
+      "mb" : 56,
+      "ms" : 657,
+      "name" : "문서 전체 변환"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: lines.hwpx · 쪽 1\/1 · HWPX · 56MB · ⚠︎ 한자 2곳을 한글로 바꿨습니다 · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}
