@@ -1,0 +1,40 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "'인쇄' 창 열기 881ms (기준 1000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "없는 주소 알리기 2100ms (기준 10000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "· 프린터에 연결할 수 없습니다 — 전원과 주소를 보십시오"
+    },
+    {
+      "ok" : true,
+      "text" : "도는 인쇄 없음"
+    }
+  ],
+  "hold" : "",
+  "ms" : 4623,
+  "n" : 912,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 1000,
+      "mb" : 27,
+      "ms" : 881,
+      "name" : "'인쇄' 창 열기"
+    },
+    {
+      "limit" : 10000,
+      "mb" : 28,
+      "ms" : 2100,
+      "name" : "없는 주소 알리기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1\/1 · HWPX · 27MB · ⚠︎ 인쇄하지 않았습니다 — localhost:9: 프린터에 연결할 수 없습니다 — 전원과 주소를 보십시오 · [편집 한] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}
