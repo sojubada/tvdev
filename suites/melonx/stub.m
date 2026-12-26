@@ -1,5 +1,6 @@
 // 시뮬레이터 화면 시험용 가짜 코어. 게임 파일은 줄마다
 // 제목/타이틀ID/개발사/버전/종류/버전번호 인 글자 파일이고, 아이콘은 <파일>.jpg 이다.
+#define SDL_MAIN_HANDLED
 #import <Foundation/Foundation.h>
 #import <fcntl.h>
 #import "MeloNX-tvOS-Bridging-Header.h"
