@@ -1,4 +1,12 @@
-{"repo": "sojubada/MeloNX", "ref": "main", "scheme": "MeloNX-tvOS", "scenario": "scenarios/melonx.json",
- "seed": {"seed/*": "Library/Caches/MeloNX/roms", "keys/*": "Library/Caches/MeloNX/system"},
+{
+ "repo": "sojubada/MeloNX",
+ "ref": "fix/game-page-layout",
+ "scheme": "MeloNX-tvOS",
+ "scenario": "scenarios/melonx.json",
+ "seed": {
+  "seed/*": "Library/Caches/MeloNX/roms",
+  "keys/*": "Library/Caches/MeloNX/system"
+ },
  "readonly_documents": true,
- "collect": "Library/Caches/MeloNX/Logs/*"}
+ "collect": "Library/Caches/MeloNX/Logs/*"
+}
