@@ -1,0 +1,261 @@
+{
+ "device": "Apple TV 4K (3rd generation)",
+ "tvos": "16.4",
+ "note": [
+  "끝까지 돌았음"
+ ],
+ "minutes": 1.5,
+ "rows": [
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "① 왼쪽 Ctrl 기록"
+    },
+    {
+     "ok": true,
+     "text": "② 오른쪽 Ctrl 기록"
+    },
+    {
+     "ok": true,
+     "text": "③ 복사 단축키 기록"
+    },
+    {
+     "ok": true,
+     "text": "④ 한/영 기록"
+    },
+    {
+     "ok": true,
+     "text": "끝 요약"
+    },
+    {
+     "ok": true,
+     "text": "Return 뒤 첫 화면"
+    },
+    {
+     "ok": true,
+     "text": "설정 저장됨"
+    }
+   ],
+   "hold": "",
+   "ms": 2062,
+   "n": 1,
+   "ok": true,
+   "perf": [],
+   "stopped": "",
+   "where": "RootViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "상태줄 '저장됨 body (편집).hwpx · KB · ms'"
+    },
+    {
+     "ok": true,
+     "text": "저장본에 고친 글이 있음"
+    },
+    {
+     "ok": true,
+     "text": "원본 바이트=8915 bytes"
+    },
+    {
+     "ok": true,
+     "text": "리본 저장도 됨"
+    }
+   ],
+   "hold": "",
+   "ms": 5001,
+   "n": 41,
+   "ok": true,
+   "perf": [],
+   "stopped": "",
+   "where": "창 '저장 검증 보고'"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "긴 문단 선택"
+    },
+    {
+     "ok": true,
+     "text": "글자 크기=1500"
+    },
+    {
+     "ok": true,
+     "text": "쪽 수 2→3"
+    },
+    {
+     "ok": true,
+     "text": "줄 73개, 겹친 줄 0개"
+    }
+   ],
+   "hold": "",
+   "ms": 2225,
+   "n": 60,
+   "ok": true,
+   "perf": [],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: longp.hwpx · 쪽 3/3 · HWPX · 45MB · ⚠︎ 글자 크기 15pt · [편집 영] Esc=선택 풀기 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "안내 '1개 항목, 0MB 를 지웁니다.'"
+    },
+    {
+     "ok": true,
+     "text": "내려받은 문서 지워짐"
+    },
+    {
+     "ok": true,
+     "text": "저장한 사본 남음"
+    },
+    {
+     "ok": true,
+     "text": "자동 저장본 남음"
+    }
+   ],
+   "hold": "",
+   "ms": 5254,
+   "n": 119,
+   "ok": true,
+   "perf": [],
+   "stopped": "",
+   "where": "RootViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "'인쇄' 창 열기 841ms (기준 1000ms)"
+    },
+    {
+     "ok": true,
+     "text": "프린터 찾기 0ms (기준 3000ms)"
+    },
+    {
+     "ok": true,
+     "text": "선택 줄 ✓ TVDev Color, TVDev Mono, TVDev PDF, 주소로 추가…, 범위, 직접 정한 쪽, 부수, 양면, 컬러, 용지, 인쇄 영역에 맞추기(끄면 실제 크기), 곱게(느림)"
+    }
+   ],
+   "hold": "",
+   "ms": 2537,
+   "n": 901,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 1000,
+     "mb": 31,
+     "ms": 841,
+     "name": "'인쇄' 창 열기"
+    },
+    {
+     "limit": 3000,
+     "mb": 31,
+     "ms": 0,
+     "name": "프린터 찾기"
+    }
+   ],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: body.hwpx · 쪽 1/1 · HWPX · 43MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "줄 15개: 새 문서, 이 기기, NAS, flow.hwpx, calc.hwpx, field.hwpx, pages.hwpx, table.hwpx, body.hwpx, 키보드 맞추기, 마우스, 단축키와 도움말, 진단, 입력 탐침, 캐시 비우기"
+    },
+    {
+     "ok": true,
+     "text": "제목 줄 숨김"
+    },
+    {
+     "ok": true,
+     "text": "↓ 로 지나간 줄=[\"새 문서\", \"이 기기\", \"NAS\", \"flow.hwpx\", \"calc.hwpx\", \"field.hwpx\", \"pages.hwpx\", \"table.hwpx\", \"body.hwpx\", \"키보드 맞추기\", \"마우스\", \"단축키와 도움말\", \"진단\", \"입력 탐침\", \"캐시 비우기\"]"
+    },
+    {
+     "ok": true,
+     "text": "화면 밖 줄 []"
+    },
+    {
+     "ok": true,
+     "text": "한 줄 이동(가장 느린 것) 3ms (기준 200ms)"
+    },
+    {
+     "ok": true,
+     "text": "↑ 로 끝까지"
+    }
+   ],
+   "hold": "",
+   "ms": 13404,
+   "n": 913,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 200,
+     "mb": 44,
+     "ms": 3,
+     "name": "한 줄 이동(가장 느린 것)"
+    }
+   ],
+   "stopped": "",
+   "where": "RootViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "새 문서 열기 637ms (기준 5000ms)"
+    },
+    {
+     "ok": true,
+     "text": "새 문서.hwpx · 쪽 1/1 · HWPX · 45MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+     "ok": true,
+     "text": "쓴 글=abc"
+    },
+    {
+     "ok": true,
+     "text": "돌아온 자리=새 문서"
+    },
+    {
+     "ok": true,
+     "text": "최근 문서 맨 위"
+    }
+   ],
+   "hold": "",
+   "ms": 2738,
+   "n": 914,
+   "ok": true,
+   "perf": [
+    {
+     "limit": 5000,
+     "mb": 45,
+     "ms": 637,
+     "name": "새 문서 열기"
+    }
+   ],
+   "stopped": "",
+   "where": "RootViewController"
+  },
+  {
+   "checks": [
+    {
+     "ok": true,
+     "text": "table.hwpx · 쪽 1/1 · HWPX · 45MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+   ],
+   "hold": "",
+   "ms": 1943,
+   "n": 915,
+   "ok": true,
+   "perf": [],
+   "stopped": "",
+   "where": "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1/1 · HWPX · 45MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+  }
+ ]
+}

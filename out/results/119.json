@@ -1,0 +1,29 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "안내 '1개 항목, 0MB 를 지웁니다.'"
+    },
+    {
+      "ok" : true,
+      "text" : "내려받은 문서 지워짐"
+    },
+    {
+      "ok" : true,
+      "text" : "저장한 사본 남음"
+    },
+    {
+      "ok" : true,
+      "text" : "자동 저장본 남음"
+    }
+  ],
+  "hold" : "",
+  "ms" : 5254,
+  "n" : 119,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "RootViewController"
+}

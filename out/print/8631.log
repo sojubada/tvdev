@@ -1,0 +1,13 @@
+printer-more-info="https://sjc22-bt151-f3a6a903-da9e-432c-b85c-c317b9ba62a0-7e3be20f8f01.local.:8631/"
+printer-supply-info-uri="https://sjc22-bt151-f3a6a903-da9e-432c-b85c-c317b9ba62a0-7e3be20f8f01.local.:8631/supplies"
+printer-uri="ipp://sjc22-bt151-f3a6a903-da9e-432c-b85c-c317b9ba62a0-7e3be20f8f01.local.:8631/ipp/print","ipps://sjc22-bt151-f3a6a903-da9e-432c-b85c-c317b9ba62a0-7e3be20f8f01.local.:8631/ipp/print"
+Accepted connection from localhost
+localhost Starting HTTPS session.
+Accepted connection from localhost
+localhost POST /ipp/print
+localhost Get-Printer-Attributes successful-ok
+localhost OK
+localhost Unable to encrypt connection: Unable to establish a secure connection to host (-9806).
+Closing connection from localhost
+localhost Client closed connection.
+Closing connection from localhost

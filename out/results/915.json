@@ -1,0 +1,17 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "table.hwpx · 쪽 1\/1 · HWPX · 45MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    }
+  ],
+  "hold" : "",
+  "ms" : 1943,
+  "n" : 915,
+  "ok" : true,
+  "perf" : [
+
+  ],
+  "stopped" : "",
+  "where" : "DocumentViewerViewController 상태줄: table.hwpx · 쪽 1\/1 · HWPX · 45MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+}

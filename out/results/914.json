@@ -1,0 +1,38 @@
+{
+  "checks" : [
+    {
+      "ok" : true,
+      "text" : "새 문서 열기 637ms (기준 5000ms)"
+    },
+    {
+      "ok" : true,
+      "text" : "새 문서.hwpx · 쪽 1\/1 · HWPX · 45MB · [편집 영] Esc=편집 끝 · F10(⇧Tab)=리본 · F1=단축키"
+    },
+    {
+      "ok" : true,
+      "text" : "쓴 글=abc"
+    },
+    {
+      "ok" : true,
+      "text" : "돌아온 자리=새 문서"
+    },
+    {
+      "ok" : true,
+      "text" : "최근 문서 맨 위"
+    }
+  ],
+  "hold" : "",
+  "ms" : 2738,
+  "n" : 914,
+  "ok" : true,
+  "perf" : [
+    {
+      "limit" : 5000,
+      "mb" : 45,
+      "ms" : 637,
+      "name" : "새 문서 열기"
+    }
+  ],
+  "stopped" : "",
+  "where" : "RootViewController"
+}
