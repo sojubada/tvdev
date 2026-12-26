@@ -9,7 +9,7 @@ on:
       only: {description: "시험표 번호를 쉼표로(비우면 전부)", type: string, default: ""}
       release: {description: "tipa 를 릴리즈로 공개", type: boolean, default: false}
 permissions: {contents: read}
-concurrency: {group: "tvdev-${{ inputs.app }}", cancel-in-progress: true}
+concurrency: {group: "tvdev-${{ inputs.app }}-${{ inputs.suite }}", cancel-in-progress: true}
 env:
   APP: ${{ inputs.app }}
   XCODE: /Applications/Xcode_16.4.app
@@ -80,7 +80,7 @@ jobs:
         with: {name: sim, path: "out\nbuild.log"}
   # 결과를 가지로 남긴다. 앱·엔진을 돌리는 위 작업에는 쓰기 권한을 주지 않는다.
   suite-results:
-    if: always() && inputs.suite && inputs.mode != 'device'
+    if: always() && inputs.mode != 'device'
     needs: sim
     runs-on: ubuntu-latest
     permissions: {contents: write}
