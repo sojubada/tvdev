@@ -443,8 +443,8 @@ final class TVDriver {
     /// 첫 화면에서 방향키로 단추까지 가서 Return.
     func menu(_ title: String) async throws {
         try await wait("첫 화면") { self.top is RootViewController && !FocusDriver.shared.isTransitioning }
-        for _ in 0..<14 {
-            if let b = FocusDriver.shared.focusedView as? UIButton, b.title(for: .normal) == title {
+        for _ in 0..<24 {
+            if let b = FocusDriver.shared.focusedView as? HomeRow, b.title == title {
                 await tap(HIDKey.returnKey); await sleep(200)
                 try await wait("화면 전환") { !FocusDriver.shared.isTransitioning }
                 return
@@ -452,8 +452,8 @@ final class TVDriver {
             await tap(HIDKey.down); await sleep(80)
         }
         // 맨 아래에서 시작했으면 위에서부터 다시.
-        for _ in 0..<14 {
-            if let b = FocusDriver.shared.focusedView as? UIButton, b.title(for: .normal) == title {
+        for _ in 0..<24 {
+            if let b = FocusDriver.shared.focusedView as? HomeRow, b.title == title {
                 await tap(HIDKey.returnKey); await sleep(200)
                 try await wait("화면 전환") { !FocusDriver.shared.isTransitioning }
                 return

@@ -5,7 +5,7 @@ extension TVDevSuite {
     @MainActor static func sheet1() {
         add(1) { t in
             KeyboardProfileStore.shared.reset()
-            try await t.menu("키보드 설정")
+            try await t.menu("키보드 맞추기")
             try await t.wait("키보드 설정 화면") { t.top is KeyboardSetupViewController }
             @MainActor func log() -> String { (t.peek(t.top, "logLabel") as UILabel?)?.text ?? "" }
             await t.tap(HIDKey.a, .control); await t.sleep(60)

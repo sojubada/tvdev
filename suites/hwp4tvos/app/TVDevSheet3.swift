@@ -102,7 +102,7 @@ extension TVDevSuite {
             try await t.open("field.hwpx"); let red = t.red(); try await t.click(t.at(3, 7))
             @MainActor func insert(_ g: String, _ n: String) async throws { try await t.press("입력", "누름틀 추가"); try await t.waitAlert("누름틀 넣기"); try t.fill(g, n); try await t.choose("넣기"); t.check(t.status.contains("누름틀 넣음"), "상태줄 '\(t.statusNote)'") }
             try await insert("전화번호를 넣으십시오", "전화"); t.check(t.red() > red, "안내문이 빨간 글로 보임"); try await t.findTable(in: 4); try await t.click(t.at(4, cell: 1)); try await insert("칸 안내문", "칸틀"); let names = try await t.fields().map(\.name); t.equal(names.sorted(), ["부서", "성명", "전화", "칸틀"], "누름틀 이름"); t.shot("102-fields")
-            let f = try await t.save(); try t.hwpxCheck(f); await t.goHome(); try await t.menu("문서 열기 (기기 안)"); await t.sleep(300); try await t.row("field (편집).hwpx", detail: "저장한 사본"); try await t.waitDoc(); t.equal(try await t.fields().map(\.name).sorted(), ["부서", "성명", "전화", "칸틀"], "저장본의 누름틀"); t.note("PC 한글 확인은 못 함")
+            let f = try await t.save(); try t.hwpxCheck(f); await t.goHome(); try await t.menu("이 기기"); await t.sleep(300); try await t.row("field (편집).hwpx", detail: "저장한 사본"); try await t.waitDoc(); t.equal(try await t.fields().map(\.name).sorted(), ["부서", "성명", "전화", "칸틀"], "저장본의 누름틀"); t.note("PC 한글 확인은 못 함")
         }
         add(103) { t in
             try await t.open("body.hwpx"); try await t.drag(t.at(0, 4), t.at(0, 7)); let p = t.at(0, 5), ink = t.ink()

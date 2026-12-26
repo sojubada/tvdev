@@ -74,5 +74,33 @@ extension TVDevSuite {
         item(912, "FL-29", "인쇄", "없는 주소", "프린터가 없는 주소를 넣고 인쇄", "까닭이 줄에 나오고 인쇄하지 않음. 앱은 멈추지 않음") { t in
             try await t.open("body.hwpx"); let f = try await t.openPrint(); let from = Date(); try await t.press(f, "주소로 추가"); try await t.answer("프린터 주소", ["localhost:9"]); try await t.wait("까닭", 20) { f.sections[0].rows.contains { $0.title == "✓ localhost:9" && !["", "확인하는 중…"].contains($0.detail) } }; t.measured("없는 주소 알리기", Int(Date().timeIntervalSince(from) * 1000), 10000); t.note(f.sections[0].rows.first { $0.title == "✓ localhost:9" }?.detail ?? ""); t.shot("912-bad"); await t.tap(HIDKey.returnKey, .control); try await t.waitStatus("인쇄하지 않았습니다", 10); t.check(PrintCenter.current == nil, "도는 인쇄 없음")
         }
+        item(913, "AP-05 FL-02", "첫 화면", "새 첫 화면·아래로 끝까지", "문서를 하나 연 뒤 첫 화면에서 ↓ 를 끝까지, 다시 ↑ 를 끝까지", "'새 문서'부터 '캐시 비우기'까지 한 줄도 건너뛰지 않고, 고른 줄은 늘 화면 안에 보임") { t in
+            for n in ["body.hwpx", "table.hwpx", "pages.hwpx", "field.hwpx", "calc.hwpx", "flow.hwpx"] { try await t.open(n) }; await t.goHome(); await t.sleep(400)
+            let v = FocusDriver.shared.topController!.view!, w = v.window!
+            @MainActor func rows(_ x: UIView) -> [HomeRow] { x.subviews.flatMap { ($0 as? HomeRow).map { [$0] } ?? rows($0) } }
+            let all = rows(v), names = all.map(\.title)
+            t.check(names.first == "새 문서" && names.last == "캐시 비우기" && names.contains("flow.hwpx"), "줄 \(names.count)개: \(names.joined(separator: ", "))")
+            t.check(t.root?.isNavigationBarHidden == true, "제목 줄 숨김")
+            for _ in 0..<30 where FocusDriver.shared.focusedView !== all[0] { await t.tap(HIDKey.up); await t.sleep(60) }
+            await t.sleep(400); t.shot("913-top")
+            var seen = [String](), out = [String](), worst = 0
+            for i in all.indices {
+                if i > 0 { let from = Date(); await t.tap(HIDKey.down); _ = await t.maybe(1) { FocusDriver.shared.focusedView === all[i] }; worst = max(worst, Int(Date().timeIntervalSince(from) * 1000)); await t.sleep(350) }
+                guard let r = FocusDriver.shared.focusedView as? HomeRow else { continue }
+                seen.append(r.title)
+                if !w.bounds.insetBy(dx: 0, dy: 20).contains(r.convert(r.bounds, to: w)) { out.append(r.title) }
+            }
+            t.equal(seen, names, "↓ 로 지나간 줄"); t.check(out.isEmpty, "화면 밖 줄 \(out)"); t.measured("한 줄 이동(가장 느린 것)", worst, 200); t.shot("913-bottom")
+            for i in all.indices.reversed().dropFirst() { await t.tap(HIDKey.up); await t.sleep(60); if FocusDriver.shared.focusedView !== all[i] { out.append("↑ \(all[i].title)") } }
+            t.check(out.isEmpty, "↑ 로 끝까지")
+        }
+        item(914, "FL-16", "첫 화면", "첫 화면에서 새 문서", "'새 문서'에서 Enter, 글을 치고 저장한 뒤 나오기", "빈 문서가 열리고 바로 쓸 수 있음. 나오면 최근 문서 맨 위에 있고 포커스는 '새 문서'") { t in
+            await t.goHome(); let from = Date(); try await t.menu("새 문서"); try await t.waitDoc(); t.measured("새 문서 열기", Int(Date().timeIntervalSince(from) * 1000), 5000)
+            t.check(t.status.contains("새 문서") && t.status.contains("쪽 1/1"), t.status); try await t.put(0); await t.type("abc"); t.equal(try await t.para(0), "abc", "쓴 글"); t.shot("914-new"); _ = try await t.save(); await t.goHome(); await t.sleep(500)
+            t.equal((FocusDriver.shared.focusedView as? HomeRow)?.title, "새 문서", "돌아온 자리"); t.check(RecentDocuments.list(1).first?.url.lastPathComponent.hasPrefix("새 문서") == true, "최근 문서 맨 위"); t.shot("914-home")
+        }
+        item(915, "FL-02", "첫 화면", "최근 문서 열기", "첫 화면의 최근 문서 줄에서 Enter", "그 문서가 바로 열림") { t in
+            try await t.open("table.hwpx"); await t.goHome(); try await t.menu("table.hwpx"); try await t.waitDoc(); t.check(t.status.contains("table.hwpx"), t.status)
+        }
     }
 }

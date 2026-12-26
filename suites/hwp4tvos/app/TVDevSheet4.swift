@@ -32,7 +32,7 @@ extension TVDevSuite {
         }
         add(121) { t in
             try await t.open("body.hwpx"); try await t.korean(false); await t.type("key"); await t.key("s", .alternate); try await t.waitAlert("저장 검증 보고", 30); await t.dismissAlert(); await t.key(HIDKey.escape, times: 2); await t.sleep(800); t.check(t.viewer == nil, "키보드로 닫힘(저장했으니 묻지 않음)")
-            await t.goHome(); try await t.menu("문서 열기 (기기 안)"); await t.sleep(300); try await t.row("body (편집).hwpx", detail: "저장한 사본"); try await t.waitDoc(); t.equal(try await t.para(0), "key가나다 ABC abc 123", "다시 연 글")
+            await t.goHome(); try await t.menu("이 기기"); await t.sleep(300); try await t.row("body (편집).hwpx", detail: "저장한 사본"); try await t.waitDoc(); t.equal(try await t.para(0), "key가나다 ABC abc 123", "다시 연 글")
         }
         add(122) { t in
             try await t.open("pages.hwpx"); try await t.korean(false); await t.key(HIDKey.pageDown); t.equal(t.page, 2, "쪽"); t.equal(t.caret, t.at(4, 0), "캐럿"); await t.type("p2"); t.check(try await t.para(4).hasPrefix("p2"), "그 쪽 첫 글: \(try await t.para(4))")

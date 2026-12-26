@@ -16,7 +16,7 @@ extension TVDriver {
         for name in try await nasList() where name != file { try await nas { $0.delete(path: "/dav/" + name, completion: $1) } }
         try await nas { $0.upload(localPath: self.fixture(file).path, toRemotePath: "/dav/" + file, completion: $1) }
         await goHome()
-        try await menu("문서 열기 (NAS)")
+        try await menu("NAS")
         try await wait("NAS 목록") { ((self.top as? UITableViewController)?.tableView.numberOfRows(inSection: 0) ?? 0) > 0 }
         try await row(file)
         try await waitDoc()
@@ -83,7 +83,7 @@ extension TVDevSuite {
         }
         add(43) { t in
             try await t.open("body.hwpx"); try await t.korean(false); try await t.click(t.at(3)); await t.type("reopen"); _ = try await t.save()
-            await t.goHome(); try await t.menu("문서 열기 (기기 안)"); await t.sleep(300)
+            await t.goHome(); try await t.menu("이 기기"); await t.sleep(300)
             try await t.row("body (편집).hwpx", detail: "저장한 사본"); try await t.waitDoc()
             t.equal(try await t.para(3), "reopen", "다시 연 문서의 고친 글")
         }
@@ -102,14 +102,14 @@ extension TVDevSuite {
             t.equal(try await t.text(), before, "다시 연 원본의 글")
         }
         add(46) { t in
-            try await t.menu("키보드 설정")
+            try await t.menu("키보드 맞추기")
             @MainActor func log() -> String { (t.peek(t.top, "logLabel") as UILabel?)?.text ?? "" }
             @MainActor func prompt() -> String { (t.peek(t.top, "promptLabel") as UILabel?)?.text ?? "" }
             t.check(prompt().contains("①"), "① 안내"); await t.tap(HIDKey.a, .control); await t.sleep(50); t.check(prompt().contains("②"), "키를 누르자 바로 ②로")
             await t.tap(K.c("q")); await t.sleep(50); t.check(prompt().contains("③") && log().contains("오른쪽 Ctrl 자리"), "다른 키도 바로 기록됨: \(log().components(separatedBy: "\n").last ?? "")")
         }
         add(47) { t in
-            try await t.menu("키보드 설정")
+            try await t.menu("키보드 맞추기")
             @MainActor func log() -> String { (t.peek(t.top, "logLabel") as UILabel?)?.text ?? "" }
             @MainActor func prompt() -> String { (t.peek(t.top, "promptLabel") as UILabel?)?.text ?? "" }
             await t.tap(HIDKey.a, .control); t.down(228, .control); t.down(HIDKey.a, .control); t.up(HIDKey.a, .control); t.up(228)
@@ -326,7 +326,7 @@ extension TVDevSuite {
             try await t.open("body.hwpx"); try await t.click(t.at(3)); await t.key("n", .control); await t.key(K.c("t")); try await t.waitAlert("표 만들기"); try await t.choose("3 × 3")
             try await t.korean(false); await t.type("m1"); await t.key(HIDKey.tab); await t.type("m2")
             await t.key(HIDKey.f5); await t.key(HIDKey.left); await t.key(K.c("m")); let p = t.caret!.paragraph; t.tableControl = t.caret!.cellPath[0].control; let shape = try await t.cells(p); t.equal(shape.count, 8, "합친 뒤 칸 수")
-            let f = try await t.save(); try t.hwpxCheck(f); await t.goHome(); try await t.menu("문서 열기 (기기 안)"); await t.sleep(300); try await t.row("body (편집).hwpx", detail: "저장한 사본"); try await t.waitDoc()
+            let f = try await t.save(); try t.hwpxCheck(f); await t.goHome(); try await t.menu("이 기기"); await t.sleep(300); try await t.row("body (편집).hwpx", detail: "저장한 사본"); try await t.waitDoc()
             var found: [String] = []
             for q in 0..<UInt32(try await t.paragraphs()) { if (try? await t.findTable(in: q)) != nil { found = try await t.cells(q); break } }
             t.equal(found, shape, "앱에서 다시 연 표의 칸"); t.note("PC 한글 확인은 못 함")
