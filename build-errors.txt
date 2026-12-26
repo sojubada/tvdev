@@ -1,0 +1,4 @@
+  "_SDL_main", referenced from:
+  "_SDL_RunApp", referenced from:
+/Users/runner/work/tvdev/tvdev/target/MeloNX-tvOS.xcodeproj: MeloNX-tvOS: clang: error: linker command failed with exit code 1 (use -v to see invocation)
+Undefined symbols for architecture arm64:
