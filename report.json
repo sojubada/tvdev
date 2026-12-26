@@ -1,0 +1,200 @@
+{
+ "meta": {
+  "bundle_id": "com.sojubada.melonx.tvos",
+  "version": "2.7.0",
+  "device": "Apple TV 4K (3rd generation)",
+  "tvos": "16.4"
+ },
+ "summary": {
+  "PASS": 34,
+  "WARN": 0,
+  "FAIL": 3
+ },
+ "rows": [
+  {
+   "verdict": "PASS",
+   "name": "시뮬레이터 부팅",
+   "detail": "Apple TV 4K (3rd generation), tvOS 16.4, 23초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "설치",
+   "detail": "com.sojubada.melonx.tvos"
+  },
+  {
+   "verdict": "PASS",
+   "name": "표본 문서 넣기",
+   "detail": "15개"
+  },
+  {
+   "verdict": "PASS",
+   "name": "실행 8초 후 생존",
+   "detail": "pid 5977"
+  },
+  {
+   "verdict": "PASS",
+   "name": "첫 화면이 비어 있지 않음",
+   "detail": "3840×2160, 밝기 편차 53.2"
+  },
+  {
+   "verdict": "PASS",
+   "name": "메모리(시작 직후)",
+   "detail": "34.0MB / 기기 상한 2097MB (footprint)"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 01 게임 목록 표시",
+   "detail": "'Animal Forest Days' 표시, 3.6초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 02 첫 줄 포커스",
+   "detail": "down×1, 포커스 [Bright White Kart 8 Deluxe v3.0.3], 2.3초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 03 첫 게임",
+   "detail": "left×2, 포커스 [Animal Forest Days v1.0.0], 3.4초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 04 게임 화면",
+   "detail": "select×1, 포커스 [플레이], 3.8초"
+  },
+  {
+   "verdict": "FAIL",
+   "name": "리모컨 05 오른쪽으로: 업데이트",
+   "detail": "포커스 기대 'v', 실제 '[a-forest-dlc, 켬]', 11.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 06 왼쪽으로: 플레이",
+   "detail": "left×1, 포커스 [플레이], 1.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 07 다시 오른쪽",
+   "detail": "right×1, 포커스 [a-forest-dlc, 켬], 2.0초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 08 맨 아래: 게임별 설정",
+   "detail": "down×8, 포커스 [이 게임만의 설정 만들기], 8.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 09 맨 아래에서 왼쪽: 플레이",
+   "detail": "left×1, 포커스 [플레이], 2.3초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 10 설정으로 복귀",
+   "detail": "right×1, 포커스 [이 게임만의 설정 만들기], 1.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 11 다시 맨 아래",
+   "detail": "down×8, 포커스 [이 게임만의 설정 만들기], 6.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 12 게임별 설정 열기",
+   "detail": "select×1, '이 게임만의 설정 사용' 표시, 4.3초"
+  },
+  {
+   "verdict": "FAIL",
+   "name": "리모컨 13 뒤로",
+   "detail": "포커스 기대 '*', 실제 '없음', 13.0초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 14 목록으로",
+   "detail": "menu×1, 포커스 [Animal Forest Days v1.0.0], 3.6초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 15 밝은 그림 게임",
+   "detail": "right×1, 포커스 [Bright White Kart 8 Deluxe v3.0.3], 2.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 16 밝은 그림 게임 화면",
+   "detail": "select×1, 포커스 [플레이], 3.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 17 업데이트 없음에서 오른쪽",
+   "detail": "right×1, 포커스 [기본 버전 (업데이트 없음)], 1.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 18 아래: 게임별 설정",
+   "detail": "down×3, 포커스 [이 게임만의 설정 만들기], 3.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 19 목록으로 2",
+   "detail": "menu×1, 포커스 [Bright White Kart 8 Deluxe v3.0.3], 3.3초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 20 아랫줄 긴 제목",
+   "detail": "down×1, 포커스 [별의 모험 디스커버리 v1.0.0], 3.0초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 21 왼쪽 끝",
+   "detail": "left×1, 포커스 [The Very Long Adventure Title of the Kingdom: Director's Cut Complete Edition v1.2.1], 2.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 22 긴 제목 게임 화면",
+   "detail": "select×1, 포커스 [플레이], 3.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 23 플레이 누름",
+   "detail": "select×1, 3.3초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 24 안내 닫기",
+   "detail": "select×1, 포커스 [플레이], 2.3초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 25 목록으로 3",
+   "detail": "menu×1, 포커스 [The Very Long Adventure Title of the Kingdom: Director's Cut Complete Edition v1.2.1], 3.0초"
+  },
+  {
+   "verdict": "FAIL",
+   "name": "리모컨 26 목록 맨 아래",
+   "detail": "포커스 기대 '*', 실제 '없음', 13.3초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 27 맨 위로",
+   "detail": "up×5, 포커스 [Animal Forest Days v1.0.0], 5.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "메모리(시나리오 후)",
+   "detail": "44.0MB / 기기 상한 2097MB (footprint)"
+  },
+  {
+   "verdict": "PASS",
+   "name": "크래시 리포트",
+   "detail": "0건"
+  },
+  {
+   "verdict": "PASS",
+   "name": "앱 파일 로그",
+   "detail": "105줄"
+  },
+  {
+   "verdict": "PASS",
+   "name": "앱 로그 수집",
+   "detail": "자체 로그 1줄, 그중 오류 0줄"
+  }
+ ]
+}

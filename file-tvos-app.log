@@ -1,0 +1,50 @@
+2026-12-26T11:33:47.936Z ---- launch 2.7.0 (1), Version 16.4 (Build 20L494)
+2026-12-26T11:33:47.937Z documents: /Users/runner/Library/Developer/CoreSimulator/Devices/64CEDAF9-6A50-457D-AB82-2C396DBFB928/data/Containers/Data/Application/C888C753-A6F4-4EB6-945A-39390A58E25B/Documents (app can write: false)
+2026-12-26T11:33:47.937Z data root: /Users/runner/Library/Developer/CoreSimulator/Devices/64CEDAF9-6A50-457D-AB82-2C396DBFB928/data/Containers/Data/Application/C888C753-A6F4-4EB6-945A-39390A58E25B/Library/Caches/MeloNX
+2026-12-26T11:33:47.938Z application support: writable (/Users/runner/Library/Developer/CoreSimulator/Devices/64CEDAF9-6A50-457D-AB82-2C396DBFB928/data/Containers/Data/Application/C888C753-A6F4-4EB6-945A-39390A58E25B/Library/Application Support/MeloNX)
+2026-12-26T11:33:47.944Z step: SDL
+2026-12-26T11:33:47.944Z step: memory
+2026-12-26T11:33:47.945Z jetsam limit 6784 MB [launch] props errno 1, task errno 1; available 0 → 0 MB
+2026-12-26T11:33:47.946Z RAM swap on: /Users/runner/Library/Developer/CoreSimulator/Devices/64CEDAF9-6A50-457D-AB82-2C396DBFB928/data/Containers/Data/Application/C888C753-A6F4-4EB6-945A-39390A58E25B/Library/Caches/MeloNX/swap; disk free 92712 MB
+2026-12-26T11:33:47.965Z JIT: debugged false, RW→RX no
+2026-12-26T11:33:47.965Z step: core initialize
+2026-12-26T11:33:47.965Z core initialized, firmware '19.0.1', prod.keys true
+2026-12-26T11:33:47.965Z text input / alert callbacks registered
+2026-12-26T11:33:47.965Z player select callback registered
+2026-12-26T11:33:47.965Z step: audio, controllers, UI
+2026-12-26T11:33:48.077Z controllers: 
+2026-12-26T11:33:48.344Z launch complete; video decoder (FFmpeg) missing — in-game movies may be black
+2026-12-26T11:33:49.281Z scan: 6 game(s), 2 update(s), 1 DLC file(s), 6 parsed
+2026-12-26T11:33:49.295Z Storage [-] update selected: v1900544 of 2
+2026-12-26T11:33:49.299Z Storage [-] dlc on: a-forest-dlc.nsp
+2026-12-26T11:33:49.471Z jetsam limit 6784 MB [active] props errno 1, task errno 1; available 0 → 0 MB
+2026-12-26T11:33:49.472Z active; JIT off
+2026-12-26T11:33:49.475Z JIT: asking TrollStore apple-magnifier://enable-jit?bundle-id=com.sojubada.melonx.tvos
+2026-12-26T11:33:49.529Z scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed
+2026-12-26T11:33:49.743Z JIT: open URL refused (no TrollStore URL scheme?)
+2026-12-26T11:33:52.725Z controllers: Gamepad[ext]
+2026-12-26T11:34:41.823Z ---- launch 2.7.0 (1), Version 16.4 (Build 20L494)
+2026-12-26T11:34:41.825Z documents: /Users/runner/Library/Developer/CoreSimulator/Devices/64CEDAF9-6A50-457D-AB82-2C396DBFB928/data/Containers/Data/Application/C888C753-A6F4-4EB6-945A-39390A58E25B/Documents (app can write: false)
+2026-12-26T11:34:41.826Z data root: /Users/runner/Library/Developer/CoreSimulator/Devices/64CEDAF9-6A50-457D-AB82-2C396DBFB928/data/Containers/Data/Application/C888C753-A6F4-4EB6-945A-39390A58E25B/Library/Caches/MeloNX
+2026-12-26T11:34:41.830Z application support: writable (/Users/runner/Library/Developer/CoreSimulator/Devices/64CEDAF9-6A50-457D-AB82-2C396DBFB928/data/Containers/Data/Application/C888C753-A6F4-4EB6-945A-39390A58E25B/Library/Application Support/MeloNX)
+2026-12-26T11:34:41.833Z step: SDL
+2026-12-26T11:34:41.833Z step: memory
+2026-12-26T11:34:41.834Z jetsam limit 6784 MB [launch] props errno 1, task errno 1; available 0 → 0 MB
+2026-12-26T11:34:41.835Z RAM swap on: /Users/runner/Library/Developer/CoreSimulator/Devices/64CEDAF9-6A50-457D-AB82-2C396DBFB928/data/Containers/Data/Application/C888C753-A6F4-4EB6-945A-39390A58E25B/Library/Caches/MeloNX/swap; disk free 92544 MB
+2026-12-26T11:34:41.847Z JIT: debugged false, RW→RX no
+2026-12-26T11:34:41.848Z step: core initialize
+2026-12-26T11:34:41.848Z core initialized, firmware '19.0.1', prod.keys true
+2026-12-26T11:34:41.848Z text input / alert callbacks registered
+2026-12-26T11:34:41.848Z player select callback registered
+2026-12-26T11:34:41.849Z step: audio, controllers, UI
+2026-12-26T11:34:41.963Z controllers: 
+2026-12-26T11:34:42.088Z launch complete; video decoder (FFmpeg) missing — in-game movies may be black
+2026-12-26T11:34:42.241Z scan: 6 game(s), 2 update(s), 1 DLC file(s), 6 parsed
+2026-12-26T11:34:42.601Z jetsam limit 6784 MB [active] props errno 1, task errno 1; available 0 → 0 MB
+2026-12-26T11:34:42.602Z active; JIT off
+2026-12-26T11:34:42.602Z JIT: automatic request skipped (asked < 60 s ago)
+2026-12-26T11:34:42.651Z scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed
+2026-12-26T11:34:42.660Z controllers: Gamepad[ext]
+2026-12-26T11:35:49.972Z scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed
+2026-12-26T11:36:05.255Z scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed
+2026-12-26T11:36:22.906Z scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed
