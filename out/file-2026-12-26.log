@@ -1,0 +1,169 @@
+2026-12-26T09:51:07.674+0000 [Lifecycle] info [-] app launch | stage=1
+2026-12-26T09:51:07.692+0000 [Input] info [-] key router start | path=uiPress gcAvailable=0 swGC=1
+2026-12-26T09:51:07.692+0000 [Input] info [-] app keyboard | installed=1
+2026-12-26T09:51:07.692+0000 [Lifecycle] info [-] diag start | app=0.1.0(1) model=Apple TV tvos=16.4 dir=Diag freeMB=39778 webdav=-
+2026-12-26T09:51:07.693+0000 [Input] info [-] gcmouse probe start | present=0
+2026-12-26T09:51:07.696+0000 [Input] info [-] x1 start | speed=0.4
+2026-12-26T09:51:07.696+0000 [Input] info [-] x1 state | state=2
+2026-12-26T09:51:07.772+0000 [UI] info [-] screen enter | screen=root
+2026-12-26T09:51:07.803+0000 [Storage] info [-] local list | docs=4 roots=6 unreadable=0 ms=2
+2026-12-26T09:51:07.981+0000 [Input] info [-] pointer | available=0
+2026-12-26T09:51:08.043+0000 [Input] info [-] gc keyboard attach | vendor=Generic Keyboard path=gcKeyboard
+2026-12-26T09:52:42.726+0000 [Lifecycle] info [-] app launch | stage=1
+2026-12-26T09:52:42.742+0000 [Input] info [-] key router start | path=uiPress gcAvailable=0 swGC=1
+2026-12-26T09:52:42.742+0000 [Input] info [-] app keyboard | installed=1
+2026-12-26T09:52:42.742+0000 [Input] info [-] gcmouse probe start | present=0
+2026-12-26T09:52:42.745+0000 [Input] info [-] x1 start | speed=0.4
+2026-12-26T09:52:42.794+0000 [Input] info [-] x1 state | state=2
+2026-12-26T09:52:42.813+0000 [UI] info [-] screen enter | screen=root
+2026-12-26T09:52:42.873+0000 [Storage] info [-] local list | docs=4 roots=6 unreadable=0 ms=2
+2026-12-26T09:52:42.929+0000 [Lifecycle] info [-] diag start | app=0.1.0(1) model=Apple TV tvos=16.4 dir=Diag freeMB=39641 webdav=-
+2026-12-26T09:52:42.979+0000 [Input] info [-] pointer | available=0
+2026-12-26T09:52:42.996+0000 [Input] info [-] gc keyboard attach | vendor=Generic Keyboard path=gcKeyboard
+2026-12-26T09:53:02.432+0000 [Lifecycle] info [-] app launch | stage=1
+2026-12-26T09:53:02.435+0000 [Input] info [-] key router start | path=uiPress gcAvailable=0 swGC=1
+2026-12-26T09:53:02.435+0000 [Input] info [-] app keyboard | installed=1
+2026-12-26T09:53:02.435+0000 [Input] info [-] gcmouse probe start | present=0
+2026-12-26T09:53:02.437+0000 [Input] info [-] x1 start | speed=0.4
+2026-12-26T09:53:02.439+0000 [Input] info [-] x1 state | state=2
+2026-12-26T09:53:02.449+0000 [Lifecycle] info [-] diag start | app=0.1.0(1) model=Apple TV tvos=16.4 dir=Diag freeMB=38540 webdav=-
+2026-12-26T09:53:02.493+0000 [UI] info [-] screen enter | screen=root
+2026-12-26T09:53:02.513+0000 [Storage] info [-] local list | docs=4 roots=6 unreadable=0 ms=1
+2026-12-26T09:53:02.625+0000 [Input] info [-] pointer | available=0
+2026-12-26T09:53:02.650+0000 [Input] info [-] gc keyboard attach | vendor=Generic Keyboard path=gcKeyboard
+2026-12-26T09:53:05.488+0000 [Storage] info [xwesjdf] local list | docs=4 roots=6 unreadable=0 ms=0
+2026-12-26T09:53:08.296+0000 [Storage] info [xwesjdf] local open | file=1-hongbo.hwp bytes=643072 source=NAS 내려받음
+2026-12-26T09:53:08.375+0000 [Parse] info [8uafypk] format | format=hwp5 readonly=0 bytes=643072
+2026-12-26T09:53:08.376+0000 [Lifecycle] info [-] engine thread start | stack=4194304 qos=userInitiated
+2026-12-26T09:53:08.474+0000 [Parse] info [8uafypk] open | handle=1 bytes=643072 pages=4 rev=0 pw=0 ms=97
+2026-12-26T09:53:08.481+0000 [Render] info [-] 번들 글꼴 | n=6 이름=NanumMyeongjo-Bold.ttf,NanumMyeongjo-Regular.ttf,NotoSerifKR-Regular.otf,Pretendard-Bold.otf,Pretendard-Regular.otf,STIXTwoMath-Regular.ttf
+2026-12-26T09:53:08.849+0000 [Render] info [ghysp6z] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=108026 fonts=6 engineMs=325 rasterMs=42 stale버림=0 ms=368
+2026-12-26T09:53:09.008+0000 [Render] info [xau49bi] page | p=2 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=65455 fonts=6 engineMs=132 rasterMs=13 stale버림=0 ms=145
+2026-12-26T09:53:09.206+0000 [Edit] info [qa8npny] feature query | name=pageObjects ms=3 ok=1
+2026-12-26T09:53:09.208+0000 [Edit] info [82h6j7k] feature query | name=objects ms=0 ok=1
+2026-12-26T09:53:18.403+0000 [Edit] info [8bkmzes] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=2 rects=0 cell=- pages=- ms=23
+2026-12-26T09:53:18.572+0000 [Render] info [xkivwth] page | p=3 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=305540 fonts=6 engineMs=125 rasterMs=43 stale버림=0 ms=168
+2026-12-26T09:53:18.735+0000 [Edit] info [p363kbn] feature query | name=pageObjects ms=0 ok=1
+2026-12-26T09:53:18.736+0000 [Edit] info [v3v39xt] feature query | name=objects ms=0 ok=1
+2026-12-26T09:53:26.269+0000 [Input] info [-] viewer mode | mode=ribbon
+2026-12-26T09:53:30.626+0000 [Input] info [-] viewer mode | mode=document
+2026-12-26T09:53:32.439+0000 [Input] info [-] x1 stats | xy=0 merged=0 buttons=0 clicks=0 wheel=0 dist=0 speed=0.4 state=블루투스 꺼짐
+2026-12-26T09:53:35.966+0000 [Lifecycle] info [-] app launch | stage=1
+2026-12-26T09:53:35.972+0000 [Input] info [-] key router start | path=uiPress gcAvailable=0 swGC=1
+2026-12-26T09:53:35.972+0000 [Input] info [-] app keyboard | installed=1
+2026-12-26T09:53:35.972+0000 [Input] info [-] gcmouse probe start | present=0
+2026-12-26T09:53:35.973+0000 [Input] info [-] x1 start | speed=0.4
+2026-12-26T09:53:35.974+0000 [Input] info [-] x1 state | state=2
+2026-12-26T09:53:35.983+0000 [Lifecycle] info [-] diag start | app=0.1.0(1) model=Apple TV tvos=16.4 dir=Diag freeMB=40063 webdav=-
+2026-12-26T09:53:36.047+0000 [UI] info [-] screen enter | screen=root
+2026-12-26T09:53:36.064+0000 [Storage] info [-] local list | docs=4 roots=6 unreadable=0 ms=1
+2026-12-26T09:53:36.153+0000 [Input] info [-] pointer | available=0
+2026-12-26T09:53:36.169+0000 [Input] info [-] gc keyboard attach | vendor=Generic Keyboard path=gcKeyboard
+2026-12-26T09:53:38.980+0000 [Storage] info [pukcttf] local list | docs=4 roots=6 unreadable=0 ms=0
+2026-12-26T09:53:41.837+0000 [Storage] info [pukcttf] local open | file=1-hongbo.hwp bytes=643072 source=NAS 내려받음
+2026-12-26T09:53:41.881+0000 [Parse] info [pp6jch3] format | format=hwp5 readonly=0 bytes=643072
+2026-12-26T09:53:41.881+0000 [Lifecycle] info [-] engine thread start | stack=4194304 qos=userInitiated
+2026-12-26T09:53:41.897+0000 [Parse] info [pp6jch3] open | handle=1 bytes=643072 pages=4 rev=0 pw=0 ms=16
+2026-12-26T09:53:41.921+0000 [Render] info [-] 번들 글꼴 | n=6 이름=NanumMyeongjo-Bold.ttf,NanumMyeongjo-Regular.ttf,NotoSerifKR-Regular.otf,Pretendard-Bold.otf,Pretendard-Regular.otf,STIXTwoMath-Regular.ttf
+2026-12-26T09:53:42.115+0000 [Render] info [9gxbp2m] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=108026 fonts=6 engineMs=164 rasterMs=30 stale버림=0 ms=195
+2026-12-26T09:53:42.276+0000 [Render] info [vs8488c] page | p=2 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=65455 fonts=6 engineMs=136 rasterMs=19 stale버림=0 ms=155
+2026-12-26T09:53:42.469+0000 [Edit] info [z2j574p] feature query | name=pageObjects ms=0 ok=1
+2026-12-26T09:53:42.470+0000 [Edit] info [dkmntbw] feature query | name=objects ms=0 ok=1
+2026-12-26T09:53:48.518+0000 [Lifecycle] info [-] session close | handle=1
+2026-12-26T09:53:48.519+0000 [Storage] info [pukcttf] local list | docs=4 roots=6 unreadable=0 ms=1
+2026-12-26T09:53:49.040+0000 [Lifecycle] info [-] viewer freed | live=0
+2026-12-26T09:53:54.218+0000 [Lifecycle] info [-] app launch | stage=1
+2026-12-26T09:53:54.222+0000 [Input] info [-] key router start | path=uiPress gcAvailable=0 swGC=1
+2026-12-26T09:53:54.222+0000 [Input] info [-] app keyboard | installed=1
+2026-12-26T09:53:54.223+0000 [Input] info [-] gcmouse probe start | present=0
+2026-12-26T09:53:54.223+0000 [Input] info [-] x1 start | speed=0.4
+2026-12-26T09:53:54.253+0000 [Input] info [-] x1 state | state=2
+2026-12-26T09:53:54.273+0000 [UI] info [-] screen enter | screen=root
+2026-12-26T09:53:54.296+0000 [Storage] info [-] local list | docs=4 roots=6 unreadable=0 ms=4
+2026-12-26T09:53:54.377+0000 [Input] info [-] pointer | available=0
+2026-12-26T09:53:54.397+0000 [Input] info [-] gc keyboard attach | vendor=Generic Keyboard path=gcKeyboard
+2026-12-26T09:53:54.412+0000 [Lifecycle] info [-] diag start | app=0.1.0(1) model=Apple TV tvos=16.4 dir=Diag freeMB=39930 webdav=-
+2026-12-26T09:53:57.409+0000 [Storage] info [ib2gyxg] local list | docs=4 roots=6 unreadable=0 ms=3
+2026-12-26T09:54:01.194+0000 [Storage] info [ib2gyxg] local open | file=2-sueop.hwpx bytes=134304 source=NAS 내려받음
+2026-12-26T09:54:01.287+0000 [Parse] info [ew5nvfe] format | format=hwpx readonly=0 bytes=134304
+2026-12-26T09:54:01.287+0000 [Lifecycle] info [-] engine thread start | stack=4194304 qos=userInitiated
+2026-12-26T09:54:02.507+0000 [Parse] info [ew5nvfe] open | handle=1 bytes=134304 pages=46 rev=0 pw=0 ms=1219
+2026-12-26T09:54:02.518+0000 [Render] info [-] 번들 글꼴 | n=6 이름=NanumMyeongjo-Bold.ttf,NanumMyeongjo-Regular.ttf,NotoSerifKR-Regular.otf,Pretendard-Bold.otf,Pretendard-Regular.otf,STIXTwoMath-Regular.ttf
+2026-12-26T09:54:02.596+0000 [Render] info [2iuu9iv] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=27359 fonts=6 engineMs=51 rasterMs=34 stale버림=0 ms=85
+2026-12-26T09:54:02.685+0000 [Edit] warn [byiex6f] WARN 느린 요청 | op=hwp4PageStart ms=89 bytes=31
+2026-12-26T09:54:02.686+0000 [Edit] info [byiex6f] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=90
+2026-12-26T09:54:03.004+0000 [Render] info [9cc5yxn] page | p=2 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=288100 fonts=6 engineMs=264 rasterMs=52 stale버림=0 ms=317
+2026-12-26T09:54:03.005+0000 [Edit] info [jjickah] feature query | name=pageObjects ms=58 ok=1
+2026-12-26T09:54:03.007+0000 [Edit] info [ca4yp3w] feature query | name=objects ms=1 ok=1
+2026-12-26T09:54:16.882+0000 [Lifecycle] info [-] app launch | stage=1
+2026-12-26T09:54:16.888+0000 [Input] info [-] key router start | path=uiPress gcAvailable=0 swGC=1
+2026-12-26T09:54:16.888+0000 [Input] info [-] app keyboard | installed=1
+2026-12-26T09:54:16.888+0000 [Input] info [-] gcmouse probe start | present=0
+2026-12-26T09:54:16.889+0000 [Input] info [-] x1 start | speed=0.4
+2026-12-26T09:54:16.891+0000 [Input] info [-] x1 state | state=2
+2026-12-26T09:54:16.966+0000 [UI] info [-] screen enter | screen=root
+2026-12-26T09:54:16.977+0000 [Lifecycle] info [-] diag start | app=0.1.0(1) model=Apple TV tvos=16.4 dir=Diag freeMB=40007 webdav=-
+2026-12-26T09:54:16.994+0000 [Storage] info [-] local list | docs=4 roots=6 unreadable=0 ms=4
+2026-12-26T09:54:17.112+0000 [Input] info [-] pointer | available=0
+2026-12-26T09:54:17.138+0000 [Input] info [-] gc keyboard attach | vendor=Generic Keyboard path=gcKeyboard
+2026-12-26T09:54:20.111+0000 [Storage] info [b7nz94i] local list | docs=4 roots=6 unreadable=0 ms=8
+2026-12-26T09:54:24.501+0000 [Storage] info [b7nz94i] local open | file=3-form.hwp bytes=18432 source=NAS 내려받음
+2026-12-26T09:54:24.579+0000 [Parse] info [ppr48gc] format | format=hwp5 readonly=0 bytes=18432
+2026-12-26T09:54:24.580+0000 [Lifecycle] info [-] engine thread start | stack=4194304 qos=userInitiated
+2026-12-26T09:54:24.584+0000 [Parse] info [ppr48gc] open | handle=1 bytes=18432 pages=1 rev=0 pw=0 ms=3
+2026-12-26T09:54:24.608+0000 [Render] info [-] 번들 글꼴 | n=6 이름=NanumMyeongjo-Bold.ttf,NanumMyeongjo-Regular.ttf,NotoSerifKR-Regular.otf,Pretendard-Bold.otf,Pretendard-Regular.otf,STIXTwoMath-Regular.ttf
+2026-12-26T09:54:24.730+0000 [Render] info [sg6dghb] page | p=1 scale=2.0 rev=0 fg=0 pt=794x1123 px=1587x2245 pdfBytes=12136 fonts=6 engineMs=109 rasterMs=18 stale버림=0 ms=127
+2026-12-26T09:54:24.738+0000 [Edit] info [sbdfktc] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=6
+2026-12-26T09:54:25.084+0000 [Edit] info [mbkjyac] feature query | name=pageObjects ms=1 ok=1
+2026-12-26T09:54:25.086+0000 [Edit] info [m96arhf] feature query | name=objects ms=0 ok=1
+2026-12-26T09:54:39.822+0000 [Lifecycle] info [-] app launch | stage=1
+2026-12-26T09:54:39.827+0000 [Input] info [-] key router start | path=uiPress gcAvailable=0 swGC=1
+2026-12-26T09:54:39.827+0000 [Input] info [-] app keyboard | installed=1
+2026-12-26T09:54:39.827+0000 [Input] info [-] gcmouse probe start | present=0
+2026-12-26T09:54:39.828+0000 [Input] info [-] x1 start | speed=0.4
+2026-12-26T09:54:39.829+0000 [Input] info [-] x1 state | state=2
+2026-12-26T09:54:39.865+0000 [UI] info [-] screen enter | screen=root
+2026-12-26T09:54:39.887+0000 [Storage] info [-] local list | docs=4 roots=6 unreadable=0 ms=2
+2026-12-26T09:54:39.899+0000 [Lifecycle] info [-] diag start | app=0.1.0(1) model=Apple TV tvos=16.4 dir=Diag freeMB=40143 webdav=-
+2026-12-26T09:54:39.965+0000 [Input] info [-] pointer | available=0
+2026-12-26T09:54:39.983+0000 [Input] info [-] gc keyboard attach | vendor=Generic Keyboard path=gcKeyboard
+2026-12-26T09:54:42.808+0000 [Storage] info [rbdiybw] local list | docs=4 roots=6 unreadable=0 ms=0
+2026-12-26T09:54:47.767+0000 [Storage] info [rbdiybw] local open | file=4-exam.hwp bytes=10418688 source=NAS 내려받음
+2026-12-26T09:54:47.854+0000 [Parse] info [tu7tqha] format | format=hwp5 readonly=0 bytes=10418688
+2026-12-26T09:54:47.855+0000 [Lifecycle] info [-] engine thread start | stack=4194304 qos=userInitiated
+2026-12-26T09:54:48.090+0000 [Parse] info [tu7tqha] open | handle=1 bytes=10418688 pages=20 rev=0 pw=0 ms=234
+2026-12-26T09:54:48.093+0000 [Render] info [-] 번들 글꼴 | n=6 이름=NanumMyeongjo-Bold.ttf,NanumMyeongjo-Regular.ttf,NotoSerifKR-Regular.otf,Pretendard-Bold.otf,Pretendard-Regular.otf,STIXTwoMath-Regular.ttf
+2026-12-26T09:54:48.871+0000 [Edit] warn [weuzvrm] WARN 느린 요청 | op=renderPagePdf ms=777 bytes=1389
+2026-12-26T09:54:48.955+0000 [Render] info [weuzvrm] page | p=1 scale=2.0 rev=0 fg=0 pt=1123x1587 px=2245x3175 pdfBytes=645680 fonts=6 engineMs=779 rasterMs=82 stale버림=0 ms=861
+2026-12-26T09:54:49.077+0000 [Edit] warn [ijhnpme] WARN 느린 요청 | op=hwp4PageStart ms=121 bytes=31
+2026-12-26T09:54:49.080+0000 [Edit] info [ijhnpme] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=1 rects=0 cell=- pages=- ms=124
+2026-12-26T09:54:49.575+0000 [Render] info [an4cxex] page | p=2 scale=2.0 rev=0 fg=0 pt=1123x1587 px=2245x3175 pdfBytes=177615 fonts=6 engineMs=463 rasterMs=31 stale버림=0 ms=494
+2026-12-26T09:54:49.580+0000 [Edit] info [74rsgu9] feature query | name=pageObjects ms=273 ok=1
+2026-12-26T09:54:49.581+0000 [Edit] info [y4nbant] feature query | name=objects ms=1 ok=1
+2026-12-26T09:55:01.790+0000 [Edit] warn [dpse92i] WARN 느린 요청 | op=hwp4PageStart ms=76 bytes=31
+2026-12-26T09:55:01.792+0000 [Edit] info [dpse92i] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=2 rects=0 cell=- pages=- ms=79
+2026-12-26T09:55:02.205+0000 [Render] info [rjyv3e2] page | p=3 scale=2.0 rev=0 fg=0 pt=1123x1587 px=2245x3175 pdfBytes=162755 fonts=6 engineMs=379 rasterMs=32 stale버림=0 ms=412
+2026-12-26T09:55:02.206+0000 [Edit] info [b63993q] feature query | name=pageObjects ms=138 ok=1
+2026-12-26T09:55:02.209+0000 [Edit] info [52ym5ud] feature query | name=objects ms=2 ok=1
+2026-12-26T09:55:02.356+0000 [Edit] info [yru9rwm] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=3 rects=0 cell=- pages=- ms=24
+2026-12-26T09:55:02.839+0000 [Render] info [667hv6r] page | p=4 scale=2.0 rev=0 fg=0 pt=1123x1587 px=2245x3175 pdfBytes=150356 fonts=6 engineMs=447 rasterMs=35 stale버림=0 ms=483
+2026-12-26T09:55:02.841+0000 [Edit] info [c7ez57z] feature query | name=pageObjects ms=156 ok=1
+2026-12-26T09:55:02.844+0000 [Edit] info [ma2x6k5] feature query | name=objects ms=2 ok=1
+2026-12-26T09:55:02.968+0000 [Edit] info [hv8x6r8] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=4 rects=0 cell=- pages=- ms=18
+2026-12-26T09:55:03.503+0000 [Edit] warn [sp55e8q] WARN 느린 요청 | op=renderPagePdf ms=534 bytes=1389
+2026-12-26T09:55:03.553+0000 [Render] info [sp55e8q] page | p=5 scale=2.0 rev=0 fg=0 pt=1123x1587 px=2245x3175 pdfBytes=701580 fonts=6 engineMs=535 rasterMs=49 stale버림=0 ms=584
+2026-12-26T09:55:03.554+0000 [Edit] info [xhk28b5] feature query | name=pageObjects ms=251 ok=1
+2026-12-26T09:55:03.556+0000 [Edit] info [zriqs7q] feature query | name=objects ms=2 ok=1
+2026-12-26T09:55:03.605+0000 [Edit] info [j6uicp5] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=5 rects=0 cell=- pages=- ms=36
+2026-12-26T09:55:04.142+0000 [Render] info [2rerxy4] page | p=6 scale=2.0 rev=0 fg=0 pt=1123x1587 px=2245x3175 pdfBytes=288872 fonts=6 engineMs=491 rasterMs=44 stale버림=0 ms=536
+2026-12-26T09:55:04.145+0000 [Edit] info [jrghcbk] feature query | name=pageObjects ms=223 ok=1
+2026-12-26T09:55:04.148+0000 [Edit] info [hmtrnt8] feature query | name=objects ms=1 ok=1
+2026-12-26T09:55:04.215+0000 [Edit] info [yabarbw] edit | intent=placePage rev=0 changed=0 history=0 compose=- caretPage=6 rects=0 cell=- pages=- ms=30
+2026-12-26T09:55:04.654+0000 [Render] info [2dugunj] page | p=7 scale=2.0 rev=0 fg=0 pt=1123x1587 px=2245x3175 pdfBytes=175585 fonts=6 engineMs=409 rasterMs=29 stale버림=0 ms=438
+2026-12-26T09:55:04.658+0000 [Edit] info [r86k7ei] feature query | name=pageObjects ms=120 ok=1
+2026-12-26T09:55:04.659+0000 [Edit] info [7qqmpt2] feature query | name=objects ms=1 ok=1
+2026-12-26T09:55:09.830+0000 [Input] info [-] x1 stats | xy=0 merged=0 buttons=0 clicks=0 wheel=0 dist=0 speed=0.4 state=블루투스 꺼짐
+2026-12-26T09:55:12.555+0000 [Lifecycle] info [-] app background | footprintMB=109
+2026-12-26T09:55:12.561+0000 [Input] info [-] x1 release | reason=background
+2026-12-26T09:55:31.565+0000 [Storage] info [-] page cache | entries=7 used=190MB budget=192MB hit=5 miss=7 evict=0 footprint=110MB
+2026-12-26T09:55:39.830+0000 [Input] info [-] x1 stats | xy=0 merged=0 buttons=0 clicks=0 wheel=0 dist=0 speed=0.4 state=백그라운드
