@@ -76,6 +76,8 @@ def main():
                 os.utime(q, (m, m)); seeded += 1      # 이름 순서 = 최근 순서
         if cfg.get("seed"):
             add("PASS" if seeded else "FAIL", "표본 문서 넣기", f"{seeded}개")
+        if cfg.get("readonly_documents"):     # 실기기처럼 Documents 쓰기를 막는다
+            os.makedirs(f"{data}/Documents", exist_ok=True); os.chmod(f"{data}/Documents", 0o500)
         simctl("launch", udid, bid)
         time.sleep(8)
         pid = launchd_pid(udid, bid)

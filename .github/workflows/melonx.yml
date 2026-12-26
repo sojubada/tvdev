@@ -1,0 +1,51 @@
+name: melonx
+on: {push: {branches: [suite/melonx]}}
+permissions: {contents: read}
+concurrency: {group: melonx, cancel-in-progress: true}
+jobs:
+  sim:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: echo "ref=$(python3 -c 'import json;print(json.load(open("apps/melonx.json"))["ref"])')" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with: {repository: sojubada/MeloNX, ref: "${{ steps.r.outputs.ref }}", path: target, persist-credentials: false}
+      - name: 도구
+        run: |
+          XC="$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"; sudo xcode-select -s "$XC/Contents/Developer"
+          xcodebuild -version; xcrun simctl list runtimes | grep -i tvos || true
+          brew install -q xcodegen
+          python3 -m venv .venv && .venv/bin/pip install -q pillow
+          xcrun simctl list runtimes | grep -q "tvOS 16.4" || xcodebuild -downloadPlatform tvOS -buildVersion 16.4
+          git init -q sdl && git -C sdl fetch -q --depth 1 https://github.com/libsdl-org/SDL.git e4f75bac451230d31695158ed35f459e7a04585c && git -C sdl checkout -q FETCH_HEAD
+      - name: 빌드
+        run: |
+          .venv/bin/python suites/melonx/seed.py target/seed
+          mkdir -p target/keys && echo "stub" > target/keys/prod.keys
+          python3 suites/melonx/prepare.py target "$PWD/sdl/include"
+          DIR=target SCHEME=MeloNX-tvOS bash tools/build.sh sim
+      - name: 시험
+        run: |
+          codesign -f -s - --deep "$(cat app-path.txt)"
+          (cd probe && xcodegen generate -q)
+          .venv/bin/python tools/tvsim.py --app "$(cat app-path.txt)" --config apps/melonx.json --dir target --probe probe/TVProbe.xcodeproj --out out --runtime 16.4 || true
+      - if: always()
+        run: mkdir -p out; sips -Z 1920 out/*.png >/dev/null || true; grep -E "error:|Undefined|\"_" build.log | sort -u > out/build-errors.txt || true; tail -60 build.log > out/build-tail.txt || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: sim, path: out}
+  results:
+    if: always()
+    needs: sim
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: sim, path: r}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd r && git init -q && git add -A
+          git -c user.name=tvdev -c user.email=tvdev@users.noreply.github.com commit -qm "MeloNX 화면 시험 결과 $GITHUB_RUN_ID"
+          git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/suite-results/melonx-$GITHUB_RUN_ID"
