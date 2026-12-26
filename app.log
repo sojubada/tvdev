@@ -1,0 +1,61 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-26 11:16:23.353 E  MeloNX[5016:0] [com.apple.os_debug_log:] assertion failed: 25G342 20L494: libxpc.dylib + 69004 [CDFB74BB-A724-3B46-AE2C-432CAC2FB72B]: 0x7d
+2026-12-26 11:16:23.402 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] ---- launch 2.7.0 (1), Version 16.4 (Build 20L494) |
+2026-12-26 11:16:23.403 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] documents: /Users/runner/Library/Developer/CoreSimulator/Devices/4C87DE58-8E30-4B8D-83B9-0A20F6B50737/data/Containers/Data/Application/3400C0B1-9109-485F-9150-381194D95307/Documents (app can write: false) |
+2026-12-26 11:16:23.403 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] data root: /Users/runner/Library/Developer/CoreSimulator/Devices/4C87DE58-8E30-4B8D-83B9-0A20F6B50737/data/Containers/Data/Application/3400C0B1-9109-485F-9150-381194D95307/Library/Caches/MeloNX |
+2026-12-26 11:16:23.404 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] application support: writable (/Users/runner/Library/Developer/CoreSimulator/Devices/4C87DE58-8E30-4B8D-83B9-0A20F6B50737/data/Containers/Data/Application/3400C0B1-9109-485F-9150-381194D95307/Library/Application Support/MeloNX) |
+2026-12-26 11:16:23.407 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] step: SDL |
+2026-12-26 11:16:23.407 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] step: memory |
+2026-12-26 11:16:23.408 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] jetsam limit 6784 MB [launch] props errno 1, task errno 1; available 0 \M-b\M^F\M^R 0 MB |
+2026-12-26 11:16:23.410 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] RAM swap on: /Users/runner/Library/Developer/CoreSimulator/Devices/4C87DE58-8E30-4B8D-83B9-0A20F6B50737/data/Containers/Data/Application/3400C0B1-9109-485F-9150-381194D95307/Library/Caches/MeloNX/swap; disk free 92721 MB |
+2026-12-26 11:16:23.425 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] JIT: debugged false, RW\M-b\M^F\M^RRX no |
+2026-12-26 11:16:23.425 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] step: core initialize |
+2026-12-26 11:16:23.425 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] core initialized, firmware '19.0.1', prod.keys true |
+2026-12-26 11:16:23.425 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] text input / alert callbacks registered |
+2026-12-26 11:16:23.425 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] player select callback registered |
+2026-12-26 11:16:23.425 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] step: audio, controllers, UI |
+2026-12-26 11:16:23.473 E  MeloNX[5016:497c] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x600001cb96e0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-26 11:16:23.507 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] controllers:  |
+2026-12-26 11:16:23.767 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] launch complete; video decoder (FFmpeg) missing \M-b\M^@\M^T in-game movies may be black |
+2026-12-26 11:16:24.247 I  MeloNX[5016:498e] [com.sojubada.melonx.tvos:Lifecycle] [-] scan: 6 game(s), 2 update(s), 1 DLC file(s), 6 parsed |
+2026-12-26 11:16:24.261 I  MeloNX[5016:498e] [com.sojubada.melonx.tvos:Storage] [-] update selected: v1900544 of 2 |
+2026-12-26 11:16:24.264 I  MeloNX[5016:498e] [com.sojubada.melonx.tvos:Storage] [-] dlc on: a-forest-dlc.nsp |
+2026-12-26 11:16:24.592 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] jetsam limit 6784 MB [active] props errno 1, task errno 1; available 0 \M-b\M^F\M^R 0 MB |
+2026-12-26 11:16:24.592 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] active; JIT off |
+2026-12-26 11:16:24.594 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] JIT: asking TrollStore apple-magnifier://enable-jit?bundle-id=com.sojubada.melonx.tvos |
+2026-12-26 11:16:24.633 I  MeloNX[5016:498d] [com.sojubada.melonx.tvos:Lifecycle] [-] scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed |
+2026-12-26 11:16:24.635 E  MeloNX[5016:498f] [com.apple.launchservices:default] Failed to open URL apple-magnifier://enable-jit?bundle-id=com.sojubada.melonx.tvos: Error Domain=NSOSStatusErrorDomain Code=-10814 "(null)" UserInfo={_LSLine=244, _LSFunction=-[_LSDOpenClient openURL:fileHandle:options:completionHandler:]}
+2026-12-26 11:16:24.660 E  MeloNX[5016:497c] [com.apple.imageio:MeloNX] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, not in dyld cache)'
+2026-12-26 11:16:24.979 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] JIT: open URL refused (no TrollStore URL scheme?) |
+2026-12-26 11:16:26.819 I  MeloNX[5016:497c] [com.sojubada.melonx.tvos:Lifecycle] [-] controllers: Gamepad[ext] |
+2026-12-26 11:16:57.154 E  MeloNX[6425:0] [com.apple.os_debug_log:] assertion failed: 25G342 20L494: libxpc.dylib + 69004 [CDFB74BB-A724-3B46-AE2C-432CAC2FB72B]: 0x7d
+2026-12-26 11:16:57.236 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] ---- launch 2.7.0 (1), Version 16.4 (Build 20L494) |
+2026-12-26 11:16:57.237 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] documents: /Users/runner/Library/Developer/CoreSimulator/Devices/4C87DE58-8E30-4B8D-83B9-0A20F6B50737/data/Containers/Data/Application/3400C0B1-9109-485F-9150-381194D95307/Documents (app can write: false) |
+2026-12-26 11:16:57.237 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] data root: /Users/runner/Library/Developer/CoreSimulator/Devices/4C87DE58-8E30-4B8D-83B9-0A20F6B50737/data/Containers/Data/Application/3400C0B1-9109-485F-9150-381194D95307/Library/Caches/MeloNX |
+2026-12-26 11:16:57.238 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] application support: writable (/Users/runner/Library/Developer/CoreSimulator/Devices/4C87DE58-8E30-4B8D-83B9-0A20F6B50737/data/Containers/Data/Application/3400C0B1-9109-485F-9150-381194D95307/Library/Application Support/MeloNX) |
+2026-12-26 11:16:57.239 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] step: SDL |
+2026-12-26 11:16:57.239 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] step: memory |
+2026-12-26 11:16:57.240 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] jetsam limit 6784 MB [launch] props errno 1, task errno 1; available 0 \M-b\M^F\M^R 0 MB |
+2026-12-26 11:16:57.240 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] RAM swap on: /Users/runner/Library/Developer/CoreSimulator/Devices/4C87DE58-8E30-4B8D-83B9-0A20F6B50737/data/Containers/Data/Application/3400C0B1-9109-485F-9150-381194D95307/Library/Caches/MeloNX/swap; disk free 92560 MB |
+2026-12-26 11:16:57.248 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] JIT: debugged false, RW\M-b\M^F\M^RRX no |
+2026-12-26 11:16:57.248 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] step: core initialize |
+2026-12-26 11:16:57.248 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] core initialized, firmware '19.0.1', prod.keys true |
+2026-12-26 11:16:57.248 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] text input / alert callbacks registered |
+2026-12-26 11:16:57.248 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] player select callback registered |
+2026-12-26 11:16:57.248 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] step: audio, controllers, UI |
+2026-12-26 11:16:57.295 E  MeloNX[6425:5965] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000026a19e0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-26 11:16:57.324 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] controllers:  |
+2026-12-26 11:16:57.468 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] launch complete; video decoder (FFmpeg) missing \M-b\M^@\M^T in-game movies may be black |
+2026-12-26 11:16:57.617 I  MeloNX[6425:5983] [com.sojubada.melonx.tvos:Lifecycle] [-] scan: 6 game(s), 2 update(s), 1 DLC file(s), 6 parsed |
+2026-12-26 11:16:57.756 E  MeloNX[6425:5965] [com.apple.imageio:MeloNX] buildPluginList:922: *** ERROR: failed to load 'RawCamera' bundle: 'dlopen(/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera, 0x0101): tried: '/Users/runner/work/tvdev/tvdev/build-probe/Build/Products/Debug-appletvsimulator/RawCamera' (no such file), '/Library/Developer/CoreSimulator/Volumes/tvOS_20L494/Library/Developer/CoreSimulator/Profiles/Runtimes/tvOS 16.4.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file), '/System/Library/CoreServices/RawCamera.bundle/Contents/MacOS/RawCamera' (no such file, not in dyld cache)'
+2026-12-26 11:16:57.903 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] controllers: Gamepad[ext] |
+2026-12-26 11:16:58.114 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] jetsam limit 6784 MB [active] props errno 1, task errno 1; available 0 \M-b\M^F\M^R 0 MB |
+2026-12-26 11:16:58.114 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] active; JIT off |
+2026-12-26 11:16:58.114 I  MeloNX[6425:5965] [com.sojubada.melonx.tvos:Lifecycle] [-] JIT: automatic request skipped (asked < 60 s ago) |
+2026-12-26 11:16:58.135 I  MeloNX[6425:5993] [com.sojubada.melonx.tvos:Lifecycle] [-] scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed |
+2026-12-26 11:17:05.740 E  MeloNX[6425:5965] [com.apple.UIKit:Assert] UIFocusItem: <_TtGC7SwiftUI14_UIHostingViewVS_7AnyView_: 0x14e620f70; frame = (0 0; 1920 1080); clipsToBounds = YES; gestureRecognizers = <NSArray: 0x6000028ac3f0>; layer = <CALayer: 0x6000026de1e0>> with parentFocusEnvironment: <_TtGC7SwiftUI32NavigationStackHostingControllerVS_7AnyView_: 0x14f01c400>  focusItemContainer: (null) has no coordinate space.
+2026-12-26 11:17:26.657 I  MeloNX[6425:5969] [com.sojubada.melonx.tvos:Lifecycle] [-] scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed |
+2026-12-26 11:17:32.399 E  MeloNX[6425:5965] [com.apple.UIKit:Assert] UIFocusItem: <_TtGC7SwiftUI14_UIHostingViewVS_7AnyView_: 0x14e620f70; frame = (0 0; 1920 1080); clipsToBounds = YES; gestureRecognizers = <NSArray: 0x6000028ac3f0>; layer = <CALayer: 0x6000026de1e0>> with parentFocusEnvironment: <_TtGC7SwiftUI32NavigationStackHostingControllerVS_7AnyView_: 0x14f01c400>  focusItemContainer: (null) has no coordinate space.
+2026-12-26 11:17:41.601 I  MeloNX[6425:5967] [com.sojubada.melonx.tvos:Lifecycle] [-] scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed |
+2026-12-26 11:17:48.222 E  MeloNX[6425:5965] [com.apple.UIKit:Assert] UIFocusItem: <_TtGC7SwiftUI14_UIHostingViewVS_7AnyView_: 0x14e620f70; frame = (0 0; 1920 1080); clipsToBounds = YES; gestureRecognizers = <NSArray: 0x6000028ac3f0>; layer = <CALayer: 0x6000026de1e0>> with parentFocusEnvironment: <_TtGC7SwiftUI32NavigationStackHostingControllerVS_7AnyView_: 0x14f01c400>  focusItemContainer: (null) has no coordinate space.
+2026-12-26 11:17:51.314 I  MeloNX[6425:5969] [com.sojubada.melonx.tvos:Lifecycle] [-] scan: 6 game(s), 2 update(s), 1 DLC file(s), 0 parsed |
