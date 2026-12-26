@@ -4,7 +4,7 @@ permissions: {contents: read}
 concurrency: {group: melonx, cancel-in-progress: true}
 jobs:
   sim:
-    runs-on: macos-26
+    runs-on: macos-15   # macos-26 은 배정이 안 될 때가 많다. Xcode 26 은 여기에도 있다
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -14,7 +14,7 @@ jobs:
         with: {repository: sojubada/MeloNX, ref: "${{ steps.r.outputs.ref }}", path: target, persist-credentials: false}
       - name: 도구
         run: |
-          XC="$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"; sudo xcode-select -s "$XC/Contents/Developer"
+          XC="$(ls -d /Applications/Xcode_26*.app | grep -vi beta | sort -V | tail -1)"; sudo xcode-select -s "$XC/Contents/Developer"
           xcodebuild -version; xcrun simctl list runtimes | grep -i tvos || true
           brew install -q xcodegen
           python3 -m venv .venv && .venv/bin/pip install -q pillow
