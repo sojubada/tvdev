@@ -1,0 +1,270 @@
+{
+ "meta": {
+  "bundle_id": "com.sojubada.hwp4tvos",
+  "version": "0.1.0",
+  "device": "Apple TV 4K (3rd generation)",
+  "tvos": "16.4"
+ },
+ "summary": {
+  "PASS": 49,
+  "WARN": 1,
+  "FAIL": 1
+ },
+ "rows": [
+  {
+   "verdict": "PASS",
+   "name": "시뮬레이터 부팅",
+   "detail": "Apple TV 4K (3rd generation), tvOS 16.4, 17초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "설치",
+   "detail": "com.sojubada.hwp4tvos"
+  },
+  {
+   "verdict": "PASS",
+   "name": "표본 문서 넣기",
+   "detail": "4개"
+  },
+  {
+   "verdict": "PASS",
+   "name": "실행 8초 후 생존",
+   "detail": "pid 8512"
+  },
+  {
+   "verdict": "PASS",
+   "name": "첫 화면이 비어 있지 않음",
+   "detail": "3840×2160, 밝기 편차 53.8"
+  },
+  {
+   "verdict": "PASS",
+   "name": "메모리(시작 직후)",
+   "detail": "26.0MB / 기기 상한 2097MB (footprint)"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 01 첫 화면",
+   "detail": "'이 기기' 표시, 포커스 [새 문서], 1.3초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 02 첫 화면 맨 아래 단추까지 이동",
+   "detail": "down×12, 포커스 [캐시 비우기], 7.6초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 03 첫 화면 맨 위로 되돌아가기",
+   "detail": "up×12, 포커스 [새 문서], 7.6초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 04 hwp: 새로 시작",
+   "detail": "'이 기기' 표시, 3.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 05 hwp: 목록 열기",
+   "detail": "down×1, 포커스 [이 기기], 0.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 06 hwp: 목록 표시",
+   "detail": "select×1, '4-exam.hwp' 표시, '캐시 비우기' 사라짐, 포커스 [1-hongbo.hwp 628KB · 2026-12-26 09:37 · NAS 내려받음], 2.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 07 hwp 열기",
+   "detail": "select×1, '1-hongbo.hwp · 쪽 1/' 표시, 9.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 08 다음 쪽",
+   "detail": "right×1, '쪽 2/' 표시, 5.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 09 아래로 스크롤",
+   "detail": "down×3, 1.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 10 리본 열기",
+   "detail": "playPause×1, '[리본]' 표시, 1.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 11 리본 안 이동",
+   "detail": "right×3, 포커스 [문단], 2.1초"
+  },
+  {
+   "verdict": "FAIL",
+   "name": "리모컨 12 리본에서 메뉴 버튼: 리본만 닫히고 문서는 유지",
+   "detail": "'1-hongbo.hwp · 쪽 2/' 가 8초 안에 나타나지 않음, 10.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 13 hwp 닫기: 새로 시작",
+   "detail": "'이 기기' 표시, 3.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 14 hwp 닫기: 목록 열기",
+   "detail": "down×1, 포커스 [이 기기], 0.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 15 hwp 닫기: 목록 표시",
+   "detail": "select×1, '4-exam.hwp' 표시, '캐시 비우기' 사라짐, 포커스 [1-hongbo.hwp 628KB · 2026-12-26 09:37 · NAS 내려받음], 2.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 16 다시 열기(보던 쪽 기억)",
+   "detail": "select×1, '1-hongbo.hwp · 쪽' 표시, 6.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 17 문서에서 메뉴 버튼: 목록으로 돌아감",
+   "detail": "menu×1, '2-sueop.hwpx' 표시, '1-hongbo.hwp · 쪽' 사라짐, 4.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 18 2-sueop.hwpx: 새로 시작",
+   "detail": "'이 기기' 표시, 3.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 19 2-sueop.hwpx: 목록 열기",
+   "detail": "down×1, 포커스 [이 기기], 0.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 20 2-sueop.hwpx: 목록 표시",
+   "detail": "select×1, '4-exam.hwp' 표시, '캐시 비우기' 사라짐, 포커스 [1-hongbo.hwp 628KB · 2026-12-26 09:37 · NAS 내려받음], 2.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 21 2-sueop.hwpx: 줄 고르기",
+   "detail": "down×1, 포커스 [2-sueop.hwpx 131KB · 2026-12-26 09:36 · NAS 내려받음], 0.8초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 22 2-sueop.hwpx 열기",
+   "detail": "select×1, '2-sueop.hwpx · 쪽 1/' 표시, 14.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 23 3-form.hwp: 새로 시작",
+   "detail": "'이 기기' 표시, 3.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 24 3-form.hwp: 목록 열기",
+   "detail": "down×1, 포커스 [이 기기], 0.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 25 3-form.hwp: 목록 표시",
+   "detail": "select×1, '4-exam.hwp' 표시, '캐시 비우기' 사라짐, 포커스 [1-hongbo.hwp 628KB · 2026-12-26 09:37 · NAS 내려받음], 3.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 26 3-form.hwp: 줄 고르기",
+   "detail": "down×2, 포커스 [3-form.hwp 18KB · 2026-12-26 09:35 · NAS 내려받음], 1.4초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 27 3-form.hwp 열기",
+   "detail": "select×1, '3-form.hwp · 쪽 1/' 표시, 13.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 28 4-exam.hwp: 새로 시작",
+   "detail": "'이 기기' 표시, 3.9초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 29 4-exam.hwp: 목록 열기",
+   "detail": "down×1, 포커스 [이 기기], 0.7초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 30 4-exam.hwp: 목록 표시",
+   "detail": "select×1, '4-exam.hwp' 표시, '캐시 비우기' 사라짐, 포커스 [1-hongbo.hwp 628KB · 2026-12-26 09:37 · NAS 내려받음], 3.0초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 31 4-exam.hwp: 줄 고르기",
+   "detail": "down×3, 포커스 [4-exam.hwp 9.9MB · 2026-12-26 09:34 · NAS 내려받음], 2.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 32 4-exam.hwp 열기",
+   "detail": "select×1, '4-exam.hwp · 쪽 1/' 표시, 14.0초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 33 쪽 빨리 넘기기 5회",
+   "detail": "right×5, 9.4초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "리모컨 34 배경 전환 후 문서 유지",
+   "detail": "5초 뒤 복귀, '4-exam.hwp · 쪽' 표시, 22.1초"
+  },
+  {
+   "verdict": "PASS",
+   "name": "메모리(시나리오 후)",
+   "detail": "114.0MB / 기기 상한 2097MB (footprint)"
+  },
+  {
+   "verdict": "PASS",
+   "name": "크래시 리포트",
+   "detail": "0건"
+  },
+  {
+   "verdict": "PASS",
+   "name": "앱 파일 로그",
+   "detail": "176줄"
+  },
+  {
+   "verdict": "PASS",
+   "name": "앱 로그 수집",
+   "detail": "자체 로그 142줄, 그중 오류 7줄"
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 엔진 시작",
+   "detail": "5건(기대 1건 이상) — info [-] engine thread start | stack=4194304 qos=userInitiated"
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 문서 열림",
+   "detail": "5건(기대 4건 이상) — info [ss5gp4t] open | handle=1 bytes=10418688 pages=20 rev=0 pw=0 ms=323"
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 쪽 그림",
+   "detail": "15건(기대 6건 이상) — info [crd2wpu] page | p=7 scale=2.0 rev=0 fg=0 pt=1123x1587 px=2245x3175 pdfBytes=175585 fonts=6 engineMs=362 rasterMs=32 stale버림=0 ms=394"
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 열기 실패",
+   "detail": "0건"
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 쪽 그리기 실패",
+   "detail": "0건"
+  },
+  {
+   "verdict": "PASS",
+   "name": "로그: 엔진 거부",
+   "detail": "0건"
+  },
+  {
+   "verdict": "WARN",
+   "name": "앱 오류 로그",
+   "detail": "2026-12-26 09:39:32.482 E  HWP4tvOS[13532:a1df] [com.sojubada.hwp4tvos:Edit] [qbw4h47] WARN \\M-k\\M^J\\M^P\\M-k\\M-&\\M-0 \\M-l\\M^Z\\M^T\\M-l\\M-2\\M-- | op=hwp4PageStart ms=87 bytes=31"
+  }
+ ]
+}
